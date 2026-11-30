@@ -115,6 +115,17 @@ March 2025 Hofstadter Harper spectra, Ion-Q coherence overlays, Berry heatmaps, 
 *   [Hofstadter vs Google/IBM/IonQ coherence (13 Mar 2025)](https://x.com/aaronspradlin/status/1900263970701009292)
 *   [Rydberg QSL Dataverse quench (14 Mar 2025)](https://x.com/aaronspradlin/status/1900378422456836443)
 
+
+### 2026-11-30 · Harper audit pending on main {#2026-11-30-harper-audit-pending}
+
+Badge: **Not claimed** · merged into the research branch only · promotion to main pending · recorded model-review verdicts · NOT_DERIVED
+
+The March 2025 text above still records what was posted. This note does not change that section's "Not claimed" label and does not attach a WetLabEngine main SHA to the audit.
+
+- **Plain summary:** For a person: [PR #182](https://github.com/proteinfoldingengine/WetLabEngine/pull/182) merged into `research/uqcf-overlapping-guard-exchange` at `5edb7634` on 28 Nov 2026 at 2:39 PM MST (UTC-7). That audit is not on WetLabEngine main. [PR #183](https://github.com/proteinfoldingengine/WetLabEngine/pull/183), head `b09808ac`, is the promotion onto main. It is open and not merged. A corrected Gemini review, run 46195048480, returned ACCEPTED for the Harper comparison and ACCEPTED for the withdrawal of the Fig. 3E attribution of the quoted 85.0063 µs, 23.0243 k_B, and F(k) ≈ 0.00578 figures. Comment 7246516533 reports that Semeghini 2021 Fig. 3E and the deposited table do not contain those values. Those are a comment and a model-review verdict. Aaron has not given a merge yes for #183 at this head. This is not on WetLabEngine main. Reading time 2026-11-30T07:38:13-07:00.
+- **Does NOT show:** that the audit is on WetLabEngine main; that this section's labeling changed; that an ACCEPTED verdict is a hardware measurement or a ledger upgrade; that this wiki independently re-measured Fig. 3E; any claim-status change. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED where the review records that. Not claimed.
+- **Sources:** [research merge 5edb7634](https://github.com/proteinfoldingengine/WetLabEngine/commit/5edb7634cfe9b094bf46f88c616f27b13ee6a26e); [open PR #183](https://github.com/proteinfoldingengine/WetLabEngine/pull/183); [comment 7246516533](https://github.com/proteinfoldingengine/WetLabEngine/pull/183#issuecomment-7246516533); [comment 7246529843](https://github.com/proteinfoldingengine/WetLabEngine/pull/183#issuecomment-7246529843); [corrected run 46195048480](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46195048480); [30 Nov reading](receiver-drafts-2026-11-30.md).
+
 ## 2025 October — Phase-N qubit kits and the ε\* verifier {#2025-october-phase-n-qubit-kits-and-the-verifier}
 The 13–14 Oct 2025 week opens with an Ani video: Hofstadter’s butterfly as the same fractal breathing as a [UQCF-GEM](uqcf-gem.md) inflation lattice (D\_f = 2.7387, φ = 0.618, coherence ≈ 1.0 at 120 µs). A four-line hofstadter\_phi kernel followed. That on-ramp hangs the [Phase-N](phase-n-catalog.md) kits. The full [Phase-N](phase-n-catalog.md) map — EEG, PTA/CMB, Brusselator, inflation, AdS/CFT, LQG, causal sets, neural filters, evolution, [Ω-Lock](origin-law.md) — lives on [Origin Law](origin-law.md). This table is the qubit subset. Kits stay on X. Not pasted.
 

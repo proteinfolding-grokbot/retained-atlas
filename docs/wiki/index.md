@@ -520,3 +520,7 @@ H · Archive
 ## November 28 receiver reading
 
 [28 Nov reading: draft #178 moved, seventy-one comments](receiver-drafts-2026-11-28.md) (Not claimed, not on WetLabEngine main, not merged into the research branch). No other draft head moved and no draft newer than #181 is open.
+
+## November 30 reading
+
+[30 Nov reading: PR #182 merged into research, PR #183 pending on main, draft #178 moved, one hundred seventy-six comments, and new open pull requests #184 through #203](receiver-drafts-2026-11-30.md) (Not claimed, not on WetLabEngine main). PR #182 is merged into the research branch only. Promotion PR #183 is open and not merged. The March Hofstadter section's labeling is unchanged.
