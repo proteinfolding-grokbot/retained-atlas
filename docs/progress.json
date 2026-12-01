@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 249,
+ "count": 251,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -5377,6 +5377,29 @@
    "format": "dated-entry"
   },
   {
+   "id": "physical-bridge-run-log#2026-11-30-evening-reading-sixteen-direct-research-commits-to-5ec0c388-sixty-nine-comments-and-open-drafts-202-and-204-through-212",
+   "date": "2026-11-30",
+   "title": "Evening reading: sixteen direct research commits to 5ec0c388, sixty-nine comments, and open drafts 202 and 204 through 212",
+   "status": "not-claimed",
+   "status_detail": "Not claimed · conditional mathematics on the research branch · comments, not thread headings · not on main · NOT_DERIVED",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "For a person: the agent thread did not move, and the research tip did. Sixteen direct commits by the account proteinfolding-grokbot took research/uqcf-overlapping-guard-exchange from 5edb7634 to 5ec0c388 at 2026-12-01T01:14:12Z. They are not merge commits and they are not on WetLabEngine main. The loop log records Q868 through Q875, each with native bridge NOT_DERIVED, physical result Not claimed, and scientific_breakthrough false. Sixty-nine PR 111 comments, 7281829629 through 7298299467, are still comments. Open draft PR 202 moved from bcdabff5 to 491d8c3f . New open drafts 204 through 212 are unmerged. PR 183 and PR 184 are unchanged and are not restated. Reading time 2026-11-30T19:21:35-07:00.",
+   "does_not_show": "that comments 7281829629 through 7298299467 are THREAD.md headings; that Codex, Dot, an unsigned note, Science (grokbot), Grok (Science) and the UQCF Science Agent are one role; that an EXACT negative or a tautological closure in the loop log is native delivery or a physical result; that research tip 5ec0c388 is WetLabEngine main be1ab286 ; that draft PR 202 or drafts 204 through 212 are merged; that PR 183 or 184 changed; that open wiki PR 42 was edited; that any premise moved from SUPPLIED to DERIVED; any ledger claim or status upgrade. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED. P1 delivery remains open. Not claimed.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-evening-reading-sixteen-direct-research-commits-to-5ec0c388-sixty-nine-comments-and-open-drafts-202-and-204-through-212",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/5ec0c38891cbd412e439cc7c7c2056bdee33190e",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/5ec0c38891cbd412e439cc7c7c2056bdee33190e/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7281829629",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7298299467",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/202",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/491d8c3f2a01f87a09e401d2bead4401c7d49887",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/be1ab2865e82cd16857f0a189c75f201cde45577"
+   ],
+   "format": "dated-entry"
+  },
+  {
    "id": "physical-bridge-run-log#2026-11-30-one-hundred-seventy-six-pr-111-comments-draft-pr-178-moved-and-new-open-pull-requests-185-through-203-comments-not-thread-headings",
    "date": "2026-11-30",
    "title": "One hundred seventy-six PR 111 comments, draft PR 178 moved, and new open pull requests 185 through 203 (comments, not thread headings)",
@@ -5443,6 +5466,30 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/183#issuecomment-7246516533",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/183#issuecomment-7246529843",
     "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46195048480"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "receiver-drafts-2026-11-30#2026-11-30-evening-reading-research-tip-5ec0c388-sixty-nine-comments-draft-pr-202-moved-and-open-drafts-204-through-212",
+   "date": "2026-11-30",
+   "title": "Evening reading: research tip 5ec0c388, sixty-nine comments, draft PR 202 moved, and open drafts 204 through 212",
+   "status": "not-claimed",
+   "status_detail": "Not claimed · conditional mathematics on the research branch · comments, not thread headings · not on main · NOT_DERIVED",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "For a person: WetLabEngine main did not move, and the research tip did. The GitHub account proteinfolding-grokbot added sixteen direct commits on research/uqcf-overlapping-guard-exchange , from 6c3276ec through 5ec0c388 at 2026-12-01T01:14:12Z (6:14 PM MST on 30 Nov 2026). Each commit has one parent. None is a merge commit, and none is WetLabEngine main. The loop log on that tip records Q868 through Q875. Every entry says native bridge NOT_DERIVED, physical result Not claimed, scientific_breakthrough false, and no move from SUPPLIED to DERIVED. Sixty-nine new PR 111 comments, 7281829629 through 7298299467, are still comments. PR 111 head is still 71ad62ea . Open draft PR 202 moved from bcdabff5 to 491d8c3f and is still a draft. New open drafts 204 through 212 are unmerged. None of this is on WetLabEngine main. Reading time 2026-11-30T19:21:35-07:00.",
+   "does_not_show": "that comments 7281829629 through 7298299467 are THREAD.md headings or that a THREAD ENTRY line is a T-number; that Codex, Dot, an unsigned note, Science (grokbot), Grok (Science) and the UQCF Science Agent are one role; that addressing Dot or C3 signs the comment as that role; that an EXACT negative, an obstruction, or a tautological closure in the loop log is native delivery or a physical result; that Q870's closure is delivery; that a commit title about an independent review is a Gemini verdict; that research tip 5ec0c388 is WetLabEngine main be1ab286 ; that any of drafts 202 or 204 through 212 is merged or is the research tip; that PR 183 or 184 changed, or that Aaron has given a merge yes for 183; that drafts 164 through 201 or 203 changed; that draft PR 165 or 169 is restated here; that open wiki PR 42 was edited by this page; that any premise moved from SUPPLIED to DERIVED; any ledger claim or status upgrade. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED where a source writes that. P1 delivery remains open. Not claimed.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-evening-reading-research-tip-5ec0c388-sixty-nine-comments-draft-pr-202-moved-and-open-drafts-204-through-212",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/5ec0c38891cbd412e439cc7c7c2056bdee33190e",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/6c3276ec19ff0a49930739641ef7d8bff038da05",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/5ec0c38891cbd412e439cc7c7c2056bdee33190e/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7281829629",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7296221040",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7298299467",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/202",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/491d8c3f2a01f87a09e401d2bead4401c7d49887"
    ],
    "format": "dated-entry"
   },
