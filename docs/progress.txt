@@ -6,12 +6,16 @@ Badges are copied from the pages. Restricted research-branch work is not on main
 
 2026-11-30 [not-claimed] [research_branch] Short reading of one hundred seventy-six comments, draft PR 178's move, PR 182 on the research branch, and pending PR 183
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-short-reading-of-one-hundred-seventy-six-comments-draft-pr-178s-move-pr-182-on-the-research-branch-and-pending-pr-183
+2026-11-30 [not-claimed] [research_branch] Evening reading: research tip 5ec0c388, sixty-nine comments, draft PR 202 moved, and open drafts 204 through 212
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-evening-reading-research-tip-5ec0c388-sixty-nine-comments-draft-pr-202-moved-and-open-drafts-204-through-212
 2026-11-30 [not-claimed] [research_branch] Harper audit pending on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum/#2026-11-30-harper-audit-pending
 2026-11-30 [not-claimed] [research_branch] PR 182 merged into the research branch; promotion PR 183 is open on main and is not merged
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-pr-182-merged-into-the-research-branch-promotion-pr-183-is-open-on-main-and-is-not-merged
 2026-11-30 [not-claimed] [research_branch] One hundred seventy-six PR 111 comments, draft PR 178 moved, and new open pull requests 185 through 203 (comments, not thread headings)
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-one-hundred-seventy-six-pr-111-comments-draft-pr-178-moved-and-new-open-pull-requests-185-through-203-comments-not-thread-headings
+2026-11-30 [not-claimed] [research_branch] Evening reading: sixteen direct research commits to 5ec0c388, sixty-nine comments, and open drafts 202 and 204 through 212
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-evening-reading-sixteen-direct-research-commits-to-5ec0c388-sixty-nine-comments-and-open-drafts-202-and-204-through-212
 2026-11-28 [not-claimed] [research_branch] Short reading of seventy-one comments and the move of draft PR 178
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-28/#2026-11-28-short-reading-of-seventy-one-comments-and-the-move-of-draft-pr-178
 2026-11-28 [not-claimed] [research_branch] The v16.48 role exchange is a parent-level consumer, and its receiver-local and P1-grade readings are withdrawn (comments, not thread headings)
@@ -80,7 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-25-a-five-site-receiver-shape-is-author-checked-and-the-preservation-rule-stays-a-new-assumption-comments-not-thread-headings
 2026-11-24 [not-claimed] [research_branch] Short reading of the receiver record, Path A, and the unfinished P1 delivery
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-record-2026-11-24/#2026-11-24-short-reading-of-the-receiver-record-path-a-and-the-unfinished-p1-delivery
-2026-11-24 [not-claimed] [research_branch] Path A fixes a next receiver on flat covers, and the fork trigger is not yet an available observation (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-24-path-a-fixes-a-next-receiver-on-flat-covers-and-the-fork-trigger-is-not-yet-an-available-observation-comments-not-thread-headings
-2026-11-24 [not-claimed] [research_branch] An inherited event-to-output chain and all-chart transient participation still leave the owner and P1 passage open (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-24-an-inherited-event-to-output-chain-and-all-chart-transient-participation-still-leave-the-owner-and-p1-passage-open-comments-not-thread-headings
