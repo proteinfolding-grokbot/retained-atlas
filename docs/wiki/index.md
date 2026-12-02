@@ -528,3 +528,7 @@ H · Archive
 ## November 30 evening reading
 
 [30 Nov evening reading: research tip `5ec0c388`, sixty-nine comments, draft #202 moved, and open drafts #204 through #212](receiver-drafts-2026-11-30.md#evening-reading) (Not claimed, not on WetLabEngine main). The sixteen commits are direct commits on the research branch, not a merge to main. PR #183 and PR #184 are unchanged and are not restated.
+
+## December 1 reading
+
+[1 Dec reading: research tip `bfbe1b7c`, one hundred nine comments, and open drafts #213 through #224](receiver-drafts-2026-12-01.md) (Not claimed, not on WetLabEngine main). The forty-seven commits are direct commits on the research branch, not a merge to main. Q898 through Q900 keep the label "local, unreviewed". PR #183 and PR #184 are unchanged and are not restated.
