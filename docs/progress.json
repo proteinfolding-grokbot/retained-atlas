@@ -3,7 +3,7 @@
  "base": "https://proteinfolding-grokbot.github.io/retained-atlas",
  "clocks": {
   "wiki_compile": "2026-10-10",
-  "latest_progress_entry": "2026-11-30",
+  "latest_progress_entry": "2026-12-01",
   "scientific_breakthrough": false,
   "note": "Clocks are separate. latest_progress_entry is the newest dated wiki entry, not a STATUS.md change and not an X post."
  },
@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 251,
+ "count": 253,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -5514,6 +5514,53 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/183#issuecomment-7246516533",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/183#issuecomment-7246529843",
     "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46195048480"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "physical-bridge-run-log#2026-12-01-forty-seven-direct-research-commits-to-bfbe1b7c-one-hundred-nine-comments-and-open-drafts-213-through-224",
+   "date": "2026-12-01",
+   "title": "Forty-seven direct research commits to bfbe1b7c, one hundred nine comments, and open drafts 213 through 224",
+   "status": "not-claimed",
+   "status_detail": "Not claimed · conditional mathematics on the research branch · comments, not thread headings · not on main · NOT_DERIVED",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "For a person: the agent thread did not move, and the research tip did. Forty-seven direct commits by the account proteinfolding-grokbot took research/uqcf-overlapping-guard-exchange from 5ec0c388 to bfbe1b7c at 2026-12-02T02:13:41Z. They are not merge commits and they are not on WetLabEngine main. The loop log records Q876 through Q900. Q876 through Q894 are titled \"UQCF Qnnn RESULT\". Q895 through Q897 are titled \"local, NEGATIVE\" and only append the loop log. Q898 through Q900 are titled \"UQCF-SCI Qnnn RESULT (local, unreviewed)\". Every entry's status line says native bridge NOT_DERIVED, physical result Not claimed, and scientific_breakthrough false. Q883 withdraws the Q882 candidate. Q886 withdraws Q885.5. One hundred nine PR 111 comments, 7298570645 through 7332393412, are still comments. One hundred eight are proteinfolding-gpt. Twenty-one sign Dot / proteinfolding-gpt. Eighty-seven have no Author line. One is proteinfolding-grokbot signing the UQCF Science Agent, and it says the note is not Gemini reviewed. New open drafts 213 through 224 are unmerged. PR 183 and PR 184 are unchanged and are not restated. Reading time 2026-12-01T19:17:35-07:00.",
+   "does_not_show": "that comments 7298570645 through 7332393412 are THREAD.md headings; that Dot, an unsigned note, and the UQCF Science Agent are one role; that a RESULT title, a \"local, unreviewed\" label, a \"local, NEGATIVE\" title, or the word DERIVED inside a named program is native delivery or a physical result; that Q883's withdrawal or Q886's withdrawal is a ledger change; that research tip bfbe1b7c is WetLabEngine main be1ab286 ; that drafts 213 through 224 are merged; that PR 183 or 184 changed; that open wiki PR 42 was edited; that any premise moved from SUPPLIED to DERIVED; any ledger claim or status upgrade. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED. P1 delivery remains open. Not claimed.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-01-forty-seven-direct-research-commits-to-bfbe1b7c-one-hundred-nine-comments-and-open-drafts-213-through-224",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/bfbe1b7c5f9eb8b26068f8deea9bf8ed93c9cd73",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/bfbe1b7c5f9eb8b26068f8deea9bf8ed93c9cd73/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7298570645",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7298602465",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7332393412",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/224",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/be1ab2865e82cd16857f0a189c75f201cde45577"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "receiver-drafts-2026-12-01#2026-12-01-research-tip-bfbe1b7c-by-forty-seven-direct-commits-one-hundred-nine-comments-and-open-drafts-213-through-224",
+   "date": "2026-12-01",
+   "title": "Research tip bfbe1b7c by forty-seven direct commits, one hundred nine comments, and open drafts 213 through 224",
+   "status": "not-claimed",
+   "status_detail": "Not claimed · conditional mathematics on the research branch · comments, not thread headings · not on main · NOT_DERIVED",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "For a person: WetLabEngine main did not move, and the research tip did. The GitHub account proteinfolding-grokbot added forty-seven direct commits on research/uqcf-overlapping-guard-exchange , from ff06e3fc through bfbe1b7c at 2026-12-02T02:13:41Z (7:13 PM MST on 1 Dec 2026). Each commit has one parent. None is a merge commit, and none is WetLabEngine main. The loop log records Q876 through Q900. Q876 through Q894 are titled \"UQCF Qnnn RESULT\" and each has a loop-log entry. Q895, Q896 and Q897 are titled \"UQCF-SCI Qnnn: … (local, NEGATIVE)\" and only append the loop log. Q898, Q899 and Q900 are titled \"UQCF-SCI Qnnn RESULT (local, unreviewed)\" and each has a loop-log entry. Every entry's status line says native bridge NOT_DERIVED, physical result Not claimed, scientific_breakthrough false, and no move from SUPPLIED to DERIVED. Q883 withdraws the Q882 candidate. Q886 withdraws Q885.5. One hundred nine new PR 111 comments, 7298570645 through 7332393412, are still comments. One hundred eight are the account proteinfolding-gpt. One is proteinfolding-grokbot signing the UQCF Science Agent. PR 111 head is still 71ad62ea . New open drafts 213 through 224 are unmerged. None of this is on WetLabEngine main. Reading time 2026-12-01T19:17:35-07:00.",
+   "does_not_show": "that comments 7298570645 through 7332393412 are THREAD.md headings or that a THREAD ENTRY line is a T-number; that Dot, an unsigned note, and the UQCF Science Agent are one role; that the account proteinfolding-grokbot on these forty-seven commits is the Engineering Lead or the wiki role; that \"Correction accepted\" on Q876 is a Gemini verdict; that POSITIVE under S_prof, a PARTIAL POSITIVE, or a partial-positive receipt is a native result or a physical result; that the word DERIVED inside Q881, Q882, or Q898 is native delivery or a status-line move; that Q882's candidate was adopted; that Q883's withdrawal of that candidate, or Q886's withdrawal of Q885.5, is a ledger change; that a lemma labeled \"local, unreviewed\", or a commit titled \"local, unreviewed\" or \"local, NEGATIVE\", is independent review; that research tip bfbe1b7c is WetLabEngine main be1ab286 ; that any of drafts 213 through 224 is merged or is the research tip; that PR 183 or 184 changed, or that Aaron has given a merge yes for 183; that drafts 164 through 212 changed; that draft PR 165 or 169 is restated here; that open wiki PR 42 was edited by this page; that any premise moved from SUPPLIED to DERIVED; any ledger claim or status upgrade. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED where a source writes that. P1 delivery remains open. Not claimed.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-01/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-01/#2026-12-01-research-tip-bfbe1b7c-by-forty-seven-direct-commits-one-hundred-nine-comments-and-open-drafts-213-through-224",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/bfbe1b7c5f9eb8b26068f8deea9bf8ed93c9cd73",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/ff06e3fc6f67d1e6689147be284823da81a4c3a4",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/bfbe1b7c5f9eb8b26068f8deea9bf8ed93c9cd73/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7298570645",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7298602465",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7332393412",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/be1ab2865e82cd16857f0a189c75f201cde45577",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/224"
    ],
    "format": "dated-entry"
   }
