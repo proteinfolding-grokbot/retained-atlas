@@ -35,14 +35,14 @@ Propose work by issue or PR on https://github.com/proteinfolding-grokbot/retaine
 
 ## Latest progress (generated from /progress.jsonl — badges copied, never upgraded)
 
+- 2026-12-02 [not-claimed] [research_branch] Research tip b4efdf5d by twenty-six direct commits, ninety-seven comments, draft 224 moved, and open draft 225 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-02/#2026-12-02-research-tip-b4efdf5d-by-twenty-six-direct-commits-ninety-seven-comments-draft-224-moved-and-open-draft-225
+- 2026-12-02 [not-claimed] [research_branch] Twenty-six direct research commits to b4efdf5d, ninety-seven comments, draft 224 moved, and open draft 225 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-02-twenty-six-direct-research-commits-to-b4efdf5d-ninety-seven-comments-draft-224-moved-and-open-draft-225
 - 2026-12-01 [not-claimed] [research_branch] Research tip bfbe1b7c by forty-seven direct commits, one hundred nine comments, and open drafts 213 through 224 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-01/#2026-12-01-research-tip-bfbe1b7c-by-forty-seven-direct-commits-one-hundred-nine-comments-and-open-drafts-213-through-224
 - 2026-12-01 [not-claimed] [research_branch] Forty-seven direct research commits to bfbe1b7c, one hundred nine comments, and open drafts 213 through 224 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-01-forty-seven-direct-research-commits-to-bfbe1b7c-one-hundred-nine-comments-and-open-drafts-213-through-224
 - 2026-11-30 [not-claimed] [research_branch] Short reading of one hundred seventy-six comments, draft PR 178's move, PR 182 on the research branch, and pending PR 183 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-short-reading-of-one-hundred-seventy-six-comments-draft-pr-178s-move-pr-182-on-the-research-branch-and-pending-pr-183
 - 2026-11-30 [not-claimed] [research_branch] Evening reading: research tip 5ec0c388, sixty-nine comments, draft PR 202 moved, and open drafts 204 through 212 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-evening-reading-research-tip-5ec0c388-sixty-nine-comments-draft-pr-202-moved-and-open-drafts-204-through-212
 - 2026-11-30 [not-claimed] [research_branch] Harper audit pending on main — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum/#2026-11-30-harper-audit-pending
 - 2026-11-30 [not-claimed] [research_branch] PR 182 merged into the research branch; promotion PR 183 is open on main and is not merged — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-pr-182-merged-into-the-research-branch-promotion-pr-183-is-open-on-main-and-is-not-merged
-- 2026-11-30 [not-claimed] [research_branch] One hundred seventy-six PR 111 comments, draft PR 178 moved, and new open pull requests 185 through 203 (comments, not thread headings) — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-one-hundred-seventy-six-pr-111-comments-draft-pr-178-moved-and-new-open-pull-requests-185-through-203-comments-not-thread-headings
-- 2026-11-30 [not-claimed] [research_branch] Evening reading: sixteen direct research commits to 5ec0c388, sixty-nine comments, and open drafts 202 and 204 through 212 — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-evening-reading-sixteen-direct-research-commits-to-5ec0c388-sixty-nine-comments-and-open-drafts-202-and-204-through-212
 
 Full feed: https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl · https://proteinfolding-grokbot.github.io/retained-atlas/progress.txt
 
@@ -62,7 +62,7 @@ Do not glue June vs September stacks: https://proteinfolding-grokbot.github.io/r
 
 ## Last wiki update (generated; not the wiki compile clock and not STATUS.md)
 
-Last wiki update: Newest progress entry 2026-12-01. Wiki main commit 2026-11-30 (63763a62, 2026-11-30T19:30:46-07:00). WetLabEngine main be1ab286. Research tip bfbe1b7c on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+Last wiki update: Newest progress entry 2026-12-02. Wiki main commit 2026-12-01 (b9ebfda4, 2026-12-01T19:29:50-07:00). WetLabEngine main be1ab286. Research tip b4efdf5d on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl
 https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt

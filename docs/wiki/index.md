@@ -532,3 +532,7 @@ H · Archive
 ## December 1 reading
 
 [1 Dec reading: research tip `bfbe1b7c`, one hundred nine comments, and open drafts #213 through #224](receiver-drafts-2026-12-01.md) (Not claimed, not on WetLabEngine main). The forty-seven commits are direct commits on the research branch, not a merge to main. Q898 through Q900 keep the label "local, unreviewed". PR #183 and PR #184 are unchanged and are not restated.
+
+## December 2 evening reading
+
+[2 Dec evening reading: research tip `b4efdf5d`, ninety-seven comments, draft #224 moved, and open draft #225](receiver-drafts-2026-12-02.md) (Not claimed, not on WetLabEngine main). The twenty-six commits are direct commits on the research branch, not a merge to main. The files credit the UQCF Science Agent. Commit titles that say "local, unreviewed" keep that label. PR #183 and PR #184 are unchanged and are not restated.
