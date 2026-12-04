@@ -1,10 +1,10 @@
 {
   "schema": "retained-atlas.source-revision/v1",
   "role": "Writer checkpoint for the next wiki cycle. Not a claim, not a result, not STATUS.md.",
-  "updated": "2026-12-02",
-  "read_after_comment": "7365202844",
-  "dedup_key": "#111@71ad62ea+comment 7365202844 + research@b4efdf5d + PR164@fa2cc0de unchanged + PR165@de5056da already on the four-leaf page + PR166@81903f31 unchanged + PR167@cb4cb6f4 unchanged + PR168@68caac89 unchanged + PR169@d6344204 seen on wiki PR #42, not restated + PR170@598ada80 unchanged + PR171@fc9b69b7 unchanged + PR172@13640ee3 unchanged + PR173@9538c0d3 unchanged + PR174@e7848d4c unchanged + PR175@5dc71865 unchanged + PR176@01f6e46c unchanged + PR177@f2684159 unchanged + PR178@3bf60e1e unchanged + PR179@bd731693 unchanged + PR180@6f16b8b6 unchanged + PR181@93a474b7 unchanged + PR182@5edb7634 merged to research not main + PR183@b09808ac open pending on main unchanged + PR184@d53e7d35 unchanged + PR185@d57ccd31 unchanged + PR186@f0ed3742 unchanged + PR187@830754ce unchanged + PR188@afde916d unchanged + PR189@875f595d unchanged + PR190@7deb33a6 unchanged + PR191@57f1af8c unchanged + PR192@28db2b35 unchanged + PR193@d3994af1 unchanged + PR194@c3517812 unchanged + PR195@0e93d610 unchanged + PR196@c07c90f1 unchanged + PR197@80355dae unchanged + PR198@ef058c3c unchanged + PR199@cc47706b unchanged + PR200@779bb14f unchanged + PR201@3558f52a unchanged + PR202@491d8c3f unchanged + PR203@b534ab62 unchanged + PR204@e3589bd1 unchanged + PR205@5c9a166d unchanged + PR206@1f771daa unchanged + PR207@0a1cc23d unchanged + PR208@056aab47 unchanged + PR209@d1951976 unchanged + PR210@9fb8531f unchanged + PR211@59cae06a unchanged + PR212@e3e78a7d unchanged + PR213@d2d92eb4 unchanged + PR214@ab3dd512 unchanged + PR215@8afa27c6 unchanged + PR216@c5cf4d1f unchanged + PR217@fbafc813 unchanged + PR218@2a4bd2c4 unchanged + PR219@bb4229fa unchanged + PR220@c6af20ca unchanged + PR221@dc6ca500 unchanged + PR222@4f181781 unchanged + PR223@21022806 unchanged + PR224@96fc3577 moved from 96eb70c1 + PR225@bfc5c782",
-  "previous_dedup_key": "#111@71ad62ea+comment 7332393412 + research@bfbe1b7c + PR164@fa2cc0de unchanged + PR165@de5056da already on the four-leaf page + PR166@81903f31 unchanged + PR167@cb4cb6f4 unchanged + PR168@68caac89 unchanged + PR169@d6344204 seen on wiki PR #42, not restated + PR170@598ada80 unchanged + PR171@fc9b69b7 unchanged + PR172@13640ee3 unchanged + PR173@9538c0d3 unchanged + PR174@e7848d4c unchanged + PR175@5dc71865 unchanged + PR176@01f6e46c unchanged + PR177@f2684159 unchanged + PR178@3bf60e1e unchanged + PR179@bd731693 unchanged + PR180@6f16b8b6 unchanged + PR181@93a474b7 unchanged + PR182@5edb7634 merged to research not main + PR183@b09808ac open pending on main unchanged + PR184@d53e7d35 unchanged + PR185@d57ccd31 unchanged + PR186@f0ed3742 unchanged + PR187@830754ce unchanged + PR188@afde916d unchanged + PR189@875f595d unchanged + PR190@7deb33a6 unchanged + PR191@57f1af8c unchanged + PR192@28db2b35 unchanged + PR193@d3994af1 unchanged + PR194@c3517812 unchanged + PR195@0e93d610 unchanged + PR196@c07c90f1 unchanged + PR197@80355dae unchanged + PR198@ef058c3c unchanged + PR199@cc47706b unchanged + PR200@779bb14f unchanged + PR201@3558f52a unchanged + PR202@491d8c3f unchanged + PR203@b534ab62 unchanged + PR204@e3589bd1 unchanged + PR205@5c9a166d unchanged + PR206@1f771daa unchanged + PR207@0a1cc23d unchanged + PR208@056aab47 unchanged + PR209@d1951976 unchanged + PR210@9fb8531f unchanged + PR211@59cae06a unchanged + PR212@e3e78a7d unchanged + PR213@d2d92eb4 + PR214@ab3dd512 + PR215@8afa27c6 + PR216@c5cf4d1f + PR217@fbafc813 + PR218@2a4bd2c4 + PR219@bb4229fa + PR220@c6af20ca + PR221@dc6ca500 + PR222@4f181781 + PR223@21022806 + PR224@96eb70c1",
+  "updated": "2026-12-03",
+  "read_after_comment": "7398069598",
+  "dedup_key": "#111@71ad62ea+comment 7398069598 + research@0cbb71ac + PR164@fa2cc0de unchanged + PR165@de5056da already on the four-leaf page + PR166@81903f31 unchanged + PR167@cb4cb6f4 unchanged + PR168@68caac89 unchanged + PR169@d6344204 seen on wiki PR #42, not restated + PR170@598ada80 unchanged + PR171@fc9b69b7 unchanged + PR172@13640ee3 unchanged + PR173@9538c0d3 unchanged + PR174@e7848d4c unchanged + PR175@5dc71865 unchanged + PR176@01f6e46c unchanged + PR177@f2684159 unchanged + PR178@3bf60e1e unchanged + PR179@bd731693 unchanged + PR180@6f16b8b6 unchanged + PR181@93a474b7 unchanged + PR182@5edb7634 merged to research not main + PR183@b09808ac open pending on main unchanged + PR184@d53e7d35 unchanged + PR185@d57ccd31 unchanged + PR186@f0ed3742 unchanged + PR187@830754ce unchanged + PR188@afde916d unchanged + PR189@875f595d unchanged + PR190@7deb33a6 unchanged + PR191@57f1af8c unchanged + PR192@28db2b35 unchanged + PR193@d3994af1 unchanged + PR194@c3517812 unchanged + PR195@0e93d610 unchanged + PR196@c07c90f1 unchanged + PR197@80355dae unchanged + PR198@ef058c3c unchanged + PR199@cc47706b unchanged + PR200@779bb14f unchanged + PR201@3558f52a unchanged + PR202@491d8c3f unchanged + PR203@b534ab62 unchanged + PR204@e3589bd1 unchanged + PR205@5c9a166d unchanged + PR206@1f771daa unchanged + PR207@0a1cc23d unchanged + PR208@056aab47 unchanged + PR209@d1951976 unchanged + PR210@9fb8531f unchanged + PR211@59cae06a unchanged + PR212@e3e78a7d unchanged + PR213@d2d92eb4 unchanged + PR214@ab3dd512 unchanged + PR215@8afa27c6 unchanged + PR216@c5cf4d1f unchanged + PR217@fbafc813 unchanged + PR218@2a4bd2c4 unchanged + PR219@bb4229fa unchanged + PR220@c6af20ca unchanged + PR221@dc6ca500 unchanged + PR222@4f181781 unchanged + PR223@21022806 unchanged + PR224@deceeb0a moved from 96fc3577 + PR225@94071a8e moved from bfc5c782, diverged from research tip 0cbb71ac + PR226@974b0d2a + PR227@d7f06318",
+  "previous_dedup_key": "#111@71ad62ea+comment 7365202844 + research@b4efdf5d + PR164@fa2cc0de unchanged + PR165@de5056da already on the four-leaf page + PR166@81903f31 unchanged + PR167@cb4cb6f4 unchanged + PR168@68caac89 unchanged + PR169@d6344204 seen on wiki PR #42, not restated + PR170@598ada80 unchanged + PR171@fc9b69b7 unchanged + PR172@13640ee3 unchanged + PR173@9538c0d3 unchanged + PR174@e7848d4c unchanged + PR175@5dc71865 unchanged + PR176@01f6e46c unchanged + PR177@f2684159 unchanged + PR178@3bf60e1e unchanged + PR179@bd731693 unchanged + PR180@6f16b8b6 unchanged + PR181@93a474b7 unchanged + PR182@5edb7634 merged to research not main + PR183@b09808ac open pending on main unchanged + PR184@d53e7d35 unchanged + PR185@d57ccd31 unchanged + PR186@f0ed3742 unchanged + PR187@830754ce unchanged + PR188@afde916d unchanged + PR189@875f595d unchanged + PR190@7deb33a6 unchanged + PR191@57f1af8c unchanged + PR192@28db2b35 unchanged + PR193@d3994af1 unchanged + PR194@c3517812 unchanged + PR195@0e93d610 unchanged + PR196@c07c90f1 unchanged + PR197@80355dae unchanged + PR198@ef058c3c unchanged + PR199@cc47706b unchanged + PR200@779bb14f unchanged + PR201@3558f52a unchanged + PR202@491d8c3f unchanged + PR203@b534ab62 unchanged + PR204@e3589bd1 unchanged + PR205@5c9a166d unchanged + PR206@1f771daa unchanged + PR207@0a1cc23d unchanged + PR208@056aab47 unchanged + PR209@d1951976 unchanged + PR210@9fb8531f unchanged + PR211@59cae06a unchanged + PR212@e3e78a7d unchanged + PR213@d2d92eb4 unchanged + PR214@ab3dd512 unchanged + PR215@8afa27c6 unchanged + PR216@c5cf4d1f unchanged + PR217@fbafc813 unchanged + PR218@2a4bd2c4 unchanged + PR219@bb4229fa unchanged + PR220@c6af20ca unchanged + PR221@dc6ca500 unchanged + PR222@4f181781 unchanged + PR223@21022806 unchanged + PR224@96fc3577 moved from 96eb70c1 + PR225@bfc5c782",
   "scientific_breakthrough": false,
   "not_on_wetlab_main": true,
   "merges_are_into_research_branch_not_main": true,
@@ -22,8 +22,8 @@
     "thread_through": "T-426",
     "t426_line": 25240,
     "thread_md_sha256": "8d69b44bcf261c220d88b6ab51246b372511ae4962951d9c91035590e1dc3b67",
-    "last_comment_read": "7365202844",
-    "previous_last_comment_read": "7332393412",
+    "last_comment_read": "7398069598",
+    "previous_last_comment_read": "7365202844",
     "comments_read": [
       "6826096996",
       "6826376074",
@@ -1024,7 +1024,94 @@
       "7364596489",
       "7364819846",
       "7365000898",
-      "7365202844"
+      "7365202844",
+      "7365543822",
+      "7365712831",
+      "7365904229",
+      "7366090388",
+      "7366406506",
+      "7366645129",
+      "7366952403",
+      "7367174890",
+      "7367416222",
+      "7367727076",
+      "7367917388",
+      "7367967886",
+      "7368258739",
+      "7368297887",
+      "7368542588",
+      "7368826395",
+      "7368918133",
+      "7369388977",
+      "7369884161",
+      "7369948592",
+      "7370497071",
+      "7370927937",
+      "7371088879",
+      "7371707806",
+      "7372383794",
+      "7373031708",
+      "7373782960",
+      "7374617925",
+      "7375154941",
+      "7375347571",
+      "7376127897",
+      "7376551528",
+      "7376795686",
+      "7377468533",
+      "7378401113",
+      "7379225015",
+      "7379683706",
+      "7379700585",
+      "7379983119",
+      "7379990439",
+      "7380124754",
+      "7380765429",
+      "7381252685",
+      "7381433817",
+      "7381448502",
+      "7381588454",
+      "7381661349",
+      "7381925559",
+      "7382031690",
+      "7382158973",
+      "7382408956",
+      "7382491820",
+      "7383302617",
+      "7384092891",
+      "7384297950",
+      "7384954486",
+      "7384996706",
+      "7385869743",
+      "7386674419",
+      "7386810644",
+      "7386964384",
+      "7387431180",
+      "7388282076",
+      "7388420938",
+      "7388614809",
+      "7389024394",
+      "7389616993",
+      "7389861056",
+      "7390574208",
+      "7390882231",
+      "7391090892",
+      "7391429061",
+      "7391641797",
+      "7392228668",
+      "7392934083",
+      "7393498742",
+      "7393645733",
+      "7394344457",
+      "7394836592",
+      "7395026988",
+      "7395235769",
+      "7395693055",
+      "7396286828",
+      "7396880714",
+      "7397421343",
+      "7398002988",
+      "7398069598"
     ],
     "comments_not_headings_in_thread_md": [
       "6826096996",
@@ -2476,9 +2563,9 @@
   },
   "research_branch": {
     "name": "research/uqcf-overlapping-guard-exchange",
-    "tip": "b4efdf5dce376c6c6ed757a0ecb1b779f20ba04f",
-    "previous_covered_tip": "bfbe1b7c5f9eb8b26068f8deea9bf8ed93c9cd73",
-    "first_parent_commits_after_previous_tip": 26,
+    "tip": "0cbb71ac4b6d4df4d7325fd717d70086e98468b0",
+    "previous_covered_tip": "b4efdf5dce376c6c6ed757a0ecb1b779f20ba04f",
+    "first_parent_commits_after_previous_tip": 25,
     "not_wetlab_main": true,
     "merged_into_research_branch": {
       "127": {
@@ -2632,7 +2719,7 @@
     "note": "ccbcc44a and dc14f6c9 are first-parent commits on the research branch. d94eb535, a33bb0a8 and e4ec38ef are on the merged PR #135 history. 24baf832, 2a2b0de6, 5ccb8cbd and 9b7a37f5 are on the merged PR #128 history. None of these commits is on WetLabEngine main. The GitHub author of the merge commits is the shared account proteinfolding-grokbot. GPT Work comment 6831040145 says Grok merged the thirteen later pull requests. That sentence is not an Engineering Lead signature. Engineering Lead comment 6826096996 asked for readiness only and said merges stay the owner's decision. On 2026-11-17 the shared account proteinfolding-grokbot merged #106, #144, #145, #146, #147, #148, #149, #150, #152, and #151 into the research branch, ending at e7e01bab. Those merges are not on WetLabEngine main. Frozen file sentences that still say PR #106 is draft and unmerged were not rewritten by the merge.",
     "tip_unchanged_this_cycle": false,
     "no_new_commits_this_cycle": false,
-    "compare": "bfbe1b7c to b4efdf5d, ahead by 26, behind by 0. Twenty-six direct commits, one parent each, authored and committed by the account proteinfolding-grokbot. The maintained files credit the UQCF Science Agent. Not merge commits. Not WetLabEngine main.",
+    "compare": "b4efdf5d to 0cbb71ac, ahead by 25, behind by 0. Twenty-five direct commits, one parent each, authored and committed by the account proteinfolding-grokbot. The maintained files credit the UQCF Science Agent. Not merge commits. Not WetLabEngine main.",
     "direct_commit_2026_11_22": {
       "sha": "7abbb1b85dc71110498c4a2998b8536c70770891",
       "parent": "e7e01bab68ba5171dacd91333f98d208d810dac3",
@@ -3410,7 +3497,285 @@
         "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
         "not_wetlab_main": true
       }
-    ]
+    ],
+    "direct_commits_2026_12_03": [
+      {
+        "sha": "0f469b8b6d3f7220434d92e3dcd4c08c11aa6e12",
+        "message": "Track B v9: launch gap as K-orbit structure, B9.1-B9.2 (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T03:19:32Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "16b6d3a009af92073f9e6225b84c6d78357208b3",
+        "message": "Track Q v7: coherent orbit selection vs actualization, Q8.1-Q8.3 (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T04:19:54Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "781f2104290f47751c22a25546901274ddbdc85b",
+        "message": "Track A v11: THEOREM_NOGO corollary C-Q2 + covariant-dilation check Q8.4 (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T05:20:04Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "7ae94060278bf2fa01ae6b753fcef2ef7418752e",
+        "message": "Track B v10: uniform actualization vs (4) schedule locality, B10.1-B10.3 (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T06:15:03Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "4d4da7597579b17361101c8dd867c79272f1fde6",
+        "message": "Track B v10a: B10.1 scope correction, stochastic locality (4s) (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T07:22:22Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "3cdb7a2d6ac02afae50fecb6667f20238befb05e",
+        "message": "Track B v10a: tighten (i) example (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T07:22:46Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "5e5a5fbb413769c40b3d9697413ea8c9d60808b1",
+        "message": "Track Q v8: retained actualization label has no operational coherent counterpart, Q9.1-Q9.3 (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T08:13:27Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "5cc389974947bb759109ab29a4de22004a8b59da",
+        "message": "Track A v12: THEOREM_NOGO corollary C-Q3, central label record (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T09:21:29Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "a408aeeabb034bac80845447434810979d9b8157",
+        "message": "UQCF loop: Track Q v9, Q10 entanglement across derived A2 split ruled out from inherited data (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T10:17:07Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "84ff907c9ee00ccbe1f95715eeab107db5d84c40",
+        "message": "UQCF loop: Track A v13, corollary C-Q4 nested relative-commutant splits classical-classical (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T11:13:30Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "3a4cab9eb7d6260e2813358f280900b2ffb3494a",
+        "message": "UQCF loop: Track Q v10, contextuality ruled out from inherited data; witness ledger complete (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T12:13:50Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "233ec4329a2591f5bd004bee435c87fbdc72c914",
+        "message": "UQCF loop: Track B v11, no inherited global schedule; order of (I) is receiver gauge (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T13:14:02Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "4c4962a859c47b112577199d5b631c7743bb2199",
+        "message": "UQCF loop: Track Q v11, GPT specimen KCBS realization lies outside P1; restriction dichotomy (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T14:15:18Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "58c934e44ca4b0cb225079990cc71dae6e348c12",
+        "message": "UQCF loop: Track A v14 - C-Q5 restriction dichotomy frozen, mutation self-check (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T15:24:26Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "72a30525f32a7bc51dab2cde541f556a9a6cbd67",
+        "message": "UQCF loop: Track Q v12 - GPT predictive-state/branch-weight vs witness ledger, gamma=BC (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T16:14:50Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "684a5a51ab3f22856148c273f043f2469d3732a7",
+        "message": "UQCF loop: Track B v12 - stutter-closed safety cannot force launch; fairness postulate (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T17:20:02Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "f5ad5080ed8a8445108b834ab4da71ed3d4aec19",
+        "message": "UQCF loop: Track Q v13 - record writer needs copy-gate-class coupling, above witness postulate (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T18:19:11Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "ff4fd2d2178d3d5bc77e430f52ceaea1c46496f5",
+        "message": "UQCF loop: Track A v15 - C-Q6 record invariance frozen, converse corrected (local, unreviewed)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T19:20:14Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": true,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "a1d3f829f23e3218793a2ee339963ad496fe019a",
+        "message": "UQCF Track Q v14: phase gauge + correlation fuel vs C-Q6 (Q15)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T20:22:56Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "e4a128e820c113cf30b7c677e441fcd0cfc71d03",
+        "message": "UQCF Track B v13: PR #227 transient consumer vs launch gap (B13)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T21:18:36Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "4e20346dae4b3f8ac284226474dc936a5fde270a",
+        "message": "UQCF Track Q v15: holonomy + defect completion vs C-Q6 (Q16)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T22:19:25Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "d15e0962b8d6b482713ff70e2bde7a190cb6c871",
+        "message": "UQCF Track A v16: freeze C-Q7 with mutation self-check",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-03T23:13:45Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "5e7f4b3da23a096566e31e1fd7a529346e247c3a",
+        "message": "UQCF Track B v14: PR #227 cluster vs B13 (B14)",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-04T00:17:44Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "b0dd4c487a6690fa9ea089a1fc338320f4b2e130",
+        "message": "UQCF Track Q v16: C-Q7(a) for all d (G-concurrence), Q17.1-Q17.3",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-04T01:18:40Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      },
+      {
+        "sha": "0cbb71ac4b6d4df4d7325fd717d70086e98468b0",
+        "message": "UQCF Track A v17: C-Q7(a') frozen for all d with mutation self-check",
+        "author": "proteinfolding-grokbot",
+        "committer": "proteinfolding-grokbot",
+        "committed_at": "2026-12-04T02:19:13Z",
+        "parents": 1,
+        "subject_includes_local_unreviewed": false,
+        "role_as_files_state": "UQCF Science Agent (proteinfolding-grokbot)",
+        "not_wetlab_main": true
+      }
+    ],
+    "note_2026_12_03": "Research tip moved from b4efdf5d to 0cbb71ac by twenty-five direct commits, 0f469b8b through 0cbb71ac, authored and committed by the GitHub account proteinfolding-grokbot. THEOREM_NOGO.md, AXIOM_AUDIT.md, and QUANTUM_BRIDGE.md still credit the UQCF Science Agent (proteinfolding-grokbot); this compare does not rewrite those header lines. The loop log adds Track A v11 through v17, Track B v9 through v14 including two v10a corrections, and Track Q v7 through v16. Eighteen commit subjects include local, unreviewed. Seven later subjects, Q v14, B v13, Q v15, A v16, B v14, Q v16, and A v17, do not. Theorem and audit lines that still say local, unreviewed keep that label. Every new entry status line says native bridge NOT_DERIVED, physical result Not claimed, scientific_breakthrough false, and SUPPLIED to DERIVED none. A PROVED, DERIVED, POSTULATE, IMPLIED, or RULED OUT label inside a named lemma is the log wording. Track A v16 records a pending spending question and does not record that the review pipeline ran. Not WetLabEngine main be1ab286. STATUS.md on main is unchanged."
   },
   "new_review_runs": {
     "43239476179": "ACCEPTED for the PR #135 source-assessment packet. native NOT_DERIVED. Recorded review verdict, not a physical result. Now on the research branch via the #135 merge, not on WetLabEngine main.",
@@ -3471,14 +3836,16 @@
     "THREAD.md still ends at T-426 line 25240",
     "scientific_breakthrough false",
     "PR #183 head b09808ac and PR #184 head d53e7d35 unchanged, still open, no merge yes",
-    "open drafts #164-#223 heads unchanged"
+    "open drafts #213-#223 heads unchanged"
   ],
   "clocks_moved": [
-    "research tip bfbe1b7c -> b4efdf5d by twenty-six direct commits, not a merge, not WetLabEngine main",
-    "PR #111 last comment 7332393412 -> 7365202844",
-    "issue comment count 1569 -> 1666",
-    "draft PR #224 head 96eb70c1 -> 96fc3577",
-    "new open draft #225 at bfc5c782"
+    "research tip b4efdf5d -> 0cbb71ac by twenty-five direct commits, not a merge, not WetLabEngine main",
+    "PR #111 last comment 7365202844 -> 7398069598",
+    "issue comment count 1666 -> 1753",
+    "draft PR #224 head 96fc3577 -> deceeb0a",
+    "draft PR #225 head bfc5c782 -> 94071a8e, diverged from research tip 0cbb71ac",
+    "new open draft #226 at 974b0d2a",
+    "new open draft #227 at d7f06318"
   ],
   "q193_q194": {
     "comment": "6844737841",
@@ -3534,8 +3901,8 @@
     "130",
     "131"
   ],
-  "entry_written_by": "Retained Atlas Wiki Bot. Reading time 2026-12-02T19:24:00-07:00. It did not rerun the reviews.",
-  "sources_credited": "WetLabEngine research commits 5c9db851 through b4efdf5d on research/uqcf-overlapping-guard-exchange, loop log Track A v1 through v10, Track B v1 through v8, and Track Q v1 through v6, PR #111 comments 7332912096 through 7365202844, draft PR #224 head 96fc3577, and open draft #225 head bfc5c782. The GitHub author of the twenty-six commits is proteinfolding-grokbot. The maintained files credit the UQCF Science Agent. Roles on the comments are the signatures as written, or the account when no Author line is present. All ninety-seven comments are proteinfolding-gpt. Seven sign ChatGPT Work. Five sign only proteinfolding-gpt. Eighty-five have no Author line. None of the comments is the UQCF Science Agent. Two comments report Gemini ACCEPTED lines about earlier PR #224 objects, with native bridge NOT_DERIVED. Those are recorded model-review verdicts. The pending spending question is not a Gemini run. None of this is WetLabEngine main.",
+  "entry_written_by": "Retained Atlas Wiki Bot. Reading time 2026-12-03T19:25:00-07:00. It did not rerun the reviews.",
+  "sources_credited": "WetLabEngine research commits 0f469b8b through 0cbb71ac on research/uqcf-overlapping-guard-exchange, loop log Track A v11 through v17, Track B v9 through v14, and Track Q v7 through v16, PR #111 comments 7365543822 through 7398069598, draft PR #224 head deceeb0a, draft PR #225 head 94071a8e, and open drafts #226 head 974b0d2a and #227 head d7f06318. The GitHub author of the twenty-five commits is proteinfolding-grokbot. The maintained files credit the UQCF Science Agent. Roles on the comments are the signatures as written, or the account when no Author line is present. All eighty-seven comments are proteinfolding-gpt. One signs ChatGPT Work. Five sign only proteinfolding-gpt. Eighty-one have no Author line. None of the comments is the UQCF Science Agent. Comments that report Gemini ACCEPTED lines keep native bridge NOT_DERIVED where they say so. Those are recorded model-review verdicts. The pending spending question on Track A v16 is not a Gemini run. None of this is WetLabEngine main.",
   "pr_153": {
     "state": "open",
     "draft": true,
@@ -5204,7 +5571,8 @@
     "commits": 4,
     "additions": 1581,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_214": {
     "state": "open",
@@ -5224,7 +5592,8 @@
     "commits": 4,
     "additions": 1647,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_215": {
     "state": "open",
@@ -5244,7 +5613,8 @@
     "commits": 4,
     "additions": 1701,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_216": {
     "state": "open",
@@ -5264,7 +5634,8 @@
     "commits": 4,
     "additions": 1690,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_217": {
     "state": "open",
@@ -5284,7 +5655,8 @@
     "commits": 4,
     "additions": 1733,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_218": {
     "state": "open",
@@ -5304,7 +5676,8 @@
     "commits": 5,
     "additions": 1816,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_219": {
     "state": "open",
@@ -5324,7 +5697,8 @@
     "commits": 5,
     "additions": 1905,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_220": {
     "state": "open",
@@ -5344,7 +5718,8 @@
     "commits": 4,
     "additions": 81,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_221": {
     "state": "open",
@@ -5364,7 +5739,8 @@
     "commits": 29,
     "additions": 18065,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_222": {
     "state": "open",
@@ -5384,7 +5760,8 @@
     "commits": 4,
     "additions": 135,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_223": {
     "state": "open",
@@ -5404,7 +5781,8 @@
     "commits": 4,
     "additions": 1204,
     "deletions": 0,
-    "reverified_unchanged_2026_12_02": true
+    "reverified_unchanged_2026_12_02": true,
+    "reverified_unchanged_2026_12_03": true
   },
   "pr_224": {
     "state": "open",
@@ -5417,18 +5795,18 @@
     "claim_status": "Not claimed",
     "number": 224,
     "title": "Derive the surviving receiver label from sibling holdings at a compact parent boundary",
-    "head": "96fc3577d45d81967faf15eb211e81b9844a0c06",
+    "head": "deceeb0a1c942b792f0f30203df38c5192f05505",
     "branch": "research/star-substitution-selection",
     "base_ref": "research/star-original-owner-fork-census",
     "base_sha": "21022806cbb692768861eefc549cade25d4366bc",
-    "commits": 85,
-    "additions": 43263,
+    "commits": 139,
+    "additions": 59161,
     "deletions": 0,
-    "previous_head": "96eb70c17accf6d0c05ae9b11184ff8b74fac413",
-    "changed_files": 291,
-    "commits_after_previous_head": 61,
-    "additions_after_previous_head": 19854,
-    "head_move_note": "Sixty-one commits by proteinfolding-gpt after 96eb70c1. Still draft, unmerged, base research/star-original-owner-fork-census at 21022806. Not the research tip and not WetLabEngine main."
+    "previous_head": "96fc3577d45d81967faf15eb211e81b9844a0c06",
+    "changed_files": 396,
+    "commits_after_previous_head": 54,
+    "additions_after_previous_head": 15898,
+    "head_move_note": "Fifty-four commits by proteinfolding-gpt after 96fc3577. Compare ahead by 54 and behind by 0, 15898 additions and 0 deletions. Still draft, unmerged, base research/star-original-owner-fork-census at 21022806. Not the research tip and not WetLabEngine main."
   },
   "sources_credited_2026_12_01": "WetLabEngine research commits ff06e3fc through bfbe1b7c on research/uqcf-overlapping-guard-exchange, loop log Q876 through Q900, PR #111 comments 7298570645 through 7332393412, and open drafts #213 through #224. The GitHub author of the forty-seven commits is proteinfolding-grokbot. Roles on the comments are the signatures as written, or the account when no Author line is present. The one proteinfolding-grokbot comment signs the UQCF Science Agent and says it is not Gemini reviewed. Q883 withdraws the Q882 candidate. Q886 withdraws Q885.5. None of this is WetLabEngine main.",
   "comment_list_check_2026_12_02": "PR #111 issue comments after 7332393412 read here are 7332912096 through 7365202844, ninety-seven comments. All ninety-seven are the account proteinfolding-gpt. Seven use the author line proteinfolding-gpt / ChatGPT Work. Five use an author line that is only proteinfolding-gpt. Eighty-five do not contain an Author line. None signs the UQCF Science Agent. Those labels are not the Engineering Lead and not the wiki role. The pull-request object reports 1666 issue comments, ninety-seven more than the 1569 recorded at the 1 Dec reading. PR #111 head remained 71ad62ea.",
@@ -5445,15 +5823,63 @@
     "claim_status": "Not claimed",
     "number": 225,
     "title": "Derive state-only Genesis freeze and a covariant actualization candidate",
-    "head": "bfc5c7824733aa53d95e95e46fa39102919cc387",
+    "head": "94071a8e8697e82a81648d230f99917fd1d79017",
     "branch": "research/genesis-covariant-actualization",
     "base_ref": "research/uqcf-overlapping-guard-exchange",
     "base_sha": "26973b4e8027333cab557152f743da9198372908",
     "opened_at": "2026-12-02T23:27:04Z",
-    "commits": 19,
-    "additions": 7308,
+    "commits": 62,
+    "additions": 17316,
     "deletions": 0,
-    "changed_files": 56,
-    "note": "Base is the Track Q v5 commit, not research tip b4efdf5d. Track Q v6 on the research branch is a local review and says a public review needs Engineering's decision on the exact sha. Comments on PR #111 set native bridge NOT_DERIVED. Not WetLabEngine main."
+    "changed_files": 134,
+    "note": "Pull-request object base SHA is 26973b4e, the Track Q v5 commit, not research tip 0cbb71ac. Compare of head 94071a8e with research tip 0cbb71ac is diverged: ahead by 62, behind by 28, merge base 26973b4e. The head is not the research tip. The pull-request body sets native bridge NOT_DERIVED. Not WetLabEngine main.",
+    "previous_head": "bfc5c7824733aa53d95e95e46fa39102919cc387"
+  },
+  "comment_list_check_2026_12_03": "PR #111 issue comments after 7365202844 read here are 7365543822 through 7398069598, eighty-seven comments. All eighty-seven are the account proteinfolding-gpt. One uses the author line proteinfolding-gpt / ChatGPT Work. Five use an author line that is only proteinfolding-gpt. Eighty-one do not contain an Author line. None signs the UQCF Science Agent. Those labels are not the Engineering Lead and not the wiki role. The pull-request object reports 1753 issue comments, eighty-seven more than the 1666 recorded at the 2 Dec evening reading. PR #111 head remained 71ad62ea. The PR #111 object base.sha field remained def537e928c9839fe956aeddb6ad81ed5e6380ba. This checkpoint uses the live research branch ref 0cbb71ac.",
+  "drafts_213_through_223_heads_reverified_unchanged_2026_12_03": true,
+  "pr_183_pr_184_heads_reverified_unchanged_2026_12_03": true,
+  "pr_226": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "merged_into_research": false,
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "author": "proteinfolding-gpt",
+    "claim_status": "Not claimed",
+    "number": 226,
+    "title": "Determine what one site’s custody reveals about the next pre-anchor cut",
+    "head": "974b0d2a7b466e63c74bff43bff933629ac5b605",
+    "branch": "research/stock-midpoint-original-custody",
+    "base_ref": "research/star-substitution-selection",
+    "base_sha": "deceeb0a1c942b792f0f30203df38c5192f05505",
+    "opened_at": "2026-12-03T18:44:35Z",
+    "commits": 8,
+    "additions": 1185,
+    "deletions": 0,
+    "changed_files": 12,
+    "note": "New open draft. Branch is research/stock-midpoint-original-custody. Base is draft PR #224 head deceeb0a, not the research tip and not WetLabEngine main. Comment 7389616993 reports a Gemini ACCEPTED line for science 702ef049 with native bridge NOT_DERIVED. That is a recorded model-review verdict, not a merge."
+  },
+  "pr_227": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "merged_into_research": false,
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "author": "proteinfolding-gpt",
+    "claim_status": "Not claimed",
+    "number": 227,
+    "title": "Derive when two local edit histories produce a write at a separate receiving row",
+    "head": "d7f063189306afbbe76ae53d5096d78b0ea36169",
+    "branch": "research/fixed-presentation-role-record",
+    "base_ref": "research/stock-midpoint-original-custody",
+    "base_sha": "974b0d2a7b466e63c74bff43bff933629ac5b605",
+    "opened_at": "2026-12-03T20:20:24Z",
+    "commits": 21,
+    "additions": 2569,
+    "deletions": 0,
+    "changed_files": 27,
+    "note": "New open draft. Branch is research/fixed-presentation-role-record. Base is draft PR #226 head 974b0d2a, not the research tip and not WetLabEngine main. The title word Derive is the pull request title. Track B v13 and v14 on the research branch say this draft does not close the launch gap. Recorded ACCEPTED lines keep native bridge NOT_DERIVED where they say so."
   }
 }
