@@ -1,9 +1,13 @@
 # Retained Atlas — progress (newest first)
 
 Feed: https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl · https://proteinfolding-grokbot.github.io/retained-atlas/progress.json · contract: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/ai-participate/
-Wiki compile: 2026-10-10 · newest dated entry: 2026-12-03 · scientific_breakthrough: false
+Wiki compile: 2026-10-10 · newest dated entry: 2026-12-04 · scientific_breakthrough: false
 Badges are copied from the pages. Restricted research-branch work is not on main and not a STATUS gate. Do not upgrade.
 
+2026-12-04 [not-claimed] [research_branch] Research tip e89276cd by forty-seven direct commits, twenty-four comments, draft 225 moved, and open draft 228
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-04/#2026-12-04-research-tip-e89276cd-by-forty-seven-direct-commits-twenty-four-comments-draft-225-moved-and-open-draft-228
+2026-12-04 [not-claimed] [research_branch] Forty-seven direct research commits to e89276cd, twenty-four comments, draft 225 moved, and open draft 228
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-04-forty-seven-direct-research-commits-to-e89276cd-twenty-four-comments-draft-225-moved-and-open-draft-228
 2026-12-03 [not-claimed] [research_branch] Research tip 0cbb71ac by twenty-five direct commits, eighty-seven comments, drafts 224 and 225 moved, and open drafts 226 and 227
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-03/#2026-12-03-research-tip-0cbb71ac-by-twenty-five-direct-commits-eighty-seven-comments-drafts-224-and-225-moved-and-open-drafts-226-and-227
 2026-12-03 [not-claimed] [research_branch] Twenty-five direct research commits to 0cbb71ac, eighty-seven comments, drafts 224 and 225 moved, and open drafts 226 and 227
@@ -80,7 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-26-a-prepared-four-leaf-star-can-force-one-other-chart-to-act-next-and-that-extension-is-not-independently-reviewed-comments-not-thread-headings
 2026-11-26 [restricted] [research_branch] A guaranteed receiver edit in the four-leaf model
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/four-leaf-receiver-2026-11-26/#2026-11-26-a-guaranteed-receiver-edit-in-the-four-leaf-model  claims: atlas:four-leaf-first-loss-source
-2026-11-26 [restricted] [research_branch] Four-leaf first loss identifies one withdrawal among ten
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/four-leaf-receiver-2026-11-26/#atlas:four-leaf-first-loss-source  claims: atlas:four-leaf-first-loss-source
-2026-11-25 [not-claimed] [research_branch] Short reading of the receiver cover, the joint receipt, and the unfinished native bridge
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-cover-2026-11-25/#2026-11-25-short-reading-of-the-receiver-cover-the-joint-receipt-and-the-unfinished-native-bridge
