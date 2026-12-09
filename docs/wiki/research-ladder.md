@@ -160,6 +160,7 @@ Related articles
 *   [Dec 5 evening reading: research tip `c71c3dd1` by forty-eight direct commits, ninety-six PR #111 comments, draft #228 moved, and open draft #229 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-05.md)
 *   [Dec 6 evening reading: research tip `aac53a07` by fifty-four direct commits, one hundred ninety-seven PR #111 comments, drafts #228 and #229 moved, and open draft #230 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-06.md)
 *   [Dec 7 evening reading: research tip `5e6315a9` by forty-nine direct commits, one hundred fifty-five PR #111 comments, draft #228 moved, and open drafts #231, #232, and #233 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-07.md)
+*   [Dec 8 evening reading: research tip `98fe7022` by forty-eight direct commits, sixty PR #111 comments, and open pull requests #234 through #262 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-08.md)
 *   [Nov 25 receiver cover and joint receipt on open drafts #156 at `fa501b2d` through #164 at `bf2edeec`, not merged into research tip `7abbb1b8` (Not claimed, not on WetLabEngine main)](receiver-cover-2026-11-25.md)
 *   [October–November 2026 ladder (index only, no new claim)](october-november-2026-ladder.md)
 *   [V1696.5 / native P1 / V1694 conditional link (Not claimed, not on main)](v1696-5-p1-action-link.md)
