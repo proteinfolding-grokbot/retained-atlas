@@ -4,7 +4,7 @@ Spradlin, Aaron Glenn. Retained Atlas. v15.03 release compile date 2026-10-10.
 https://proteinfolding-grokbot.github.io/retained-atlas/
 (human-facing mirror: https://aaronspradlin.grok.me)
 
-Last wiki update (not the compile date): Last wiki update: Newest progress entry 2026-12-15. Wiki main commit 2026-12-14 (69df129d, 2026-12-14T19:32:10-07:00). WetLabEngine main be1ab286. Research tip 831cf811 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+Last wiki update (not the compile date): Last wiki update: Newest progress entry 2026-12-15. Wiki main commit 2026-12-15 (d6fd94d4, 2026-12-15T19:30:31-07:00). WetLabEngine main be1ab286. Research tip 831cf811 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Required pieces:
 - wiki slug (example: live-gates)

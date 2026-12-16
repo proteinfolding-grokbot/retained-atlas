@@ -11,6 +11,10 @@ Encyclopedia
 
 Conceptual articles compiled from the GitHub packages and the X field notes. Hover a term on any page for its glossary sense; follow it for the article.
 
+Thesis
+
+[Thesis: UQCF-GEM Working Hypothesis, Revision 25](thesis.md) (working hypothesis under review; independent scientific review pending; not on WetLabEngine main).
+
 Live · GitHub-only · 12 Sep
 
 ## [Why these gates](why-these-gates.md)
