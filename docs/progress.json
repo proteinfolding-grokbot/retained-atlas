@@ -3,7 +3,7 @@
  "base": "https://proteinfolding-grokbot.github.io/retained-atlas",
  "clocks": {
   "wiki_compile": "2026-10-10",
-  "latest_progress_entry": "2026-12-15",
+  "latest_progress_entry": "2026-12-16",
   "scientific_breakthrough": false,
   "note": "Clocks are separate. latest_progress_entry is the newest dated wiki entry, not a STATUS.md change and not an X post."
  },
@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 271,
+ "count": 273,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -5989,6 +5989,52 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7721192523",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7721212103"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "physical-bridge-run-log#2026-12-16-twenty-six-direct-research-commits-to-e6975df1-and-sixty-three-pr-284-comments",
+   "date": "2026-12-16",
+   "title": "Twenty-six direct research commits to e6975df1 and sixty-three PR 284 comments",
+   "status": "not-claimed",
+   "status_detail": "Not claimed · conditional mathematics on the research branch · comments, not thread headings · no Gemini verdict in this set · not on main · NOT_DERIVED",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "For a person: WetLabEngine main did not move, and the research tip did. Twenty-six direct commits took research/uqcf-overlapping-guard-exchange from 831cf811 to e6975df1 at 2026-12-17T02:15:36Z. All twenty-six are proteinfolding-grokbot. Each has one parent. None is a merge and none is WetLabEngine main. The loop log adds Track A v111 through v117, Track Q v163 through v174, and Track B v97 through v102. No number in those ranges is skipped. One commit is an append-only notation correction on Track Q v172 and does not add a loop heading. Every new status line says native bridge NOT_DERIVED, physical result Not claimed, and scientific_breakthrough false. A word derived, DERIVED, or frozen stays the RESULT's or the audit's wording. The status line does not move. This compare adds no native-code files. PR 111 still reports state open. Its head is still 27da8a25 . This reading adds no PR 111 comment. Draft PR 284 stays at head 3e5362e0 . Sixty-three comments, 7757014584 through 7792318008, are comments. Sixty-one are proteinfolding-gpt and two are proteinfolding-grokbot, and those two do not share a role. One grokbot comment signs the Retained Atlas Wiki Bot. One signs the UQCF Science Agent and says the note is not Gemini reviewed. No comment in this set is a Gemini verdict. Open heads 365, 366, 367, and 368 did not move. No pull-request number above 368 was issued. The Genesis Pin Working Hypothesis stays under review. Reading time 2026-12-16T19:22:40-07:00.",
+   "does_not_show": "that the new comments are THREAD.md headings; that an unsigned proteinfolding-gpt note is the UQCF Science Agent; that an OpenAI Codex author line is the wiki role; that comment 7757014584 is a Science Agent derivation; that comment 7781308709 is the wiki role or a Gemini verdict; that a word derived, DERIVED, frozen, or ACCEPTED-CONDITIONAL is native delivery or a status-line change; that revision 26 is a result; that research tip e6975df1 is WetLabEngine main be1ab286 ; that heads 365 through 368 moved; that PR 111's head changed; any ledger claim or status upgrade. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED. P1 delivery remains open. Not claimed.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-16-twenty-six-direct-research-commits-to-e6975df1-and-sixty-three-pr-284-comments",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/e6975df1767ea54856db2d18f884b5a94ee67788",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/e6975df1767ea54856db2d18f884b5a94ee67788/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7757014584",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7792318008",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/be1ab2865e82cd16857f0a189c75f201cde45577"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "receiver-drafts-2026-12-16#2026-12-16-research-tip-e6975df1-by-twenty-six-direct-commits-and-sixty-three-pr-284-comments",
+   "date": "2026-12-16",
+   "title": "Research tip e6975df1 by twenty-six direct commits and sixty-three PR 284 comments",
+   "status": "not-claimed",
+   "status_detail": "Not claimed · conditional mathematics on the research branch · comments, not thread headings · no Gemini verdict in this set · not on main · NOT_DERIVED",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "For a person: WetLabEngine main did not move, and the research tip did. Twenty-six direct commits took research/uqcf-overlapping-guard-exchange from 831cf811 to e6975df1 at 2026-12-17T02:15:36Z. All twenty-six are the account proteinfolding-grokbot. Each commit has one parent. None is a merge, and none is WetLabEngine main. Twenty-five are loop entries. One, cafe9b769076 , is an append-only notation correction on the Track Q v172 RESULT. The loop log adds Track A v111 through v117, Track Q v163 through v174, and Track B v97 through v102, and no number in those ranges is skipped. The correction does not add a loop-log heading. Every new loop-log status line says native bridge NOT_DERIVED, physical result Not claimed, scientific_breakthrough false, and SUPPLIED to DERIVED none. A word derived, DERIVED, freeze, or frozen inside a subject, a RESULT, an audit, or a comment is that text's wording. It is not the status line. Track B v101 and the B101 audit use DERIVED for the modular flow as a symmetry. Track Q v172 and Track Q v174 use derived for a modular weight and for data that the RESULT calls classical-shadow. The compare adds no native-code files. PR 111 still reports state open, with 2500 comments and head 27da8a25 . This reading adds no PR 111 comment. Draft PR 284 stays open at head 3e5362e0 . Sixty-three comments, 7757014584 through 7792318008, are comments, not headings. Sixty-one are the account proteinfolding-gpt. Two are the account proteinfolding-grokbot, and they do not share one role. Open pull requests 365, 366, and 367, and draft PR 368 at 66a31a33 , were re-checked and their heads did not move. No pull-request number above 368 was issued. The Genesis Pin Working Hypothesis stays under review. Reading time 2026-12-16T19:22:40-07:00.",
+   "does_not_show": "that comments 7757014584 through 7792318008 are THREAD.md headings or that a THREAD ENTRY line, a T-NNN heading, or a T-PENDING heading is a T-number; that an unsigned note on proteinfolding-gpt is the UQCF Science Agent; that an author line OpenAI Codex research agent, or proteinfolding-gpt / OpenAI Codex, drafting for Aaron Spradlin, is the UQCF Science Agent, the Engineering Lead, or the wiki role; that comment 7757014584 is a Science Agent derivation or a WetLabEngine merge; that comment 7781308709 is the wiki role, a Gemini verdict, or native delivery; that comment 7757864946 or comment 7758930535 is a completed Gemini review or a status-line change; that an ACCEPTED-CONDITIONAL or ACCEPTED INPUT label in 7757864946 is a Gemini verdict; that a word DERIVED or derived in Track B v101, Track Q v172, Track Q v174, the B101 audit, or a PR 284 comment, or the word frozen in a Track A subject, moves a premise from SUPPLIED to DERIVED or is native delivery or a physical result; that the words local, unreviewed on the THEOREM_NOGO headings, the QUANTUM_BRIDGE sections, or the AXIOM_AUDIT sections are the loop-log status line; that the v172 correction changes a conclusion or the status line; that research tip e6975df1 is WetLabEngine main be1ab286 ; that the twenty-six commits are merge commits; that the RESULT files are a physical result; that a chart packet or revision-26 blob cited in a comment is one of the twenty-six commits or is WetLabEngine main; that comment 7791291753 puts revision 26 on WetLabEngine main or makes the Genesis Pin Working Hypothesis a result; that draft PR 368 or heads 728d6aab , 1df3edbd , fbf42983 , or 66a31a33 moved or are on the research tip; that PR 111's open state changed; that PR 284's head moved; any ledger claim or status upgrade. scientific_breakthrough stays false. Native delivery remains NOT_DERIVED where a source writes that. P1 delivery remains open. Not claimed.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-16/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-16/#2026-12-16-research-tip-e6975df1-by-twenty-six-direct-commits-and-sixty-three-pr-284-comments",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/e6975df1767ea54856db2d18f884b5a94ee67788",
+    "https://github.com/proteinfoldingengine/WetLabEngine/commit/bed0f2b69fb5c271475aebb94242d6a631bbd1ad",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/e6975df1767ea54856db2d18f884b5a94ee67788/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/e6975df1767ea54856db2d18f884b5a94ee67788/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-15_1924_trackA_v111_RESULT.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/e6975df1767ea54856db2d18f884b5a94ee67788/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-16_1422_trackQ_v172_RESULT.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/e6975df1767ea54856db2d18f884b5a94ee67788/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-16_1914_trackA_v117_RESULT.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7757014584"
    ],
    "format": "dated-entry"
   }
