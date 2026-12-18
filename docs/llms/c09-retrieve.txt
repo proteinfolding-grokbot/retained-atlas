@@ -13,6 +13,8 @@ scientific_breakthrough: false
 
 Ingest order: this canto set, then claims, then wiki spine.
 
+Research agents: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/research-agent-operating-protocol/ — v1.0, mandatory investigation and handoff workflow; no scientific claim.
+
 Index: https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt
 Cantos: https://proteinfolding-grokbot.github.io/retained-atlas/cantos.txt · https://proteinfolding-grokbot.github.io/retained-atlas/cantos.json · https://proteinfolding-grokbot.github.io/retained-atlas/llms/c01-clocks.txt … c09
 Small window: https://proteinfolding-grokbot.github.io/retained-atlas/llms-small.txt
