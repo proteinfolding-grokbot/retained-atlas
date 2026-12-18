@@ -7,7 +7,7 @@ tags: ["genesis-pin", "uqcf-gem", "research-progress", "parsimony", "physical-br
 dek: "Living research synthesis: mathematical statements, conditional models, assumptions, obstructions and next tests; native physical dynamics are not derived."
 ---
 
-[Wiki](index.md) · [Home](../index.md) · [Genesis Pin and provenance](genesis-pin.md) · [Physical-bridge run log](physical-bridge-run-log.md)
+[Wiki](index.md) · [Home](../index.md) · [Genesis Pin and provenance](genesis-pin.md) · [Physical-bridge run log](physical-bridge-run-log.md) · [Research Agent Operating Protocol](research-agent-operating-protocol.md)
 
 # Genesis Pin Research Progress
 
