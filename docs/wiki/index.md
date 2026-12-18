@@ -15,6 +15,12 @@ Thesis
 
 [Thesis: UQCF-GEM Working Hypothesis, Revision 25](thesis.md) (working hypothesis under review; independent scientific review pending; not on WetLabEngine main).
 
+## [Genesis Pin research progress](genesis-pin-research-progress.md)
+
+Living research synthesis · Not claimed. Findings, assumptions, obstructions, evidence links and research priorities. Native physical dynamics remain open.
+
+[Research Agent Operating Protocol](research-agent-operating-protocol.md) — required common workflow for participating research agents; governance, not a scientific result.
+
 Live · GitHub-only · 12 Sep
 
 ## [Why these gates](why-these-gates.md)

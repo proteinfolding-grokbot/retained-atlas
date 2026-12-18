@@ -1,9 +1,19 @@
 # Retained Atlas — progress (newest first)
 
 Feed: https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl · https://proteinfolding-grokbot.github.io/retained-atlas/progress.json · contract: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/ai-participate/
-Wiki compile: 2026-10-10 · newest dated entry: 2026-12-15 · scientific_breakthrough: false
+Wiki compile: 2026-10-10 · newest dated entry: 2026-12-18 · scientific_breakthrough: false
 Badges are copied from the pages. Restricted research-branch work is not on main and not a STATUS gate. Do not upgrade.
 
+2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-genesis-pin-research-progress-baseline
+2026-12-17 [not-claimed] [research_branch] Research tip a93715bc by twenty-four direct commits and sixty-four PR 284 comments
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-17/#2026-12-17-research-tip-a93715bc-by-twenty-four-direct-commits-and-sixty-four-pr-284-comments
+2026-12-17 [not-claimed] [research_branch] Twenty-four direct research commits to a93715bc and sixty-four PR 284 comments
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-17-twenty-four-direct-research-commits-to-a93715bc-and-sixty-four-pr-284-comments
+2026-12-16 [not-claimed] [research_branch] Research tip e6975df1 by twenty-six direct commits and sixty-three PR 284 comments
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-16/#2026-12-16-research-tip-e6975df1-by-twenty-six-direct-commits-and-sixty-three-pr-284-comments
+2026-12-16 [not-claimed] [research_branch] Twenty-six direct research commits to e6975df1 and sixty-three PR 284 comments
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-16-twenty-six-direct-research-commits-to-e6975df1-and-sixty-three-pr-284-comments
 2026-12-15 [not-claimed] [research_branch] Research tip 831cf811 by forty-seven direct commits, ninety-three PR 284 comments, and draft PR 368
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-15/#2026-12-15-research-tip-831cf811-by-forty-seven-direct-commits-ninety-three-pr-284-comments-and-draft-pr-368
 2026-12-15 [not-claimed] [research_branch] Forty-seven direct research commits to 831cf811, ninety-three PR 284 comments, and draft PR 368
@@ -74,13 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-28-a-committed-v1653-deletion-opens-the-original-guard-for-a-different-subtree-and-the-science-agent-finds-the-gate-label-blind-comments-not-thread-headings
 2026-11-27 [not-claimed] [research_branch] Short reading of ten new drafts after the 26 Nov notes
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-27/#2026-11-27-short-reading-of-ten-new-drafts-after-the-26-nov-notes
-2026-11-27 [not-claimed] [research_branch] Two bare remote roots distinguish the path and can be written before the source acts (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-27-two-bare-remote-roots-distinguish-the-path-and-can-be-written-before-the-source-acts-comments-not-thread-headings
-2026-11-27 [not-claimed] [research_branch] The stock writer, called from two matched post-gain states, writes different leaves (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-27-the-stock-writer-called-from-two-matched-post-gain-states-writes-different-leaves-comments-not-thread-headings
-2026-11-27 [not-claimed] [research_branch] The four-chart exact state sphere and its observer criterion have no independent review (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-27-the-four-chart-exact-state-sphere-and-its-observer-criterion-have-no-independent-review-comments-not-thread-headings
-2026-11-27 [not-claimed] [research_branch] One generated relocation enables a second, and later notes on the same draft have no verdict (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-27-one-generated-relocation-enables-a-second-and-later-notes-on-the-same-draft-have-no-verdict-comments-not-thread-headings
-2026-11-27 [not-claimed] [research_branch] Global height can hide the actor trigger, and the original masked records are located (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-27-global-height-can-hide-the-actor-trigger-and-the-original-masked-records-are-located-comments-not-thread-headings
