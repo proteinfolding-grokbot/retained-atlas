@@ -13,9 +13,9 @@ Conceptual articles compiled from the GitHub packages and the X field notes. Hov
 
 ## [Genesis Pin research progress](genesis-pin-research-progress.md)
 
-Living research synthesis · Not claimed. Findings, assumptions, obstructions, evidence links and research priorities. Native physical dynamics remain open.
+Living research synthesis · Not claimed. Findings, assumptions, obstructions, evidence links and research priorities. Native physical dynamics remain open. Current register: F01–F18; adopted R27.
 
-[Research Agent Operating Protocol](research-agent-operating-protocol.md) — required common workflow for participating research agents; governance, not a scientific result.
+[Research Agent Operating Protocol](research-agent-operating-protocol.md) — v1.1, required common workflow for participating research agents; governance, not a scientific result.
 
 Live · GitHub-only · 12 Sep
 
