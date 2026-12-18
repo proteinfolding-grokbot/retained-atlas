@@ -2,15 +2,15 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-17 (b41d6104, 2026-12-17T19:31:59-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-17T19:31:59-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (06868fa1, 2026-12-18T07:12:38-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-18T07:12:38-07:00"
 ---
 
 <!-- freshness:home:start -->
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-17 (b41d6104, 2026-12-17T19:31:59-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (06868fa1, 2026-12-18T07:12:38-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -24,6 +24,12 @@ One spine: Start here → Core concept → Live gates → Supported four → Fal
 [Start here](wiki/start-here.md) · [Core concept](wiki/it-from-bit.md) · [Live gates](wiki/live-gates.md) · [Supported four](wiki/supported-four.md) · [Falsification](wiki/falsification.md) · [/llms.txt](llms.txt) · [Cantos](cantos.txt) · [Q&A](qa.json)
 
 For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · [Progress feed](progress.jsonl) · [progress.txt](progress.txt) · [tools.json](tools.json) · [search index](search.json)
+
+## Thesis
+
+The current thesis is Revision 25 of the UQCF-GEM Working Hypothesis (Aaron Spradlin, December 15, 2026), a working hypothesis under review. Independent scientific review of this revision is pending.
+
+[Thesis page](wiki/thesis.md) · [Revision 25 manuscript at `90f404b3`](https://github.com/proteinfoldingengine/WetLabEngine/blob/90f404b30b078c7468913a632719b2234ad4ad0a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) (review branch, not on WetLabEngine main) · Native bridge: NOT_DERIVED · Physical result: not claimed · scientific_breakthrough: false
 
 <!-- genesis-pin-research-progress:start -->
 ## [Genesis Pin research progress](wiki/genesis-pin-research-progress.md)
@@ -48,7 +54,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-17 (b41d6104, 2026-12-17T19:31:59-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (06868fa1, 2026-12-18T07:12:38-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
