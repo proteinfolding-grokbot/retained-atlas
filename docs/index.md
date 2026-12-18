@@ -29,7 +29,7 @@ A first-principles research program: start from retained information — not spa
 
 **Living research register · Not claimed.** Follow mathematical findings, conditional models, assumptions, counterexamples, dependency chains, review status and the strongest next research questions. The current target is deriving admissible physical transformations from quantum informational relationships; conditional response and receiver-acquisition results do not yet derive native physical occurrence. [Read the full versioned Research Progress page](wiki/genesis-pin-research-progress.md).
 
-Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results identify a one-sided local overlap threshold under paired input constraints and a minimal rank-one nonreducing defect for a conditional entanglement witness. The needed stock operation and cross-sector alignment remain unselected; native occurrence remains open. Earlier finite-profile, occupied-direction coherence and recovery results remain.
+Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results resolve four unequal-share branches near one fixed-input overlap threshold, and distinguish a commuting retained record from coherence activated by a supplied later operation. The needed stock operation and cross-sector alignment remain unselected; native occurrence remains open. Earlier finite-profile, occupied-direction coherence and recovery results remain.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway

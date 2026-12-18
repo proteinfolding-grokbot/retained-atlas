@@ -12,6 +12,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-phase-pairing-occupied-direction-coherence-and-cut-invariant-escort-specimens
 2026-12-18 [not-claimed] [research_branch] Local overlap threshold and minimal nonreducing defect
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-overlap-threshold-and-minimal-nonreducing-defect
+2026-12-18 [not-claimed] [research_branch] Local four-branch split and delayed coherence
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-four-branch-split-and-delayed-coherence
 2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-genesis-pin-research-progress-baseline
 2026-12-18 [not-claimed] [not_stated] Finite participation, heralded-exchange limits and corrected entanglement boundary
@@ -82,5 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-28/#2026-11-28-short-reading-of-seventy-one-comments-and-the-move-of-draft-pr-178
 2026-11-28 [not-claimed] [research_branch] The v16.48 role exchange is a parent-level consumer, and its receiver-local and P1-grade readings are withdrawn (comments, not thread headings)
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-28-the-v1648-role-exchange-is-a-parent-level-consumer-and-its-receiver-local-and-p1-grade-readings-are-withdrawn-comments-not-thread-headings
-2026-11-28 [not-claimed] [research_branch] Receiver-first routes and local source receipts are reproduced, and a clock-free trace need not show a receipt happened (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-28-receiver-first-routes-and-local-source-receipts-are-reproduced-and-a-clock-free-trace-need-not-show-a-receipt-happened-comments-not-thread-headings
