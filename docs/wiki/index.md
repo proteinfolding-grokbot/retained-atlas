@@ -11,6 +11,12 @@ Encyclopedia
 
 Conceptual articles compiled from the GitHub packages and the X field notes. Hover a term on any page for its glossary sense; follow it for the article.
 
+## [Genesis Pin research progress](genesis-pin-research-progress.md)
+
+Living research synthesis · Not claimed. Findings, assumptions, obstructions, evidence links and research priorities. Native physical dynamics remain open.
+
+[Research Agent Operating Protocol](research-agent-operating-protocol.md) — required common workflow for participating research agents; governance, not a scientific result.
+
 Live · GitHub-only · 12 Sep
 
 ## [Why these gates](why-these-gates.md)

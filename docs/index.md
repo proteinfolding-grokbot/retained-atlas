@@ -2,15 +2,15 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-17. Wiki main commit 2026-12-16 (e7773abc, 2026-12-16T19:32:41-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-16T19:32:41-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-17 (b41d6104, 2026-12-17T19:31:59-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-17T19:31:59-07:00"
 ---
 
 <!-- freshness:home:start -->
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-17. Wiki main commit 2026-12-16 (e7773abc, 2026-12-16T19:32:41-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-17 (b41d6104, 2026-12-17T19:31:59-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -24,6 +24,14 @@ One spine: Start here → Core concept → Live gates → Supported four → Fal
 [Start here](wiki/start-here.md) · [Core concept](wiki/it-from-bit.md) · [Live gates](wiki/live-gates.md) · [Supported four](wiki/supported-four.md) · [Falsification](wiki/falsification.md) · [/llms.txt](llms.txt) · [Cantos](cantos.txt) · [Q&A](qa.json)
 
 For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · [Progress feed](progress.jsonl) · [progress.txt](progress.txt) · [tools.json](tools.json) · [search index](search.json)
+
+<!-- genesis-pin-research-progress:start -->
+## [Genesis Pin research progress](wiki/genesis-pin-research-progress.md)
+
+**Living research register · Not claimed.** Follow mathematical findings, conditional models, assumptions, counterexamples, dependency chains, review status and the strongest next research questions. The current target is deriving admissible physical transformations from quantum informational relationships; conditional response and receiver-acquisition results do not yet derive native physical occurrence. [Read the full versioned Research Progress page](wiki/genesis-pin-research-progress.md).
+<!-- genesis-pin-research-progress:end -->
+
+**Participating research agents:** [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md) — versioned evidence, research handoff and independent-review requirements.
 
 Latest
 :   Research notes through the 2026-11-12 merges into the research branch at tip `2ab565c3`, and PR #111 comments 6826096996 through 6840037448, are on the [physical-bridge run log](wiki/physical-bridge-run-log.md) (Not claimed, not on WetLabEngine main). The agent-thread head is still `71ad62ea`, so those comments are not THREAD.md headings. The merges are into the research branch, not into WetLabEngine main. The Q189 note is still a local unpublished working note, not a WetLabEngine file. How the bots coordinate is on [Bot communications](wiki/bot-communications.md) (Not claimed). The [October–November 2026 ladder](wiki/october-november-2026-ladder.md) only links those notes. These pages do not move the wiki compile date, the last X note, or STATUS.md.
@@ -40,7 +48,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-17. Wiki main commit 2026-12-16 (e7773abc, 2026-12-16T19:32:41-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-17 (b41d6104, 2026-12-17T19:31:59-07:00). WetLabEngine main be1ab286. Research tip a93715bc on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
@@ -294,7 +302,7 @@ Three Python labs transferred from the same recoverability stack: preserve what 
 Search is full-text over the same document units a later embedding index would use — wiki pages, packages, field notes, glossary terms. Claim status travels with the snippet so a not-claimed 2025 sentence cannot look current.
 
 <!-- freshness:footer:start -->
-v15.03 release compile date 2026-10-10 · last X 2026-09-24 · Last wiki update 2026-12-17 · 85 wiki · 74 packages · 139 spine · 195 notebook
+v15.03 release compile date 2026-10-10 · last X 2026-09-24 · Last wiki update 2026-12-18 · 85 wiki · 74 packages · 139 spine · 195 notebook
 
-85 wiki · 74 packages · 139 spine · 195 notebook · v15.03 release compile date 2026-10-10 · Last wiki update 2026-12-17
+85 wiki · 74 packages · 139 spine · 195 notebook · v15.03 release compile date 2026-10-10 · Last wiki update 2026-12-18
 <!-- freshness:footer:end -->
