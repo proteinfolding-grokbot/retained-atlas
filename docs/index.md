@@ -29,7 +29,7 @@ A first-principles research program: start from retained information — not spa
 
 **Living research register · Not claimed.** Follow mathematical findings, conditional models, assumptions, counterexamples, dependency chains, review status and the strongest next research questions. The current target is deriving admissible physical transformations from quantum informational relationships; conditional response and receiver-acquisition results do not yet derive native physical occurrence. [Read the full versioned Research Progress page](wiki/genesis-pin-research-progress.md).
 
-Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results delimit paired dependence weights, when coherence across occupied directions matters, and mathematical entanglement across admissible cuts; native occurrence remains open.
+Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results delimit five paired dependence profiles at fixed data, prove a stock exchange obstruction, and correct the mathematical entanglement boundary across admissible cuts; native occurrence remains open. Earlier occupied-direction coherence and recovery results remain.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway

@@ -12,6 +12,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-phase-pairing-occupied-direction-coherence-and-cut-invariant-escort-specimens
 2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-genesis-pin-research-progress-baseline
+2026-12-18 [not-claimed] [not_stated] Finite participation, heralded-exchange limits and corrected entanglement boundary
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-finite-participation-heralded-exchange-limits-and-corrected-entanglement-boundary
 2026-12-18 [not-claimed] [not_stated] F12–F18 and protocol 1.1 reconciliation
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-f12f18-and-protocol-11-reconciliation
 2026-12-17 [not-claimed] [research_branch] Research tip a93715bc by twenty-four direct commits and sixty-four PR 284 comments
@@ -82,5 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-28-receiver-first-routes-and-local-source-receipts-are-reproduced-and-a-clock-free-trace-need-not-show-a-receipt-happened-comments-not-thread-headings
 2026-11-28 [not-claimed] [research_branch] Historical V1712, V1716/17 and V1720 audits stay inside the archived kernels (comments, not thread headings)
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-28-historical-v1712-v171617-and-v1720-audits-stay-inside-the-archived-kernels-comments-not-thread-headings
-2026-11-28 [not-claimed] [research_branch] Four original M9 runs fix one shortest restoration and the first receiving guard, and what selects the opening stays open (comments, not thread headings)
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-28-four-original-m9-runs-fix-one-shortest-restoration-and-the-first-receiving-guard-and-what-selects-the-opening-stays-open-comments-not-thread-headings

@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 280,
+ "count": 281,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6102,6 +6102,27 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7850038189",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7850154512",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7850424791"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-18-finite-participation-heralded-exchange-limits-and-corrected-entanglement-boundary",
+   "date": "2026-12-18",
+   "title": "Finite participation, heralded-exchange limits and corrected entanglement boundary",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "F16 proves five unordered paired coefficient profiles at the exact R27 data, and conditional unbiased heralded exchange exists but unchanged recorded branches cannot realize it on the live carrier. F15 corrects strict nondegeneracy necessity and the broad multiplicity-(1,1) ceiling with exact supplied-model counterexamples.",
+   "does_not_show": "Universal quantization, naturally selected or deterministic exchange, native acquisition, physical factorization, necessary occurrence, physical dynamics, geometry or origin of time. Independent whole-argument review pending; no physical identification.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-finite-participation-heralded-exchange-limits-and-corrected-entanglement-boundary",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7854164378",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7853226182",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7853915939",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7853551750",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7854402184"
    ],
    "format": "dated-entry"
   },
