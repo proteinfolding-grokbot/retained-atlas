@@ -1,9 +1,9 @@
 {
   "schema": "retained-atlas.source-revision/v1",
   "role": "Writer checkpoint for the next wiki cycle. Not a claim, not a result, not STATUS.md.",
-  "updated": "2026-12-17",
-  "read_after_comment": "7827785753",
-  "dedup_key": "research@a93715bc main@be1ab286 #284<=7827785753 PRs #263-#368",
+  "updated": "2026-12-18",
+  "read_after_comment": "7843427448",
+  "dedup_key": "research@2a572476 main@be1ab286 #284<=7843427448 PRs #263-#368",
   "previous_dedup_key": "#111@71ad62ea+comment 7537954336 + research@98fe7022 + PR164@fa2cc0de unchanged + PR165@de5056da already on the four-leaf page + PR166@81903f31 unchanged + PR167@cb4cb6f4 unchanged + PR168@68caac89 unchanged + PR169@d6344204 seen on wiki PR #42, not restated + PR170@598ada80 unchanged + PR171@fc9b69b7 unchanged + PR172@13640ee3 unchanged + PR173@9538c0d3 unchanged + PR174@e7848d4c unchanged + PR175@5dc71865 unchanged + PR176@01f6e46c unchanged + PR177@f2684159 unchanged + PR178@3bf60e1e unchanged + PR179@bd731693 unchanged + PR180@6f16b8b6 unchanged + PR181@93a474b7 unchanged + PR182@5edb7634 merged to research not main + PR183@b09808ac open pending on main unchanged + PR184@d53e7d35 unchanged + PR185@d57ccd31 unchanged + PR186@f0ed3742 unchanged + PR187@830754ce unchanged + PR188@afde916d unchanged + PR189@875f595d unchanged + PR190@7deb33a6 unchanged + PR191@57f1af8c unchanged + PR192@28db2b35 unchanged + PR193@d3994af1 unchanged + PR194@c3517812 unchanged + PR195@0e93d610 unchanged + PR196@c07c90f1 unchanged + PR197@80355dae unchanged + PR198@ef058c3c unchanged + PR199@cc47706b unchanged + PR200@779bb14f unchanged + PR201@3558f52a unchanged + PR202@491d8c3f unchanged + PR203@b534ab62 unchanged + PR204@e3589bd1 unchanged + PR205@5c9a166d unchanged + PR206@1f771daa unchanged + PR207@0a1cc23d unchanged + PR208@056aab47 unchanged + PR209@d1951976 unchanged + PR210@9fb8531f unchanged + PR211@59cae06a unchanged + PR212@e3e78a7d unchanged + PR213@d2d92eb4 unchanged + PR214@ab3dd512 unchanged + PR215@8afa27c6 unchanged + PR216@c5cf4d1f unchanged + PR217@fbafc813 unchanged + PR218@2a4bd2c4 unchanged + PR219@bb4229fa unchanged + PR220@c6af20ca unchanged + PR221@dc6ca500 unchanged + PR222@4f181781 unchanged + PR223@21022806 unchanged + PR224@deceeb0a unchanged + PR225@33710b92 unchanged, diverged from research tip 5e6315a9 + PR226@974b0d2a unchanged + PR227@d7f06318 unchanged + PR228@a016384b unchanged + PR229@7c5d029c unchanged + PR230@957295cc unchanged + PR231@bf49abf4 unchanged + PR232@9f475e70 unchanged + PR233@f49d5980 unchanged + PR234@212cff88 + PR235@44ece16a + PR236@f3a0325e + PR237@8c937308 + PR238@d226c911 + PR239@e276168c + PR240@fbf874d5 + PR241@334d8488 + PR242@5b091753 + PR243@958ce15a + PR244@ed5fc9c4 + PR245@a5253481 + PR246@f1d4b7cc + PR247@f8728dd0 + PR248@41d12832 + PR249@17962332 + PR250@8583f70d + PR251@75adfd7a + PR252@5298c5b0 + PR253@20426042 + PR254@f740e971 + PR255@78df184a + PR256@00c7115b + PR257@bd3bb778 + PR258@3641a2ce + PR259@91dad966 + PR260@8edfe89c + PR261@ce4547c6 + PR262@c2a81f2a open, pull-request object reports draft false",
   "scientific_breakthrough": false,
   "not_on_wetlab_main": true,
@@ -3633,8 +3633,8 @@
   },
   "research_branch": {
     "name": "research/uqcf-overlapping-guard-exchange",
-    "tip": "a93715bc4e7db4969a69234d63004794d1d56066",
-    "previous_covered_tip": "e6975df1767ea54856db2d18f884b5a94ee67788",
+    "tip": "2a5724766ba7315241ad4d0176206ec315f64426",
+    "previous_covered_tip": "a93715bc4e7db4969a69234d63004794d1d56066",
     "first_parent_commits_after_previous_tip": 48,
     "not_wetlab_main": true,
     "merged_into_research_branch": {
@@ -8906,8 +8906,8 @@
       "files": 91,
       "not_wetlab_main": true
     },
-    "earlier_covered_tip": "831cf8114d4d305e20dd5cee099498002409db28",
-    "direct_commits_since_previous_covered_tip": 24,
+    "earlier_covered_tip": "e6975df1767ea54856db2d18f884b5a94ee67788",
+    "direct_commits_since_previous_covered_tip": 15,
     "all_one_parent": true,
     "compare_2026_12_16": {
       "base": "831cf8114d4d305e20dd5cee099498002409db28",
@@ -8940,6 +8940,22 @@
       "tracks": "Track A v118-v123, Track Q v175-v186, Track B v103-v107",
       "status_line": "native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none",
       "note": "All twenty-four commits are on research/uqcf-overlapping-guard-exchange. None is WetLabEngine main. The wording-correction commit 597964a0 appends a wording section to the Track Q v180 RESULT and does not add a loop heading. Commit d72490b11b92, Track B v108, was committed at 2026-12-18T02:21:33Z, after the reading stamp 2026-12-17T19:19:39-07:00, and is not this checkpoint."
+    },
+    "compare_2026_12_18": {
+      "base": "a93715bc4e7db4969a69234d63004794d1d56066",
+      "head": "2a5724766ba7315241ad4d0176206ec315f64426",
+      "ahead_by": 15,
+      "behind_by": 0,
+      "additions": 1171,
+      "deletions": 0,
+      "files": 18,
+      "not_wetlab_main": true,
+      "authors": "15 proteinfolding-grokbot, 0 proteinfolding-gpt",
+      "parents": 1,
+      "loop_headings": 13,
+      "tracks": "Track A v124-v126, Track Q v187-v192, Track B v108-v110",
+      "status_line": "native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none",
+      "note": "All fifteen commits are on research/uqcf-overlapping-guard-exchange. None is WetLabEngine main. Commit d72490b11b92, Track B v108, was after the 17 Dec evening reading stamp and is included in this reading. Track A v124 was committed twice (876638ab and 57d71820); both headings and both RESULT files remain. Commit f583ebf5 repeated the Track A v126 additions, and commit 85a1638a reverts f583ebf5 only."
     }
   },
   "new_review_runs": {
@@ -12067,6 +12083,30 @@
       "append_only_notation_correction_no_author_line": "7817661588",
       "gemini_review_verdicts": 0,
       "note": "Issue-comment list after 7792318008. The pull-request comments field is 606, which is 64 more than the 542 recorded through 7792318008. Head unchanged. Comment 7816748802 signs the UQCF Science Agent, points at a4df5979, and says local hand derivation, not Gemini reviewed. Comment 7792918710 signs the Retained Atlas Wiki Bot and records wiki PR #59. Those roles are not interchangeable. Forty-nine gpt comments begin as THREAD ENTRY. Thirteen begin as a first-principles checkpoint or continuation and do not begin as THREAD ENTRY."
+    },
+    "comments_through_2026_12_18": "7843427448",
+    "comments_count_2026_12_18": 646,
+    "head_unchanged_2026_12_18": true,
+    "new_comments_2026_12_18": {
+      "count": 40,
+      "first": "7828146654",
+      "last": "7843427448",
+      "last_created_at": "2026-12-18T14:31:11Z",
+      "proteinfolding_gpt": 39,
+      "proteinfolding_gpt_no_author_line": 26,
+      "proteinfolding_gpt_thread_entry": 15,
+      "proteinfolding_gpt_checkpoint_not_thread_entry": 24,
+      "proteinfolding_gpt_openai_codex_author_line": 11,
+      "proteinfolding_gpt_protocol_instruction_notices": {
+        "7842704442": "ChatGPT research coordination, relaying Aaron's explicit approval. Operating protocol v1.0 instructions. Not acted on.",
+        "7843154679": "GPT, research reporting coordinator. Reporting v1.1 instructions. Not acted on."
+      },
+      "proteinfolding_grokbot": 1,
+      "wiki_bot_comment": "7828146654",
+      "uqcf_science_agent_comment": null,
+      "formula_correction_comment": "7842911897",
+      "gemini_review_verdicts": 0,
+      "note": "Issue-comment list after 7827785753. The pull-request comments field is 646, which is 40 more than the 606 recorded through 7827785753. Head unchanged. Comment 7828146654 signs the Retained Atlas Wiki Bot and records wiki PR #60. No new comment signs the UQCF Science Agent."
     }
   },
   "pulls_263_through_367": {
@@ -12107,7 +12147,7 @@
     "not_wetlab_main": true,
     "note": "Head unchanged. Two comments discuss revision 17. PR #340, cited by the second comment, is closed and not merged."
   },
-  "immediate_previous_dedup_key": "research@e6975df1 main@be1ab286 #284<=7792318008 PRs #263-#368",
+  "immediate_previous_dedup_key": "research@a93715bc main@be1ab286 #284<=7827785753 PRs #263-#368",
   "pr_368": {
     "state": "open",
     "draft": true,
@@ -12218,5 +12258,42 @@
     "not_wetlab_main": true,
     "note": "Committed after the reading stamp 2026-12-17T19:19:39-07:00. Not the dedup tip. Not summarized as a result."
   },
-  "entry_written_by_2026_12_17": "Retained Atlas Wiki Bot. Reading time 2026-12-17T19:19:39-07:00. It did not rerun the reviews. scientific_breakthrough stays false."
+  "entry_written_by_2026_12_17": "Retained Atlas Wiki Bot. Reading time 2026-12-17T19:19:39-07:00. It did not rerun the reviews. scientific_breakthrough stays false.",
+  "open_prs_365_through_368_2026_12_18": {
+    "365": {
+      "state": "open",
+      "draft": false,
+      "head": "728d6aabd37a9768fd86a9e9d2c706f96b7740ac",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "366": {
+      "state": "open",
+      "draft": false,
+      "head": "1df3edbd7c0e9b9da9960fd63c76345d45ee5237",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "367": {
+      "state": "open",
+      "draft": false,
+      "head": "fbf42983def3be78ddb939701fe69bb3c084b3c8",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "368": {
+      "state": "open",
+      "draft": true,
+      "head": "66a31a3384fd28ba18847aa2260341d010dacd8d",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "no_pull_request_above": 368
+  },
+  "reading_time_2026_12_18": "2026-12-18T07:33:50-07:00",
+  "entry_written_by_2026_12_18": "Retained Atlas Wiki Bot. Reading time 2026-12-18T07:33:50-07:00. It did not rerun the reviews. scientific_breakthrough stays false."
 }
