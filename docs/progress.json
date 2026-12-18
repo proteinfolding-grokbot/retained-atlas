@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 278,
+ "count": 279,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6081,6 +6081,27 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/a93715bc4e7db4969a69234d63004794d1d56066/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-17_1214_trackQ_v183_RESULT.md",
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/a93715bc4e7db4969a69234d63004794d1d56066/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-17_1720_trackA_v123_RESULT.md",
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/a93715bc4e7db4969a69234d63004794d1d56066/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-17_1822_trackQ_v186_RESULT.md"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-18-f12f18-and-protocol-11-reconciliation",
+   "date": "2026-12-18",
+   "title": "F12–F18 and protocol 1.1 reconciliation",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "Updates the public living register to F01–F18, corrects the R27 adoption status and preserves premise reductions, source-only obstructions, counterexamples and the corrected scope of anchored receiver visibility; incorporates the December 18 public handoffs through 19:00 UTC. Protocol v1.1 defines immediate handoffs and one reporting coordinator.",
+   "does_not_show": "A new fundamental physical law, native coupling or receiver use, automatic activation, emergent geometry, time, or independent scientific acceptance of the latest R27 follow-ups. Mathematical consequences are conditional on their declared interfaces.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-f12f18-and-protocol-11-reconciliation",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7849867684",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7849911558",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7850038189",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7850154512",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7850424791"
    ],
    "format": "dated-entry"
   },
