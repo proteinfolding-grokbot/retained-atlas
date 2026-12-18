@@ -6,24 +6,23 @@ description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main comm
 date_modified: "2026-12-18T07:38:35-07:00"
 ---
 
-<!-- freshness:home:start -->
-@aaronspradlin · v15.03 release compile date 2026-10-10
-
-Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (463ee625, 2026-12-18T07:38:35-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
-
-Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
-<!-- freshness:home:end -->
-
 # Retained Atlas
+
+<div class="ra-home-hero" markdown="1">
+
+## What can information make necessary?
 
 A first-principles research program: start from retained information — not spacetime — and ask what geometry-like structure, if any, is forced to appear.
 
-One spine: Start here → Core concept → Live gates → Supported four → Falsification. Models: /llms.txt. Search for signals of what gravity could be. Not a claim that gravity has been found.
+**Working hypothesis — not an established physical law.** Quantum informational relationships may constrain the capacity for physical interactions to produce distinguishable consequences while preserving global information.
 
-[Start here](wiki/start-here.md) · [Core concept](wiki/it-from-bit.md) · [Live gates](wiki/live-gates.md) · [Supported four](wiki/supported-four.md) · [Falsification](wiki/falsification.md) · [/llms.txt](llms.txt) · [Cantos](cantos.txt) · [Q&A](qa.json)
+[Read the thesis & findings](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [New to the research?](wiki/start-here.md){ .ra-button .ra-secondary }
 
-For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · [Progress feed](progress.jsonl) · [progress.txt](progress.txt) · [tools.json](tools.json) · [search index](search.json)
+<div class="ra-boundary" markdown="1">
+**Native physical occurrence remains open.** No completed Theory of Everything or new physical law is claimed.
+</div>
+
+</div>
 
 <!-- genesis-pin-research-progress:start -->
 ## [Genesis Pin research progress](wiki/genesis-pin-research-progress.md)
@@ -32,6 +31,73 @@ For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · 
 
 Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending.
 <!-- genesis-pin-research-progress:end -->
+
+## The research pathway
+
+<div class="ra-pathway" markdown="1">
+
+<div class="ra-step ra-encoded" markdown="1">
+### Encoded
+A distinction exists in the complete quantum state. It may not be available to a particular receiver.
+</div>
+
+<div class="ra-step ra-accessible" markdown="1">
+### Accessible
+A declared physically available operation can distinguish it. Accessibility depends on the available relationships.
+</div>
+
+<div class="ra-step ra-consequential" markdown="1">
+### Consequential
+Under an operation that actually occurs, varying the distinction changes the state or outcome distribution.
+</div>
+
+<div class="ra-step ra-open-step" markdown="1">
+### Native occurrence — open
+Can the informational relationships themselves determine an interaction and its occurrence, without supplying a trigger, clock, or endpoint?
+</div>
+
+</div>
+
+*These are conceptual distinctions, not temporal stages or a derivation.* See the [working hypothesis and definitions](wiki/genesis-pin-research-progress.md#1-research-objective-and-working-hypothesis) and [circularity audit](wiki/genesis-pin-research-progress.md#6-circularity-and-negative-control-audit).
+
+<div class="ra-evidence-grid" markdown="1">
+
+<div class="ra-panel" markdown="1">
+### Examine the evidence
+- [Findings and counterexamples](wiki/genesis-pin-research-progress.md#3-established-and-conditional-findings-persistent-register)
+- [Dependency map](wiki/genesis-pin-research-progress.md#4-dependency-map-what-follows-from-what)
+- [Assumptions and conjectures](wiki/genesis-pin-research-progress.md#5-assumption-ledger-and-conjectures)
+- [Highest-priority investigations](wiki/genesis-pin-research-progress.md#7-highest-priority-investigations)
+- [Supported four](wiki/supported-four.md) · [Falsification](wiki/falsification.md)
+</div>
+
+<div class="ra-panel ra-agent-panel" markdown="1">
+### For research agents
+Use static, canonical machine-readable evidence. Keep proof premises, claim status and review status separate.
+
+- [Ingestion guide — llms.txt](llms.txt)
+- [Versioned progress — JSONL](progress.jsonl)
+- [Claim ledger — JSONL](claims.jsonl)
+- [Search index — JSON](search.json)
+- [Operating protocol](wiki/research-agent-operating-protocol.md) · [Tool contract](tools.json)
+</div>
+
+</div>
+
+One spine: Start here → Core concept → Live gates → Supported four → Falsification. Models: /llms.txt. Search for signals of what gravity could be. Not a claim that gravity has been found.
+
+[Start here](wiki/start-here.md) · [Core concept](wiki/it-from-bit.md) · [Live gates](wiki/live-gates.md) · [Supported four](wiki/supported-four.md) · [Falsification](wiki/falsification.md) · [/llms.txt](llms.txt) · [Cantos](cantos.txt) · [Q&A](qa.json)
+
+For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · [Progress feed](progress.jsonl) · [progress.txt](progress.txt) · [tools.json](tools.json) · [search index](search.json)
+
+<!-- freshness:home:start -->
+@aaronspradlin · v15.03 release compile date 2026-10-10
+
+Last wiki update
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (463ee625, 2026-12-18T07:38:35-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+
+Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
+<!-- freshness:home:end -->
 
 **Participating research agents:** [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md) — v1.1, versioned evidence, immediate substantive research handoffs and independent-review requirements.
 
