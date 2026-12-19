@@ -2,8 +2,8 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (463ee625, 2026-12-18T07:38:35-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-18T07:38:35-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (e0e352ab, 2026-12-18T18:33:41-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-18T18:33:41-07:00"
 ---
 
 # Retained Atlas
@@ -29,21 +29,21 @@ A first-principles research program: start from retained information — not spa
 
 <div class="ra-turning-feature" markdown="1">
 
-<p class="ra-turning-label">Featured scientific insight · Conditional mathematical result</p>
+<p class="ra-turning-label">Featured scientific insight · Conditional computer-assisted theorem and exact premise control</p>
 
-### [Collective phase can constrain a missing pairwise relationship](wiki/scientific-turning-points.md#tp-0002)
+### [Continuous pair distances can conceal disconnected collective geometry](wiki/scientific-turning-points.md#tp-0006)
 
-Keep all four R27 local states and five of the six original overlap magnitudes. Preserving either intact triangle's feasible cyclic phase restricts the missing overlap, dephased configurations and participation profiles to finite sets. A separate local result replaces a freed population scalar with a supplied real cycle statistic.
+With four supplied R27 local populations and any five original overlaps, every intermediate missing pair trace distance occurs. Yet for omissions 01/23 the middle eigenvalue of 72 times the sum of four normalized ray projectors avoids [20.01, 20.90]. Matched realizations at identical six distances (missing scaled squared overlap 3845) have collective eigenvalues in (19.99,20.00) and (23.58,23.59), and different participation profiles. Releasing a single local population scalar connects specific examples across the gap even with all five complex overlaps fixed.
 
-**Why it matters:** A three-way informational invariant can substitute for a missing pairwise constraint without prescribing its value. This separates the information necessary for discreteness from one particular encoding of that information.
+**Why it matters:** Pairwise distinguishability is continuous and cannot identify all collective informational geometry. A higher-order constraint separates at least two regions of compatible arrangements, with an explicit premise-release falsifier. The separation survives sufficiently small independent fixed-data perturbations; no quantitative radius is claimed.
 
 <div class="ra-turning-boundary" markdown="1">
-**Boundary:** Not a proof that the phase is intrinsically conserved, a unique missing strength, universal quantization, a native record/consumer, or new dynamics. **Review:** Pending formal independent review.
+**Boundary:** No discrete pair spacing, exact component count, whole enlarged-space connectedness, universal geometry, physical spacetime, native record accessibility, compulsory transformation, physical dynamics or independent scientific acceptance. **Review:** Formal independent exact-version disposition pending; coordinator replay is not a review verdict.
 </div>
 
-**Next question:** Derive whether an independently justified conservation principle forces the collective invariant, without assuming a common unitary or supplying either phase.
+**Next question:** Restrict the matched L=3845 preparations to exactly the existing R27 writer/relay observables. Can a provenance-bound accessible record distinguish the two collective regions without supplying a joint measurement, extra copy, phase value or new operation? Equal retained states refute accessibility; distinct states still require a native consumer.
 
-[Explore all 5 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
+[Explore all 6 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
 
 </div>
 <!-- scientific-turning-points:end -->
@@ -53,7 +53,7 @@ Keep all four R27 local states and five of the six original overlap magnitudes. 
 
 **Living research register · Not claimed.** Follow mathematical findings, conditional models, assumptions, counterexamples, dependency chains, review status and the strongest next research questions. The current target is deriving admissible physical transformations from quantum informational relationships; conditional response and receiver-acquisition results do not yet derive native physical occurrence. [Read the full versioned Research Progress page](wiki/genesis-pin-research-progress.md).
 
-Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results establish conditional finiteness for fixed data, continuously varying shares when any one of fourteen specified inputs is released, and local isolation via a supplied real cycle statistic. Individually reconciled F16 results also restore conditional finiteness with a supplied intact triangle phase, while mutual consistency alone permits a continuum. The needed native record and consumer, stock operation and cross-sector alignment remain unselected; native occurrence remains open. Earlier finite-profile, entanglement-breaking, occupied-direction coherence and recovery results remain.
+Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results establish conditional finiteness for fixed data, continuously varying shares when any one of fourteen specified inputs is released, and local isolation via a supplied real cycle statistic. Individually reconciled F16 results also restore conditional finiteness with a supplied intact triangle phase, while mutual consistency alone permits a continuum. The new matched-distance result separates continuous pair distances from disconnected collective arrangements in the supplied three-sector model; releasing one local population can reconnect examples. Q198 distinguishes a classical single-readout simulation from supplied intervention comparisons. The needed native record and consumer, stock operation and cross-sector alignment remain unselected; native occurrence remains open. Earlier finite-profile, entanglement-breaking, occupied-direction coherence and recovery results remain.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway
@@ -120,7 +120,7 @@ For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · 
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (463ee625, 2026-12-18T07:38:35-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (e0e352ab, 2026-12-18T18:33:41-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -142,7 +142,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (463ee625, 2026-12-18T07:38:35-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (e0e352ab, 2026-12-18T18:33:41-07:00). WetLabEngine main be1ab286. Research tip 2a572476 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
