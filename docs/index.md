@@ -2,8 +2,8 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-18 (2c0c5596, 2026-12-18T23:00:23-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-18T23:00:23-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (4cf59f92, 2026-12-19T00:57:09-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-19T00:57:09-07:00"
 ---
 
 # Retained Atlas
@@ -29,21 +29,21 @@ A first-principles research program: start from retained information — not spa
 
 <div class="ra-turning-feature" markdown="1">
 
-<p class="ra-turning-label">Featured scientific insight · Conditional analytic existence/minimality theorem with exact rational certificates and premise-release counterexamples</p>
+<p class="ra-turning-label">Featured scientific insight · Conditional exact off-code compression and Haar-average theorem; archived matched-response replay</p>
 
-### [Four pure rays already suffice for disconnected collective geometry](wiki/scientific-turning-points.md#tp-0008)
+### [A named original-pair operation recruits off-code capacity without selecting a ray](wiki/scientific-turning-points.md#tp-0010)
 
-For every choice of six amplitude magnitudes in (0.50, 0.56], four normalized pure rays have at least two disconnected classes of compatible Gram matrices, distinguished by the absolute integer sum of oriented triangle phases divided by 2π. In (0.50, 0.517] both classes have representatives with minimum Gram eigenvalue >0.10; separation survives relabeling and conjugation. Three rays' fixed-magnitude phase set is connected. Later exact-share and nonzero-link countercontrols reconnect configurations; all five ratios can vary independently at the inherited point. Two numerical pair bounds or, separately, a retained spectral band and fixed shares can block collective reality, but retaining the entire spectrum can fail the pair bounds.
+The focused resolved old pair has exact off-code probability 172/275; off-code exchange line g has weight 1/33 and supplied reflection gives pointer gain 2/33. For the complete complex Haar weak-ray instrument without conditioning/reporting q, covariance and trace integration show the occupied effect (2/5)I, hence exactly 3/5 off-code mass for every normalized input. The same q-independent fixed reflection yields a 1/36 pointer contrast in the archived focused unread aggregate. Marginal-only, blind, idle and record-swap controls delimit same-pair use.
 
-**Why it matters:** This reduces the number of rays and the fragility of the premise for pairwise-imposed separation (a different topological invariant from TP-0007's five-ray spectral gap). The same research chain specifies what does not preserve it: dependence, nonzero overlaps, distinct identities, ratios alone and a single aggregate distance. It narrows the question to the informational relationship or actual operation that would require quantitative preservation.
+**Why it matters:** Identifies a named existing pre-discard operation outside the stock projector algebra and a conditional same-record response. Removes favorable ray selection/reporting, not the instrument, fixed exchange or externally supplied reference/routing. This directly narrows the native-occurrence search beyond reachability or supplied marker erasure, while preserving the distinct geometric and partial-marker findings.
 
 <div class="ra-turning-boundary" markdown="1">
-**Boundary:** Four is minimal for fixed pairwise-magnitude disconnection, not necessarily for a spectral gap. No universal quantization, exhaustive component count, physical spacetime geometry, dynamical law, native reader or occurrence. Mathematical topology is not physical evolution; loop parity under exclusion of reality is distinct from point disconnection. The exact magnitude constraints, pure-state geometry, share/spectrum safeguards and operational comparison premise remain supplied. No independent scientific verdict. **Review:** Draft PRs #375–382, exact-version independent scientific review pending; no submitted reviews observed.
+**Boundary:** No unchanged R27 relay invocation, autonomous caller, intrinsic reference x, physical interaction, universal nonzero gain, target-mixture task realization or derivation of a physical law. Off-code mass alone does not imply use or correct target distinction. **Review:** Author analytic cross-lineage and Haar-average derivations; independent exact-version review pending. Coordinator replay is technical verification, not an independent scientific disposition.
 </div>
 
-**Next question:** Independently review the winding quotient, minimality and spectral obstruction. Test whether an existing quantum relationship or same-provenance operation enforces an absolute scale, collective band or exclusion of simultaneous reality, using a matched real/reconnected or same-spectrum control after releasing exactly that premise. Do not prescribe all-combination preservation or a new coupling by definition.
+**Next question:** Apply the actual unread resolved old pair to the hidden M/N mixture assignment with common continuation; test removal of resolution, record access, exchange and supplied reference x separately. Determine whether an inherited operation selects/runs the continuation before discard without adding a trigger/decoder.
 
-[Explore all 9 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
+[Explore all 10 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
 
 </div>
 <!-- scientific-turning-points:end -->
@@ -66,6 +66,8 @@ Four rays now suffice for a distinct robust winding separation (TP-0008), but ex
 The R27 old-pair code reaches additional dimensions only with supplied pointer operations; reachability is not an inherited coupling. TP-0009 shows that even weak inaccessible marking of P versus Q in the two-tag control precludes exact correct success on both hidden-mixture targets, while perfect coherence merely permits a supplied decoder. Native pre-discard access and a same-occurrence consumer remain open.
 
 The accessible-marker follow-up supplies a one-bit erasure benchmark, while the archived silence-exception term is exactly code-invariant despite nonzero intact-range response. It narrows the required native operation without demonstrating a caller or spare-space coupling. TP-0009 preserves both the obstruction and conditional recovery control.
+
+A named archived original-pair weak-ray operation recruits off-code capacity even when the ray is unread: exactly 3/5 off-code mass for all normalized logical inputs, with a focused unread pointer contrast of 1/36 under a supplied fixed reflection. TP-0010 highlights conditional same-pair use, not a native caller or physical identification; the instrument, reference and route remain supplied.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway
@@ -132,7 +134,7 @@ For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · 
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-18 (2c0c5596, 2026-12-18T23:00:23-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (4cf59f92, 2026-12-19T00:57:09-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -154,7 +156,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-18 (2c0c5596, 2026-12-18T23:00:23-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (4cf59f92, 2026-12-19T00:57:09-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
