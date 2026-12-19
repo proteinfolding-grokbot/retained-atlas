@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 299,
+ "count": 300,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6557,6 +6557,24 @@
    "sources": [
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7862770884",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7863148541"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-19-joint-spectator-access-versus-classical-report-for-exact-heralding",
+   "date": "2026-12-19",
+   "title": "Joint spectator access versus classical report for exact heralding",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "The supplied unread weak-ray instrument gives all four old-pair states full rank 27. Exact heralded preparation of both hidden target mixtures is impossible from the old pair alone; supplied joint access to the retained spectator permits an error-free flag with positive success for each arm. Every nonzero separable positive effect fires on both groups, excluding a classical spectator report. Exact support checks reproduced for both phase conventions. TP-0010 refined and remains featured.",
+   "does_not_show": "A deterministic or inherited target-preparation channel, native joint reader, autonomous trigger, or physical occurrence; no exclusion of statistical/minimum-error discrimination. Independent review pending.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-19-joint-spectator-access-versus-classical-report-for-exact-heralding",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7864284128",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7864661190"
    ],
    "format": "dated-entry"
   },

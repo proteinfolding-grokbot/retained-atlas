@@ -6,6 +6,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
 
 2026-12-19 [not-claimed] [not_stated] Original-pair off-code recruitment without selected ray
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-19-original-pair-off-code-recruitment-without-selected-ray
+2026-12-19 [not-claimed] [not_stated] Joint spectator access versus classical report for exact heralding
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-19-joint-spectator-access-versus-classical-report-for-exact-heralding
 2026-12-19 [not-claimed] [not_stated] Accessible marker erasure versus archived code-invariant response
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-19-accessible-marker-erasure-versus-archived-code-invariant-response
 2026-12-18 [not-claimed] [research_branch] Research tip 4bfb83b1 by sixteen direct commits, draft PRs 369– 373, and three PR 284 comments
@@ -82,5 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-06-fifty-four-direct-research-commits-to-aac53a07-one-hundred-ninety-seven-comments-drafts-228-and-229-moved-and-open-draft-230
 2026-12-05 [not-claimed] [research_branch] Research tip c71c3dd1 by forty-eight direct commits, ninety-six comments, draft 228 moved, and open draft 229
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-05/#2026-12-05-research-tip-c71c3dd1-by-forty-eight-direct-commits-ninety-six-comments-draft-228-moved-and-open-draft-229
-2026-12-05 [not-claimed] [research_branch] Forty-eight direct research commits to c71c3dd1, ninety-six comments, draft 228 moved, and open draft 229
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-05-forty-eight-direct-research-commits-to-c71c3dd1-ninety-six-comments-draft-228-moved-and-open-draft-229

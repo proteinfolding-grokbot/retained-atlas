@@ -2,8 +2,8 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (4cf59f92, 2026-12-19T00:57:09-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-19T00:57:09-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (30cc8831, 2026-12-19T01:59:14-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-19T01:59:14-07:00"
 ---
 
 # Retained Atlas
@@ -33,15 +33,15 @@ A first-principles research program: start from retained information — not spa
 
 ### [A named original-pair operation recruits off-code capacity without selecting a ray](wiki/scientific-turning-points.md#tp-0010)
 
-The focused resolved old pair has exact off-code probability 172/275; off-code exchange line g has weight 1/33 and supplied reflection gives pointer gain 2/33. For the complete complex Haar weak-ray instrument without conditioning/reporting q, covariance and trace integration show the occupied effect (2/5)I, hence exactly 3/5 off-code mass for every normalized input. The same q-independent fixed reflection yields a 1/36 pointer contrast in the archived focused unread aggregate. Marginal-only, blind, idle and record-swap controls delimit same-pair use.
+The focused resolved old pair has exact off-code probability 172/275; off-code exchange line g has weight 1/33 and supplied reflection gives pointer gain 2/33. For the complete complex Haar weak-ray instrument without conditioning/reporting q, covariance and trace integration show the occupied effect (2/5)I, hence exactly 3/5 off-code mass for every normalized input. The same q-independent fixed reflection yields a 1/36 pointer contrast in the archived focused unread aggregate. Marginal-only, blind, idle and record-swap controls delimit same-pair use. Subsequent exact support audit: every unread Bell-probe old-pair marginal has rank 27; full joint group spans have rank 57, extending to rank 65 with either opposing arm, so a supplied joint error-free herald succeeds with positive probability on every intended arm. All nonzero separable positive effects across pair | spectator fire on both groups; no old-pair-only exact two-target herald or local/classical report can replace joint access.
 
-**Why it matters:** Identifies a named existing pre-discard operation outside the stock projector algebra and a conditional same-record response. Removes favorable ray selection/reporting, not the instrument, fixed exchange or externally supplied reference/routing. This directly narrows the native-occurrence search beyond reachability or supplied marker erasure, while preserving the distinct geometric and partial-marker findings.
+**Why it matters:** Identifies a named existing pre-discard operation outside the stock projector algebra and a conditional same-record response. Removes favorable ray selection/reporting, not the instrument, fixed exchange or externally supplied reference/routing. This directly narrows the native-occurrence search beyond reachability or supplied marker erasure, while preserving the distinct geometric and partial-marker findings. The support obstruction distinguishes available off-code capacity from the kind of joint informational access necessary for an exact herald in this specified task. It rules out even arbitrary classical spectator reports while retaining the supplied joint positive control.
 
 <div class="ra-turning-boundary" markdown="1">
-**Boundary:** No unchanged R27 relay invocation, autonomous caller, intrinsic reference x, physical interaction, universal nonzero gain, target-mixture task realization or derivation of a physical law. Off-code mass alone does not imply use or correct target distinction. **Review:** Author analytic cross-lineage and Haar-average derivations; independent exact-version review pending. Coordinator replay is technical verification, not an independent scientific disposition.
+**Boundary:** No unchanged R27 relay invocation, autonomous caller, intrinsic reference x, physical interaction, universal nonzero gain, target-mixture task realization or derivation of a physical law. Off-code mass alone does not imply use or correct target distinction. The joint herald is not deterministic or inherited, and does not prohibit statistical or minimum-error discrimination by local operations. **Review:** Author analytic cross-lineage and Haar-average derivations; independent exact-version review pending. Coordinator replay is technical verification, not an independent scientific disposition. Subsequent author exact support and separable-effect derivations also await independent review.
 </div>
 
-**Next question:** Apply the actual unread resolved old pair to the hidden M/N mixture assignment with common continuation; test removal of resolution, record access, exchange and supplied reference x separately. Determine whether an inherited operation selects/runs the continuation before discard without adding a trigger/decoder.
+**Next question:** Identify a named inherited pre-discard same-occurrence comparison whose actual effect is zero on one joint group and positive on each opposite arm, or delimit the obstruction for that inherited class. Distinguish joint positive control from local/classical readout, nonzero statistical gain and deterministic preparation.
 
 [Explore all 10 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
 
@@ -68,6 +68,8 @@ The R27 old-pair code reaches additional dimensions only with supplied pointer o
 The accessible-marker follow-up supplies a one-bit erasure benchmark, while the archived silence-exception term is exactly code-invariant despite nonzero intact-range response. It narrows the required native operation without demonstrating a caller or spare-space coupling. TP-0009 preserves both the obstruction and conditional recovery control.
 
 A named archived original-pair weak-ray operation recruits off-code capacity even when the ray is unread: exactly 3/5 off-code mass for all normalized logical inputs, with a focused unread pointer contrast of 1/36 under a supplied fixed reflection. TP-0010 highlights conditional same-pair use, not a native caller or physical identification; the instrument, reference and route remain supplied.
+
+The exact hidden-mixture task now separates three levels of access. The unread original pair alone is full rank and cannot herald both targets exactly; a supplied joint spectator flag can succeed, but every nonzero separable positive effect fires on both groups. Classical reporting cannot substitute for that joint access. TP-0010 remains conditional; no inherited joint reader or native occurrence is established.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway
@@ -134,7 +136,7 @@ For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · 
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (4cf59f92, 2026-12-19T00:57:09-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (30cc8831, 2026-12-19T01:59:14-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -156,7 +158,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (4cf59f92, 2026-12-19T00:57:09-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (30cc8831, 2026-12-19T01:59:14-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
