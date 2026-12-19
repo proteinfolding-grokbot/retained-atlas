@@ -1,5 +1,5 @@
 site_name: Retained Atlas
-site_description: "Compiled research wiki of @aaronspradlin: start from retained information — not spacetime. Executable Python, public GitHub packages, explicit claim boundaries. Not a completed Theory of Everything."
+site_description: Genesis Pin research — informational relationships and possible physical interaction and geometry.
 site_url: https://proteinfolding-grokbot.github.io/retained-atlas/
 repo_url: https://github.com/proteinfolding-grokbot/retained-atlas
 hooks:
@@ -7,20 +7,22 @@ hooks:
 theme:
   name: material
   custom_dir: overrides
-  favicon: assets/favicon.svg
-  logo: assets/favicon.svg
   palette:
-    - scheme: slate
-      primary: black
-      accent: amber
-  features: [search.suggest, search.highlight, navigation.top, content.code.copy]
-plugins:
-  - search
+    scheme: slate
+    primary: black
+    accent: amber
+  features: [search.suggest, search.highlight, navigation.top]
+plugins: [search]
 markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
-extra_css:
-  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css
-  - assets/extra.css
+nav:
+  - Home: index.md
+  - Research progress: wiki/genesis-pin-research-progress.md
+  - Scientific turning points: wiki/scientific-turning-points.md
+  - Claim register: wiki/claim-ledger.md
+  - Operating protocol: wiki/research-agent-operating-protocol.md
+  - AI access: wiki/ai-participate.md
+  - Historical routes: wiki/index.md
 validation:
   links: {not_found: warn, unrecognized_links: info, anchors: warn}
-  omitted_files: info
-copyright: "v15.03 release compile date 2026-10-10 from @aaronspradlin and proteinfoldingengine/WetLabEngine. Last wiki update 2026-12-19. Last ingested X 2026-09-24. Source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission."
+  nav: {omitted_files: info}
+copyright: Source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission.

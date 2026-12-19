@@ -27,3 +27,6 @@ jobs:
           BASE="${{ github.base_ref || 'main' }}"
           git show "origin/$BASE:claims/ledger.jsonl" > /tmp/base_ledger.jsonl 2>/dev/null || cp claims/ledger.jsonl /tmp/base_ledger.jsonl
           python scripts/claim_guard.py /tmp/base_ledger.jsonl
+
+      - name: Verify historical status preservation and explicit protected-line retirement
+        run: python scripts/verify_release_retirements.py

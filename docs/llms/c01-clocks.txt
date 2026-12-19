@@ -1,32 +1,23 @@
----
-canto: 01
-id: c01-clocks
-badge: method
-clock: wiki 2026-10-07
-canonical: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/live-gates/
-does_not_show: One merged freeze; wiki as live X; research branch as STATUS.md; anchored control as a rescue
-compile: 2026-10-01
-scientific_breakthrough: false
----
+# Retained Atlas
 
-# Canto 01 — Clocks — do not merge
+scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
-Three clocks. Never collapse them.
+**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
 
-1. Wiki compile: 2026-10-10. Batch index, not a census.
-2. Last X field note: 24 Sep 2026 — visualization of the published v15.45 operator. Eigenmode pictures, not dynamics. Not a STATUS gate.
-   https://x.com/aaronspradlin/status/2103219216099033273
-   Prior core-concept note remains 21 Sep 2026:
-   https://x.com/aaronspradlin/status/2102247482579374550
-3. GitHub main STATUS.md: publication note for v15.44 and v15.45. Recorded v15.45 result FACTORIZATION_CERTIFIED_WITH_EXPLICIT_SPECTRAL_BOUNDARY. Source correspondence NOT_EVALUATED. Pillar 3 OPEN. scientific_breakthrough: false. The v15.03 obstruction is kept in HISTORICAL_STATUS_v15.03.md and is not erased.
-4. Main demos: geometry through v15.45 (PR #58). Not a new source law.
-5. Unmerged PR #57: v15.46–v15.54. v15.55 is a proposed contract. A folder of that name exists on the v15.76 branch; this wiki does not adopt its RESULTS.json.
-6. Research line on the integration branch still ends at v16.55. None merged to main. v16.55 is a bounded renewable-guard repair, not a universal root repair. A separate branch, research/uqcf-overlapping-guard-exchange, tip 1e7cd09 on 10 Oct 2026, records scoped C3 and C4 closeouts. Spare capacity is not reachable reserve. That is not a general impossibility and not numbered v16 certification. Broad C3 stays open. Not a source. Not STATUS.
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/v1598-line/
+Historical detail withheld pending source provenance.
 
-X is the archive of posts. GitHub STATUS.md is the publication clock. A research-branch RESULTS.md is not a STATUS gate.
-If a search hit looks newer than STATUS.md, it is not current science.
+Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d59db1 (2026-12-19T03:59:11-07:00); WetLabEngine main be1ab286; research tip 10d78b8f (research branch, not on main). v15.03 release compile date 2026-10-10. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
-Last wiki update (separate from the three clocks above; not a STATUS gate): Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (1032371d, 2026-12-19T02:57:56-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
-
-canonical: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/live-gates/
+- https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl — Progress metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/progress.json — Progress metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/claims.jsonl — Claim metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.jsonl — Communications metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.json — Communications metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json — Turning point metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt — AI entry point
+- https://proteinfolding-grokbot.github.io/retained-atlas/llms-full.txt — AI compact text register
+- https://proteinfolding-grokbot.github.io/retained-atlas/llms-small.txt — AI short context
+- https://proteinfolding-grokbot.github.io/retained-atlas/search.json — Search metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/data/corpus.json — Public evidence corpus
+- https://proteinfolding-grokbot.github.io/retained-atlas/data/freshness.json — Source snapshot clock
+- https://proteinfolding-grokbot.github.io/retained-atlas/tools.json — Static HTTP resource list

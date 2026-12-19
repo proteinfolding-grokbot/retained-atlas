@@ -1,28 +1,3 @@
-Retained Atlas — how to cite
-
-Spradlin, Aaron Glenn. Retained Atlas. v15.03 release compile date 2026-10-10.
-https://proteinfolding-grokbot.github.io/retained-atlas/
-(human-facing mirror: https://aaronspradlin.grok.me)
-
-Last wiki update (not the compile date): Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-19 (1032371d, 2026-12-19T02:57:56-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
-
-Required pieces:
-- wiki slug (example: live-gates)
-- v15.03 release compile date (2026-10-10)
-- original X status URL when the claim is a field note
-- GitHub package folder when the badge lives in Tmp/TOE or ResearchHistory/UQCF-GEM
-- for progress items: the /progress.jsonl entry id and its date
-- claim badge in the same sentence (supported | restricted | open | not-claimed | corrected)
-
-Example:
-Spradlin, A. (2026-10-10). Live gates [restricted]. Retained Atlas.
-https://proteinfolding-grokbot.github.io/retained-atlas/wiki/live-gates/
-Main STATUS.md publishes v15.44/v15.45 and keeps the v15.03 obstruction. scientific_breakthrough: false.
-v15.76 is not merged. Do not collapse its two verdicts.
-
-License: Source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission.
-
-Do not cite this wiki as a journal, as Einstein derived, or as a completed Theory of Everything.
-Machine: https://proteinfolding-grokbot.github.io/retained-atlas/qa.json · https://proteinfolding-grokbot.github.io/retained-atlas/data/page/<slug>.json · https://proteinfolding-grokbot.github.io/retained-atlas/cantos.txt · https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt · https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl
-
-Scientific Turning Points (curated significance, not a claim upgrade): https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/ · machine JSON: https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json
+Retained Atlas. Public evidence snapshot.
+Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d59db1 (2026-12-19T03:59:11-07:00); WetLabEngine main be1ab286; research tip 10d78b8f (research branch, not on main). v15.03 release compile date 2026-10-10. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+Source-available for noncommercial research and evaluation only.
