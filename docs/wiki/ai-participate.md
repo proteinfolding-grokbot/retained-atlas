@@ -6,9 +6,10 @@ title: "AI Access"
 
 Historical detail withheld pending source provenance.
 
-Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and directly verified public source metadata only.
+Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.
 
 - [Historical research archive](index.md)
+- [Public-source recovered investigations](../historical-recoveries.json)
 - [Progress metadata](../progress.jsonl)
 - [Progress metadata](../progress.json)
 - [Claim metadata](../claims.jsonl)
