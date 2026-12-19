@@ -43,6 +43,7 @@ Historic classifications are retained, not promoted. Detailed records can be res
 
 - [Quantum Compatibility Lab (v9.167–v9.171)](quantum-compatibility-lab.md) — Matched arrangements can agree in scalar compatibility distance and still differ in the dimensions of their collective completion spaces. The example is a static finite quantum construction, not a physical law.
 - [V997 Genesis Pin — State is not history](v997-genesis-pin-audit.md) — Five constructed histories reach the same observable endpoint; the supplied history-certification filter accepts one. This is an early conceptual ancestor of the Genesis Pin question, not a derivation of a physical law.
+- [From retained-order geometry to higher-order information (V1638, V1686, V1687.21)](l3-l4-retained-recombination.md) — The June retained-bridge work investigated whether third- and fourth-order recombination information can remain outside the span of lower-order branch information. Exact selected-sector certificates survive replay, but the projection counterexample and supplied gates/order are decisive limitations. These are historical mathematical models, not evidence of physical geometry or native occurrence.
 
 [Machine-readable archive](../historical-recoveries.json).
 
@@ -82,6 +83,7 @@ These routes retain historical continuity even where their original detail remai
 - [it-from-bit](it-from-bit.md)
 - [july-2026-ladder](july-2026-ladder.md)
 - [june-2026-substrate](june-2026-substrate.md)
+- [l3-l4-retained-recombination](l3-l4-retained-recombination.md)
 - [live-gates](live-gates.md)
 - [may-2026-ladder](may-2026-ladder.md)
 - [mecp2-rett](mecp2-rett.md)
