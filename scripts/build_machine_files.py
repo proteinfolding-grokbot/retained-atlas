@@ -13,6 +13,7 @@ def rowfile(p,a):put(p,''.join(j(x)+'\n' for x in a))
 e=json.loads(P('progress/public_evidence.json').read_text())
 ledger=rows('claims/ledger.jsonl'); progress=rows('progress/seed.jsonl'); comms=rows('comms/bot_comms.jsonl')
 tp=json.loads(P('progress/turning_points.json').read_text())
+archive=json.loads(P('progress/historical_recoveries.json').read_text())
 b=e['baseline'];h={x['ref']:x['sha'] for x in e['heads']}; sh=b['commit'][:8]
 wet=h['main'][:8]; tip=h['research/uqcf-overlapping-guard-exchange'][:8]
 latest=max(x['date'] for x in progress)
@@ -165,6 +166,24 @@ events=[{**x,'datetime_mst':stamp(x),'status_label':'Not claimed · historical m
 ct=['| Historical event ID | Recorded clock | Type |','| --- | --- | --- |']
 for c in events:ct.append(f'| {c["id"]} | {c["datetime_mst"]} | {c["channel_type"]} |')
 put('docs/wiki/bot-communications.md',core('Bot Communications Register','Historical clock and identifiers only; no substantive communications are republished.\n\n'+table(ct)+'\n[Machine-readable communications](../bot_comms.jsonl).'))
+# Independently sourced archival records; never promote historical classifications.
+def archive_link(entry,path):
+ return 'https://github.com/'+entry['source_repository']+'/blob/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+path,safe='/')
+for entry in archive['entries']:
+ root='https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
+ body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[Original complete research package]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
+ for section in entry['sections']:
+  body+='## '+section['heading']+'\n\n'+'\n\n'.join(section['paragraphs'])+'\n\n'
+  body+='Sources: '+ ' · '.join('['+path+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
+  for link in section.get('related',[]):body+='- ['+link['label']+']('+link['url']+')\n'
+  body+='\n'
+ body+='## Original manuscripts, code, data and visuals\n\n'+entry['artifact_note']+'\n\n'
+ body+='| Original artifact | Verified provenance |\n| --- | --- |\n'
+ for src in entry['sources']:
+  body+='| ['+src['path']+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
+ body+='\n[Return to the Historical Research Archive](index.md).\n'
+ put('docs/wiki/'+entry['slug']+'.md',core(entry['title'],body))
+pj('docs/historical-recoveries.json',archive)
 # Restore every preserved progress/claim anchor on the substantive or stub page.
 groups={}
 for x in progress:
@@ -214,6 +233,12 @@ Historic classifications are retained, not promoted. Detailed records can be res
 
 </div>
 
+## Recovered investigations
+
+'''+'\n'.join('- ['+x['title']+']('+x['slug']+'.md) — '+x['summary'] for x in archive['entries'])+'''
+
+[Machine-readable archive](../historical-recoveries.json).
+
 ## Preserved historical routes
 
 These routes retain historical continuity even where their original detail remains withheld.
@@ -221,9 +246,9 @@ These routes retain historical continuity even where their original detail remai
 '''
 idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
 put('docs/wiki/index.md',core('Historical Research Archive',idx))
-surfaces={'wiki/':'Historical research archive','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Turning point metadata','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
+surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Turning point metadata','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
 links='\n'.join(f'- [{v}](' + ('index.md' if k=='wiki/' else '../'+k) + ')' for k,v in surfaces.items())
-put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and directly verified public source metadata only.\n\n'+links+'\n\n'+line))
+put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.\n\n'+links+'\n\n'+line))
 P('docs/claims.jsonl').write_bytes(P('claims/ledger.jsonl').read_bytes())
 rowfile('docs/progress.jsonl',progress);pj('docs/progress.json',{'schema':'retained-atlas.progress/metadata-v1','scientific_breakthrough':False,'count':len(progress),'entries':progress})
 put('docs/progress.txt','Historical progress metadata only.\n'+'\n'.join(f'{x["date"]} {x["id"]} [{x["status"]}]' for x in progress)+'\n')
@@ -231,19 +256,19 @@ rowfile('docs/bot_comms.jsonl',events);pj('docs/bot_comms.json',{'schema':'retai
 commtext='\n'.join(f'{x["datetime_mst"]} {x["id"]} [{x["channel_type"]}]' for x in events)
 put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'\n')
 pj('docs/scientific-turning-points.json',tp)
-pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Withheld; see historical identity registers.'})
+pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
-search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]}
+search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]}
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}\n'
 put('docs/llms.txt',common)
 put('docs/llms-small.txt',common)
-put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Historical communications metadata\n'+commtext+'\n')
+put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Recovered historical investigations\n'+'\n'.join(x['id']+' '+x['title']+' — '+x['archive_classification']+' · '+BASE+'wiki/'+x['slug']+'/' for x in archive['entries'])+'\n\n## Historical communications metadata\n'+commtext+'\n')
 put('docs/cite.txt','Retained Atlas. Public evidence snapshot.\n'+line+'\nSource-available for noncommercial research and evaluation only.\n')
 put('docs/cantos.txt','Read current public source metadata and scope boundaries first.\n'+resources+'\n')
 for k in ['c01-clocks','c09-retrieve']:put('docs/llms/'+k+'.txt',common)
-pj('docs/tools.json',{'name':'retained-atlas','scientific_breakthrough':False,'scope':'Static public metadata only','freshness':line,'resources':[{'name':v,'url':BASE+k} for k,v in surfaces.items()]})
+pj('docs/tools.json',{'name':'retained-atlas','scientific_breakthrough':False,'scope':'Static public metadata and scoped public-source archives','freshness':line,'resources':[{'name':v,'url':BASE+k} for k,v in surfaces.items()]})
 pj('docs/cantos.json',{'scientific_breakthrough':False,'freshness':line,'cantos':[BASE+'llms/c01-clocks.txt',BASE+'llms/c09-retrieve.txt']})
 put('docs/data/llms-site.txt',common)
 print(f'Generated safe public metadata: {len(progress)} progress IDs; {len(events)} communication IDs; {len(ledger)} claims; {len(tp["entries"])} turning points.')

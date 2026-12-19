@@ -39,6 +39,12 @@ Historic classifications are retained, not promoted. Detailed records can be res
 
 </div>
 
+## Recovered investigations
+
+- [Quantum Compatibility Lab (v9.167–v9.171)](quantum-compatibility-lab.md) — Matched arrangements can agree in scalar compatibility distance and still differ in the dimensions of their collective completion spaces. The example is a static finite quantum construction, not a physical law.
+
+[Machine-readable archive](../historical-recoveries.json).
+
 ## Preserved historical routes
 
 These routes retain historical continuity even where their original detail remains withheld.

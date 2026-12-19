@@ -9,6 +9,7 @@ Historical detail withheld pending source provenance.
 Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d59db1 (2026-12-19T03:59:11-07:00); WetLabEngine main be1ab286; research tip 10d78b8f (research branch, not on main). v15.03 release compile date 2026-10-10. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 - https://proteinfolding-grokbot.github.io/retained-atlas/wiki/ — Historical research archive
+- https://proteinfolding-grokbot.github.io/retained-atlas/historical-recoveries.json — Public-source recovered investigations
 - https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl — Progress metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/progress.json — Progress metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/claims.jsonl — Claim metadata
@@ -30,6 +31,9 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 | [WetLabEngine PR #355](https://github.com/proteinfoldingengine/WetLabEngine/pull/355) | merged into research/genesis-integrated-355-362-20261213 | `1cb526840ef90b0f00dccafd82a09c64ae39c89d` |
 | [WetLabEngine PR #368](https://github.com/proteinfoldingengine/WetLabEngine/pull/368) | open draft | `66a31a3384fd28ba18847aa2260341d010dacd8d` |
 | [WetLabEngine PR #165](https://github.com/proteinfoldingengine/WetLabEngine/pull/165) | open draft | `de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca` |
+
+## Recovered historical investigations
+AR-0001 Quantum Compatibility Lab (v9.167–v9.171) — Restricted — historical finite-model result · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum-compatibility-lab/
 
 ## Historical communications metadata
 2026-10-18T13:29:00-07:00 2026-10-18-wiki-pr1-checks [pr-event]
