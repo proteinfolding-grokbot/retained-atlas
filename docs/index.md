@@ -95,7 +95,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 - [Research progress](wiki/genesis-pin-research-progress.md)
 - [Claim register](wiki/claim-ledger.md)
 - [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
-- [Historical routes](wiki/index.md)
+- [Historical research archive](wiki/index.md)
 </div>
 
 <div class="ra-panel ra-agent-panel" markdown="1">

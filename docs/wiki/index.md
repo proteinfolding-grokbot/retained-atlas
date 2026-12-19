@@ -1,12 +1,47 @@
 ---
-title: "Historical Wiki Index"
+title: "Historical Research Archive"
 ---
 
-# Historical Wiki Index
+# Historical Research Archive
 
 Historical detail withheld pending source provenance.
 
-Historical pages retain their routes but not unverified details. For scientific context start with the public evidence register.
+This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
+
+<div class="ra-evidence-grid" markdown="1">
+
+<div class="ra-panel" markdown="1">
+
+## Original public research
+
+- [PR #355 — Genesis Pin: support-dependent rank-access frontier and inherited operation admissibility](https://github.com/proteinfoldingengine/WetLabEngine/pull/355) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/1cb526840ef90b0f00dccafd82a09c64ae39c89d)
+- [PR #368 — KL chart-model tests against the Knill–Laflamme erasure condition (exploratory package, draft)](https://github.com/proteinfoldingengine/WetLabEngine/pull/368) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/66a31a3384fd28ba18847aa2260341d010dacd8d)
+- [PR #165 — Adjudicate receiver-local branch origin without sibling labels](https://github.com/proteinfoldingengine/WetLabEngine/pull/165) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca)
+
+- [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
+
+Source links are not independent validation or evidence of native physical occurrence.
+
+</div>
+
+<div class="ra-panel" markdown="1">
+
+## Historical registers
+
+- [Claim identifiers and classifications](claim-ledger.md)
+- [Scientific turning points](scientific-turning-points.md)
+- [Communication identifiers and clocks](bot-communications.md)
+- [Current research progress](genesis-pin-research-progress.md)
+
+Historic classifications are retained, not promoted. Detailed records can be restored individually when public provenance is established.
+
+</div>
+
+</div>
+
+## Preserved historical routes
+
+These routes retain historical continuity even where their original detail remains withheld.
 
 - [aaron-spradlin](aaron-spradlin.md)
 - [accessibility-curvature](accessibility-curvature.md)
