@@ -16,6 +16,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-volume-gap-candidate-and-q198-kernel-norm-scope-correction
 2026-12-18 [not-claimed] [research_branch] Robust fixed-data finiteness and entanglement-breaking boundary
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-robust-fixed-data-finiteness-and-entanglement-breaking-boundary
+2026-12-18 [not-claimed] [not_stated] R27 weighted comparison recovery and exact heralded split obstruction
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-r27-weighted-comparison-recovery-and-exact-heralded-split-obstruction
 2026-12-18 [not-claimed] [research_branch] Population-origin premise isolation and kernel-norm obstruction
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-population-origin-premise-isolation-and-kernel-norm-obstruction
 2026-12-18 [not-claimed] [research_branch] Phase pairing, occupied-direction coherence and cut-invariant escort specimens
@@ -32,6 +34,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-individual-constraint-release-and-cycle-replacement
 2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-genesis-pin-research-progress-baseline
+2026-12-18 [not-claimed] [not_stated] Four rays suffice for robust winding separation, but dependence does not protect it
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-four-rays-suffice-for-robust-winding-separation-but-dependence-does-not-protect-it
 2026-12-18 [not-claimed] [not_stated] Finite participation, heralded-exchange limits and corrected entanglement boundary
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-finite-participation-heralded-exchange-limits-and-corrected-entanglement-boundary
 2026-12-18 [not-claimed] [not_stated] F12–F18 and protocol 1.1 reconciliation
@@ -80,7 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-04-forty-seven-direct-research-commits-to-e89276cd-twenty-four-comments-draft-225-moved-and-open-draft-228
 2026-12-03 [not-claimed] [research_branch] Research tip 0cbb71ac by twenty-five direct commits, eighty-seven comments, drafts 224 and 225 moved, and open drafts 226 and 227
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-03/#2026-12-03-research-tip-0cbb71ac-by-twenty-five-direct-commits-eighty-seven-comments-drafts-224-and-225-moved-and-open-drafts-226-and-227
-2026-12-03 [not-claimed] [research_branch] Twenty-five direct research commits to 0cbb71ac, eighty-seven comments, drafts 224 and 225 moved, and open drafts 226 and 227
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-03-twenty-five-direct-research-commits-to-0cbb71ac-eighty-seven-comments-drafts-224-and-225-moved-and-open-drafts-226-and-227
-2026-12-02 [not-claimed] [research_branch] Research tip b4efdf5d by twenty-six direct commits, ninety-seven comments, draft 224 moved, and open draft 225
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-02/#2026-12-02-research-tip-b4efdf5d-by-twenty-six-direct-commits-ninety-seven-comments-draft-224-moved-and-open-draft-225
