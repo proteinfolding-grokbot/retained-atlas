@@ -14,6 +14,20 @@ Matched arrangements can agree in scalar compatibility distance and still differ
 
 [Original complete research package](https://github.com/proteinfoldingengine/WetLabEngine/tree/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab) · [Machine-readable archive](../historical-recoveries.json)
 
+## Original research visuals
+
+[![Coincident A and B scalar trace-distance curves versus target parameter t, with different completion-fiber dimensions highlighted.](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png)](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png)
+
+*Original lab chart: coincident scalar compatibility curves conceal different collective completion dimensions. The target parameter is not time.* [Source and original-size figure](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png).
+
+[![Two hidden completions with nearly identical pair marginals and collective measurement probabilities 0.480269 and 0.465533.](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png)](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png)
+
+*Original diagnostic: a supplied collective measurement distinguishes two states with essentially identical pair marginals. This is a modeled probability, not a measured physical result.* [Source and original-size figure](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png).
+
+[![Two modeled global-purity curves across illustration frames while prescribed pair marginals stay fixed.](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_global_purity.png)](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_global_purity.png)
+
+*Original visualization of variations in global purity with fixed prescribed pair marginals; illustration frames are not physical time.* [Source and original-size figure](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_global_purity.png).
+
 ## Original question and model
 
 Three five-level quantum systems (A, B1, B2) are described by a 125-dimensional joint Hilbert space and 25-dimensional pair spaces. The supplied target family is rho_V(t) = t Phi_5 + (1 − t) B_V, with B_V formed from the prescribed four-weight arrangement. The lab finds a positive trace-one extension with identical prescribed pair marginals and compares its trace-distance objective with a dual witness.
@@ -52,7 +66,7 @@ Sources: [README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/b
 
 ## Original manuscripts, code, data and visuals
 
-The original complete package contains the notebook, scripts, exact data, interactive HTML, plots and simulation videos. Large/nontext originals are accessible via immutable source links; their Git entry IDs are recorded, but their bytes were not copied or rendered during this recovery. No unverified predecessor wiki text or historical media is reintroduced.
+The original complete package contains the notebook, scripts, exact data, interactive HTML, plots and simulation videos. The three original plots above were verified byte-for-byte and inspected visually. They are embedded from immutable public source URLs, not copied into the wiki. Other large/nontext originals remain linked; their Git entry IDs are recorded, but their bytes were not copied or independently rendered. No unverified predecessor wiki text or historical media is reintroduced.
 
 | Original artifact | Verified provenance |
 | --- | --- |
@@ -76,11 +90,11 @@ The original complete package contains the notebook, scripts, exact data, intera
 | [output/UQCF_Quantum_Simulation.mp4](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Simulation.mp4) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
 | [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_A.npz) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
 | [output/arrangement_B.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_B.npz) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
-| [output/collective_measurement.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
-| [output/compatibility_curve.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
+| [output/collective_measurement.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png) | Original public PNG inspected visually; Git blob and recorded SHA-256 matched; embedded by immutable public link, not copied |
+| [output/compatibility_curve.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png) | Original public PNG inspected visually; Git blob and recorded SHA-256 matched; embedded by immutable public link, not copied |
 | [output/hidden_completion_A.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_completion_A.png) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
 | [output/hidden_completion_B.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_completion_B.png) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
-| [output/hidden_global_purity.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_global_purity.png) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
+| [output/hidden_global_purity.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_global_purity.png) | Original public PNG inspected visually; Git blob and recorded SHA-256 matched; embedded by immutable public link, not copied |
 
 [Return to the Historical Research Archive](index.md).
 
