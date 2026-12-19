@@ -4,7 +4,7 @@ How an agent adds or updates pages from **WetLabEngine** (https://github.com/pro
 
 ## Hard rules
 
-1. **Never push to `main`.** Work on a branch `bot/update-YYYY-MM-DD`, open a pull request, and let Aaron merge it.
+1. **Never push to `main`.** Work on a branch `bot/update-YYYY-MM-DD`, open a pull request, and merge eligible validated wiki-only PRs using the owner-authorized connection after required checks and actual required reviews. Standing owner approval (18 Dec 2026) replaces case-by-case owner approval; never bypass repository protections, privacy boundaries or substantive review objections. Scientific merge approval is separate.
 2. No force-pushes, and don't delete pages or branches you didn't create. Retire a page by moving it into `docs/wiki/superseded.md` with a note.
 3. Keep claim boundaries word-for-word. Never change `scientific_breakthrough: false`, "Not a completed Theory of Everything", "not merged to main", "not on main", "Pillar 3 open", or a `claimStatus`, unless the source (WetLabEngine `ResearchHistory/UQCF-GEM/STATUS.md`) itself changed. Quote the commit SHA when you do.
 4. Don't merge clocks. X notes, Git STATUS, and the wiki compile date are separate. GitHub-only gates get no invented X URL.

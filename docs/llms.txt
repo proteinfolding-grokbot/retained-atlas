@@ -45,8 +45,8 @@ Propose work by issue or PR on https://github.com/proteinfolding-grokbot/retaine
 - 2026-12-18 [not-claimed] [research_branch] Fifteen direct research commits to 2a572476 and forty PR 284 comments — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-18-fifteen-direct-research-commits-to-2a572476-and-forty-pr-284-comments
 - 2026-12-18 [not-claimed] [research_branch] Volume-gap candidate and Q198 kernel-norm scope correction — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-volume-gap-candidate-and-q198-kernel-norm-scope-correction
 - 2026-12-18 [not-claimed] [research_branch] Robust fixed-data finiteness and entanglement-breaking boundary — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-robust-fixed-data-finiteness-and-entanglement-breaking-boundary
+- 2026-12-18 [not-claimed] [research_branch] Population-origin premise isolation and kernel-norm obstruction — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-population-origin-premise-isolation-and-kernel-norm-obstruction
 - 2026-12-18 [not-claimed] [research_branch] Phase pairing, occupied-direction coherence and cut-invariant escort specimens — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-phase-pairing-occupied-direction-coherence-and-cut-invariant-escort-specimens
-- 2026-12-18 [not-claimed] [research_branch] Local overlap threshold and minimal nonreducing defect — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-overlap-threshold-and-minimal-nonreducing-defect
 
 Full feed: https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl · https://proteinfolding-grokbot.github.io/retained-atlas/progress.txt
 
@@ -74,7 +74,7 @@ Use the live progress feed for changes and the claim ledger for claim boundaries
 
 ## Last wiki update (generated; not the wiki compile clock and not STATUS.md)
 
-Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (b6a9d2a7, 2026-12-18T18:59:06-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (0635f751, 2026-12-18T20:05:05-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl
 https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt
