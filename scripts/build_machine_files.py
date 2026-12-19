@@ -1,5 +1,5 @@
 """Generate every public machine surface from the authorized reduced source registers."""
-import json, re, pathlib, urllib.parse
+import json, re, pathlib, urllib.parse, html
 from datetime import datetime
 P=pathlib.Path
 BASE='https://proteinfolding-grokbot.github.io/retained-atlas/'
@@ -168,21 +168,31 @@ for c in events:ct.append(f'| {c["id"]} | {c["datetime_mst"]} | {c["channel_type
 put('docs/wiki/bot-communications.md',core('Bot Communications Register','Historical clock and identifiers only; no substantive communications are republished.\n\n'+table(ct)+'\n[Machine-readable communications](../bot_comms.jsonl).'))
 # Independently sourced archival records; never promote historical classifications.
 def archive_link(entry,path):
+ if entry.get('source_kind')=='public_post_oembed':
+  return next(x['url'] for x in entry['sources'] if x['path']==path)
  return 'https://github.com/'+entry['source_repository']+'/blob/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+path,safe='/')
 for entry in archive['entries']:
- root='https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
- body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[Original complete research package]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
+ external=entry.get('source_kind')=='public_post_oembed'
+ root=entry['sources'][0]['url'] if external else 'https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
+ root_label='Original public post' if external else 'Original complete research package'
+ body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[{root_label}]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
  if entry.get('visuals'):
   body+='## Original research visuals\n\n'
   for v in entry['visuals']:
    raw='https://raw.githubusercontent.com/'+entry['source_repository']+'/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+v['path'],safe='/')
    body+='[!['+v['alt']+']('+raw+')]('+archive_link(entry,v['path'])+')\n\n*'+v['caption']+'* [Source and original-size figure]('+archive_link(entry,v['path'])+').\n\n'
+ if entry.get('timeline'):
+  body+='## Selected dated public record\n\n<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem;margin:1rem 0">\n'
+  for item in entry['timeline']:
+   esc=html.escape
+   body+='<div style="border:1px solid var(--md-default-fg-color--lightest);border-left:4px solid var(--md-accent-fg-color);border-radius:.6rem;padding:.8rem"><small>'+esc(item['date'])+'</small><br><strong>'+esc(item['label'])+'</strong><br>'+esc(item['description'])+'<br><a href="'+esc(archive_link(entry,item['source']),quote=True)+'">Original public post</a></div>\n'
+  body+='</div>\n\n*Editorial timeline of selected public post previews; not an original experimental figure or a physical sequence.*\n\n'
  for section in entry['sections']:
   body+='## '+section['heading']+'\n\n'+'\n\n'.join(section['paragraphs'])+'\n\n'
   body+='Sources: '+ ' · '.join('['+path+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
   for link in section.get('related',[]):body+='- ['+link['label']+']('+link['url']+')\n'
   body+='\n'
- body+='## Original manuscripts, code, data and visuals\n\n'+entry['artifact_note']+'\n\n'
+ body+=('## Original public posts and preview provenance' if external else '## Original manuscripts, code, data and visuals')+'\n\n'+entry['artifact_note']+'\n\n'
  body+='| Original artifact | Verified provenance |\n| --- | --- |\n'
  for src in entry['sources']:
   body+='| ['+src['path']+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
