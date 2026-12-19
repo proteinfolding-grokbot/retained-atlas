@@ -2,8 +2,8 @@
   "schema": "retained-atlas.scientific-turning-points.v1",
   "scientific_breakthrough": false,
   "featured_id": "TP-0006",
-  "selection_rationale": "The new collective spectral obstruction separates continuous pairwise distinguishability from disconnected compatible global arrangements, even at identical six distances. The single-population release controls the premise and makes the native-accessibility question precise; earlier phase and consistency entries remain.",
-  "research_scope": "Selected significance register; full progress ledger reconciles the scoped PR #284 source through 18 Dec 18:39 MST (19 Dec 01:39 UTC). Replay is not an independent scientific verdict. Later or uninspected evidence remains outside this checkpoint.",
+  "selection_rationale": "TP-0006 remains featured: its matched-distance collective gap, population-origin countercontrols and relay-blindness result expose exactly which local relationship must still be shown to be available. Scientific significance rather than newest result; no physical occurrence claimed.",
+  "research_scope": "Selected significance register; full progress ledger reconciles the scoped PR #284 source through 18 Dec 18:39 MST (19 Dec 01:39 UTC). Replay is not an independent scientific verdict. Later or uninspected evidence remains outside this checkpoint. Scientific reconciliation through PR #284 comment 7860168392, R27 supplement 25707dc8a23aaf0d35a6316d08fe5449ca57b424; adoption unchanged. Supplemental exact replays, independent disposition pending.",
   "entries": [
     {
       "id": "TP-0001",
@@ -271,20 +271,33 @@
       "finding_ids": [
         "F16",
         "Q01-R27-DISTANCE",
-        "Q01-R27-GAPS"
+        "Q01-R27-GAPS",
+        "Q01-R27-VOLUME-GAP",
+        "Q01-R27-POPULATION-BARRIER",
+        "Q01-R27-POPULATION-ORIGIN",
+        "Q01-R27-LOCAL-ACCESS",
+        "Q01-R27-GAP-READOUT",
+        "Q01-R27-JOINT-ACCESS",
+        "Q01-R27-GAP-ONE-BIT",
+        "Q01-R27-ALIGNMENT"
       ],
       "dependencies": [
         "TP-0001",
         "TP-0002",
         "TP-0003",
-        "F16 fixed local populations and five retained overlap targets"
+        "F16 fixed local populations and five retained overlap targets",
+        "F16 supplied common writer ratio and two reference signed-cycle phases (stronger model)",
+        "F16 fixed-sector pointer and actual inherited relay observables (open)",
+        "F16 full operator Gram, occupied support and connected nonorthogonality; fixed branch maps; stronger common-writer/full-complex-Gram premise for three-channel comparison",
+        "F16 matched GAPS B arms; inherited range/relay and supplied aligned spectator report",
+        "F16 full reference Gram, fixed detector and three labelled ensemble probabilities; two additional sector–pair-span coincidences for ALIGNMENT"
       ],
-      "result": "With four supplied R27 local populations and any five original overlaps, every intermediate missing pair trace distance occurs. Yet for omissions 01/23 the middle eigenvalue of 72 times the sum of four normalized ray projectors avoids [20.01, 20.90]. Matched realizations at identical six distances (missing scaled squared overlap 3845) have collective eigenvalues in (19.99,20.00) and (23.58,23.59), and different participation profiles. Releasing a single local population scalar connects specific examples across the gap even with all five complex overlaps fixed.",
-      "significance": "Pairwise distinguishability is continuous and cannot identify all collective informational geometry. A higher-order constraint separates at least two regions of compatible arrangements, with an explicit premise-release falsifier. The separation survives sufficiently small independent fixed-data perturbations; no quantitative radius is claimed.",
-      "does_not_show": "No discrete pair spacing, exact component count, whole enlarged-space connectedness, universal geometry, physical spacetime, native record accessibility, compulsory transformation, physical dynamics or independent scientific acceptance.",
+      "result": "With four supplied R27 local populations and any five original overlaps, every intermediate missing pair trace distance occurs. Yet for omissions 01/23 the middle eigenvalue of 72 times the sum of four normalized ray projectors avoids [20.01, 20.90]. Matched realizations at identical six distances (missing scaled squared overlap 3845) have collective eigenvalues in (19.99,20.00) and (23.58,23.59), and different participation profiles. Releasing a single local population scalar connects specific examples across the gap even with all five complex overlaps fixed. Follow-up: free common writer strength reconnects the regions even at the stipulated 3:5 ratio. Adding both reference signed cycles leaves three strengths (k=847/1048, 1, 5/3), all realizing the full reference complex Gram with different retained pointer trace-distance fractions. LOCAL-ACCESS shows a logical subsystem is algebraically identified without a physical location. In the stronger common-writer model three complete labelled post-test channels identify k, but all four inherited binary Bell probabilities can coincide at unequal k. Follow-ups: the matched blank alone is blind, but an aligned one-bit reference report exposes a small joint contrast (TV ≈0.00005913). Three labelled click/Bell ensemble distributions identify the common unknown k in the stronger model; each pair and either statistic alone can fail. Intrinsic pair-span intersections yield nonunique frames; two supplied sector coincidences leave six conditional strengths and spectra, and the sixth reference overlap selects k=1 in that class.",
+      "significance": "Pairwise distinguishability is continuous and cannot identify all collective informational geometry. A higher-order constraint separates at least two regions of compatible arrangements, with an explicit premise-release falsifier. The separation survives sufficiently small independent fixed-data perturbations; no quantitative radius is claimed. The new premise-release and full-Gram controls show that global relational preservation cannot select or maintain local writer strength. A local retained distinguishability fraction could identify it if the inherited relay actually protects that relation. A fixed relay can be blind to a locally changed pointer contrast even with complete global preservation. Abstract preserved information, available records and actual consumption are distinct. This reduces the diagnostic to a classical report rather than a joint quantum measurement, while separating abstract identifiability from native delivery. Intrinsic structure does not identify the physical detector: even the full Gram permits only one sector coincidence.",
+      "does_not_show": "No discrete pair spacing, exact component count, whole enlarged-space connectedness, universal geometry, physical spacetime, native record accessibility, compulsory transformation, physical dynamics or independent scientific acceptance. The pinned-fiber 2.9651 and shared-profile 2.1321 percentage-point thresholds are distinct conditional path classes, not a universal radius; conditional finite strength choices do not select one. Complete channel tomography is not three shots, not a native comparison, and not the inherited binary statistic. One supplied bit is not a native path or universal classifier; three labelled distributions are not three shots. The six spectra depend on new alignment premises; do not transfer the earlier gap interval or infer discrete full configurations.",
       "independent_review": "Formal independent exact-version disposition pending; coordinator replay is not a review verdict.",
-      "verification": "Exact seven-script replay matched GAP_REPLAY.txt byte-for-byte (SHA-256 a99ec9b3b0110c42d307731f0b382885648e258d29e166c125191f253f0a3b12): 544 contracted segments, 1,473,504 tail visits, 178,960 spectral boxes, matched-root and scalar-release controls, reflection bands. DISTANCE interval and endpoint scripts also passed.",
-      "next_test": "Restrict the matched L=3845 preparations to exactly the existing R27 writer/relay observables. Can a provenance-bound accessible record distinguish the two collective regions without supplying a joint measurement, extra copy, phase value or new operation? Equal retained states refute accessibility; distinct states still require a native consumer.",
+      "verification": "Exact seven-script replay matched GAP_REPLAY.txt byte-for-byte (SHA-256 a99ec9b3b0110c42d307731f0b382885648e258d29e166c125191f253f0a3b12): 544 contracted segments, 1,473,504 tail visits, 178,960 spectral boxes, matched-root and scalar-release controls, reflection bands. DISTANCE interval and endpoint scripts also passed. POPULATION-ORIGIN six-script replay byte-identical to POPULATION_REPLAY.txt (SHA-256 9cfab1d879d8db967f215de712478a86856646634a9cf86dde00130b5e08fbee); exact rational volume rows and pinned-fiber determinant independently reproduced by the coordinator, not a formal review. LOCAL-ACCESS runner: all six reference Gram row choices, exact branch/9-unit identities, 48 triple cases (610,592 boxes) and four contraction witnesses byte-identical to frozen output SHA-256 bcd7ffcc05e4ea619b00772e1ea3945187126c8c97377e72ee1304fcb7741d51. JOINT and ALIGNMENT exact runners matched frozen output SHA-256 f47ebf80fe4f8c51f507867b31d1e31ec41ef4c3c926a2790de50271a18c1c09 and d985b754f6fe89cfd074181359b2dd0a20190f73be26fe27b5313e35fca54932. Matched boxes and scalar-release replay plus exact rational-center readout and detector matrix identities reproduced (coordinator output hash fbbc32aa02ec2803926a0c06bbaafa7af8099cb19b2e7ec22a8a5ffb7049d5d0).",
+      "next_test": "Test the unchanged continuation for an event-bound equivalent of the spectator bit without adding a comparison basis, new route or probe; require actual native consumption and removal control. Separately test whether existing encoding or reduced channel data force two sector coincidences without an external frame, using the k=5/3 full-Gram one-incidence control. Do not equate ensemble identifiability with native access.",
       "sources": [
         {
           "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/f91c89ca577344589a8bd4fb90799697faa56a20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/GAPS.md",
@@ -318,6 +331,130 @@
           "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7858575819",
           "sha": "f91c89ca577344589a8bd4fb90799697faa56a20",
           "body_sha256": "c65f26e4a3a05456a0a471ce58f700f8a2571742a0b98e4f714fccdfbd28ddc4"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/POPULATION_ORIGIN.md",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/WRITER_STRENGTH.md",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/FIVE_COMPLEX.md",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/SHARED_EXCURSION.md",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/population_pointer.py",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/population_replay.py",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d2012c95b8ae583064536f8824c9cca88003d564/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/POPULATION_REPLAY.txt",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7858868473",
+          "sha": "f9f2dcc6d22b981849badb6513a2e4712b4a5729",
+          "body_sha256": "9b1da5998d3440c1088544fcb6a0d31226446fa70be63ace505d0a0649b16383"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859282701",
+          "sha": "f91c89ca577344589a8bd4fb90799697faa56a20",
+          "body_sha256": "7e0f922532816714b1c9fdfe21298b21ebd890c136e64811ee49c5278588744a"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859378246",
+          "sha": "d2012c95b8ae583064536f8824c9cca88003d564",
+          "body_sha256": "64f028967917c9ccd7f9e2f71702777f4403159547f782985dbe1317346915fd"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c14ac008e938ddb3089a3b27cd1a0d05d3f28533/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/LOCAL_ACCESS.md",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c14ac008e938ddb3089a3b27cd1a0d05d3f28533/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/local_access.py",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c14ac008e938ddb3089a3b27cd1a0d05d3f28533/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/pair_access.py",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c14ac008e938ddb3089a3b27cd1a0d05d3f28533/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/quartet_access.py",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c14ac008e938ddb3089a3b27cd1a0d05d3f28533/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/access_replay.py",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c14ac008e938ddb3089a3b27cd1a0d05d3f28533/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/LOCAL_ACCESS_REPLAY.txt",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859576274",
+          "sha": "c14ac008e938ddb3089a3b27cd1a0d05d3f28533",
+          "body_sha256": "be116608af041faaa4bb753a582fb272fc114f93e41c24469438340a68a8f8dc"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/59390c6000ba3af12a8e19e6ea78741de97834d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/relay.py",
+          "sha": "59390c6000ba3af12a8e19e6ea78741de97834d6"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/59390c6000ba3af12a8e19e6ea78741de97834d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R25/four_arm.py",
+          "sha": "59390c6000ba3af12a8e19e6ea78741de97834d6"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2178287b4017630551d199d7f94637623cc04750/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/JOINT_ACCESS.md",
+          "sha": "2178287b4017630551d199d7f94637623cc04750"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2178287b4017630551d199d7f94637623cc04750/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/joint_access.py",
+          "sha": "2178287b4017630551d199d7f94637623cc04750"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2178287b4017630551d199d7f94637623cc04750/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/JOINT_REPLAY.txt",
+          "sha": "2178287b4017630551d199d7f94637623cc04750"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/25707dc8a23aaf0d35a6316d08fe5449ca57b424/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/ALIGNMENT.md",
+          "sha": "25707dc8a23aaf0d35a6316d08fe5449ca57b424"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/25707dc8a23aaf0d35a6316d08fe5449ca57b424/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/alignment.py",
+          "sha": "25707dc8a23aaf0d35a6316d08fe5449ca57b424"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/25707dc8a23aaf0d35a6316d08fe5449ca57b424/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/ALIGNMENT_REPLAY.txt",
+          "sha": "25707dc8a23aaf0d35a6316d08fe5449ca57b424"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859687375",
+          "sha": "f91c89ca577344589a8bd4fb90799697faa56a20",
+          "body_sha256": "702826ad222e849fd2ff10383c6ba55673e1c0d8b4757c0ca3a24fb2998bb8d2"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859988940",
+          "sha": "2178287b4017630551d199d7f94637623cc04750",
+          "body_sha256": "1ba43fe54653b3741916fe547bd9a26fbfc3df4e7292453bb211d7a84d6c106d"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860093813",
+          "sha": "f91c89ca577344589a8bd4fb90799697faa56a20",
+          "body_sha256": "bdb6da3e29e18824f59b89ab6d6f0f8a94084c1fd18409e731e21f553bb6bc3a"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860168392",
+          "sha": "25707dc8a23aaf0d35a6316d08fe5449ca57b424",
+          "body_sha256": "a8c56a4ada9092d6791c7786ac6aa0c86cd4ca84d12d928e29cedfd121f2ffa7"
         }
       ],
       "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
@@ -325,6 +462,18 @@
         {
           "date": "2026-12-18",
           "change": "Initial curated entry selected for the matched relational gap and one-scalar release counterexample. No change to scientific status; independent disposition pending."
+        },
+        {
+          "date": "2026-12-18",
+          "change": "19:36 MST scope increment: narrow determinant windows (added premise) versus lower-bounded independence, pinned-anchor barrier and free common writer reconnection; two supplied signed cycles give finite but ambiguous k; all three full-Gram lifts have different pointer fractions. Separate path thresholds and lack of native preservation retained. Prior next test preserved: Restrict the matched L=3845 preparations to exactly the existing R27 writer/relay observables. Can a provenance-bound accessible record distinguish the two collective regions without supplying a joint measurement, extra copy, phase value or new operation? Equal retained states refute accessibility; distinct states still require a native consumer. Exact six-script replay matched; no independent verdict or claim upgrade."
+        },
+        {
+          "date": "2026-12-18",
+          "change": "19:51 MST LOCAL-ACCESS: abstract commutant preserves logical input distance without receiver location; common-reflection and one-arm blindness controls, three-channel identification minimum versus four inherited Bell outcomes collision. Exact frozen replay matched. Prior proposed test: Use the three exact full-Gram lifts and hold fixed only the records actually carried by the existing writer/relay. Identical carried records with unequal pointer fractions refute native strength maintenance. If unequal, identify the retained nonzero logical contrast and inherited consumer without assuming channel equality or supplying a measurement, new copy or operation. Retain the matched L=3845 observable restriction test. No new independent verdict, native physical identification or claim promotion."
+        },
+        {
+          "date": "2026-12-18",
+          "change": "20:35 MST: GAP-READOUT and GAP-ONE-BIT isolate surviving joint contrast despite blank-only blindness; JOINT-ACCESS resolves prior combined-mean test conditionally; ALIGNMENT gives six spectra with added premise and full-Gram removal control. Prior next test: For the exact unequal-k quartet with identical four Bell probabilities, test whether already-carried first range outcomes jointly distinguish the strengths. Keep actual routing explicit, no new measurement or full channel comparisons. Then require a provenance-bound consumer and record-removal control. Retain the matched L=3845 observable restriction test. No change in claim status or independent disposition."
         }
       ],
       "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0006",

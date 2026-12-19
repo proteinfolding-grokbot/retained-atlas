@@ -16,12 +16,16 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-volume-gap-candidate-and-q198-kernel-norm-scope-correction
 2026-12-18 [not-claimed] [research_branch] Robust fixed-data finiteness and entanglement-breaking boundary
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-robust-fixed-data-finiteness-and-entanglement-breaking-boundary
+2026-12-18 [not-claimed] [research_branch] Population-origin premise isolation and kernel-norm obstruction
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-population-origin-premise-isolation-and-kernel-norm-obstruction
 2026-12-18 [not-claimed] [research_branch] Phase pairing, occupied-direction coherence and cut-invariant escort specimens
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-phase-pairing-occupied-direction-coherence-and-cut-invariant-escort-specimens
 2026-12-18 [not-claimed] [research_branch] Local overlap threshold and minimal nonreducing defect
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-overlap-threshold-and-minimal-nonreducing-defect
 2026-12-18 [not-claimed] [research_branch] Local four-branch split and delayed coherence
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-four-branch-split-and-delayed-coherence
+2026-12-18 [not-claimed] [not_stated] Joint accessibility and intrinsic alignment
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-joint-accessibility-and-intrinsic-alignment
 2026-12-18 [not-claimed] [research_branch] Individual constraint release and cycle replacement
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-individual-constraint-release-and-cycle-replacement
 2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline
@@ -80,7 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-02-twenty-six-direct-research-commits-to-b4efdf5d-ninety-seven-comments-draft-224-moved-and-open-draft-225
 2026-12-01 [not-claimed] [research_branch] Research tip bfbe1b7c by forty-seven direct commits, one hundred nine comments, and open drafts 213 through 224
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-01/#2026-12-01-research-tip-bfbe1b7c-by-forty-seven-direct-commits-one-hundred-nine-comments-and-open-drafts-213-through-224
-2026-12-01 [not-claimed] [research_branch] Forty-seven direct research commits to bfbe1b7c, one hundred nine comments, and open drafts 213 through 224
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-01-forty-seven-direct-research-commits-to-bfbe1b7c-one-hundred-nine-comments-and-open-drafts-213-through-224
-2026-11-30 [not-claimed] [research_branch] Short reading of one hundred seventy-six comments, draft PR 178's move, PR 182 on the research branch, and pending PR 183
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-short-reading-of-one-hundred-seventy-six-comments-draft-pr-178s-move-pr-182-on-the-research-branch-and-pending-pr-183
