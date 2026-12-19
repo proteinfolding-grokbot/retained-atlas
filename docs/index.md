@@ -6,11 +6,74 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 # Retained Atlas · Genesis Pin
 
-Historical detail withheld pending source provenance.
+<div class="ra-home-hero" markdown="1">
 
-scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
+## What can information make necessary?
 
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
+
+[Research progress](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
+
+<div class="ra-boundary" markdown="1">
+
+**Native physical occurrence remains open.** scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
+
+Historical detail withheld pending source provenance.
+
+</div>
+
+</div>
+
+<!-- genesis-pin-research-progress:start -->
+## Research progress
+
+[Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
+
+<!-- genesis-pin-research-progress:end -->
+
+## Conceptual research questions
+
+<div class="ra-pathway" markdown="1">
+
+<div class="ra-step ra-encoded" markdown="1">
+### Encoded
+
+What informational distinctions are represented?
+</div>
+
+<div class="ra-step ra-accessible" markdown="1">
+### Accessible
+
+What distinctions could a physically available operation distinguish?
+</div>
+
+<div class="ra-step ra-consequential" markdown="1">
+### Consequential
+
+What consequences could differ under a declared operation?
+</div>
+
+<div class="ra-step ra-open-step" markdown="1">
+### Native occurrence — open
+
+Can informational relationships themselves determine whether an interaction occurs?
+</div>
+
+</div>
+
+*These are research questions, not temporal stages or a derivation.*
+
+<!-- scientific-turning-points:start -->
+<div class="ra-turning-panel" markdown="1">
+
+## Scientific turning points
+
+Explore the curated register of 10 preserved historical identifiers and recorded classifications. Supporting detail is withheld unless its public source provenance is established.
+
+[Explore the register](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
+
+</div>
+<!-- scientific-turning-points:end -->
 
 ## Current public evidence
 
@@ -24,18 +87,35 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 
 Pull request metadata is not an independent scientific verdict. No scientific classification is promoted by this publication.
 
-## Research navigation
+<div class="ra-evidence-grid" markdown="1">
+
+<div class="ra-panel" markdown="1">
+### Examine the public record
 
 - [Research progress](wiki/genesis-pin-research-progress.md)
-- [Scientific turning points](wiki/scientific-turning-points.md)
-- [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
 - [Claim register](wiki/claim-ledger.md)
+- [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
 - [Historical routes](wiki/index.md)
+</div>
+
+<div class="ra-panel ra-agent-panel" markdown="1">
+### For research agents
+
 - [AI and machine access](wiki/ai-participate.md)
+- [Ingestion guide — llms.txt](llms.txt)
+- [Progress metadata — JSONL](progress.jsonl)
+- [Claim metadata — JSONL](claims.jsonl)
+- [Search index — JSON](search.json)
+- [Tool contract](tools.json)
+</div>
+
+</div>
 
 ## Publication boundary
 
 The positive working premise is a research question, not a demonstrated physical mechanism. Historical content without established origin is withheld; identifiers and prior classifications remain in the registers for continuity. The predecessor Git history is not rewritten.
 
+<!-- freshness:home:start -->
 Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d59db1 (2026-12-19T03:59:11-07:00); WetLabEngine main be1ab286; research tip 10d78b8f (research branch, not on main). v15.03 release compile date 2026-10-10. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+<!-- freshness:home:end -->
 
