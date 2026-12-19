@@ -1,9 +1,9 @@
 {
   "schema": "retained-atlas.scientific-turning-points.v1",
   "scientific_breakthrough": false,
-  "featured_id": "TP-0006",
-  "selection_rationale": "TP-0006 remains featured: its matched-distance collective gap, population-origin countercontrols and relay-blindness result expose exactly which local relationship must still be shown to be available. Scientific significance rather than newest result; no physical occurrence claimed.",
-  "research_scope": "Selected significance register; full progress ledger reconciles the scoped PR #284 source through 18 Dec 18:39 MST (19 Dec 01:39 UTC). Replay is not an independent scientific verdict. Later or uninspected evidence remains outside this checkpoint. Scientific reconciliation through PR #284 comment 7860168392, R27 supplement 25707dc8a23aaf0d35a6316d08fe5449ca57b424; adoption unchanged. Supplemental exact replays, independent disposition pending.",
+  "featured_id": "TP-0007",
+  "selection_rationale": "TP-0007 is featured because its distinct five-ray existence theorem isolates a collective gap from supplied pairwise magnitudes without fixed sector populations or a rank cap and survives conjugation. This is a premise reduction in a different model, not a claim that R27 populations are intrinsic or that geometry is physically derived. TP-0006 remains preserved.",
+  "research_scope": "Selected significance register; full progress ledger reconciles the scoped PR #284 source through 18 Dec 18:39 MST (19 Dec 01:39 UTC). Replay is not an independent scientific verdict. Later or uninspected evidence remains outside this checkpoint. Scientific reconciliation through PR #284 comment 7860168392, R27 supplement 25707dc8a23aaf0d35a6316d08fe5449ca57b424; adoption unchanged. Supplemental exact replays, independent disposition pending. Reconciled 13 handoffs through 7861043047 (18 Dec 21:45 MST / 19 Dec 04:45 UTC), R27 supplement 2cac80ec62ecc09a2486d94bd5452bfd2e86ac95 and draft #374 exact head 0e18e3a831126b69455e1729979ee3fd9cd95b7f; formal independent review pending.",
   "entries": [
     {
       "id": "TP-0001",
@@ -279,7 +279,12 @@
         "Q01-R27-GAP-READOUT",
         "Q01-R27-JOINT-ACCESS",
         "Q01-R27-GAP-ONE-BIT",
-        "Q01-R27-ALIGNMENT"
+        "Q01-R27-ALIGNMENT",
+        "Q01-R27-EQUAL-PARTICIPATION",
+        "Q01-R27-PAIR-COVER",
+        "Q01-R27-MISSING-ISO",
+        "Q01-R27-MOMENT-RIGIDITY",
+        "Q01-R27-SHARES-RECONNECT"
       ],
       "dependencies": [
         "TP-0001",
@@ -290,14 +295,15 @@
         "F16 fixed-sector pointer and actual inherited relay observables (open)",
         "F16 full operator Gram, occupied support and connected nonorthogonality; fixed branch maps; stronger common-writer/full-complex-Gram premise for three-channel comparison",
         "F16 matched GAPS B arms; inherited range/relay and supplied aligned spectator report",
-        "F16 full reference Gram, fixed detector and three labelled ensemble probabilities; two additional sector–pair-span coincidences for ALIGNMENT"
+        "F16 full reference Gram, fixed detector and three labelled ensemble probabilities; two additional sector–pair-span coincidences for ALIGNMENT",
+        "F16 general coefficient rays versus common writer with paired exact overlaps; independent reference spectrum; fixed kernel gauge and three retained complex anchor relationships"
       ],
-      "result": "With four supplied R27 local populations and any five original overlaps, every intermediate missing pair trace distance occurs. Yet for omissions 01/23 the middle eigenvalue of 72 times the sum of four normalized ray projectors avoids [20.01, 20.90]. Matched realizations at identical six distances (missing scaled squared overlap 3845) have collective eigenvalues in (19.99,20.00) and (23.58,23.59), and different participation profiles. Releasing a single local population scalar connects specific examples across the gap even with all five complex overlaps fixed. Follow-up: free common writer strength reconnects the regions even at the stipulated 3:5 ratio. Adding both reference signed cycles leaves three strengths (k=847/1048, 1, 5/3), all realizing the full reference complex Gram with different retained pointer trace-distance fractions. LOCAL-ACCESS shows a logical subsystem is algebraically identified without a physical location. In the stronger common-writer model three complete labelled post-test channels identify k, but all four inherited binary Bell probabilities can coincide at unequal k. Follow-ups: the matched blank alone is blind, but an aligned one-bit reference report exposes a small joint contrast (TV ≈0.00005913). Three labelled click/Bell ensemble distributions identify the common unknown k in the stronger model; each pair and either statistic alone can fail. Intrinsic pair-span intersections yield nonunique frames; two supplied sector coincidences leave six conditional strengths and spectra, and the sixth reference overlap selects k=1 in that class.",
-      "significance": "Pairwise distinguishability is continuous and cannot identify all collective informational geometry. A higher-order constraint separates at least two regions of compatible arrangements, with an explicit premise-release falsifier. The separation survives sufficiently small independent fixed-data perturbations; no quantitative radius is claimed. The new premise-release and full-Gram controls show that global relational preservation cannot select or maintain local writer strength. A local retained distinguishability fraction could identify it if the inherited relay actually protects that relation. A fixed relay can be blind to a locally changed pointer contrast even with complete global preservation. Abstract preserved information, available records and actual consumption are distinct. This reduces the diagnostic to a classical report rather than a joint quantum measurement, while separating abstract identifiability from native delivery. Intrinsic structure does not identify the physical detector: even the full Gram permits only one sector coincidence.",
-      "does_not_show": "No discrete pair spacing, exact component count, whole enlarged-space connectedness, universal geometry, physical spacetime, native record accessibility, compulsory transformation, physical dynamics or independent scientific acceptance. The pinned-fiber 2.9651 and shared-profile 2.1321 percentage-point thresholds are distinct conditional path classes, not a universal radius; conditional finite strength choices do not select one. Complete channel tomography is not three shots, not a native comparison, and not the inherited binary statistic. One supplied bit is not a native path or universal classifier; three labelled distributions are not three shots. The six spectra depend on new alignment premises; do not transfer the earlier gap interval or infer discrete full configurations.",
+      "result": "With four supplied R27 local populations and any five original overlaps, every intermediate missing pair trace distance occurs. Yet for omissions 01/23 the middle eigenvalue of 72 times the sum of four normalized ray projectors avoids [20.01, 20.90]. Matched realizations at identical six distances (missing scaled squared overlap 3845) have collective eigenvalues in (19.99,20.00) and (23.58,23.59), and different participation profiles. Releasing a single local population scalar connects specific examples across the gap even with all five complex overlaps fixed. Follow-up: free common writer strength reconnects the regions even at the stipulated 3:5 ratio. Adding both reference signed cycles leaves three strengths (k=847/1048, 1, 5/3), all realizing the full reference complex Gram with different retained pointer trace-distance fractions. LOCAL-ACCESS shows a logical subsystem is algebraically identified without a physical location. In the stronger common-writer model three complete labelled post-test channels identify k, but all four inherited binary Bell probabilities can coincide at unequal k. Follow-ups: the matched blank alone is blind, but an aligned one-bit reference report exposes a small joint contrast (TV ≈0.00005913). Three labelled click/Bell ensemble distributions identify the common unknown k in the stronger model; each pair and either statistic alone can fail. Intrinsic pair-span intersections yield nonunique frames; two supplied sector coincidences leave six conditional strengths and spectra, and the sixth reference overlap selects k=1 in that class. Follow-up: same six magnitudes plus spectrum allow four distinct shares in unrestricted rank-three rays; the shared unknown writer plus matched distances forces pairing, and full reference spectrum leaves two unordered profiles. Five distances plus spectrum suffice; two omissions allow continuous unpaired variation. Exact quarters, rank three and three retained complex anchor overlaps permit reconnection beyond 20.90 when stock populations/other overlaps are freed.",
+      "significance": "Pairwise distinguishability is continuous and cannot identify all collective informational geometry. A higher-order constraint separates at least two regions of compatible arrangements, with an explicit premise-release falsifier. The separation survives sufficiently small independent fixed-data perturbations; no quantitative radius is claimed. The new premise-release and full-Gram controls show that global relational preservation cannot select or maintain local writer strength. A local retained distinguishability fraction could identify it if the inherited relay actually protects that relation. A fixed relay can be blind to a locally changed pointer contrast even with complete global preservation. Abstract preserved information, available records and actual consumption are distinct. This reduces the diagnostic to a classical report rather than a joint quantum measurement, while separating abstract identifiability from native delivery. Intrinsic structure does not identify the physical detector: even the full Gram permits only one sector coincidence. The exact shares alone are not sufficient to protect the gap. A fixed second moment with five distances is equivalent to fixing the missing magnitude, a circular explanation unless independently required.",
+      "does_not_show": "No discrete pair spacing, exact component count, whole enlarged-space connectedness, universal geometry, physical spacetime, native record accessibility, compulsory transformation, physical dynamics or independent scientific acceptance. The pinned-fiber 2.9651 and shared-profile 2.1321 percentage-point thresholds are distinct conditional path classes, not a universal radius; conditional finite strength choices do not select one. Complete channel tomography is not three shots, not a native comparison, and not the inherited binary statistic. One supplied bit is not a native path or universal classifier; three labelled distributions are not three shots. The six spectra depend on new alignment premises; do not transfer the earlier gap interval or infer discrete full configurations. Neither pairing nor a share profile derives a population, actual transformation or native maintenance. The relaxed shares-reconnect path is not in the original stock admissible family.",
       "independent_review": "Formal independent exact-version disposition pending; coordinator replay is not a review verdict.",
-      "verification": "Exact seven-script replay matched GAP_REPLAY.txt byte-for-byte (SHA-256 a99ec9b3b0110c42d307731f0b382885648e258d29e166c125191f253f0a3b12): 544 contracted segments, 1,473,504 tail visits, 178,960 spectral boxes, matched-root and scalar-release controls, reflection bands. DISTANCE interval and endpoint scripts also passed. POPULATION-ORIGIN six-script replay byte-identical to POPULATION_REPLAY.txt (SHA-256 9cfab1d879d8db967f215de712478a86856646634a9cf86dde00130b5e08fbee); exact rational volume rows and pinned-fiber determinant independently reproduced by the coordinator, not a formal review. LOCAL-ACCESS runner: all six reference Gram row choices, exact branch/9-unit identities, 48 triple cases (610,592 boxes) and four contraction witnesses byte-identical to frozen output SHA-256 bcd7ffcc05e4ea619b00772e1ea3945187126c8c97377e72ee1304fcb7741d51. JOINT and ALIGNMENT exact runners matched frozen output SHA-256 f47ebf80fe4f8c51f507867b31d1e31ec41ef4c3c926a2790de50271a18c1c09 and d985b754f6fe89cfd074181359b2dd0a20190f73be26fe27b5313e35fca54932. Matched boxes and scalar-release replay plus exact rational-center readout and detector matrix identities reproduced (coordinator output hash fbbc32aa02ec2803926a0c06bbaafa7af8099cb19b2e7ec22a8a5ffb7049d5d0).",
-      "next_test": "Test the unchanged continuation for an event-bound equivalent of the spectator bit without adding a comparison basis, new route or probe; require actual native consumption and removal control. Separately test whether existing encoding or reduced channel data force two sector coincidences without an external frame, using the k=5/3 full-Gram one-incidence control. Do not equate ensemble identifiability with native access.",
+      "verification": "Exact seven-script replay matched GAP_REPLAY.txt byte-for-byte (SHA-256 a99ec9b3b0110c42d307731f0b382885648e258d29e166c125191f253f0a3b12): 544 contracted segments, 1,473,504 tail visits, 178,960 spectral boxes, matched-root and scalar-release controls, reflection bands. DISTANCE interval and endpoint scripts also passed. POPULATION-ORIGIN six-script replay byte-identical to POPULATION_REPLAY.txt (SHA-256 9cfab1d879d8db967f215de712478a86856646634a9cf86dde00130b5e08fbee); exact rational volume rows and pinned-fiber determinant independently reproduced by the coordinator, not a formal review. LOCAL-ACCESS runner: all six reference Gram row choices, exact branch/9-unit identities, 48 triple cases (610,592 boxes) and four contraction witnesses byte-identical to frozen output SHA-256 bcd7ffcc05e4ea619b00772e1ea3945187126c8c97377e72ee1304fcb7741d51. JOINT and ALIGNMENT exact runners matched frozen output SHA-256 f47ebf80fe4f8c51f507867b31d1e31ec41ef4c3c926a2790de50271a18c1c09 and d985b754f6fe89cfd074181359b2dd0a20190f73be26fe27b5313e35fca54932. Matched boxes and scalar-release replay plus exact rational-center readout and detector matrix identities reproduced (coordinator output hash fbbc32aa02ec2803926a0c06bbaafa7af8099cb19b2e7ec22a8a5ffb7049d5d0). PAIR-COVER exact and wider binaries reproduced all boxes, SHA-256 bee1c529fc4a979568daa5734833e5ee15ab363fbc631c602a0f1068a57d77f2; MISSING-ISO and EQUAL-PARTICIPATION frozen replay matched; SHARES-RECONNECT determinant and threshold exactly recalculated.",
+      "next_test": "Test whether a genuinely inherited retained representation or named operator compels the missing scalar without circularly fixing the second moment; preserve the prior native reference-bit delivery and matched removal controls. Determine which complex relationships are physically retained in a common kernel gauge rather than supplied.",
       "sources": [
         {
           "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/f91c89ca577344589a8bd4fb90799697faa56a20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/GAPS.md",
@@ -455,6 +461,47 @@
           "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860168392",
           "sha": "25707dc8a23aaf0d35a6316d08fe5449ca57b424",
           "body_sha256": "a8c56a4ada9092d6791c7786ac6aa0c86cd4ca84d12d928e29cedfd121f2ffa7"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7db63d674aaf56f1c4855ec4651021a84b84884c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/EQUAL_PARTICIPATION.md",
+          "sha": "7db63d674aaf56f1c4855ec4651021a84b84884c"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860552748",
+          "sha": "7db63d674aaf56f1c4855ec4651021a84b84884c",
+          "body_sha256": "255afaaff3c1f232185245546de746f465f8cb3a7aef33e8cf3b16cd88b5448f"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/b28892ca9821756ba7862c7d865f3e028ea29914/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/PAIR_COVER.md",
+          "sha": "b28892ca9821756ba7862c7d865f3e028ea29914"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860679904",
+          "sha": "b28892ca9821756ba7862c7d865f3e028ea29914",
+          "body_sha256": "47a17f92fdff60675cafa21b840106e74c352d08ae817ba451f71f0471625c32"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/b770e24915675ab2faa51f6e1e3698542bf0302e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/MISSING_ISO.md",
+          "sha": "b770e24915675ab2faa51f6e1e3698542bf0302e"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860728926",
+          "sha": "b770e24915675ab2faa51f6e1e3698542bf0302e",
+          "body_sha256": "8c30b68993f1715716382ea0578afafe430d56e776bc8cde273cc21f8512aee1"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860862635",
+          "sha": "f91c89ca577344589a8bd4fb90799697faa56a20",
+          "body_sha256": "70409907289978a7fa08c3424f1ebac09e0c20f397712df4c3c8735bfd2db320"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e8fe25f6d359c8202a1013d4f84a5f78eccb6278/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/MOMENT_RIGIDITY.md",
+          "sha": "e8fe25f6d359c8202a1013d4f84a5f78eccb6278"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860788546",
+          "sha": "e8fe25f6d359c8202a1013d4f84a5f78eccb6278",
+          "body_sha256": "4068d68d1016b65fa7286f8323fab32e47bf6644bda6ef06e47ad5d33adb54d2"
         }
       ],
       "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
@@ -474,9 +521,59 @@
         {
           "date": "2026-12-18",
           "change": "20:35 MST: GAP-READOUT and GAP-ONE-BIT isolate surviving joint contrast despite blank-only blindness; JOINT-ACCESS resolves prior combined-mean test conditionally; ALIGNMENT gives six spectra with added premise and full-Gram removal control. Prior next test: For the exact unequal-k quartet with identical four Bell probabilities, test whether already-carried first range outcomes jointly distinguish the strengths. Keep actual routing explicit, no new measurement or full channel comparisons. Then require a provenance-bound consumer and record-removal control. Retain the matched L=3845 observable restriction test. No change in claim status or independent disposition."
+        },
+        {
+          "date": "2026-12-18",
+          "change": "21:45 MST: paired-share threshold, exact-shares reconnection and moment circularity controls; previous next test: Test the unchanged continuation for an event-bound equivalent of the spectator bit without adding a comparison basis, new route or probe; require actual native consumption and removal control. Separately test whether existing encoding or reduced channel data force two sector coincidences without an external frame, using the k=5/3 full-Gram one-incidence control. Do not equate ensemble identifiability with native access. Distinct five-ray result registered separately as TP-0007; TP-0006 evidence and review history retained."
         }
       ],
       "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0006",
+      "featured": false
+    },
+    {
+      "id": "TP-0007",
+      "date": "2026-12-18",
+      "title": "Five pure rays exhibit a collective spectral gap from pairwise magnitudes alone",
+      "area": "Informational geometry / parsimony",
+      "classification": "Conditional analytic existence theorem with exact rational certificate",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F16",
+        "Q01-FIVE-RAY-GAP"
+      ],
+      "dependencies": [
+        "Standard complex normalized pure-state geometry",
+        "Ten supplied special distinct nonzero overlap magnitudes; nearly orthogonal AB and near-dependence of C",
+        "Exact Hermitian root counts and Weyl perturbation bound; separate model from TP-0006"
+      ],
+      "result": "Five normalized pure rays can have identical ten nonzero pairwise magnitudes yet lie on opposite sides of a forbidden interval [0.53, 0.95] for the third largest Gram eigenvalue. Central full-rank witnesses yield approximately 0.496585687 and 0.980008286. Exclusion survives feasible independent magnitude errors ≤10⁻⁷ and quotienting individual phases, unitary/antiunitary conjugation and simultaneous relabeling. No fixed population or rank cap is used.",
+      "significance": "In a different model from TP-0006, pairwise magnitude constraints alone can force disconnected collective informational geometry, without supplying sector populations, a phase pattern, or a rank restriction. The gap survives global orientation reversal, so it is not simply a conjugate-pair ambiguity.",
+      "does_not_show": "Special data and pure-state quantum geometry remain supplied. Not a derivation of the R27 population constraint, universal quantization, minimal number of rays, exact number of components, physical geometry, native occurrence, or independent scientific acceptance. Releasing all magnitudes permits Gram interpolation.",
+      "independent_review": "Draft PR #374, exact-version independent scientific review pending.",
+      "verification": "Coordinator replay of pinned SymPy certificate passed rational inequalities, positive-definite witnesses and exact root counts. Output SHA-256 536423a662a67e35c41456414cbfd676c8803c9a6dd354cb0904e16a43398647.",
+      "next_test": "Independently audit the gauge, near-dependence estimate and Weyl bound; release a magnitude or increase tolerances with explicit reconnection controls. Determine whether the required relational data arise from an inherited quantum encoding rather than a selected example.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0e18e3a831126b69455e1729979ee3fd9cd95b7f/ResearchHistory/UQCF-GEM/research/physical-bridge/five-ray-spectral-gap/five_ray_gap.md",
+          "sha": "0e18e3a831126b69455e1729979ee3fd9cd95b7f"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0e18e3a831126b69455e1729979ee3fd9cd95b7f/ResearchHistory/UQCF-GEM/research/physical-bridge/five-ray-spectral-gap/five_ray_gap.py",
+          "sha": "0e18e3a831126b69455e1729979ee3fd9cd95b7f"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/374",
+          "sha": "0e18e3a831126b69455e1729979ee3fd9cd95b7f"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "21:45 MST: initial curated entry; exact certificate replay, no independent verdict or change to scientific claim status. Distinct model, not an upgrade of TP-0006."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0007",
       "featured": true
     }
   ],
