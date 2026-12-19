@@ -4,10 +4,16 @@ Feed: https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl · 
 Wiki compile: 2026-10-10 · newest dated entry: 2026-12-18 · scientific_breakthrough: false
 Badges are copied from the pages. Restricted research-branch work is not on main and not a STATUS gate. Do not upgrade.
 
+2026-12-18 [not-claimed] [research_branch] Research tip 4bfb83b1 by sixteen direct commits, draft PRs 369– 373, and three PR 284 comments
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-18-evening/#2026-12-18-research-tip-4bfb83b1-by-sixteen-direct-commits-draft-prs-369373-and-three-pr-284-comments
 2026-12-18 [not-claimed] [research_branch] Research tip 2a572476 by fifteen direct commits and forty PR 284 comments
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-18/#2026-12-18-research-tip-2a572476-by-fifteen-direct-commits-and-forty-pr-284-comments
+2026-12-18 [not-claimed] [research_branch] Sixteen direct research commits to 4bfb83b1 and three PR 284 comments after 7858575819
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-18-sixteen-direct-research-commits-to-4bfb83b1-and-three-pr-284-comments-after-7858575819
 2026-12-18 [not-claimed] [research_branch] Fifteen direct research commits to 2a572476 and forty PR 284 comments
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-18-fifteen-direct-research-commits-to-2a572476-and-forty-pr-284-comments
+2026-12-18 [not-claimed] [research_branch] Volume-gap candidate and Q198 kernel-norm scope correction
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-volume-gap-candidate-and-q198-kernel-norm-scope-correction
 2026-12-18 [not-claimed] [research_branch] Robust fixed-data finiteness and entanglement-breaking boundary
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-robust-fixed-data-finiteness-and-entanglement-breaking-boundary
 2026-12-18 [not-claimed] [research_branch] Phase pairing, occupied-direction coherence and cut-invariant escort specimens
@@ -78,9 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-12-01-forty-seven-direct-research-commits-to-bfbe1b7c-one-hundred-nine-comments-and-open-drafts-213-through-224
 2026-11-30 [not-claimed] [research_branch] Short reading of one hundred seventy-six comments, draft PR 178's move, PR 182 on the research branch, and pending PR 183
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-short-reading-of-one-hundred-seventy-six-comments-draft-pr-178s-move-pr-182-on-the-research-branch-and-pending-pr-183
-2026-11-30 [not-claimed] [research_branch] Evening reading: research tip 5ec0c388, sixty-nine comments, draft PR 202 moved, and open drafts 204 through 212
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-30/#2026-11-30-evening-reading-research-tip-5ec0c388-sixty-nine-comments-draft-pr-202-moved-and-open-drafts-204-through-212
-2026-11-30 [not-claimed] [research_branch] Harper audit pending on main
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum/#2026-11-30-harper-audit-pending
-2026-11-30 [not-claimed] [research_branch] PR 182 merged into the research branch; promotion PR 183 is open on main and is not merged
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-pr-182-merged-into-the-research-branch-promotion-pr-183-is-open-on-main-and-is-not-merged

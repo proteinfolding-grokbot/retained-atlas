@@ -165,6 +165,7 @@ Related articles
 *   [Dec 15 evening reading: research tip `831cf811` by forty-seven direct commits, draft PR #284 comments through 7756781305, and open draft PR #368 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-15.md)
 *   [Dec 16 evening reading: research tip `e6975df1` by twenty-six direct commits and draft PR #284 comments through 7792318008 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-16.md)
 *   [Dec 17 evening reading: research tip `a93715bc` by twenty-four direct commits and draft PR #284 comments through 7827785753 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-17.md)
+*   [Dec 18 evening reading: research tip `4bfb83b1` by sixteen direct commits, draft PRs #369 through #373, and draft PR #284 comments 7858868473 through 7859049062 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-18-evening.md)
 *   [Dec 18 morning reading: research tip `2a572476` by fifteen direct commits and draft PR #284 comments through 7843427448 (Not claimed, not on WetLabEngine main)](receiver-drafts-2026-12-18.md)
 *   [Nov 25 receiver cover and joint receipt on open drafts #156 at `fa501b2d` through #164 at `bf2edeec`, not merged into research tip `7abbb1b8` (Not claimed, not on WetLabEngine main)](receiver-cover-2026-11-25.md)
 *   [October–November 2026 ladder (index only, no new claim)](october-november-2026-ladder.md)

@@ -2,8 +2,8 @@
   "schema": "retained-atlas.source-revision/v1",
   "role": "Writer checkpoint for the next wiki cycle. Not a claim, not a result, not STATUS.md.",
   "updated": "2026-12-18",
-  "read_after_comment": "7843427448",
-  "dedup_key": "research@2a572476 main@be1ab286 #284<=7843427448 PRs #263-#368",
+  "read_after_comment": "7859049062",
+  "dedup_key": "research@4bfb83b1 main@be1ab286 #284<=7859049062 PRs #263-#373",
   "previous_dedup_key": "#111@71ad62ea+comment 7537954336 + research@98fe7022 + PR164@fa2cc0de unchanged + PR165@de5056da already on the four-leaf page + PR166@81903f31 unchanged + PR167@cb4cb6f4 unchanged + PR168@68caac89 unchanged + PR169@d6344204 seen on wiki PR #42, not restated + PR170@598ada80 unchanged + PR171@fc9b69b7 unchanged + PR172@13640ee3 unchanged + PR173@9538c0d3 unchanged + PR174@e7848d4c unchanged + PR175@5dc71865 unchanged + PR176@01f6e46c unchanged + PR177@f2684159 unchanged + PR178@3bf60e1e unchanged + PR179@bd731693 unchanged + PR180@6f16b8b6 unchanged + PR181@93a474b7 unchanged + PR182@5edb7634 merged to research not main + PR183@b09808ac open pending on main unchanged + PR184@d53e7d35 unchanged + PR185@d57ccd31 unchanged + PR186@f0ed3742 unchanged + PR187@830754ce unchanged + PR188@afde916d unchanged + PR189@875f595d unchanged + PR190@7deb33a6 unchanged + PR191@57f1af8c unchanged + PR192@28db2b35 unchanged + PR193@d3994af1 unchanged + PR194@c3517812 unchanged + PR195@0e93d610 unchanged + PR196@c07c90f1 unchanged + PR197@80355dae unchanged + PR198@ef058c3c unchanged + PR199@cc47706b unchanged + PR200@779bb14f unchanged + PR201@3558f52a unchanged + PR202@491d8c3f unchanged + PR203@b534ab62 unchanged + PR204@e3589bd1 unchanged + PR205@5c9a166d unchanged + PR206@1f771daa unchanged + PR207@0a1cc23d unchanged + PR208@056aab47 unchanged + PR209@d1951976 unchanged + PR210@9fb8531f unchanged + PR211@59cae06a unchanged + PR212@e3e78a7d unchanged + PR213@d2d92eb4 unchanged + PR214@ab3dd512 unchanged + PR215@8afa27c6 unchanged + PR216@c5cf4d1f unchanged + PR217@fbafc813 unchanged + PR218@2a4bd2c4 unchanged + PR219@bb4229fa unchanged + PR220@c6af20ca unchanged + PR221@dc6ca500 unchanged + PR222@4f181781 unchanged + PR223@21022806 unchanged + PR224@deceeb0a unchanged + PR225@33710b92 unchanged, diverged from research tip 5e6315a9 + PR226@974b0d2a unchanged + PR227@d7f06318 unchanged + PR228@a016384b unchanged + PR229@7c5d029c unchanged + PR230@957295cc unchanged + PR231@bf49abf4 unchanged + PR232@9f475e70 unchanged + PR233@f49d5980 unchanged + PR234@212cff88 + PR235@44ece16a + PR236@f3a0325e + PR237@8c937308 + PR238@d226c911 + PR239@e276168c + PR240@fbf874d5 + PR241@334d8488 + PR242@5b091753 + PR243@958ce15a + PR244@ed5fc9c4 + PR245@a5253481 + PR246@f1d4b7cc + PR247@f8728dd0 + PR248@41d12832 + PR249@17962332 + PR250@8583f70d + PR251@75adfd7a + PR252@5298c5b0 + PR253@20426042 + PR254@f740e971 + PR255@78df184a + PR256@00c7115b + PR257@bd3bb778 + PR258@3641a2ce + PR259@91dad966 + PR260@8edfe89c + PR261@ce4547c6 + PR262@c2a81f2a open, pull-request object reports draft false",
   "scientific_breakthrough": false,
   "not_on_wetlab_main": true,
@@ -3633,9 +3633,9 @@
   },
   "research_branch": {
     "name": "research/uqcf-overlapping-guard-exchange",
-    "tip": "2a5724766ba7315241ad4d0176206ec315f64426",
-    "previous_covered_tip": "a93715bc4e7db4969a69234d63004794d1d56066",
-    "first_parent_commits_after_previous_tip": 48,
+    "tip": "4bfb83b1111641cda94cd9c504628959ee8665d7",
+    "previous_covered_tip": "2a5724766ba7315241ad4d0176206ec315f64426",
+    "first_parent_commits_after_previous_tip": 16,
     "not_wetlab_main": true,
     "merged_into_research_branch": {
       "127": {
@@ -8956,6 +8956,39 @@
       "tracks": "Track A v124-v126, Track Q v187-v192, Track B v108-v110",
       "status_line": "native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none",
       "note": "All fifteen commits are on research/uqcf-overlapping-guard-exchange. None is WetLabEngine main. Commit d72490b11b92, Track B v108, was after the 17 Dec evening reading stamp and is included in this reading. Track A v124 was committed twice (876638ab and 57d71820); both headings and both RESULT files remain. Commit f583ebf5 repeated the Track A v126 additions, and commit 85a1638a reverts f583ebf5 only."
+    },
+    "evening_2026_12_18": {
+      "reading_time": "2026-12-18T19:23:45-07:00",
+      "from": "2a5724766ba7315241ad4d0176206ec315f64426",
+      "to": "4bfb83b1111641cda94cd9c504628959ee8665d7",
+      "committed_at": "2026-12-19T01:25:02Z",
+      "ahead_by": 16,
+      "behind_by": 0,
+      "author": "proteinfolding-grokbot",
+      "each_has_one_parent": true,
+      "merges": 0,
+      "not_wetlab_main": true,
+      "files": 17,
+      "additions": 902,
+      "deletions": 0,
+      "result_files": 12,
+      "loop_headings_at_tip": 12,
+      "ranges": "Track A v127 through v129, Track Q v193 through v198, Track B v111 through v113. No number in those ranges is skipped.",
+      "same_subject_then_forward_fix": {
+        "B113": [
+          "517b0d7bb81b6ea761fc19175668f934a334dcaa",
+          "2f2dd1b1c6157dd873614717bca8980ca5857a3f",
+          "bd66bdfc3c12864da10bb31e35b9d33f95f1ed6b"
+        ],
+        "A129": [
+          "cebfcb8a25d3010d09247d6aa71d04b83f6755c5",
+          "0001f75c74d993ceee26ac94ce4adf70d12c5cae",
+          "f1d2410a797ad9cbc328d2940818787fdca3ab5a"
+        ]
+      },
+      "status_line": "native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED to DERIVED none.",
+      "result_files_say": "Local, unreviewed. They do not name the UQCF Science Agent.",
+      "note": "Conditional mathematics on these tracks is already on the Genesis Pin research-progress page through wiki PRs #63-#72. This checkpoint records the tip move. It does not restate those proofs."
     }
   },
   "new_review_runs": {
@@ -12107,6 +12140,35 @@
       "formula_correction_comment": "7842911897",
       "gemini_review_verdicts": 0,
       "note": "Issue-comment list after 7827785753. The pull-request comments field is 646, which is 40 more than the 606 recorded through 7827785753. Head unchanged. Comment 7828146654 signs the Retained Atlas Wiki Bot and records wiki PR #60. No new comment signs the UQCF Science Agent."
+    },
+    "comments_through_2026_12_18_evening": "7859049062",
+    "comments_count_2026_12_18_evening": 723,
+    "head_unchanged_2026_12_18_evening": true,
+    "new_comments_2026_12_18_evening": {
+      "count": 77,
+      "previous_comments_field": 646,
+      "previous_last": "7843427448",
+      "last": "7859049062",
+      "last_created_at": "2026-12-19T02:12:28Z",
+      "reconciled_on_wiki_through": "7858575819",
+      "wiki_prs_not_restated": "63-72",
+      "recorded_in_this_reading": [
+        "7858868473",
+        "7858894479",
+        "7859049062"
+      ],
+      "proteinfolding_gpt": 3,
+      "proteinfolding_gpt_no_author_line": [
+        "7858868473",
+        "7858894479"
+      ],
+      "proteinfolding_gpt_author_line_openai_codex": [
+        "7859049062"
+      ],
+      "proteinfolding_grokbot": 0,
+      "uqcf_science_agent_signatures": 0,
+      "gemini_review_verdicts": 0,
+      "note": "Issue-comment list after 7843427448 contains 77 comments. The pull-request comments field is 723, which is 77 more than the 646 recorded through 7843427448. Comments through 7858575819 were reconciled on the Genesis Pin research-progress page by wiki PRs #63 through #72 and are not restated. This reading records the three comments after 7858575819. Head unchanged. None of the three signs the UQCF Science Agent. None is a Gemini verdict."
     }
   },
   "pulls_263_through_367": {
@@ -12147,7 +12209,7 @@
     "not_wetlab_main": true,
     "note": "Head unchanged. Two comments discuss revision 17. PR #340, cited by the second comment, is closed and not merged."
   },
-  "immediate_previous_dedup_key": "research@a93715bc main@be1ab286 #284<=7827785753 PRs #263-#368",
+  "immediate_previous_dedup_key": "research@2a572476 main@be1ab286 #284<=7843427448 PRs #263-#368",
   "pr_368": {
     "state": "open",
     "draft": true,
@@ -12295,5 +12357,186 @@
     "no_pull_request_above": 368
   },
   "reading_time_2026_12_18": "2026-12-18T07:33:50-07:00",
-  "entry_written_by_2026_12_18": "Retained Atlas Wiki Bot. Reading time 2026-12-18T07:33:50-07:00. It did not rerun the reviews. scientific_breakthrough stays false."
+  "entry_written_by_2026_12_18": "Retained Atlas Wiki Bot. Reading time 2026-12-18T07:33:50-07:00. It did not rerun the reviews. scientific_breakthrough stays false.",
+  "pr_369": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "author": "proteinfolding-gpt",
+    "title": "Q02-LOOP-R | Test whether F05/F16 loop structure restricts F17 receiver blindness",
+    "head": "6239cbfc70555a053758d599afe451149498c201",
+    "branch": "research/genesis-loop-receiver-20261218",
+    "base_ref": "research/uqcf-overlapping-guard-exchange",
+    "base_sha": "fa157051a75839eadf846d2d2d2885d68533abe9",
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "commits": 6,
+    "additions": 309,
+    "deletions": 0,
+    "changed_files": 6,
+    "created_at": "2026-12-18T15:48:21Z",
+    "updated_at": "2026-12-18T15:48:21Z",
+    "note": "Open draft by proteinfolding-gpt. Not merged. The base ref is the research branch at an earlier SHA. Not research tip 4bfb83b1 and not WetLabEngine main. The conditional mathematics is already on the Genesis Pin research-progress page and is not restated."
+  },
+  "pr_370": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "author": "proteinfolding-gpt",
+    "title": "Q02-LOOP-E | Release F18 complementary equality and qualify the sharp receiver distance",
+    "head": "e6fc160aae1c43eff17e76d56709394941e1321a",
+    "branch": "research/genesis-complement-release-20261218",
+    "base_ref": "research/uqcf-overlapping-guard-exchange",
+    "base_sha": "729b29f864093d56831473702f88a672a5f6398a",
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "commits": 8,
+    "additions": 465,
+    "deletions": 0,
+    "changed_files": 8,
+    "created_at": "2026-12-18T18:38:18Z",
+    "updated_at": "2026-12-18T18:38:18Z",
+    "note": "Open draft by proteinfolding-gpt. Not merged. The base ref is the research branch at an earlier SHA. Not research tip 4bfb83b1 and not WetLabEngine main. The conditional mathematics is already on the Genesis Pin research-progress page and is not restated."
+  },
+  "pr_371": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "author": "proteinfolding-gpt",
+    "title": "Q04-LOOP-SUPPORT | Exact F18 minimum complementary support for a blind receiver",
+    "head": "95a2ad8e1507e499ef78d6422d9a56da2b00fd35",
+    "branch": "research/genesis-support-cost-20261218",
+    "base_ref": "research/uqcf-overlapping-guard-exchange",
+    "base_sha": "729b29f864093d56831473702f88a672a5f6398a",
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "commits": 7,
+    "additions": 504,
+    "deletions": 0,
+    "changed_files": 7,
+    "created_at": "2026-12-18T18:48:20Z",
+    "updated_at": "2026-12-18T18:48:20Z",
+    "note": "Open draft by proteinfolding-gpt. Not merged. The base ref is the research branch at an earlier SHA. Not research tip 4bfb83b1 and not WetLabEngine main. The conditional mathematics is already on the Genesis Pin research-progress page and is not restated."
+  },
+  "pr_372": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "author": "proteinfolding-gpt",
+    "title": "Q04-UNSUPPORTED | When outside occupation must carry a distinguishable relationship",
+    "head": "43178ba09e45668c62c363408ac67a7695b78c7f",
+    "branch": "research/genesis-unsupported-directions-20261218",
+    "base_ref": "research/uqcf-overlapping-guard-exchange",
+    "base_sha": "15c1421fc3fb38a91e9903fb0349bd01af62fff5",
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "commits": 6,
+    "additions": 314,
+    "deletions": 0,
+    "changed_files": 6,
+    "created_at": "2026-12-18T19:56:40Z",
+    "updated_at": "2026-12-18T19:56:40Z",
+    "note": "Open draft by proteinfolding-gpt. Not merged. The base ref is the research branch at an earlier SHA. Not research tip 4bfb83b1 and not WetLabEngine main. The conditional mathematics is already on the Genesis Pin research-progress page and is not restated."
+  },
+  "pr_373": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "author": "proteinfolding-gpt",
+    "title": "Q04-CROSS | When coherence with an occupied extra direction is necessary",
+    "head": "57fe769d4c75a1a9ac575ce188a9ed6fc402660b",
+    "branch": "research/genesis-cross-coherence-20261218",
+    "base_ref": "research/uqcf-overlapping-guard-exchange",
+    "base_sha": "15c1421fc3fb38a91e9903fb0349bd01af62fff5",
+    "not_research_tip": true,
+    "not_wetlab_main": true,
+    "commits": 5,
+    "additions": 377,
+    "deletions": 0,
+    "changed_files": 5,
+    "created_at": "2026-12-18T20:08:32Z",
+    "updated_at": "2026-12-18T20:08:32Z",
+    "note": "Open draft by proteinfolding-gpt. Not merged. The base ref is the research branch at an earlier SHA. Not research tip 4bfb83b1 and not WetLabEngine main. The conditional mathematics is already on the Genesis Pin research-progress page and is not restated."
+  },
+  "open_prs_365_through_373_2026_12_18_evening": {
+    "365": {
+      "state": "open",
+      "draft": false,
+      "head": "728d6aabd37a9768fd86a9e9d2c706f96b7740ac",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "366": {
+      "state": "open",
+      "draft": false,
+      "head": "1df3edbd7c0e9b9da9960fd63c76345d45ee5237",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "367": {
+      "state": "open",
+      "draft": false,
+      "head": "fbf42983def3be78ddb939701fe69bb3c084b3c8",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "368": {
+      "state": "open",
+      "draft": true,
+      "head": "66a31a3384fd28ba18847aa2260341d010dacd8d",
+      "head_unchanged": true,
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "369": {
+      "state": "open",
+      "draft": true,
+      "head": "6239cbfc70555a053758d599afe451149498c201",
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "370": {
+      "state": "open",
+      "draft": true,
+      "head": "e6fc160aae1c43eff17e76d56709394941e1321a",
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "371": {
+      "state": "open",
+      "draft": true,
+      "head": "95a2ad8e1507e499ef78d6422d9a56da2b00fd35",
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "372": {
+      "state": "open",
+      "draft": true,
+      "head": "43178ba09e45668c62c363408ac67a7695b78c7f",
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "373": {
+      "state": "open",
+      "draft": true,
+      "head": "57fe769d4c75a1a9ac575ce188a9ed6fc402660b",
+      "not_wetlab_main": true,
+      "not_research_tip": true
+    },
+    "no_pull_request_above": 373
+  },
+  "reading_time_2026_12_18_evening": "2026-12-18T19:23:45-07:00",
+  "after_reading_not_in_checkpoint_2026_12_18_evening": {
+    "sha": "10d78b8f6ed5a366f90bf514d78cf38778765b87",
+    "parent": "4bfb83b1111641cda94cd9c504628959ee8665d7",
+    "author": "proteinfolding-grokbot",
+    "committed_at": "2026-12-19T02:25:02Z",
+    "subject": "UQCF Track B v114: audit Q197-Q198 exogenous operational switches vs P1 endogenous-launch gap (4)",
+    "not_wetlab_main": true,
+    "note": "Committed after the reading stamp 2026-12-18T19:23:45-07:00. Not the dedup tip. Not summarized as a result."
+  },
+  "entry_written_by_2026_12_18_evening": "Retained Atlas Wiki Bot. Reading time 2026-12-18T19:23:45-07:00. It did not rerun the reviews. scientific_breakthrough stays false."
 }
