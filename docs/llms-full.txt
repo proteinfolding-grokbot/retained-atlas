@@ -51,8 +51,8 @@ Propose work by issue or PR on https://github.com/proteinfolding-grokbot/retaine
 - 2026-12-18 [not-claimed] [research_branch] Phase pairing, occupied-direction coherence and cut-invariant escort specimens — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-phase-pairing-occupied-direction-coherence-and-cut-invariant-escort-specimens
 - 2026-12-18 [not-claimed] [research_branch] Local overlap threshold and minimal nonreducing defect — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-overlap-threshold-and-minimal-nonreducing-defect
 - 2026-12-18 [not-claimed] [research_branch] Local four-branch split and delayed coherence — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-four-branch-split-and-delayed-coherence
+- 2026-12-18 [not-claimed] [research_branch] Individual constraint release and cycle replacement — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-individual-constraint-release-and-cycle-replacement
 - 2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-genesis-pin-research-progress-baseline
-- 2026-12-18 [not-claimed] [not_stated] Finite participation, heralded-exchange limits and corrected entanglement boundary — https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-finite-participation-heralded-exchange-limits-and-corrected-entanglement-boundary
 
 Full feed: https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl · https://proteinfolding-grokbot.github.io/retained-atlas/progress.txt
 
@@ -511,6 +511,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-overlap-threshold-and-minimal-nonreducing-defect
 2026-12-18 [not-claimed] [research_branch] Local four-branch split and delayed coherence
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-local-four-branch-split-and-delayed-coherence
+2026-12-18 [not-claimed] [research_branch] Individual constraint release and cycle replacement
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-individual-constraint-release-and-cycle-replacement
 2026-12-18 [not-claimed] [research_branch] Genesis Pin research progress baseline
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-genesis-pin-research-progress-baseline
 2026-12-18 [not-claimed] [not_stated] Finite participation, heralded-exchange limits and corrected entanglement boundary
@@ -577,8 +579,6 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-one-hundred-seventy-six-pr-111-comments-draft-pr-178-moved-and-new-open-pull-requests-185-through-203-comments-not-thread-headings
 2026-11-30 [not-claimed] [research_branch] Evening reading: sixteen direct research commits to 5ec0c388, sixty-nine comments, and open drafts 202 and 204 through 212
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-evening-reading-sixteen-direct-research-commits-to-5ec0c388-sixty-nine-comments-and-open-drafts-202-and-204-through-212
-2026-11-28 [not-claimed] [research_branch] Short reading of seventy-one comments and the move of draft PR 178
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-11-28/#2026-11-28-short-reading-of-seventy-one-comments-and-the-move-of-draft-pr-178
 
 ======== https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.txt ========
 

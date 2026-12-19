@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 284,
+ "count": 285,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6143,6 +6143,25 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/5730911ff409c7eb94049ec02f386976566f9606/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md",
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-18-individual-constraint-release-and-cycle-replacement",
+   "date": "2026-12-18",
+   "title": "Individual constraint release and cycle replacement",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "In the specified R27 four-ray, three-sector model, freeing any single one of six overlap targets or eight local weight coordinates permits continuous share variation; selected multi-input releases yield rank 2 or rank 3 share families. A supplied real triangle product can restore local isolation at a regular root when one weight is freed. The writer and relay do not provide a native triple-alternative record.",
+   "does_not_show": "Minimum informational description over alternative constraints, intrinsic quantization, global isolation from one triangle value, native physical record or consumer, automatic occurrence, physical dynamics, geometry or origin of time. Independent whole-argument review pending.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-individual-constraint-release-and-cycle-replacement",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/71533e187571e21ba31add41069a3427dfa48357/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/DROP.md",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7857980479",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7857948160"
    ],
    "format": "dated-entry"
   },
