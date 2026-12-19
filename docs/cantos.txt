@@ -1,4 +1,5 @@
 Read current public source metadata and scope boundaries first.
+- https://proteinfolding-grokbot.github.io/retained-atlas/wiki/ — Historical research archive
 - https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl — Progress metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/progress.json — Progress metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/claims.jsonl — Claim metadata

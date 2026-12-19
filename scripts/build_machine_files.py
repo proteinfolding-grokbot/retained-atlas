@@ -118,7 +118,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 - [Research progress](wiki/genesis-pin-research-progress.md)
 - [Claim register](wiki/claim-ledger.md)
 - [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
-- [Historical routes](wiki/index.md)
+- [Historical research archive](wiki/index.md)
 </div>
 
 <div class="ra-panel ra-agent-panel" markdown="1">
@@ -179,11 +179,50 @@ for f,anchors in groups.items():
  if missing:put(f,s+'\n'+'\n'.join('<span id="'+x+'"></span>' for x in missing)+'\n')
 # Keep legacy paths reachable without presenting old substance.
 legacy=sorted(str(x).removeprefix('docs/') for x in P('docs/wiki').glob('*.md') if x.name!='index.md')
-idx='Historical pages retain their routes but not unverified details. For scientific context start with the public evidence register.\n\n'
+archive_sources=[]
+for x in e['prs']:
+ if x['number']==284:continue
+ archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
+idx='''This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
+
+<div class="ra-evidence-grid" markdown="1">
+
+<div class="ra-panel" markdown="1">
+
+## Original public research
+
+'''+ '\n'.join(archive_sources)+'''
+
+- [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
+
+Source links are not independent validation or evidence of native physical occurrence.
+
+</div>
+
+<div class="ra-panel" markdown="1">
+
+## Historical registers
+
+- [Claim identifiers and classifications](claim-ledger.md)
+- [Scientific turning points](scientific-turning-points.md)
+- [Communication identifiers and clocks](bot-communications.md)
+- [Current research progress](genesis-pin-research-progress.md)
+
+Historic classifications are retained, not promoted. Detailed records can be restored individually when public provenance is established.
+
+</div>
+
+</div>
+
+## Preserved historical routes
+
+These routes retain historical continuity even where their original detail remains withheld.
+
+'''
 idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
-put('docs/wiki/index.md',core('Historical Wiki Index',idx))
-surfaces={'progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Turning point metadata','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
-links='\n'.join(f'- [{v}](../{k})' for k,v in surfaces.items())
+put('docs/wiki/index.md',core('Historical Research Archive',idx))
+surfaces={'wiki/':'Historical research archive','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Turning point metadata','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
+links='\n'.join(f'- [{v}](' + ('index.md' if k=='wiki/' else '../'+k) + ')' for k,v in surfaces.items())
 put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and directly verified public source metadata only.\n\n'+links+'\n\n'+line))
 P('docs/claims.jsonl').write_bytes(P('claims/ledger.jsonl').read_bytes())
 rowfile('docs/progress.jsonl',progress);pj('docs/progress.json',{'schema':'retained-atlas.progress/metadata-v1','scientific_breakthrough':False,'count':len(progress),'entries':progress})

@@ -23,7 +23,7 @@ nav:
   - Claim register: wiki/claim-ledger.md
   - Operating protocol: wiki/research-agent-operating-protocol.md
   - AI access: wiki/ai-participate.md
-  - Historical routes: wiki/index.md
+  - Historical research archive: wiki/index.md
 validation:
   links: {not_found: warn, unrecognized_links: info, anchors: warn}
   nav: {omitted_files: info}
