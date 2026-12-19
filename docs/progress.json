@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 292,
+ "count": 294,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6085,6 +6085,24 @@
    "format": "dated-entry"
   },
   {
+   "id": "genesis-pin-research-progress#2026-12-18-a-pairwise-only-gap-in-a-separate-five-ray-model",
+   "date": "2026-12-18",
+   "title": "A pairwise-only gap in a separate five-ray model",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "research_branch",
+   "claim_ids": [],
+   "summary": "Five normalized pure rays with ten special overlap magnitudes have a forbidden interval [0.53, 0.95] for the third Gram eigenvalue, even under feasible independent magnitude perturbations of at most 10⁻⁷. Full-rank same-magnitude examples lie on both sides. The gap survives conjugation, unitary equivalence and relabeling. No populations or rank cap are supplied. Exact rational certificate replay passed. TP-0007 is featured in the curated register; TP-0006 remains distinct and preserved.",
+   "does_not_show": "Derivation of stock R27 population constraints, generic quantization, minimal ray count, physical geometry, a native transformation, or independent scientific acceptance.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-a-pairwise-only-gap-in-a-separate-five-ray-model",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/374",
+    "https://github.com/proteinfoldingengine/WetLabEngine/blob/0e18e3a831126b69455e1729979ee3fd9cd95b7f/ResearchHistory/UQCF-GEM/research/physical-bridge/five-ray-spectral-gap/five_ray_gap.md"
+   ],
+   "format": "dated-entry"
+  },
+  {
    "id": "genesis-pin-research-progress#2026-12-18-collective-phase-and-mutual-consistency-boundary",
    "date": "2026-12-18",
    "title": "Collective phase and mutual-consistency boundary",
@@ -6263,6 +6281,27 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7855138919",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7854835164",
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/bd66bdfc3c12864da10bb31e35b9d33f95f1ed6b/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-18_1520_trackB_v113_RESULT.md"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-18-pairing-logical-recovery-and-the-native-resource-obstruction",
+   "date": "2026-12-18",
+   "title": "Pairing, logical recovery and the native resource obstruction",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "In R27's common writer family, six supplied matched distances force pairwise dependence shares; full reference spectrum leaves two profiles, recoverable from any five distances but not any four. Exact quarters alone with three complex anchor edges do not prevent reconnection. A pure-source common-channel theorem protects logical recovery even with mixed outputs; mixed sources can lose mixture contrasts while preserving all six distances. The actual stock relay defines a hidden contrast. One deterministic common-channel task admits one input partition and requires a minimum three complementary dimensions. The classical split excludes downstream implementation and the seven inherited projectors cannot recruit unused occupied-code directions. Exact frozen runners reproduced.",
+   "does_not_show": "Intrinsic preservation of reference second moment, mixture availability, physical coupling or an actual native consumer; no independent scientific verdict or STATUS change.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-pairing-logical-recovery-and-the-native-resource-obstruction",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860679904",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860728926",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860862635",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7860831477",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7861043047"
    ],
    "format": "dated-entry"
   },

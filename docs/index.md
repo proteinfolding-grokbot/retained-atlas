@@ -2,8 +2,8 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (0635f751, 2026-12-18T20:05:05-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-18T20:05:05-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (d2c4b2a3, 2026-12-18T21:00:10-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-18T21:00:10-07:00"
 ---
 
 # Retained Atlas
@@ -29,21 +29,21 @@ A first-principles research program: start from retained information — not spa
 
 <div class="ra-turning-feature" markdown="1">
 
-<p class="ra-turning-label">Featured scientific insight · Conditional computer-assisted theorem and exact premise control</p>
+<p class="ra-turning-label">Featured scientific insight · Conditional analytic existence theorem with exact rational certificate</p>
 
-### [Continuous pair distances can conceal disconnected collective geometry](wiki/scientific-turning-points.md#tp-0006)
+### [Five pure rays exhibit a collective spectral gap from pairwise magnitudes alone](wiki/scientific-turning-points.md#tp-0007)
 
-With four supplied R27 local populations and any five original overlaps, every intermediate missing pair trace distance occurs. Yet for omissions 01/23 the middle eigenvalue of 72 times the sum of four normalized ray projectors avoids [20.01, 20.90]. Matched realizations at identical six distances (missing scaled squared overlap 3845) have collective eigenvalues in (19.99,20.00) and (23.58,23.59), and different participation profiles. Releasing a single local population scalar connects specific examples across the gap even with all five complex overlaps fixed. Follow-up: free common writer strength reconnects the regions even at the stipulated 3:5 ratio. Adding both reference signed cycles leaves three strengths (k=847/1048, 1, 5/3), all realizing the full reference complex Gram with different retained pointer trace-distance fractions. LOCAL-ACCESS shows a logical subsystem is algebraically identified without a physical location. In the stronger common-writer model three complete labelled post-test channels identify k, but all four inherited binary Bell probabilities can coincide at unequal k. Follow-ups: the matched blank alone is blind, but an aligned one-bit reference report exposes a small joint contrast (TV ≈0.00005913). Three labelled click/Bell ensemble distributions identify the common unknown k in the stronger model; each pair and either statistic alone can fail. Intrinsic pair-span intersections yield nonunique frames; two supplied sector coincidences leave six conditional strengths and spectra, and the sixth reference overlap selects k=1 in that class.
+Five normalized pure rays can have identical ten nonzero pairwise magnitudes yet lie on opposite sides of a forbidden interval [0.53, 0.95] for the third largest Gram eigenvalue. Central full-rank witnesses yield approximately 0.496585687 and 0.980008286. Exclusion survives feasible independent magnitude errors ≤10⁻⁷ and quotienting individual phases, unitary/antiunitary conjugation and simultaneous relabeling. No fixed population or rank cap is used.
 
-**Why it matters:** Pairwise distinguishability is continuous and cannot identify all collective informational geometry. A higher-order constraint separates at least two regions of compatible arrangements, with an explicit premise-release falsifier. The separation survives sufficiently small independent fixed-data perturbations; no quantitative radius is claimed. The new premise-release and full-Gram controls show that global relational preservation cannot select or maintain local writer strength. A local retained distinguishability fraction could identify it if the inherited relay actually protects that relation. A fixed relay can be blind to a locally changed pointer contrast even with complete global preservation. Abstract preserved information, available records and actual consumption are distinct. This reduces the diagnostic to a classical report rather than a joint quantum measurement, while separating abstract identifiability from native delivery. Intrinsic structure does not identify the physical detector: even the full Gram permits only one sector coincidence.
+**Why it matters:** In a different model from TP-0006, pairwise magnitude constraints alone can force disconnected collective informational geometry, without supplying sector populations, a phase pattern, or a rank restriction. The gap survives global orientation reversal, so it is not simply a conjugate-pair ambiguity.
 
 <div class="ra-turning-boundary" markdown="1">
-**Boundary:** No discrete pair spacing, exact component count, whole enlarged-space connectedness, universal geometry, physical spacetime, native record accessibility, compulsory transformation, physical dynamics or independent scientific acceptance. The pinned-fiber 2.9651 and shared-profile 2.1321 percentage-point thresholds are distinct conditional path classes, not a universal radius; conditional finite strength choices do not select one. Complete channel tomography is not three shots, not a native comparison, and not the inherited binary statistic. One supplied bit is not a native path or universal classifier; three labelled distributions are not three shots. The six spectra depend on new alignment premises; do not transfer the earlier gap interval or infer discrete full configurations. **Review:** Formal independent exact-version disposition pending; coordinator replay is not a review verdict.
+**Boundary:** Special data and pure-state quantum geometry remain supplied. Not a derivation of the R27 population constraint, universal quantization, minimal number of rays, exact number of components, physical geometry, native occurrence, or independent scientific acceptance. Releasing all magnitudes permits Gram interpolation. **Review:** Draft PR #374, exact-version independent scientific review pending.
 </div>
 
-**Next question:** Test the unchanged continuation for an event-bound equivalent of the spectator bit without adding a comparison basis, new route or probe; require actual native consumption and removal control. Separately test whether existing encoding or reduced channel data force two sector coincidences without an external frame, using the k=5/3 full-Gram one-incidence control. Do not equate ensemble identifiability with native access.
+**Next question:** Independently audit the gauge, near-dependence estimate and Weyl bound; release a magnitude or increase tolerances with explicit reconnection controls. Determine whether the required relational data arise from an inherited quantum encoding rather than a selected example.
 
-[Explore all 6 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
+[Explore all 7 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
 
 </div>
 <!-- scientific-turning-points:end -->
@@ -58,6 +58,8 @@ Current register: **F01–F18 · adopted Revision 27**. Latest findings are cond
 The population-origin follow-up shows the five retained strengths do not protect the original common writer strength; two supplied signed triangle cycles restrict it to three profiles, all compatible with the complete reference Gram. The inherited record must be tested for local pointer retention. Exact Q198 cancellation narrows the kernel-norm claim. The mathematical results do not establish native occurrence. LOCAL-ACCESS separates abstract logical preservation from actual access: even the four inherited binary Bell outcomes can agree at unequal writer strengths.
 
 The latest F16 tests isolate the difference between a preserved correlation and access: the matched relay blank alone is blind, while an aligned one-bit reference report can expose a small joint contrast. Joint click/Bell ensemble means identify the common strength on three labelled preparations only in the stronger supplied model. Intrinsic pair-span directions do not identify physical sectors: two extra incidence constraints yield six conditional spectra. Native delivery, consumption and alignment remain open.
+
+A distinct five-ray pure-state result (TP-0007) shows a collective spectral separation from special pairwise magnitudes alone, without fixing populations or rank; it survives conjugation. Within R27 the matched-distance pairing and reference-spectrum thresholds are conditional, and exact participation shares alone do not protect the old gap. The relay hidden-mixture task requires a three-dimensional complement; available ambient capacity is not an inherited coupling. Native physical occurrence remains unresolved.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway
@@ -124,7 +126,7 @@ For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · 
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (0635f751, 2026-12-18T20:05:05-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (d2c4b2a3, 2026-12-18T21:00:10-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -146,7 +148,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (0635f751, 2026-12-18T20:05:05-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (d2c4b2a3, 2026-12-18T21:00:10-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
