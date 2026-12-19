@@ -1,9 +1,9 @@
 {
   "schema": "retained-atlas.scientific-turning-points.v1",
   "scientific_breakthrough": false,
-  "featured_id": "TP-0007",
-  "selection_rationale": "TP-0007 is featured because its distinct five-ray existence theorem isolates a collective gap from supplied pairwise magnitudes without fixed sector populations or a rank cap and survives conjugation. This is a premise reduction in a different model, not a claim that R27 populations are intrinsic or that geometry is physically derived. TP-0006 remains preserved.",
-  "research_scope": "Selected significance register; full progress ledger reconciles the scoped PR #284 source through 18 Dec 18:39 MST (19 Dec 01:39 UTC). Replay is not an independent scientific verdict. Later or uninspected evidence remains outside this checkpoint. Scientific reconciliation through PR #284 comment 7860168392, R27 supplement 25707dc8a23aaf0d35a6316d08fe5449ca57b424; adoption unchanged. Supplemental exact replays, independent disposition pending. Reconciled 13 handoffs through 7861043047 (18 Dec 21:45 MST / 19 Dec 04:45 UTC), R27 supplement 2cac80ec62ecc09a2486d94bd5452bfd2e86ac95 and draft #374 exact head 0e18e3a831126b69455e1729979ee3fd9cd95b7f; formal independent review pending.",
+  "featured_id": "TP-0008",
+  "selection_rationale": "TP-0008 gives robust four-ray fixed-magnitude disconnection, minimal ray count for this topology problem and a chain of exact premise-release controls distinguishing quantitative protection from dependence alone. It is scientifically significant independent of recency; TP-0007 remains a distinct five-ray spectral-gap result. Curation does not promote claim status.",
+  "research_scope": "Selected significance register; full progress ledger reconciles the scoped PR #284 source through 18 Dec 18:39 MST (19 Dec 01:39 UTC). Replay is not an independent scientific verdict. Later or uninspected evidence remains outside this checkpoint. Scientific reconciliation through PR #284 comment 7860168392, R27 supplement 25707dc8a23aaf0d35a6316d08fe5449ca57b424; adoption unchanged. Supplemental exact replays, independent disposition pending. Reconciled 13 handoffs through 7861043047 (18 Dec 21:45 MST / 19 Dec 04:45 UTC), R27 supplement 2cac80ec62ecc09a2486d94bd5452bfd2e86ac95 and draft #374 exact head 0e18e3a831126b69455e1729979ee3fd9cd95b7f; formal independent review pending. Scoped update through PR #284 comment 7861608411 (18 Dec 22:30 MST / 19 Dec 05:30 UTC) plus drafts #375–382 individually pinned in F16; two comment extensions and eight draft certificates checked, review pending. Earlier seven TP entries retained.",
   "entries": [
     {
       "id": "TP-0001",
@@ -574,6 +574,80 @@
         }
       ],
       "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0007",
+      "featured": false
+    },
+    {
+      "id": "TP-0008",
+      "date": "2026-12-18",
+      "title": "Four pure rays already suffice for disconnected collective geometry",
+      "area": "Informational geometry / parsimony",
+      "classification": "Conditional analytic existence/minimality theorem with exact rational certificates and premise-release counterexamples",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F16",
+        "Q01-FOUR-RAY-WINDING",
+        "Q01-DEPENDENCE-SCALE",
+        "Q01-CONTRIBUTION-RIGIDITY",
+        "Q01-KERNEL-RATIOS",
+        "Q01-GEOMETRY-LOOPS",
+        "Q01-COLLECTIVE-PARITY",
+        "Q01-TWO-DISTINCTIONS",
+        "Q01-GLOBAL-DISTINCTION"
+      ],
+      "dependencies": [
+        "Standard normalized complex pure-state Gram geometry",
+        "Six independently variable absolute amplitude magnitudes in (0.50, 0.56]; strict triple determinant condition",
+        "Oriented four-triangle phase sum; conjugation/relabeling quotient; no population or rank constraint",
+        "For separate protection/control tests: one full-support dependence, retained kernel shares, explicitly supplied quantitative pair or spectrum requirements"
+      ],
+      "result": "For every choice of six amplitude magnitudes in (0.50, 0.56], four normalized pure rays have at least two disconnected classes of compatible Gram matrices, distinguished by the absolute integer sum of oriented triangle phases divided by 2π. In (0.50, 0.517] both classes have representatives with minimum Gram eigenvalue >0.10; separation survives relabeling and conjugation. Three rays' fixed-magnitude phase set is connected. Later exact-share and nonzero-link countercontrols reconnect configurations; all five ratios can vary independently at the inherited point. Two numerical pair bounds or, separately, a retained spectral band and fixed shares can block collective reality, but retaining the entire spectrum can fail the pair bounds.",
+      "significance": "This reduces the number of rays and the fragility of the premise for pairwise-imposed separation (a different topological invariant from TP-0007's five-ray spectral gap). The same research chain specifies what does not preserve it: dependence, nonzero overlaps, distinct identities, ratios alone and a single aggregate distance. It narrows the question to the informational relationship or actual operation that would require quantitative preservation.",
+      "does_not_show": "Four is minimal for fixed pairwise-magnitude disconnection, not necessarily for a spectral gap. No universal quantization, exhaustive component count, physical spacetime geometry, dynamical law, native reader or occurrence. Mathematical topology is not physical evolution; loop parity under exclusion of reality is distinct from point disconnection. The exact magnitude constraints, pure-state geometry, share/spectrum safeguards and operational comparison premise remain supplied. No independent scientific verdict.",
+      "independent_review": "Draft PRs #375–382, exact-version independent scientific review pending; no submitted reviews observed.",
+      "verification": "All eight SHA-pinned proof/certificate pairs checked; eight exact Python certificates reproduced, including 256 corner checks (#375), eight resultant checks (#376), rational contraction and derivative certificates and spectral-band bounds. #375 output SHA-256 f076819f264d4535c153d6ccfb65370f15cdf4fb94ae008ad914cd30774cb87d; #382 output a27047b473d1be3e849cba305ebe04ea13e8e83c3520ab6fe30ecc94b782fdc5.",
+      "next_test": "Independently review the winding quotient, minimality and spectral obstruction. Test whether an existing quantum relationship or same-provenance operation enforces an absolute scale, collective band or exclusion of simultaneous reality, using a matched real/reconnected or same-spectrum control after releasing exactly that premise. Do not prescribe all-combination preservation or a new coupling by definition.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/255508af7f544c7ba6a9bf3ce51ba8c840bdcf5b/ResearchHistory/UQCF-GEM/research/physical-bridge/four-ray-winding/four_ray_winding.md",
+          "sha": "255508af7f544c7ba6a9bf3ce51ba8c840bdcf5b"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d3bd469aecdd6b9f0567aa160c0e72d36b890640/ResearchHistory/UQCF-GEM/research/physical-bridge/dependence-scale/dependence_scale.md",
+          "sha": "d3bd469aecdd6b9f0567aa160c0e72d36b890640"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2a7a0ab3b64be6add45c02a45d9d408529c818c1/ResearchHistory/UQCF-GEM/research/physical-bridge/contribution-rigidity/contribution_test.md",
+          "sha": "2a7a0ab3b64be6add45c02a45d9d408529c818c1"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8883cbb24e7193994f0fcaf35188f452ba00133e/ResearchHistory/UQCF-GEM/research/physical-bridge/kernel-ratios/kernel_ratios.md",
+          "sha": "8883cbb24e7193994f0fcaf35188f452ba00133e"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/b860cd45421f5a5c70694a750dcacc07c808b424/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry-loops/geometry_loops.md",
+          "sha": "b860cd45421f5a5c70694a750dcacc07c808b424"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9d7f0a75ad5e2b3c27fd11226a2ebcccf576bc2d/ResearchHistory/UQCF-GEM/research/physical-bridge/collective-parity/collective_parity.md",
+          "sha": "9d7f0a75ad5e2b3c27fd11226a2ebcccf576bc2d"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/d748b2773094f980e9034893dba3fd2eac2eab95/ResearchHistory/UQCF-GEM/research/physical-bridge/two-distances/two_distinctions.md",
+          "sha": "d748b2773094f980e9034893dba3fd2eac2eab95"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1111efdf6cab1af3eb9e72a8b412e8ff708841e8/ResearchHistory/UQCF-GEM/research/physical-bridge/global-distinction/global_distinction.md",
+          "sha": "1111efdf6cab1af3eb9e72a8b412e8ff708841e8"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "22:30 MST: initial curated entry for distinct four-ray winding separation and its dependency-chain controls, eight certificates replayed; independent review pending; earlier TP-0007 five-ray spectral gap preserved without status promotion."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0008",
       "featured": true
     }
   ],

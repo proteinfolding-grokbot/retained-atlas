@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 294,
+ "count": 296,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6186,6 +6186,30 @@
    "format": "dated-entry"
   },
   {
+   "id": "genesis-pin-research-progress#2026-12-18-four-rays-suffice-for-robust-winding-separation-but-dependence-does-not-protect-it",
+   "date": "2026-12-18",
+   "title": "Four rays suffice for robust winding separation, but dependence does not protect it",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "Four normalized pure rays with independently variable pairwise amplitude magnitudes in (0.50, 0.56] have at least two disconnected classes even after conjugation/relabeling, distinguished by an absolute tetrahedral triangle-phase winding. Four is minimal for this fixed-magnitude disconnection. Removing absolute strength permits reconnection even at fixed dependence or nonzero links; exact shares leave five ratios locally free. Two quantitative pair bounds or a different collective spectral band with the inherited shares exclude simultaneous reality; preserving the full spectrum does not preserve every pair distance. Eight exact draft certificates reproduced. TP-0008 is featured, distinct from TP-0007's five-ray spectral gap.",
+   "does_not_show": "Intrinsic quantitative preservation, generalized quantization, exact component count, physical spatial geometry, an actual transformation or occurrence, or independent scientific acceptance. Mathematical paths are feasibility controls, not dynamics.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-four-rays-suffice-for-robust-winding-separation-but-dependence-does-not-protect-it",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/375",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/376",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/377",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/378",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/379",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/380",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/381",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/382"
+   ],
+   "format": "dated-entry"
+  },
+  {
    "id": "genesis-pin-research-progress#2026-12-18-genesis-pin-research-progress-baseline",
    "date": "2026-12-18",
    "title": "Genesis Pin research progress baseline",
@@ -6345,6 +6369,24 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859049062",
     "https://github.com/proteinfoldingengine/WetLabEngine/blob/10d78b8f6ed5a366f90bf514d78cf38778765b87/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-18_1918_trackB_v114_RESULT.md",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859576274"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-18-r27-weighted-comparison-recovery-and-exact-heralded-split-obstruction",
+   "date": "2026-12-18",
+   "title": "R27 weighted comparison recovery and exact heralded split obstruction",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "In the R27 pure reference quartet under a common channel, one nonunit positive weight on an existing four-cycle comparison repairs exact recovery (replaces an ordinary edge in eight of twelve cases, must be added in four). Near equal weights finite tolerance cannot uniformly certify recovery. After the stock classical split no common heralded map can deliver both hidden-mixture targets even allowing rejection on individual arms; explicit leakage-success tradeoff. Exact rank and leakage checks reproduced.",
+   "does_not_show": "Existence of a native weighted comparison or reader, a pre-split/coherent coupling, preparation availability, physical recovery or occurrence. Independent review pending.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-r27-weighted-comparison-recovery-and-exact-heralded-split-obstruction",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7861242360",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7861608411"
    ],
    "format": "dated-entry"
   },
