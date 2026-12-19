@@ -36,6 +36,9 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 AR-0001 Quantum Compatibility Lab (v9.167–v9.171) — Restricted — historical finite-model result · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum-compatibility-lab/
 AR-0002 V997 Genesis Pin — State is not history — Restricted — historical computational counterexample under supplied rules · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/v997-genesis-pin-audit/
 AR-0003 From retained-order geometry to higher-order information (V1638, V1686, V1687.21) — Restricted — historical finite-sector symbolic certificates and synthetic demonstrations · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/l3-l4-retained-recombination/
+AR-0004 Recoverability Framework — accessible reserve, constrained geometry and failed closure — Restricted — historical conditional synthetic models and negative result · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/recoverability-framework/
+AR-0005 ToI / UQCF-GEM origins — coherence, entropy and emergent order (2024–25) — Historical exploratory public statements — not scientifically validated · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/toi-toe-2025/
+AR-0006 Origin Law / Phase-N — the historical ε* proposal (2025–26) — Historical exploratory public statements — not scientifically validated · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/origin-law/
 
 ## Historical communications metadata
 2026-10-18T13:29:00-07:00 2026-10-18-wiki-pr1-checks [pr-event]
