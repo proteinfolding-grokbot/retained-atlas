@@ -12,6 +12,8 @@ theme:
     primary: black
     accent: amber
   features: [search.suggest, search.highlight, navigation.top]
+extra_css:
+  - assets/extra.css
 plugins: [search]
 markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
 nav:

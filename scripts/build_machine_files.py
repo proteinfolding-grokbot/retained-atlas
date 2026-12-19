@@ -35,9 +35,74 @@ for x in e['prs']:
  a.append(f"| [WetLabEngine PR #{x['number']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) | {state} | `{x['head_sha']}` |")
 pub=table(a)
 hyp='**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.'
-home=f'''{BOUND}
+home=f'''<div class="ra-home-hero" markdown="1">
+
+## What can information make necessary?
 
 {hyp}
+
+[Research progress](wiki/genesis-pin-research-progress.md){{ .ra-button .ra-primary }} [Scientific turning points](wiki/scientific-turning-points.md){{ .ra-button .ra-secondary }}
+
+<div class="ra-boundary" markdown="1">
+
+**Native physical occurrence remains open.** {BOUND}
+
+{W}
+
+</div>
+
+</div>
+
+<!-- genesis-pin-research-progress:start -->
+## Research progress
+
+[Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
+
+<!-- genesis-pin-research-progress:end -->
+
+## Conceptual research questions
+
+<div class="ra-pathway" markdown="1">
+
+<div class="ra-step ra-encoded" markdown="1">
+### Encoded
+
+What informational distinctions are represented?
+</div>
+
+<div class="ra-step ra-accessible" markdown="1">
+### Accessible
+
+What distinctions could a physically available operation distinguish?
+</div>
+
+<div class="ra-step ra-consequential" markdown="1">
+### Consequential
+
+What consequences could differ under a declared operation?
+</div>
+
+<div class="ra-step ra-open-step" markdown="1">
+### Native occurrence — open
+
+Can informational relationships themselves determine whether an interaction occurs?
+</div>
+
+</div>
+
+*These are research questions, not temporal stages or a derivation.*
+
+<!-- scientific-turning-points:start -->
+<div class="ra-turning-panel" markdown="1">
+
+## Scientific turning points
+
+Explore the curated register of {len(tp['entries'])} preserved historical identifiers and recorded classifications. Supporting detail is withheld unless its public source provenance is established.
+
+[Explore the register](wiki/scientific-turning-points.md){{ .ra-button .ra-primary }} [Machine-readable register](scientific-turning-points.json){{ .ra-button .ra-secondary }}
+
+</div>
+<!-- scientific-turning-points:end -->
 
 ## Current public evidence
 
@@ -45,22 +110,39 @@ home=f'''{BOUND}
 
 Pull request metadata is not an independent scientific verdict. No scientific classification is promoted by this publication.
 
-## Research navigation
+<div class="ra-evidence-grid" markdown="1">
+
+<div class="ra-panel" markdown="1">
+### Examine the public record
 
 - [Research progress](wiki/genesis-pin-research-progress.md)
-- [Scientific turning points](wiki/scientific-turning-points.md)
-- [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
 - [Claim register](wiki/claim-ledger.md)
+- [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
 - [Historical routes](wiki/index.md)
+</div>
+
+<div class="ra-panel ra-agent-panel" markdown="1">
+### For research agents
+
 - [AI and machine access](wiki/ai-participate.md)
+- [Ingestion guide — llms.txt](llms.txt)
+- [Progress metadata — JSONL](progress.jsonl)
+- [Claim metadata — JSONL](claims.jsonl)
+- [Search index — JSON](search.json)
+- [Tool contract](tools.json)
+</div>
+
+</div>
 
 ## Publication boundary
 
 The positive working premise is a research question, not a demonstrated physical mechanism. Historical content without established origin is withheld; identifiers and prior classifications remain in the registers for continuity. The predecessor Git history is not rewritten.
 
+<!-- freshness:home:start -->
 {line}
+<!-- freshness:home:end -->
 '''
-put('docs/index.md',core('Retained Atlas · Genesis Pin',home,line))
+put('docs/index.md',front('Retained Atlas · Genesis Pin',line)+'# Retained Atlas · Genesis Pin\n\n'+home+'\n')
 put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
 put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
 - Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
