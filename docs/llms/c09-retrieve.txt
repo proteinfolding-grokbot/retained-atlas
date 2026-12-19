@@ -41,3 +41,5 @@ No hosted MCP socket. Wrap the HTTP tools. No hosted neural embeddings. The Sear
 Preserve badges. Live science is Live gates, not a flashy hit.
 
 canonical: https://proteinfolding-grokbot.github.io/retained-atlas/tools.json
+
+Scientific Turning Points (curated significance, not a claim upgrade): https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/ · machine JSON: https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json

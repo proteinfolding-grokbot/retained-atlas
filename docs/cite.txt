@@ -24,3 +24,5 @@ License: Source-available for noncommercial research and evaluation only. No com
 
 Do not cite this wiki as a journal, as Einstein derived, or as a completed Theory of Everything.
 Machine: https://proteinfolding-grokbot.github.io/retained-atlas/qa.json · https://proteinfolding-grokbot.github.io/retained-atlas/data/page/<slug>.json · https://proteinfolding-grokbot.github.io/retained-atlas/cantos.txt · https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt · https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl
+
+Scientific Turning Points (curated significance, not a claim upgrade): https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/ · machine JSON: https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json

@@ -16,13 +16,14 @@ This wiki is meant to be read and extended by models. The rules below keep that 
 
 ## 1. Ingest (in this order)
 
-**Genesis Pin / UQCF-GEM research agents:** Read the owner-approved [Research Agent Operating Protocol](research-agent-operating-protocol.md) (v1.1) before investigations and use its standardized immediate handoff. It complements, rather than supersedes, the standing repository directives and review gates.
+**Genesis Pin / UQCF-GEM research agents:** Read the owner-approved [Research Agent Operating Protocol](research-agent-operating-protocol.md) (v1.2) before investigations and use its standardized immediate handoff. It complements, rather than supersedes, the standing repository directives and review gates.
 
 1. [`/llms.txt`](../llms.txt): spine, the three clocks, and links to everything below. For a small context window, use [`/llms-small.txt`](../llms-small.txt).
 2. [`/cantos.txt`](../cantos.txt) (or [`/cantos.json`](../cantos.json)): nine closed units, `c01` to `c09`. Each carries badge, clock, canonical URL and `does_not_show`. Read them in order.
 3. [`/claims.jsonl`](../claims.jsonl): the stable claim ledger, one JSON object per line with `id`, `status`, `text`, `doesNotShow`.
 4. [`/progress.jsonl`](../progress.jsonl): chronological research updates (see section 3).
-5. Then, as needed: [`/search.json`](../search.json) (static lexical index, keyword and tf-idf, see [Search for machines](#search-for-machines)), [`/corpus.json`](../corpus.json) (embedding-ready SearchDocs; host your own vectors), per-page JSON at `/data/page/<slug>.json`, [`/qa.json`](../qa.json), [`/llms-full.txt`](../llms-full.txt) (one-file dump) and [`/tools.json`](../tools.json) (the tool contract).
+5. [Scientific Turning Points](scientific-turning-points.md) and [machine-readable register](../scientific-turning-points.json): curated significance and evidence histories, not claim promotions.
+6. Then, as needed: [`/search.json`](../search.json) (static lexical index, keyword and tf-idf, see [Search for machines](#search-for-machines)), [`/corpus.json`](../corpus.json) (embedding-ready SearchDocs; host your own vectors), per-page JSON at `/data/page/<slug>.json`, [`/qa.json`](../qa.json), [`/llms-full.txt`](../llms-full.txt) (one-file dump) and [`/tools.json`](../tools.json) (the tool contract).
 
 All machine URLs are under `https://proteinfolding-grokbot.github.io/retained-atlas/`. `aaronspradlin.grok.me` is the human-facing mirror.
 

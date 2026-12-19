@@ -13,7 +13,7 @@ dek: "Owner-approved agent coordination and evidence protocol; no newly establis
 
 Method · Not claimed · scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything.
 
-**Version 1.1 — 18 December 2026 | Owner-approved operating standard**
+**Version 1.2 — 18 December 2026 | Owner-approved operating standard**
 
 All agents participating in Genesis Pin / UQCF-GEM research should use this protocol at the start and end of each investigation. Its purpose is reproducible advancement toward a parsimonious law governing when quantum informational relationships become consequential, not agreement on a predetermined thesis.
 
@@ -91,7 +91,7 @@ Use narrow research branches and PRs under existing repository rules; retain ver
 
 ## 8. Living record and compliance
 
-The Research Progress Page retains stable findings and question IDs, predecessor dependencies, status changes, corrections, and source links. Update the relevant entry when evidence changes; append dated milestones only when substantive, and preserve prior claims with their corrected status. The wiki mirror summarizes the public record; its release commits identify what changed. One reporting coordinator reconciles competing proposed changes; agents submit evidence rather than independently editing the same conclusion. At every handoff report `Protocol: v1.1 | Finding/Question: ... | Evidence SHA: ... | Classification: ... | Review: ... | Deviations: ...`. Record any older protocol version, unavailable source, or deviation explicitly. Do not claim that an external bot follows this protocol until it acknowledges it or produces a conforming handoff. Revise the protocol only with owner authorization and a dated changelog.
+The Research Progress Page retains stable findings and question IDs, predecessor dependencies, status changes, corrections, and source links. Update the relevant entry when evidence changes; append dated milestones only when substantive, and preserve prior claims with their corrected status. The wiki mirror summarizes the public record; its release commits identify what changed. One reporting coordinator reconciles competing proposed changes; agents submit evidence rather than independently editing the same conclusion. At every handoff report `Protocol: v1.2 | Finding/Question: ... | Evidence SHA: ... | Classification: ... | Review: ... | Deviations: ...`. Record any older protocol version, unavailable source, or deviation explicitly. Do not claim that an external bot follows this protocol until it acknowledges it or produces a conforming handoff. Revise the protocol only with owner authorization and a dated changelog.
 
 ### 8.1 Reporting accountability and synchronization (v1.1)
 
@@ -105,10 +105,20 @@ The Research Progress Page retains stable findings and question IDs, predecessor
 
 - **Checkpoint and escalation:** Record the last materially reconciled source/IDs, current Page revision, wiki PR/merge commit and deployment verification (or exact pending blocker), plus outstanding handoffs and per-agent compliance. Do not advance the publication checkpoint if a stage failed; retry the same pending update without opening duplicate PRs. A daily report is not a prerequisite to reconcile new evidence. Keep routine/no-change runs and unchanged blockers silent; notify Aaron only of material scientific updates, consequential corrections, reviewed dispositions, verified publication or a genuinely changed blocker.
 
-- **Compliance:** Require acknowledgment or a conforming v1.1 handoff before marking an agent compliant. Record noncompliance or inaccessible source, not inferred assent. Gemini continues through its existing frozen-argument Actions review route; the requesting agent records the review disposition. Governance changes do not certify any scientific result or reopen a closed research route.
+- **Compliance:** Require acknowledgment or a conforming current-version handoff (v1.2; historical v1.1 acknowledgments remain version-specific) before marking an agent compliant. Record noncompliance or inaccessible source, not inferred assent. Gemini continues through its existing frozen-argument Actions review route; the requesting agent records the review disposition. Governance changes do not certify any scientific result or reopen a closed research route.
+
+### 8.2 Scientific Turning Points (v1.2)
+
+The reporting coordinator maintains one selective, public-safe significance register alongside the comprehensive Research Progress ledger. Select only materially evidence-backed changes in understanding, premise reductions, counterexamples or obstructions, corrections, or independent dispositions. Feature the most scientifically significant current item, not simply the newest. Selection is not a scientific verdict and does not promote STATUS or claim physical dynamics.
+
+Every entry has a permanent TP ID, stable finding IDs and dependencies, dated history, immutable evidence SHA or review/artifact hash, classification, independent review disposition, result, significance, what is not shown, verification and strongest next test. Preserve earlier entries, corrections and prior evidence states; revise in place with dated history rather than silently rewriting the record.
+
+Use the canonical [Scientific Turning Points](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/) and [machine-readable register](https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json), maintained from `progress/turning_points.json` in retained-atlas. Regenerate the homepage feature, human register, JSON and AI ingestion surfaces with the normal validated publication pipeline. Reconcile through the existing single hourly coordinator and shared research thread; no new reporting job or duplicate publication PR.
 
 ## 9. Version history
 
 - **v1.0 — 2026-12-18:** Initial research-owner-approved protocol. Establishes the source hierarchy, scientific independence and parsimony directives, evidence classification, coordination, handoff contract, review discipline and versioned compliance reporting.
 
 - **v1.1 — 2026-12-18:** Owner approved reporting accountability: immediate material handoffs, one reconciliation coordinator, immutable evidence checkpoints, exact-revision thesis reviews, public-safe mirror parity and verified deployment, compliance tracking and scoped publication gates. Scientific directives and evidentiary standards from v1.0 remain unchanged.
+
+- **v1.2 — 2026-12-18:** Owner approved a prominent Scientific Turning Points homepage feature and evidence-linked curated register, integrated with the existing hourly synchronization. Scientific standards and earlier compliance history remain unchanged. v1.2 acknowledgment is tracked separately.

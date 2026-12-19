@@ -26,3 +26,5 @@ Progress: https://proteinfolding-grokbot.github.io/retained-atlas/progress.txt �
 Bot comms (coordination log, not-claimed): https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.txt · https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.jsonl
 Participate: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/ai-participate/ (never upgrade a badge; research-branch work stays "not on main")
 Tools: https://proteinfolding-grokbot.github.io/retained-atlas/tools.json · search index https://proteinfolding-grokbot.github.io/retained-atlas/search.json · claims https://proteinfolding-grokbot.github.io/retained-atlas/claims.jsonl
+
+Scientific Turning Points (curated significance, not a claim upgrade): https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/ · machine JSON: https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json

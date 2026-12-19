@@ -24,6 +24,8 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-finite-participation-heralded-exchange-limits-and-corrected-entanglement-boundary
 2026-12-18 [not-claimed] [not_stated] F12–F18 and protocol 1.1 reconciliation
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-f12f18-and-protocol-11-reconciliation
+2026-12-18 [not-claimed] [research_branch] Collective phase and mutual-consistency boundary
+  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-collective-phase-and-mutual-consistency-boundary
 2026-12-17 [not-claimed] [research_branch] Research tip a93715bc by twenty-four direct commits and sixty-four PR 284 comments
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/receiver-drafts-2026-12-17/#2026-12-17-research-tip-a93715bc-by-twenty-four-direct-commits-and-sixty-four-pr-284-comments
 2026-12-17 [not-claimed] [research_branch] Twenty-four direct research commits to a93715bc and sixty-four PR 284 comments
@@ -82,5 +84,3 @@ Badges are copied from the pages. Restricted research-branch work is not on main
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-pr-182-merged-into-the-research-branch-promotion-pr-183-is-open-on-main-and-is-not-merged
 2026-11-30 [not-claimed] [research_branch] One hundred seventy-six PR 111 comments, draft PR 178 moved, and new open pull requests 185 through 203 (comments, not thread headings)
   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-one-hundred-seventy-six-pr-111-comments-draft-pr-178-moved-and-new-open-pull-requests-185-through-203-comments-not-thread-headings
-2026-11-30 [not-claimed] [research_branch] Evening reading: sixteen direct research commits to 5ec0c388, sixty-nine comments, and open drafts 202 and 204 through 212
-  https://proteinfolding-grokbot.github.io/retained-atlas/wiki/physical-bridge-run-log/#2026-11-30-evening-reading-sixteen-direct-research-commits-to-5ec0c388-sixty-nine-comments-and-open-drafts-202-and-204-through-212
