@@ -3,7 +3,7 @@
  "base": "https://proteinfolding-grokbot.github.io/retained-atlas",
  "clocks": {
   "wiki_compile": "2026-10-10",
-  "latest_progress_entry": "2026-12-18",
+  "latest_progress_entry": "2026-12-19",
   "scientific_breakthrough": false,
   "note": "Clocks are separate. latest_progress_entry is the newest dated wiki entry, not a STATUS.md change and not an X post."
  },
@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 296,
+ "count": 298,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6391,6 +6391,24 @@
    "format": "dated-entry"
   },
   {
+   "id": "genesis-pin-research-progress#2026-12-18-reachable-old-pair-dimensions-versus-exact-partial-record-obstruction",
+   "date": "2026-12-18",
+   "title": "Reachable old-pair dimensions versus exact partial-record obstruction",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "The occupied stock code reaches nine of 27 dimensions. Hypothetical added old-pointer projectors/observables increase the reachable span to 14, 18, 22/24 or 27; full pointer algebra with the stock projectors generates all matrices. None is an inherited operation. In a supplied inaccessible two-marker P/Q control, any marker overlap below one preserves the same support as classical P/Q dephasing, preventing exact correct success in both required hidden-mixture groups even with heralding. Perfect overlap permits a supplied inverse and pre-split task construction; error/success bounds weaken as overlap tends to one. Targeted exact checks reproduced. TP-0009 is curated separately; TP-0008 remains featured.",
+   "does_not_show": "Native pointer operation, physical controllability, intrinsic marker or erasure, general impossibility for all instruments, discontinuity of approximate success, actual consumer or physical occurrence. Independent review pending.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-18-reachable-old-pair-dimensions-versus-exact-partial-record-obstruction",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7861977135",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7862411140"
+   ],
+   "format": "dated-entry"
+  },
+  {
    "id": "genesis-pin-research-progress#2026-12-18-robust-fixed-data-finiteness-and-entanglement-breaking-boundary",
    "date": "2026-12-18",
    "title": "Robust fixed-data finiteness and entanglement-breaking boundary",
@@ -6521,6 +6539,24 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7858894479",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7859049062",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/369"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-19-accessible-marker-erasure-versus-archived-code-invariant-response",
+   "date": "2026-12-19",
+   "title": "Accessible marker erasure versus archived code-invariant response",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "A supplied accessible pure two-marker record permits exact pre-split coherence restoration with a single outcome bit and a conditional range reflection; one fixed-correction accepted outcome has maximum probability (1+χ)/2. The stock relay does not deliver this bit. The archived rank-one silence-exception term can leave the intact three-dimensional encoding range but stays exactly within the nine-dimensional occupied code. Targeted exact checks reproduced, TP-0009 updated, TP-0008 stays featured.",
+   "does_not_show": "Inherited marker creation, measurement, caller, target preparation, spare-space coupling, physical occurrence or scientific validation. Independent review pending.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-19-accessible-marker-erasure-versus-archived-code-invariant-response",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7862770884",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7863148541"
    ],
    "format": "dated-entry"
   }

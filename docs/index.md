@@ -2,8 +2,8 @@
 title: "Retained Atlas"
 route: "/"
 source: "https://aaronspradlin.grok.me"
-description: "Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (b50dbf48, 2026-12-18T21:58:43-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
-date_modified: "2026-12-18T21:58:43-07:00"
+description: "Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-18 (2c0c5596, 2026-12-18T23:00:23-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything."
+date_modified: "2026-12-18T23:00:23-07:00"
 ---
 
 # Retained Atlas
@@ -43,7 +43,7 @@ For every choice of six amplitude magnitudes in (0.50, 0.56], four normalized pu
 
 **Next question:** Independently review the winding quotient, minimality and spectral obstruction. Test whether an existing quantum relationship or same-provenance operation enforces an absolute scale, collective band or exclusion of simultaneous reality, using a matched real/reconnected or same-spectrum control after releasing exactly that premise. Do not prescribe all-combination preservation or a new coupling by definition.
 
-[Explore all 8 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
+[Explore all 9 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
 
 </div>
 <!-- scientific-turning-points:end -->
@@ -62,6 +62,10 @@ The latest F16 tests isolate the difference between a preserved correlation and 
 A distinct five-ray pure-state result (TP-0007) shows a collective spectral separation from special pairwise magnitudes alone, without fixing populations or rank; it survives conjugation. Within R27 the matched-distance pairing and reference-spectrum thresholds are conditional, and exact participation shares alone do not protect the old gap. The relay hidden-mixture task requires a three-dimensional complement; available ambient capacity is not an inherited coupling. Native physical occurrence remains unresolved.
 
 Four rays now suffice for a distinct robust winding separation (TP-0008), but exact dependence and nonzero links alone permit reconnection. Quantitative pair bounds or a collective spectral band can conditionally protect nonreal geometry. In R27 a nonunit weighted comparison can repair logical recovery; the stock classical split cannot realize both hidden mixtures even with exact heralding. None supplies a native occurrence.
+
+The R27 old-pair code reaches additional dimensions only with supplied pointer operations; reachability is not an inherited coupling. TP-0009 shows that even weak inaccessible marking of P versus Q in the two-tag control precludes exact correct success on both hidden-mixture targets, while perfect coherence merely permits a supplied decoder. Native pre-discard access and a same-occurrence consumer remain open.
+
+The accessible-marker follow-up supplies a one-bit erasure benchmark, while the archived silence-exception term is exactly code-invariant despite nonzero intact-range response. It narrows the required native operation without demonstrating a caller or spare-space coupling. TP-0009 preserves both the obstruction and conditional recovery control.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway
@@ -128,7 +132,7 @@ For AI agents: [ingest, track progress, participate](wiki/ai-participate.md) · 
 @aaronspradlin · v15.03 release compile date 2026-10-10
 
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (b50dbf48, 2026-12-18T21:58:43-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-18 (2c0c5596, 2026-12-18T23:00:23-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 <!-- freshness:home:end -->
@@ -150,7 +154,7 @@ Batch index. Behind STATUS.md if they disagree.
 
 <!-- freshness:clocks:start -->
 Last wiki update
-:   Last wiki update: Newest progress entry 2026-12-18. Wiki main commit 2026-12-18 (b50dbf48, 2026-12-18T21:58:43-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
+:   Last wiki update: Newest progress entry 2026-12-19. Wiki main commit 2026-12-18 (2c0c5596, 2026-12-18T23:00:23-07:00). WetLabEngine main be1ab286. Research tip 4bfb83b1 on research/uqcf-overlapping-guard-exchange (research branch, not on main). Progress: /progress.jsonl. llms.txt: /llms.txt. The v15.03 release compile date 2026-10-10 is a separate historic clock. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
 
 Progress: [/progress.jsonl](progress.jsonl) · [/llms.txt](llms.txt)
 
@@ -404,7 +408,7 @@ Three Python labs transferred from the same recoverability stack: preserve what 
 Search is full-text over the same document units a later embedding index would use — wiki pages, packages, field notes, glossary terms. Claim status travels with the snippet so a not-claimed 2025 sentence cannot look current.
 
 <!-- freshness:footer:start -->
-v15.03 release compile date 2026-10-10 · last X 2026-09-24 · Last wiki update 2026-12-18 · 85 wiki · 74 packages · 139 spine · 195 notebook
+v15.03 release compile date 2026-10-10 · last X 2026-09-24 · Last wiki update 2026-12-19 · 85 wiki · 74 packages · 139 spine · 195 notebook
 
-85 wiki · 74 packages · 139 spine · 195 notebook · v15.03 release compile date 2026-10-10 · Last wiki update 2026-12-18
+85 wiki · 74 packages · 139 spine · 195 notebook · v15.03 release compile date 2026-10-10 · Last wiki update 2026-12-19
 <!-- freshness:footer:end -->
