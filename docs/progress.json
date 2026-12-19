@@ -22,7 +22,7 @@
   "Restricted research-branch items are not on main and are not STATUS gates.",
   "scientific_breakthrough: false"
  ],
- "count": 298,
+ "count": 299,
  "entries": [
   {
    "id": "may-2026-ladder#11-may-retained-atlas-capacity-law-toy",
@@ -6557,6 +6557,24 @@
    "sources": [
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7862770884",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7863148541"
+   ],
+   "format": "dated-entry"
+  },
+  {
+   "id": "genesis-pin-research-progress#2026-12-19-original-pair-off-code-recruitment-without-selected-ray",
+   "date": "2026-12-19",
+   "title": "Original-pair off-code recruitment without selected ray",
+   "status": "not-claimed",
+   "status_detail": "Not claimed",
+   "location": "not_stated",
+   "claim_ids": [],
+   "summary": "The archived original-pair weak-ray operation leaves exactly 3/5 of the joint state outside the occupied writer code for every normalized logical input when averaged over unread rays. A supplied fixed reflection gives a focused unread pointer contrast of 1/36. Pinned replay and compression checks pass. TP-0010 featured for explicit pre-discard recruitment and conditional same-record use.",
+   "does_not_show": "Native invocation, intrinsic reference, target-mixture realization, universal contrast or actual physical occurrence. Supplied instrument, same-pair route and exchange remain. Independent review pending.",
+   "page": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+   "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/#2026-12-19-original-pair-off-code-recruitment-without-selected-ray",
+   "sources": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7863549393",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7863924564"
    ],
    "format": "dated-entry"
   }
