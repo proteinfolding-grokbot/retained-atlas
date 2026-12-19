@@ -172,6 +172,11 @@ def archive_link(entry,path):
 for entry in archive['entries']:
  root='https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
  body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[Original complete research package]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
+ if entry.get('visuals'):
+  body+='## Original research visuals\n\n'
+  for v in entry['visuals']:
+   raw='https://raw.githubusercontent.com/'+entry['source_repository']+'/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+v['path'],safe='/')
+   body+='[!['+v['alt']+']('+raw+')]('+archive_link(entry,v['path'])+')\n\n*'+v['caption']+'* [Source and original-size figure]('+archive_link(entry,v['path'])+').\n\n'
  for section in entry['sections']:
   body+='## '+section['heading']+'\n\n'+'\n\n'.join(section['paragraphs'])+'\n\n'
   body+='Sources: '+ ' · '.join('['+path+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'

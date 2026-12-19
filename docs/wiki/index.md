@@ -42,6 +42,7 @@ Historic classifications are retained, not promoted. Detailed records can be res
 ## Recovered investigations
 
 - [Quantum Compatibility Lab (v9.167–v9.171)](quantum-compatibility-lab.md) — Matched arrangements can agree in scalar compatibility distance and still differ in the dimensions of their collective completion spaces. The example is a static finite quantum construction, not a physical law.
+- [V997 Genesis Pin — State is not history](v997-genesis-pin-audit.md) — Five constructed histories reach the same observable endpoint; the supplied history-certification filter accepts one. This is an early conceptual ancestor of the Genesis Pin question, not a derivation of a physical law.
 
 [Machine-readable archive](../historical-recoveries.json).
 
@@ -164,6 +165,7 @@ These routes retain historical continuity even where their original detail remai
 - [v1578-line](v1578-line.md)
 - [v1598-line](v1598-line.md)
 - [v1696-5-p1-action-link](v1696-5-p1-action-link.md)
+- [v997-genesis-pin-audit](v997-genesis-pin-audit.md)
 - [validation-week-2025](validation-week-2025.md)
 - [why-these-gates](why-these-gates.md)
 - [why-this-program](why-this-program.md)

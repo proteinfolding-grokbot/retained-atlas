@@ -34,6 +34,7 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 
 ## Recovered historical investigations
 AR-0001 Quantum Compatibility Lab (v9.167–v9.171) — Restricted — historical finite-model result · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum-compatibility-lab/
+AR-0002 V997 Genesis Pin — State is not history — Restricted — historical computational counterexample under supplied rules · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/v997-genesis-pin-audit/
 
 ## Historical communications metadata
 2026-10-18T13:29:00-07:00 2026-10-18-wiki-pr1-checks [pr-event]
