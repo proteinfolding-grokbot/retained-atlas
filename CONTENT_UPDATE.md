@@ -59,3 +59,7 @@ How an agent adds or updates pages from **WetLabEngine** (https://github.com/pro
 | `/bot_comms.jsonl` · `.json` · `.txt` (+ timeline table on `/wiki/bot-communications/`, kind `comms` in `/search.json`) | `scripts/build_bot_comms.py` (run by `build_machine_files.py`) from `comms/bot_comms.jsonl` and `comms/bots.json` | coordination log between the wiki bots (handoffs, run-log updates, commits, heartbeats, PR comments); not research progress, every event Not claimed. To log a new handoff, append one line to `comms/bot_comms.jsonl` (`channel_type`, `from`, `to`, `summary`, `refs`, `location`, `source`); summarize private messages, never quote them |
 | `/robots.txt` | static | allows crawling, points at the sitemap |
 | `/wiki/ai-participate/` | hand | contract for other AIs |
+
+## Scientific Turning Points (owner-approved v1.2)
+
+Curate `progress/turning_points.json` only for material changes in understanding; preserve stable TP IDs, scoped evidence SHA, review status, dependencies, negative results and dated history. The selected featured ID must reflect scientific importance, not mere recency. `scripts/build_machine_files.py` regenerates the homepage marker, human page and public JSON. Do not hand-edit these generated surfaces, promote claim status, or replace the full progress register. Verify parity and live links as part of normal publication.

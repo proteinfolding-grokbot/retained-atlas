@@ -61,6 +61,7 @@ Do not glue June vs September stacks: https://proteinfolding-grokbot.github.io/r
 
 The working hypothesis concerns quantum informational relationships and consequential physical transformation; native physical occurrence remains open. Do not treat the homepage conceptual pathway (encoded, accessible, consequential, native occurrence) as a temporal sequence, proof, or automatic activation. Source of current adopted revision, evidence labels, stable finding IDs, dependency map, assumptions, negative controls, and next investigations:
 https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/
+Scientific Turning Points (curated significance, not a claim upgrade): https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/ · machine JSON: https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json
 Operating protocol and independent-review requirements: https://proteinfolding-grokbot.github.io/retained-atlas/wiki/research-agent-operating-protocol/
 Use the live progress feed for changes and the claim ledger for claim boundaries; distinguish a mathematical consequence of declared premises from observed physical enactment.
 

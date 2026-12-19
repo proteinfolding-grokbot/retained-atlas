@@ -1,0 +1,225 @@
+{
+  "schema": "retained-atlas.scientific-turning-points.v1",
+  "scientific_breakthrough": false,
+  "featured_id": "TP-0002",
+  "selection_rationale": "A collective invariant restores finiteness in the supplied model while the mutual-consistency counterexample pinpoints the missing conservation premise.",
+  "research_scope": "Curated selection of specific evidence, including the individually replayed TRIANGLE and MUTUAL handoffs. Not a full research watermark or independent verdict.",
+  "entries": [
+    {
+      "id": "TP-0001",
+      "date": "2026-12-18",
+      "title": "Removing one specified constraint restores continuum",
+      "area": "Parsimony",
+      "classification": "Conditional mathematical / computer-assisted result",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F16",
+        "Q01-R27-DROP"
+      ],
+      "dependencies": [
+        "F16 FINITE",
+        "F16 NEARBY"
+      ],
+      "result": "In the supplied four-ray, three-sector R27 model, releasing any one of six exact overlaps or eight independent local weights permits continuously varying participation shares. Selected joint releases give rank-two and rank-three share families.",
+      "significance": "Shows which individual inputs matter in this particular sufficient description; a discrete family is not an intrinsic consequence of leaving these values unspecified.",
+      "does_not_show": "Not a universal minimal information description, physical quantization, selection, or native occurrence.",
+      "independent_review": "Pending formal independent review.",
+      "verification": "Exact interval and SVD scripts replayed by reporting coordinator: 896 nonzero derivative intervals; 448 numerical solves.",
+      "next_test": "Identify whether an independently retained collective invariant can replace a missing input.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/71533e187571e21ba31add41069a3427dfa48357/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/DROP.md",
+          "sha": "71533e187571e21ba31add41069a3427dfa48357"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7857980479",
+          "sha": "71533e187571e21ba31add41069a3427dfa48357",
+          "body_sha256": "a6a78cde24147be961a6cd9c5d06840105ba46aa40f576a55dd468d5d6a8dc5e"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Initial curated entry; no change to scientific status."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0001",
+      "featured": false
+    },
+    {
+      "id": "TP-0002",
+      "date": "2026-12-18",
+      "title": "Collective phase can constrain a missing pairwise relationship",
+      "area": "Informational necessity",
+      "classification": "Conditional mathematical result",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F16",
+        "Q01-R27-CYCLE-REPLACEMENT",
+        "Q01-R27-TRIANGLE"
+      ],
+      "dependencies": [
+        "TP-0001",
+        "F16 POPULATION-STABILITY"
+      ],
+      "result": "Keep all four R27 local states and five of the six original overlap magnitudes. Preserving either intact triangle's feasible cyclic phase restricts the missing overlap, dephased configurations and participation profiles to finite sets. A separate local result replaces a freed population scalar with a supplied real cycle statistic.",
+      "significance": "A three-way informational invariant can substitute for a missing pairwise constraint without prescribing its value. This separates the information necessary for discreteness from one particular encoding of that information.",
+      "does_not_show": "Not a proof that the phase is intrinsically conserved, a unique missing strength, universal quantization, a native record/consumer, or new dynamics.",
+      "independent_review": "Pending formal independent review.",
+      "verification": "The pinned triangle symbolic elimination script passed: 47 coefficients with constant gcd; examples preserve the same cyclic product with missing scaled squared overlap 3844 or 3136. Prior cycle-replacement numeric slopes reproduced.",
+      "next_test": "Derive whether an independently justified conservation principle forces the collective invariant, without assuming a common unitary or supplying either phase.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/59a541b47f734819fa279e4b1f794b9266dcac01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/TRIANGLE_RESTORE.md",
+          "sha": "59a541b47f734819fa279e4b1f794b9266dcac01"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/59a541b47f734819fa279e4b1f794b9266dcac01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/triangle_restore.py",
+          "sha": "59a541b47f734819fa279e4b1f794b9266dcac01"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7857948160",
+          "sha": "7a3649cb50ea047e42781a720d04a592559cede3",
+          "body_sha256": "61ec7c509f430ceddafab23528f791bf10728b3332ce331ace2c028efbbb7eb9"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Initial curated entry; no change to scientific status."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0002",
+      "featured": true
+    },
+    {
+      "id": "TP-0003",
+      "date": "2026-12-18",
+      "title": "Mutual consistency alone does not restore discreteness",
+      "area": "Scientific boundary",
+      "classification": "Conditional analytic counterexample",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F16",
+        "Q01-R27-MUTUAL"
+      ],
+      "dependencies": [
+        "TP-0001",
+        "TP-0002"
+      ],
+      "result": "With four original local states and any five original overlaps, the two intact cyclic phases can be mutually consistent while both phases and all four participation shares vary continuously near the equal-share reference. Original signs and either strict ordering do not remove the continuum.",
+      "significance": "Separates simply sharing a compatible quantum realization from having a physically conserved invariant. Prevents replacing a quantitative constraint with a qualitative consistency assertion.",
+      "does_not_show": "Does not exclude an independently justified exact restriction on a lower-dimensional subset; does not derive conservation or native occurrence.",
+      "independent_review": "Pending formal independent review.",
+      "verification": "Pinned symbolic branch checks and numerical control replayed: 12 branches, 24 direct numerical checks.",
+      "next_test": "Test if a precise relation between cycles follows from independent conservation assumptions, then attempt to falsify it.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/6d079613cebe7399e71c01a55037848006410923/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/MUTUAL.md",
+          "sha": "6d079613cebe7399e71c01a55037848006410923"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/6d079613cebe7399e71c01a55037848006410923/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/mutual_reference.py",
+          "sha": "6d079613cebe7399e71c01a55037848006410923"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/6d079613cebe7399e71c01a55037848006410923/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/mutual_control.py",
+          "sha": "6d079613cebe7399e71c01a55037848006410923"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Initial curated entry; no change to scientific status."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0003",
+      "featured": false
+    },
+    {
+      "id": "TP-0004",
+      "date": "2026-12-18",
+      "title": "A commuting record can precede modular coherence",
+      "area": "Quantum coherence",
+      "classification": "Conditional chain theorem and counterexample",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F15",
+        "B113-GPT-CHAIN-1"
+      ],
+      "dependencies": [
+        "F15 Q195",
+        "F15 Q196",
+        "B113"
+      ],
+      "result": "In a supplied Model II chain, a commuting but non-affine record survives a cross-summand merge; a subsequently supplied local compression yields a nonzero commutator. A twisted cross-summand step is not necessary for the entire trajectory.",
+      "significance": "Suggests retained distinction and accessible coherence are not equivalent at every stage; constrains the assumed pathway to a later consequence.",
+      "does_not_show": "Does not derive the retained physical carrier, non-P1b inclusions, relative frame, actual receiver, scheduler or occurrence.",
+      "independent_review": "Pending formal independent review.",
+      "verification": "Coordinator reconstructed exact witness arithmetic; one-step B113 obstruction remains scoped.",
+      "next_test": "Find an inherited rather than supplied transformation that consumes the surviving record.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7856022666",
+          "sha": "bd66bdfc3c12864da10bb31e35b9d33f95f1ed6b",
+          "body_sha256": "c35645bded3d0db5b17519524fe9222f87b9bb79f1da8d3fbe95e58fed058074"
+        },
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/bd66bdfc3c12864da10bb31e35b9d33f95f1ed6b/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-18_1520_trackB_v113_RESULT.md",
+          "sha": "bd66bdfc3c12864da10bb31e35b9d33f95f1ed6b"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Initial curated entry; no change to scientific status."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0004",
+      "featured": false
+    },
+    {
+      "id": "TP-0005",
+      "date": "2026-12-18",
+      "title": "Retaining a distinction need not preserve entanglement",
+      "area": "Scientific boundary",
+      "classification": "Conditional exact counterexample",
+      "claim_status": "not-claimed",
+      "finding_ids": [
+        "F15",
+        "Q197-GPT-EB-1"
+      ],
+      "dependencies": [
+        "F15 Q197",
+        "F15 Q195"
+      ],
+      "result": "A non-P1b Model II repeated-copy inclusion with a retained noncommutative factor has an open entanglement-breaking region but nonconstant output, along with non-entanglement-breaking examples in the same structural stratum.",
+      "significance": "Rules out treating generic retained distinctions as proof of retained quantum entanglement; separates semantic information, accessible distinction and entanglement transmission.",
+      "does_not_show": "Not a universal entanglement-breaking claim, physical factorization, receiver selection or physical identification.",
+      "independent_review": "Pending formal independent review.",
+      "verification": "Coordinator reproduced separable-region and numerical contrast checks; correction of generic inference retained.",
+      "next_test": "Identify a physically justified access interface and test the full Choi/reference domain before inferring entanglement retention.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7857108745",
+          "sha": "fb44f592e12ad243cacae09baf7f44b2cd4ad5b3",
+          "body_sha256": "9333e369d03546699192a443a2cb098ab8ae67c6d2984e740c4ea91b886fe1ee"
+        }
+      ],
+      "register_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/genesis-pin-research-progress/",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Initial curated entry; no change to scientific status."
+        }
+      ],
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0005",
+      "featured": false
+    }
+  ],
+  "canonical_url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/"
+}

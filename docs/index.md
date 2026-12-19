@@ -16,7 +16,7 @@ A first-principles research program: start from retained information — not spa
 
 **Working hypothesis — not an established physical law.** Quantum informational relationships may constrain the capacity for physical interactions to produce distinguishable consequences while preserving global information.
 
-[Read the thesis & findings](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [New to the research?](wiki/start-here.md){ .ra-button .ra-secondary }
+[Read the thesis & findings](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](#scientific-turning-points){ .ra-button .ra-secondary } [New to the research?](wiki/start-here.md){ .ra-button .ra-secondary }
 
 <div class="ra-boundary" markdown="1">
 **Native physical occurrence remains open.** No completed Theory of Everything or new physical law is claimed.
@@ -24,12 +24,36 @@ A first-principles research program: start from retained information — not spa
 
 </div>
 
+<!-- scientific-turning-points:start -->
+## [Scientific Turning Points](wiki/scientific-turning-points.md)
+
+<div class="ra-turning-feature" markdown="1">
+
+<p class="ra-turning-label">Featured scientific insight · Conditional mathematical result</p>
+
+### [Collective phase can constrain a missing pairwise relationship](wiki/scientific-turning-points.md#tp-0002)
+
+Keep all four R27 local states and five of the six original overlap magnitudes. Preserving either intact triangle's feasible cyclic phase restricts the missing overlap, dephased configurations and participation profiles to finite sets. A separate local result replaces a freed population scalar with a supplied real cycle statistic.
+
+**Why it matters:** A three-way informational invariant can substitute for a missing pairwise constraint without prescribing its value. This separates the information necessary for discreteness from one particular encoding of that information.
+
+<div class="ra-turning-boundary" markdown="1">
+**Boundary:** Not a proof that the phase is intrinsically conserved, a unique missing strength, universal quantization, a native record/consumer, or new dynamics. **Review:** Pending formal independent review.
+</div>
+
+**Next question:** Derive whether an independently justified conservation principle forces the collective invariant, without assuming a common unitary or supplying either phase.
+
+[Explore all 5 scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
+
+</div>
+<!-- scientific-turning-points:end -->
+
 <!-- genesis-pin-research-progress:start -->
 ## [Genesis Pin research progress](wiki/genesis-pin-research-progress.md)
 
 **Living research register · Not claimed.** Follow mathematical findings, conditional models, assumptions, counterexamples, dependency chains, review status and the strongest next research questions. The current target is deriving admissible physical transformations from quantum informational relationships; conditional response and receiver-acquisition results do not yet derive native physical occurrence. [Read the full versioned Research Progress page](wiki/genesis-pin-research-progress.md).
 
-Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results establish conditional finiteness for fixed data, continuously varying shares when any one of fourteen specified inputs is released, and local isolation via a supplied real cycle statistic. The needed native record and consumer, stock operation and cross-sector alignment remain unselected; native occurrence remains open. Earlier finite-profile, entanglement-breaking, occupied-direction coherence and recovery results remain.
+Current register: **F01–F18 · adopted Revision 27**. Latest findings are conditional, with independent scientific review pending. Recent results establish conditional finiteness for fixed data, continuously varying shares when any one of fourteen specified inputs is released, and local isolation via a supplied real cycle statistic. Individually reconciled F16 results also restore conditional finiteness with a supplied intact triangle phase, while mutual consistency alone permits a continuum. The needed native record and consumer, stock operation and cross-sector alignment remain unselected; native occurrence remains open. Earlier finite-profile, entanglement-breaking, occupied-direction coherence and recovery results remain.
 <!-- genesis-pin-research-progress:end -->
 
 ## The research pathway
@@ -64,6 +88,7 @@ Can the informational relationships themselves determine an interaction and its 
 
 <div class="ra-panel" markdown="1">
 ### Examine the evidence
+- [Scientific turning points](wiki/scientific-turning-points.md)
 - [Findings and counterexamples](wiki/genesis-pin-research-progress.md#3-established-and-conditional-findings-persistent-register)
 - [Dependency map](wiki/genesis-pin-research-progress.md#4-dependency-map-what-follows-from-what)
 - [Assumptions and conjectures](wiki/genesis-pin-research-progress.md#5-assumption-ledger-and-conjectures)
@@ -76,6 +101,7 @@ Can the informational relationships themselves determine an interaction and its 
 Use static, canonical machine-readable evidence. Keep proof premises, claim status and review status separate.
 
 - [Ingestion guide — llms.txt](llms.txt)
+- [Scientific turning points — JSON](scientific-turning-points.json)
 - [Versioned progress — JSONL](progress.jsonl)
 - [Claim ledger — JSONL](claims.jsonl)
 - [Search index — JSON](search.json)
