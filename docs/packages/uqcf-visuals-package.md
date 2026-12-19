@@ -1,26 +1,11 @@
 ---
-title: "Retained Atlas"
-route: "/packages/uqcf-visuals-package"
-source: "https://aaronspradlin.grok.me/packages/uqcf-visuals-package"
-description: "Compiled research wiki of @aaronspradlin — start from retained information, not spacetime. Executable Python, public GitHub, explicit claim boundaries. Not a completed Theory of Everything."
-claimStatus: "restricted"
-tags: ["uqcf", "restricted"]
-dek: "Visual pack for UQCF-GEM talks and threads."
+title: Historical record
 ---
 
-[GitHub catalog](index.md)
+# Historical record
 
-Restricted · uqcf
+Historical detail withheld pending source provenance.
 
-# uqcf\_visuals\_package
+This legacy route remains available. The public research index contains verified public repository metadata only.
 
-Tmp/TOE/uqcf\_visuals\_package
 
-Visual pack for UQCF-GEM talks and threads.
-
-[Open on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/tree/main/Tmp/TOE/uqcf_visuals_package)
-
-Wiki
-
-*   [UQCF-GEM](../wiki/uqcf-gem.md)
-*   [Proofs, simulations, and figures](../wiki/proofs-and-simulations.md)

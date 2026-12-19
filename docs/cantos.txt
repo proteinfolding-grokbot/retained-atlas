@@ -1,36 +1,14 @@
-# Retained Atlas — cantos
-
-Compile: 2026-10-01
-Read in order. Each file is a closed ingest unit. Keep the badge. Do not merge clocks.
-
-01. [method] Clocks — do not merge
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c01-clocks.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/live-gates/
-02. [not-claimed] Identity lock
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c02-identity.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/identity-lock/
-03. [restricted] Forced geometry — It from bit, bind, and order
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c03-core.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/it-from-bit/
-04. [restricted] Live gates — STATUS.md only
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c04-live.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/live-gates/
-05. [supported] Supported four only
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c05-supported.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/supported-four/
-06. [method] Bounds — what not to promote
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c06-bounds.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/falsification/
-07. [restricted] Off-main research — not STATUS
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c07-research.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/research-ladder/
-08. [corrected] Protein program CLOSED
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c08-protein.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/wiki/protein-closeout/
-09. [method] How to retrieve
-   https://proteinfolding-grokbot.github.io/retained-atlas/llms/c09-retrieve.txt
-   https://proteinfolding-grokbot.github.io/retained-atlas/tools.json
-
-Small window: https://proteinfolding-grokbot.github.io/retained-atlas/llms-small.txt
-Root map: https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt
-JSON: https://proteinfolding-grokbot.github.io/retained-atlas/cantos.json
+Read current public source metadata and scope boundaries first.
+- https://proteinfolding-grokbot.github.io/retained-atlas/progress.jsonl — Progress metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/progress.json — Progress metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/claims.jsonl — Claim metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.jsonl — Communications metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.json — Communications metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json — Turning point metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt — AI entry point
+- https://proteinfolding-grokbot.github.io/retained-atlas/llms-full.txt — AI compact text register
+- https://proteinfolding-grokbot.github.io/retained-atlas/llms-small.txt — AI short context
+- https://proteinfolding-grokbot.github.io/retained-atlas/search.json — Search metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/data/corpus.json — Public evidence corpus
+- https://proteinfolding-grokbot.github.io/retained-atlas/data/freshness.json — Source snapshot clock
+- https://proteinfolding-grokbot.github.io/retained-atlas/tools.json — Static HTTP resource list

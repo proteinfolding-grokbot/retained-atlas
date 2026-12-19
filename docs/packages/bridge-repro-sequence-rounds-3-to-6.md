@@ -1,25 +1,11 @@
 ---
-title: "Retained Atlas"
-route: "/packages/bridge-repro-sequence-rounds-3-to-6"
-source: "https://aaronspradlin.grok.me/packages/bridge-repro-sequence-rounds-3-to-6"
-description: "Compiled research wiki of @aaronspradlin — start from retained information, not spacetime. Executable Python, public GitHub, explicit claim boundaries. Not a completed Theory of Everything."
-claimStatus: "restricted"
-tags: ["method", "restricted"]
-dek: "Reproduction sequence for bridge rounds 3–6."
+title: Historical record
 ---
 
-[GitHub catalog](index.md)
+# Historical record
 
-Restricted · method
+Historical detail withheld pending source provenance.
 
-# bridge\_repro\_sequence\_rounds\_3\_to\_6
+This legacy route remains available. The public research index contains verified public repository metadata only.
 
-Tmp/TOE/bridge\_repro\_sequence\_rounds\_3\_to\_6
 
-Reproduction sequence for bridge rounds 3–6.
-
-[Open on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/tree/main/Tmp/TOE/bridge_repro_sequence_rounds_3_to_6)
-
-Wiki
-
-*   [Open science method](../wiki/open-science.md)

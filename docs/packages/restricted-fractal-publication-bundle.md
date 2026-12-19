@@ -1,25 +1,11 @@
 ---
-title: "Retained Atlas"
-route: "/packages/restricted-fractal-publication-bundle"
-source: "https://aaronspradlin.grok.me/packages/restricted-fractal-publication-bundle"
-description: "Compiled research wiki of @aaronspradlin — start from retained information, not spacetime. Executable Python, public GitHub, explicit claim boundaries. Not a completed Theory of Everything."
-claimStatus: "restricted"
-tags: ["theorem", "restricted"]
-dek: "Restricted-fractal publication bundle and corollary notes on fractal growth of the restricted bridge."
+title: Historical record
 ---
 
-[GitHub catalog](index.md)
+# Historical record
 
-Restricted · theorem
+Historical detail withheld pending source provenance.
 
-# restricted\_fractal\_publication\_bundle
+This legacy route remains available. The public research index contains verified public repository metadata only.
 
-Tmp/TOE/restricted\_fractal\_publication\_bundle
 
-Restricted-fractal publication bundle and corollary notes on fractal growth of the restricted bridge.
-
-[Open on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/tree/main/Tmp/TOE/restricted_fractal_publication_bundle)
-
-Wiki
-
-*   [Restricted bridge theorems](../wiki/restricted-bridge.md)

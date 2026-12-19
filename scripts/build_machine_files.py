@@ -1,38 +1,128 @@
-"""Regenerate docs/data/llms-site.txt and docs/data/claims-pages.jsonl from docs/**/*.md front matter + claims/ledger.jsonl,
-then the bot communications feed (build_bot_comms.py), then the AI-vector surfaces (progress feed, search index, llms.txt progress block, llms-full.txt) via build_ai_surfaces.py.
-Run before `mkdocs build` (the Actions workflows do this)."""
-import json,glob,os,re
-import runpy; runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_turning_points.py"),run_name="__main__")
-import runpy as _rp; _rp.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)),'build_bot_comms.py'),run_name='__main__')  # bot coordination feed + page table first, so the search index sees them
-BASE=os.environ.get('SITE_URL','https://proteinfolding-grokbot.github.io/retained-atlas/').rstrip('/')
-pages=[]
-for f in sorted(glob.glob('docs/**/*.md',recursive=True)):
-    s=open(f).read(); m=re.match(r'---\n(.*?)\n---\n',s,re.S)
-    if not m: continue
-    fm={}
-    for line in m.group(1).splitlines():
-        k,_,v=line.partition(': ')
-        try: fm[k]=json.loads(v)
-        except Exception: fm[k]=v
-    p=f[5:-3]; url=BASE+'/'+('' if p=='index' else p+'/')
-    pages.append((p,fm,url))
-claims=[json.loads(l) for l in open('claims/ledger.jsonl') if l.strip()]
-with open('docs/data/claims-pages.jsonl','w') as o:  # docs/claims.jsonl stays byte-identical to the original
-    for p,fm,url in pages:
-        if fm.get('claimStatus'):
-            o.write(json.dumps({'id':'page:'+p,'status':fm['claimStatus'],'title':fm.get('title'),'text':fm.get('dek',''),'url':url,'date':fm.get('date')},ensure_ascii=False)+'\n')
-L=['# Retained Atlas','','Compiled research wiki of Aaron Spradlin (@aaronspradlin).',
-'Thesis: start with identities that cannot be erased. Do not smuggle entropy, area laws, causal order, or a metric. Ask what geometry, if any, is forced to appear. Gravity is a candidate, not a result.',
-'','scientific_breakthrough: false · Not a completed Theory of Everything · Pillar 3 open','',
-f'Public: {BASE}/','Original (Grok-hosted, archived): https://aaronspradlin.grok.me','X archive: https://x.com/aaronspradlin','GitHub evidence: https://github.com/proteinfoldingengine/WetLabEngine','',
-'## Preferred ingest (cantos)','','Each canto is a closed unit: badge, clock, canonical URL, does_not_show. Read in order. Do not merge clocks.','']
-L+=[f'- {BASE}/llms/{os.path.basename(x)}' for x in sorted(glob.glob('docs/llms/*.txt'))]
-L+=['',f'Claims ledger: {BASE}/claims.jsonl · Corpus: {BASE}/data/corpus.json','','## Pages','']
-L+=[f"- [{fm.get('title',p)}]({url})"+(f" [{fm['claimStatus']}]" if fm.get('claimStatus') else '')+(f": {fm['dek']}" if fm.get('dek') else '') for p,fm,url in pages]
-# docs/llms.txt is hand-maintained (canonical GitHub Pages URLs); build_ai_surfaces.py only rewrites its '## Latest progress' block
-open('docs/data/llms-site.txt','w').write('\n'.join(L)+'\n')
-print(len(pages),'pages,',len(claims),'ledger claims')
+"""Generate every public machine surface from the authorized reduced source registers."""
+import json, re, pathlib, urllib.parse
+from datetime import datetime
+P=pathlib.Path
+BASE='https://proteinfolding-grokbot.github.io/retained-atlas/'
+W='Historical detail withheld pending source provenance.'
+BOUND='scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything'
+def put(p,s): q=P(p);q.parent.mkdir(parents=True,exist_ok=True);q.write_text(s,encoding='utf-8')
+def j(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+def pj(p,x):put(p,j(x)+'\n')
+def rows(p):return [json.loads(l) for l in P(p).read_text().splitlines() if l]
+def rowfile(p,a):put(p,''.join(j(x)+'\n' for x in a))
+e=json.loads(P('progress/public_evidence.json').read_text())
+ledger=rows('claims/ledger.jsonl'); progress=rows('progress/seed.jsonl'); comms=rows('comms/bot_comms.jsonl')
+tp=json.loads(P('progress/turning_points.json').read_text())
+b=e['baseline'];h={x['ref']:x['sha'] for x in e['heads']}; sh=b['commit'][:8]
+wet=h['main'][:8]; tip=h['research/uqcf-overlapping-guard-exchange'][:8]
+latest=max(x['date'] for x in progress)
+clock=b['commit_time']; compile=b['release_compile_date']
+line=f'Last wiki update: public evidence snapshot {latest}; predecessor wiki main {sh} ({clock}); WetLabEngine main {wet}; research tip {tip} (research branch, not on main). v15.03 release compile date {compile}. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.'
+banner=f'Last wiki update {latest} · predecessor wiki main {sh} · WetLabEngine main {wet} · research tip {tip} · research branch, not on main · v15.03 release compile date {compile} · {BOUND}'
+fresh={'schema':'retained-atlas.freshness/v1','scientific_breakthrough':False,'wiki_main_sha':b['commit'],'wiki_main_short':sh,'wiki_main_commit':clock,'date_modified':clock,'latest_progress_entry':latest,'compile_date':compile,'wetlab_main':wet,'research_tip':tip,'line':line,'meta':line,'banner':banner,'role':'The wiki main value is the source predecessor, not a deployment receipt.'}
+pj('docs/data/freshness.json',fresh)
+put('overrides/main.html','{% extends "base.html" %}\n{% block announce %}'+banner+'{% endblock %}\n')
+def front(title,description=None):
+ s='---\ntitle: '+j(title)+'\n'
+ if description:s+='description: '+j(description)+'\ndate_modified: '+j(clock)+'\n'
+ return s+'---\n\n'
+def core(title,body,desc=None):
+ return front(title,desc)+'# '+title+'\n\n'+W+'\n\n'+body+'\n'
+def table(rows):return '\n'.join(rows)+'\n'
+a=['| Public source | Recorded GitHub state | Head SHA |','| --- | --- | --- |']
+for x in e['prs']:
+ state='merged into '+x['base'] if x['merged'] else ('open draft' if x['draft'] else x['state'])
+ a.append(f"| [WetLabEngine PR #{x['number']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) | {state} | `{x['head_sha']}` |")
+pub=table(a)
+hyp='**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.'
+home=f'''{BOUND}
 
-import runpy
-runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)),'freshness.py'),run_name='__main__')
-runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)),'build_ai_surfaces.py'),run_name='__main__')
+{hyp}
+
+## Current public evidence
+
+{pub}
+
+Pull request metadata is not an independent scientific verdict. No scientific classification is promoted by this publication.
+
+## Research navigation
+
+- [Research progress](wiki/genesis-pin-research-progress.md)
+- [Scientific turning points](wiki/scientific-turning-points.md)
+- [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
+- [Claim register](wiki/claim-ledger.md)
+- [Historical routes](wiki/index.md)
+- [AI and machine access](wiki/ai-participate.md)
+
+## Publication boundary
+
+The positive working premise is a research question, not a demonstrated physical mechanism. Historical content without established origin is withheld; identifiers and prior classifications remain in the registers for continuity. The predecessor Git history is not rewritten.
+
+{line}
+'''
+put('docs/index.md',core('Retained Atlas · Genesis Pin',home,line))
+put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
+put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
+- Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
+- Never upgrade a scientific status from a merge, an agent opinion or a numerical example alone.
+- Withhold details lacking established source provenance or publication authorization.
+- Keep stable historical identifiers and classifications visible, labelled historical rather than newly verified.
+- Regenerate machine surfaces and independently verify source eligibility, ordinary repository checks and actual deployment.
+- The active public shared discussion is [PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284).'''))
+cl=['| Historical claim ID | Recorded classification |','| --- | --- |']
+for x in ledger:cl.append(f'| <span id="{x["id"]}"></span>{x["id"]} | {x["status"]} |')
+put('docs/wiki/claim-ledger.md',core('Historical Claim Register','These classifications are preserved from the predecessor; the corresponding assertion text is not republished or revalidated.\n\n'+table(cl)+'\n[JSONL register](../claims.jsonl).'))
+tl=[]
+for x in tp['entries']:tl.append(f'| <span id="{x["id"].lower()}"></span>{x["id"]} | {x["date"]} | {x["claim_status"]} |')
+put('docs/wiki/scientific-turning-points.md',core('Scientific Turning Points','Historical identifiers only; no unverified result is promoted.\n\n| ID | Date | Recorded classification |\n| --- | --- | --- |\n'+'\n'.join(tl)+'\n\n[Machine-readable turning-point register](../scientific-turning-points.json).'))
+def stamp(c):
+ if c.get('datetime_mst'):return c['datetime_mst']
+ if not c.get('time_mst'):return c['date']
+ return c['date']+'T'+datetime.strptime(c['time_mst'],'%I:%M %p').strftime('%H:%M')+':00-07:00'
+events=[{**x,'datetime_mst':stamp(x),'status_label':'Not claimed · historical metadata'} for x in comms]
+ct=['| Historical event ID | Recorded clock | Type |','| --- | --- | --- |']
+for c in events:ct.append(f'| {c["id"]} | {c["datetime_mst"]} | {c["channel_type"]} |')
+put('docs/wiki/bot-communications.md',core('Bot Communications Register','Historical clock and identifiers only; no substantive communications are republished.\n\n'+table(ct)+'\n[Machine-readable communications](../bot_comms.jsonl).'))
+# Restore every preserved progress/claim anchor on the substantive or stub page.
+groups={}
+for x in progress:
+ u=urllib.parse.urlparse(x['url']); path=urllib.parse.urlparse(x['page']).path[len('/retained-atlas/'):].rstrip('/')
+ f='docs/'+(path or 'index')+'.md' if path!='wiki' else 'docs/wiki/index.md'
+ if u.fragment: groups.setdefault(f,set()).add(u.fragment)
+for f,anchors in groups.items():
+ q=P(f)
+ if not q.exists():put(f,core('Historical record','Historical metadata only.'))
+ s=q.read_text()
+ missing=[x for x in sorted(anchors) if 'id="'+x+'"' not in s]
+ if missing:put(f,s+'\n'+'\n'.join('<span id="'+x+'"></span>' for x in missing)+'\n')
+# Keep legacy paths reachable without presenting old substance.
+legacy=sorted(str(x).removeprefix('docs/') for x in P('docs/wiki').glob('*.md') if x.name!='index.md')
+idx='Historical pages retain their routes but not unverified details. For scientific context start with the public evidence register.\n\n'
+idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
+put('docs/wiki/index.md',core('Historical Wiki Index',idx))
+surfaces={'progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Turning point metadata','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
+links='\n'.join(f'- [{v}](../{k})' for k,v in surfaces.items())
+put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and directly verified public source metadata only.\n\n'+links+'\n\n'+line))
+P('docs/claims.jsonl').write_bytes(P('claims/ledger.jsonl').read_bytes())
+rowfile('docs/progress.jsonl',progress);pj('docs/progress.json',{'schema':'retained-atlas.progress/metadata-v1','scientific_breakthrough':False,'count':len(progress),'entries':progress})
+put('docs/progress.txt','Historical progress metadata only.\n'+'\n'.join(f'{x["date"]} {x["id"]} [{x["status"]}]' for x in progress)+'\n')
+rowfile('docs/bot_comms.jsonl',events);pj('docs/bot_comms.json',{'schema':'retained-atlas.bot-comms/metadata-v1','scientific_breakthrough':False,'count':len(events),'events':events})
+commtext='\n'.join(f'{x["datetime_mst"]} {x["id"]} [{x["channel_type"]}]' for x in events)
+put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'\n')
+pj('docs/scientific-turning-points.json',tp)
+pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Withheld; see historical identity registers.'})
+pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
+search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]}
+pj('docs/search.json',search)
+resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
+common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}\n'
+put('docs/llms.txt',common)
+put('docs/llms-small.txt',common)
+put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Historical communications metadata\n'+commtext+'\n')
+put('docs/cite.txt','Retained Atlas. Public evidence snapshot.\n'+line+'\nSource-available for noncommercial research and evaluation only.\n')
+put('docs/cantos.txt','Read current public source metadata and scope boundaries first.\n'+resources+'\n')
+for k in ['c01-clocks','c09-retrieve']:put('docs/llms/'+k+'.txt',common)
+pj('docs/tools.json',{'name':'retained-atlas','scientific_breakthrough':False,'scope':'Static public metadata only','freshness':line,'resources':[{'name':v,'url':BASE+k} for k,v in surfaces.items()]})
+pj('docs/cantos.json',{'scientific_breakthrough':False,'freshness':line,'cantos':[BASE+'llms/c01-clocks.txt',BASE+'llms/c09-retrieve.txt']})
+put('docs/data/llms-site.txt',common)
+print(f'Generated safe public metadata: {len(progress)} progress IDs; {len(events)} communication IDs; {len(ledger)} claims; {len(tp["entries"])} turning points.')

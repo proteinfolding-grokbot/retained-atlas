@@ -1,21 +1,11 @@
 ---
-title: "Retained Atlas"
-route: "/packages/bridge-round9-results"
-source: "https://aaronspradlin.grok.me/packages/bridge-round9-results"
-description: "Compiled research wiki of @aaronspradlin — start from retained information, not spacetime. Executable Python, public GitHub, explicit claim boundaries. Not a completed Theory of Everything."
-claimStatus: "restricted"
-tags: ["method", "restricted"]
-dek: "Bridge round 9 results drop."
+title: Historical record
 ---
 
-[GitHub catalog](index.md)
+# Historical record
 
-Restricted · method
+Historical detail withheld pending source provenance.
 
-# bridge\_round9\_results
+This legacy route remains available. The public research index contains verified public repository metadata only.
 
-Tmp/TOE/bridge\_round9\_results
 
-Bridge round 9 results drop.
-
-[Open on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/tree/main/Tmp/TOE/bridge_round9_results)

@@ -1,26 +1,11 @@
 ---
-title: "Retained Atlas"
-route: "/packages/v549-theorem-boundary-update-bundle"
-source: "https://aaronspradlin.grok.me/packages/v549-theorem-boundary-update-bundle"
-description: "Compiled research wiki of @aaronspradlin — start from retained information, not spacetime. Executable Python, public GitHub, explicit claim boundaries. Not a completed Theory of Everything."
-claimStatus: "restricted"
-tags: ["theorem", "V549", "restricted"]
-dek: "Boundary update after V541, immediately before the V555 adversarial harness. Not a completed theorem."
+title: Historical record
 ---
 
-[GitHub catalog](index.md)
+# Historical record
 
-Restricted · theorem · V549
+Historical detail withheld pending source provenance.
 
-# v549\_theorem\_boundary\_update\_bundle
+This legacy route remains available. The public research index contains verified public repository metadata only.
 
-Tmp/TOE/v549\_theorem\_boundary\_update\_bundle
 
-Boundary update after V541, immediately before the V555 adversarial harness. Not a completed theorem.
-
-[Open on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/tree/main/Tmp/TOE/v549_theorem_boundary_update_bundle)
-
-Wiki
-
-*   [Recoverability geometry](../wiki/recoverability.md)
-*   [May 2026 ladder](../wiki/may-2026-ladder.md)
