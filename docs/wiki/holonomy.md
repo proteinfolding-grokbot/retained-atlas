@@ -238,7 +238,7 @@ This history motivates three separate questions. What distinction is encoded? Wh
 
 [Revision 28, §§1.3–1.5, 4.4, 4.22–4.38 and 5.1–5.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/d092574b683e2e140a4f449bbe3ae01e2090576b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
-The May 20–23 archive entries use UTC repository deposit dates. Other dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Some individual calculations have scoped AI reviews. Whole-draft assessment remains open.
+The May 20–23 archive entries use UTC repository deposit dates. Other dates use Arizona time. [Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) became the working hypothesis on 20 December 2026. [Adoption record](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md). Individual calculations received scoped AI reviews. Academic peer review remains open.
 
 ## Unverified material from the legacy page
 

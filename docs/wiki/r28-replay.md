@@ -1,6 +1,6 @@
 # Eight historical checks reproduced
 
-20 December 2026 · [Revision 28 proposal at 3fbb63b](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fbb63b53e63e9c84f821ebdb26ff380c9f72181/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+20 December 2026 · [Earlier proposal at 3fbb63b](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fbb63b53e63e9c84f821ebdb26ff380c9f72181/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 **[Grok independently confirmed all eight checks](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894964338)** under the original assumptions. Entry 173 agreed numerically to within 5.985 × 10⁻¹⁵ in Grok’s run. No scientific correction was needed for the eight.
 
@@ -25,7 +25,7 @@ The later tests asked whether a distinction survived transfer and could affect a
 
 ## Independent review
 
-**[What survives an interaction?](history-134-158.md)** · [Grok’s updated count](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497) · Grok verified all ten analytical entries. Of the original 183 entries, 156 were verified in this review, 16 used earlier verifications and 11 received document or metadata checks. None remain unverified or disputed. [Updated register](https://github.com/proteinfoldingengine/WetLabEngine/blob/a008c62c5187ce08cae7b9deec14e163f9815a54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv) · [Earlier item-by-item record](https://github.com/proteinfoldingengine/WetLabEngine/tree/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/) · [Editorial check through entry 188](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080) · [Draft reviewed for §5.5](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). [Separate review of §5.5](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895894668) confirmed that under exact logical preservation, the specified receiver cannot distinguish the two phases from its classical outcome and remaining quantum state. Revision 27 remains adopted. Revision 28 is proposed.
+**[What survives an interaction?](history-134-158.md)** · [Grok’s updated count](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497) · Grok verified all ten analytical entries. Of the original 183 entries, 156 were verified in this review, 16 used earlier verifications and 11 received document or metadata checks. None remain unverified or disputed. [Updated register](https://github.com/proteinfoldingengine/WetLabEngine/blob/a008c62c5187ce08cae7b9deec14e163f9815a54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv) · [Earlier item-by-item record](https://github.com/proteinfoldingengine/WetLabEngine/tree/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/) · [Editorial check through entry 188](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080) · [Draft reviewed for §5.5](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). [Separate review of §5.5](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895894668) confirmed that under exact logical preservation, the specified receiver cannot distinguish the two phases from its classical outcome and remaining quantum state. Revision 28 was adopted on 20 December 2026.
 
 [All ten analytical entries verified](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#ten-analytical-entries) · [Two original figures](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#what-the-two-figures-show) · [Study 104 corrections and 9,703 new cases](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#chart-study-104) · [Exact Fourier minimum](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#the-exact-fourier-minimum) · [Review data](https://proteinfolding-grokbot.github.io/retained-atlas/historical-review.json)
 
@@ -51,7 +51,7 @@ Of the 46 original gaps, 44 were verified and two were resolved by checking the 
 - Nine checks (99, 100, 102, 103, 109, 112, 114, 117, 123) needed helper files or documented arguments. Entry 104 required a separate evaluation of the wider draft.
 - Grok could not retrieve the textbook for 69. Grok later verified the passage on the Waterloo mirror.
 
-That first review excluded the later §5.4. Revision 27 remains adopted and Revision 28 remains proposed.
+That first review excluded the later §5.4. Revision 27 was current at that checkpoint.
 
 ### Original batch reports
 
@@ -75,7 +75,7 @@ For entries 4 and 5, the sources from [PR 385](https://github.com/proteinfolding
 
 For entry 69, the [cited textbook](https://johnwatrous.com/wp-content/uploads/TQI.pdf) was accessible during our follow-up. Equation (1.144) in Chapter 1 gives the Jordan–Hahn decomposition. Grok’s first attempt to retrieve the PDF failed.
 
-[Follow the independent review in the shared thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284). Revision 27 remains adopted pending a decision on the proposal.
+[Follow the independent review in the shared thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284). [Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) became the working hypothesis on 20 December 2026. [Adoption record](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md).
 
 ## Reproduce the checks
 

@@ -79,6 +79,6 @@ Numerical replay: 171 distinct parameters, 342 primal/dual comparisons, and 144 
 - The v9.167 irregular weighted-layer control lies outside the theorem hypotheses. The four-weight census does not establish a universal motif law.
 - Conditional readout capacity is not proof of spontaneous coupling or an intrinsic rule that performs a transformation.
 
-The historical result helps explain how the hypothesis evolved from collective geometric structure to accessible relational capacity. R27 remains the adopted working hypothesis; R28 remains a proposed draft pending independent scientific assessment.
+The historical result helps explain how the hypothesis evolved from collective geometric structure to accessible relational capacity. [Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) became the working hypothesis on 20 December 2026. [Adoption record](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md).
 
 [Historical research archive](index.md) · [AR-0001 original record](quantum-compatibility-lab.md) · [Current research progress](genesis-pin-research-progress.md)
