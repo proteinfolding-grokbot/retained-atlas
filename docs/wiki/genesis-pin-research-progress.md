@@ -13,7 +13,7 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/9efdd6f8c846343a48ca4c57d316a12fb9a3cb48/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `9efdd6f8c846343a48ca4c57d316a12fb9a3cb48`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/97b276f0701d8863b896b5003557f7683c79b319/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `97b276f0701d8863b896b5003557f7683c79b319`
 
 The proposed draft is not adoption or independent validation.
 

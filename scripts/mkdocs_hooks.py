@@ -84,3 +84,16 @@ def on_post_page(output, page, config):
         tag = '<script type="application/ld+json">' + json.dumps(payload, ensure_ascii=False) + '</script>'
         output = output.replace('</head>', tag + '</head>', 1)
     return output
+
+
+# The default Material index otherwise indexes every rendered archive page.
+# Project it to the source-checked discovery metadata; the public discussion reader
+# is separate, and all historical pages and source registers stay intact.
+from pathlib import Path
+from verified_search import native_search_projection
+from mkdocs.plugins import event_priority
+
+@event_priority(-100)
+def on_post_build(config):
+    projection = json.loads((Path(config.docs_dir) / "search.json").read_text())
+    native_search_projection(config.site_dir, projection)
