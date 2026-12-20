@@ -52,6 +52,14 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 [The five original recoverability figures](recoverability-framework.md) show why a positive score was insufficient. Hiding a repair cost still scored +0.276 even though every admissible example ranked higher. The later current test also failed to explain the motion. This distinction between accounting for capacity and explaining its use recurs in Revision 28.
 
+## 18 May 2026 · Could the same history hide different responses?
+
+[V723 and V724](v724-restoration-test.md) corrected a weakness in V722. When every measure distinguished the groups, the experiment could not tell what recovery alone revealed. Matching the passive history made that question testable.
+
+[![Original V724 paired differences](../assets/history/v724/paired_delta_adm_z_vs_passive.png)](v724-restoration-test.md)
+
+*The imposed probe exposed the expected difference in 44 of 48 pairs. Four reversals limit the claim. The experiment sharpened the distinction between having capacity and accessing it, while leaving initiation unexplained.*
+
 ## 23 May 2026 · The earlier meaning of Genesis Pin
 
 [Five histories, one endpoint](v997-genesis-pin-audit.md) asked whether a final observation could certify its own history. The audit supplied a starting record and rules for checking continuity. The later quantum work asks which distinctions can be recovered from the relationships themselves. The animation illustrates the early question, without assuming these models share a physical mechanism.
@@ -152,7 +160,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.36](https://github.com/proteinfoldingengine/WetLabEngine/blob/0bbba8bc0fd397ce221f1743968d87bbffaabc3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.37](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0642c0658fd55f9fe95bb0d93b21aa1d812a555/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 

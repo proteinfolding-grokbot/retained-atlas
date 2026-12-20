@@ -95,6 +95,16 @@ How much of a theoretical reserve can a system actually use?
 
 <div class="ar-record" markdown="1">
 
+2026-05-18 · AR-0013
+
+[Active recovery](v724-restoration-test.md)
+
+Can matching histories conceal different responses?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
 2026-05-23 · AR-0002
 
 [Five histories, one endpoint](v997-genesis-pin-audit.md)
@@ -238,6 +248,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 **[4.36 · How much distinction can a receiver gain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/b92e651b4029bfc78454c4bc162aa849afca0dc5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/APPROX_PAIR_RECEIVER.md)** In the supplied block geometry, if a source test retains at least a fraction r of its trace distance in a block, the receiver gets at most √(1 − r²) of a perpendicular contrast there. The supplied example attains the bound. Losing 1/481 of the source X contrast permits 31/481 of the Z contrast at the receiver. Losing 1/5 permits 3/5. These fractions concern different directions. They do not represent a conserved amount passing between systems. Identity remains possible. The exact verifier matched its archive on 20 December 2026. The [§4.36 AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891251974) supported the conditional theorem. The separate corroboration script also matched its archived output. Its unequal-weight example shows that the combined bound can overestimate the attainable contrast. Reviewer-specific scripts were not deposited.
 
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
+
+[May 18 · What a disturbance revealed](v724-restoration-test.md) · V724 matched passive histories by design. The active deficit ranked 44 of 48 pairs as expected. The model supplied both capacity and probe. This historical example illustrates why the assumptions behind §4.37 matter.
 
 [May 14 · Localized defects](v505-localized-defects.md) and [usable reserve](v513-usable-reserve.md) · Two original replays distinguish recovering a supplied term from predicting an outcome. V513 recovered its own efficiency exactly, yet alternative rules ranked failures slightly better in the adversarial sample.
 
@@ -459,6 +471,7 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v498-retained-geometry](v498-retained-geometry.md)
 - [v505-localized-defects](v505-localized-defects.md)
 - [v513-usable-reserve](v513-usable-reserve.md)
+- [v724-restoration-test](v724-restoration-test.md)
 - [v997-genesis-pin-audit](v997-genesis-pin-audit.md)
 - [validation-week-2025](validation-week-2025.md)
 - [why-these-gates](why-these-gates.md)
