@@ -50,26 +50,32 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 The [August generalized-W simulation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/README.md) followed three pairwise response maps around a loop. In the original example the X and Y directions return unchanged while Z reverses. The loop preserves length.
 
-[![Original three-qubit response loop with unchanged X and Y and reversed Z](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)
+[![Original three-qubit response loop with unchanged X and Y and reversed Z](../assets/history/02_loop_reflection_3d.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)
 
 The [Phase 2 survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/README.md) corrected the scope of that picture. General full-rank loops can also rotate or combine rotation with reflection. The orientation sign survives a continuous deformation as long as every edge retains full rank.
 
 ### The original noise experiment · What changes at the boundary?
 
-[![Original generalized-W triangle with the three pair-derived response maps](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/01_edge_transport_triangle.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/01_edge_transport_triangle.png)
+[![Original generalized-W triangle with the three pair-derived response maps](../assets/history/01_edge_transport_triangle.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/01_edge_transport_triangle.png)
 
 The triangle shows how the August team assembled three pair responses into a loop. The noise experiment used a separate example with probabilities 0.8, 0.1 and 0.1.
 
-[![One edge response crosses zero at a white-noise fraction of 0.0625](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/03_noise_threshold.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/03_noise_threshold.png)
+[![One edge response crosses zero at a white-noise fraction of 0.0625](../assets/history/03_noise_threshold.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/03_noise_threshold.png)
 
 In the [original output](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/verification_summary.json), the loop acts as a reflection below 6.25% white noise. At exactly 6.25% one edge loses rank. Above that crossing the loop acts as the identity in the tested range.
 
-[![Original phase diagram showing the boundary moving with the dominant probability](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)
+[![Original phase diagram showing the boundary moving with the dominant probability](../assets/history/04_noise_phase_diagram.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)
 
-The phase diagram varies the dominant probability. The boundary moves, so 6.25% belongs to the specified example. The later Phase 2 interpolation uses a different path and parameter.
+**Why 6.25%?** The triangle and reflection images use probabilities (0.47, 0.32, 0.21). No component exceeds one half, so the [original model](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/w_holonomy_core.py) predicts no sign reversal for that state below complete white noise. The animation deliberately switches to (0.8, 0.1, 0.1). On the edge opposite the dominant node, the sign is set by 0.64ε − 0.04. It vanishes at ε = 1/16. The other two edges stay negative.
+
+On the symmetric slice in the phase diagram, the dominant probability p leaves (1 − p)/2 on each other node. For p > 1/2 the crossing is at ((1 − p)/p)². At p = 0.6 it lies at about 44.44% noise. At p = 0.8 it lies at 6.25%. The plot stops at 50% noise, so some crossings fall outside the picture. The [plotting code](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_w_holonomy_simulation.py) marks values within 0.0001 of zero. That display tolerance does not define a physical threshold.
+
+**What changed in the hypothesis?** A loop can lose a response direction under specified mixing. Its geometry alone does not supply the mixing. The later Phase 2 scan uses a different path. Revision 28 §4.33 likewise distinguishes a constraint on allowed states from an event that changes them.
+
+*20 December 2026 replay.* The four PNGs, the 49-frame GIF and the numerical summary matched the August files byte for byte.
 
 
-**[Watch the original 49-frame simulation](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/05_transition.gif)** · [Original Python source](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_w_holonomy_simulation.py)
+**[Watch the original 49-frame simulation](../assets/history/05_transition.gif)** · [Original Python source](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_w_holonomy_simulation.py)
 
 Follow the dashed Z arrow. It points backwards before the crossing, disappears at frame 25 when its mapped length vanishes, then coincides with the starting arrow. The [simulation output](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/verification_summary.json) records a loss of rank at that middle frame. The animation steps through chosen noise values. Its playback speed has no physical meaning.
 
@@ -124,7 +130,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.33](https://github.com/proteinfoldingengine/WetLabEngine/blob/3092215a13c4fc0c7f73485a386e55a63b424227/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.33](https://github.com/proteinfoldingengine/WetLabEngine/blob/5b9abfe477ac441b66165d8fe7d004ab6ab65682/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
