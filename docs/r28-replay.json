@@ -1,0 +1,183 @@
+{
+  "python": "3.12.16",
+  "dependencies": {
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "pillow": "13.0.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "entries": {
+    "46": {
+      "version": "be1ab2865e82cd16857f0a189c75f201cde45577",
+      "checks": {
+        "visual_output/01_edge_transport_triangle.png": {
+          "bytes": 147278,
+          "sha256": "91f08eefa5ca2787c429a30825209843fafa452dec15f8b0fc74b0c2e410f341",
+          "comparison": "byte-identical"
+        },
+        "visual_output/02_loop_reflection_3d.png": {
+          "bytes": 370091,
+          "sha256": "a05769d7b7c0b7281ba7462cb74425a6062aaf2f50f4eb8773b3741468e5f703",
+          "comparison": "byte-identical"
+        },
+        "visual_output/03_noise_threshold.png": {
+          "bytes": 95254,
+          "sha256": "9e9e744a8ff788f341030bbc7bc9c42ec2d8bcfe2dab9e226cf44e0696bdc168",
+          "comparison": "byte-identical"
+        },
+        "visual_output/04_noise_phase_diagram.png": {
+          "bytes": 60458,
+          "sha256": "15da8da76b14d39ef4eb55cc1134bb83f1e35a3582a206ace2683b83fdbe9a9f",
+          "comparison": "byte-identical"
+        },
+        "visual_output/05_transition.gif": {
+          "bytes": 1868983,
+          "sha256": "dd89ebc0c18f61135a324fc43d88408be6aa5e08160810ab875043242aaf4eba",
+          "comparison": "byte-identical"
+        },
+        "visual_output/verification_summary.json": {
+          "bytes": 969,
+          "sha256": "f1302c3e06e5be01966bb7d0cccc29902878c2774fe6783d58668ab24d04c559",
+          "comparison": "byte-identical"
+        }
+      },
+      "direct_tests": [
+        "test_visual_assertion_layer",
+        "test_controls",
+        "test_noise_transition",
+        "test_pure_generalized_w_reflection"
+      ]
+    },
+    "47": {
+      "version": "be1ab2865e82cd16857f0a189c75f201cde45577",
+      "checks": {
+        "phase2_output/01_holonomy_angle_landscape.png": {
+          "bytes": 55890,
+          "sha256": "f036456081f595e69f433796ba5518837b678a0de3221711f2744d18abfcacfa",
+          "comparison": "byte-identical"
+        },
+        "phase2_output/02_parity_rank_loss_transition.png": {
+          "bytes": 114332,
+          "sha256": "add96cbec4b483c52f4885ef92e9085d69310612ef646f34103b27a20b211e21",
+          "comparison": "byte-identical"
+        },
+        "phase2_output/phase2_results.json": {
+          "bytes": 1653,
+          "sha256": "5fb7ad2e1086f5e11d78e3a54e7b48024d27d8fcb622692e72c9f6bb724a211d",
+          "comparison": "byte-identical"
+        }
+      },
+      "counterexample_angle": 0.035327361720644025
+    },
+    "164": {
+      "version": "723cf0df4e45890e206925fec0a52c5abb59d8b7",
+      "checks": {
+        "result.json": {
+          "bytes": 2388,
+          "sha256": "65890ac1f840cffb60b1b5e8367cd58653c920a246397684207fb90c73be1885",
+          "comparison": "byte-identical"
+        }
+      }
+    },
+    "165": {
+      "version": "bbb9182c527fec7b2dbb207311c47d77253b11bf",
+      "checks": {
+        "result.json": {
+          "bytes": 19956,
+          "sha256": "aafede54ab4faf3fda1f6309da43336062017755dd46b9e14ea302d67501a263",
+          "comparison": "byte-identical"
+        },
+        "certificate_packed.json": {
+          "bytes": 33483,
+          "sha256": "b2cbb7c4225a805cad3a9e04ec72897b849bf34df5656353968cd3869e9aa510",
+          "comparison": "byte-identical"
+        }
+      }
+    },
+    "167": {
+      "version": "dc1797b7c7c63dd827e3f05807366610e5f29e4d",
+      "checks": {
+        "summary.json": {
+          "comparison": "all reconstructed fields equal",
+          "raw_sha256": "2f88221194c75116c7201ce43c905066d6a8314a854f180b352f393b848a3c83",
+          "conditional_sha256": "4a71c4b2968793fe0c14a10b2b80ea153f81b86e25647ed161e80018821fca9f",
+          "archived_sha256": "989938fa6a13726aaa433862415b63c13eea2ff08307ee2d0a4879de7f072f08"
+        }
+      }
+    },
+    "169": {
+      "version": "a7ba21025c6de10b4e628f7d3475c09b57780c1a",
+      "checks": {
+        "result.json": {
+          "bytes": 4489,
+          "sha256": "6a2784b31dd2ad0e834e4b0cc2085755372674f10550c665543e3e38b2701299",
+          "comparison": "byte-identical"
+        }
+      }
+    },
+    "172": {
+      "version": "e43d3337410aeba79c598f0333f3a7bbcf792296",
+      "checks": {
+        "result.json": {
+          "bytes": 1207,
+          "sha256": "679451034aed47a30b009d1d747d91b0b91ea52e30afdefbcd91231830848c4b",
+          "comparison": "byte-identical"
+        },
+        "boundary.json": {
+          "bytes": 364,
+          "sha256": "18f7a33c2a7a12fa6404d8b2fa60f840fd9f86e5750282b1c7ef0bc695a8b996",
+          "comparison": "byte-identical"
+        }
+      },
+      "process_verifier_stdout_sha256": "40b4c7a472ab442c8f2350b58712d4eef4464e97790e16eb8c6e103b676ae862"
+    },
+    "173": {
+      "version": "15b93bc35f79cf58679ef03f6e875497d22af8a5",
+      "checks": {
+        "result.json": {
+          "bytes": 10193,
+          "sha256": "514c2e81ba03a3d20b9b21f1578edf85d85f7ce5d6f439ea5eda2c2773e6f14e",
+          "comparison": "byte-identical"
+        },
+        "directional.json": {
+          "bytes": 2087,
+          "sha256": "65cc05832dffb90fd5b19b8906147bbf91bdfcd9465ec840d2c9a74750eb8a61",
+          "comparison": "byte-identical"
+        }
+      }
+    },
+    "4": {
+      "version": "a67b66c39931d6ec209e5ca3b4150797ac70f53c",
+      "checks": {
+        "record_limit.txt": {
+          "bytes": 442,
+          "sha256": "967945578dc6d812fa3cd0ae51007e360ececd6d1ade1dcfe4c540cfc04fd4f3",
+          "comparison": "byte-identical"
+        }
+      }
+    },
+    "5": {
+      "version": "1235f999287a22422ce4e69c245a92ebe28a6ae7",
+      "checks": {
+        "exchange_cost.txt": {
+          "bytes": 645,
+          "sha256": "f127b2553d044e41480e7002a32a7447646f5e3b58f650625000ba20152e71fe",
+          "comparison": "byte-identical"
+        }
+      }
+    },
+    "32": {
+      "version": "740e979fa76bc450080f29b00d690061130ff199",
+      "checks": {
+        "MUTUAL_REFERENCE_REPLAY.txt": {
+          "bytes": 359,
+          "sha256": "6586807f1f13775c70b9fea5d23e8135040be801611501b0bc5a2a27fa06d2eb",
+          "comparison": "byte-identical"
+        }
+      },
+      "different_program_stdout_sha256": "8fd08dfd2f7bae2ebb8e96d1181904e0200684302736636e86c175a2df9419a4"
+    }
+  }
+}

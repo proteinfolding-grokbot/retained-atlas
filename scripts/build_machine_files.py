@@ -43,6 +43,8 @@ manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['u
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
 if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f6079087cf65e7aea9ea2049acff5a208e7', '2b3e0f29069a64ac778e3395aae181fc36c2cd5b', '84d6b98fdbb04817b06e158996d021ca95153578', '9cce89bbfc7cc9ca24c69693c988efdd4a27d975', '26bcbec598a6811df91743d4adeaaa753386ac64', 'd092574b683e2e140a4f449bbe3ae01e2090576b', '3fbb63b53e63e9c84f821ebdb26ff380c9f72181') for m in manuscripts):
     manuscript_refs += '''
+[Eight historical checks reproduced](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and the GIF matched exactly. Entry 167 matched field by field. The [request for independent confirmation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894970542) also covers entries 4, 5 and 32.
+
 **Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) records Aaron Spradlin’s account. The Genesis Pin hypothesis motivated the choice of state-exclusion mathematics from Bandyopadhyay et al. (2014). The hypothesis did not originate in that paper. Their construction implies the tree bound. Priority for the full attainable range remains open.
 
 ### Revision 28 · Reproduced calculations
@@ -634,6 +636,8 @@ idx='''<div class="ar-library" markdown="1">
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
+
+[Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s independent reports.
 
 **June 3 deposit · What the order of the evidence could tell us**
 

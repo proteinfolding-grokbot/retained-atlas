@@ -17,6 +17,8 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+[Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s independent reports.
+
 **June 3 deposit · What the order of the evidence could tell us**
 
 [Eight ties hidden by list order](v1401-origin-tie.md) · [Which measurements mattered?](v1405-compression.md) · [Why the first arrow disappeared](v1417-transport-lineage.md)
@@ -472,6 +474,8 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 
 The proposed draft is not adoption or independent validation.
 
+[Eight historical checks reproduced](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and the GIF matched exactly. Entry 167 matched field by field. The [request for independent confirmation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894970542) also covers entries 4, 5 and 32.
+
 **Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) records Aaron Spradlin’s account. The Genesis Pin hypothesis motivated the choice of state-exclusion mathematics from Bandyopadhyay et al. (2014). The hypothesis did not originate in that paper. Their construction implies the tree bound. Priority for the full attainable range remains open.
 
 
@@ -745,6 +749,7 @@ Some older pages retain only a source notice while their provenance is checked.
 - [quadratic-rg](quadratic-rg.md)
 - [quantum-compatibility-lab](quantum-compatibility-lab.md)
 - [quantum](quantum.md)
+- [r28-replay](r28-replay.md)
 - [receiver-cover-2026-11-25](receiver-cover-2026-11-25.md)
 - [receiver-drafts-2026-11-26](receiver-drafts-2026-11-26.md)
 - [receiver-drafts-2026-11-27](receiver-drafts-2026-11-27.md)
