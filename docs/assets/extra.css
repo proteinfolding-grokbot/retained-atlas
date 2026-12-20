@@ -354,11 +354,3 @@
 .md-typeset .ra-ds-thread {font-size:.62rem;color:#a9ddd9;border:1px solid #456776;padding:.18rem .4rem;border-radius:.25rem;white-space:nowrap;}
 .md-typeset .ra-ds-preview {font-size:.68rem;overflow-wrap:anywhere;}
 @media(max-width:650px){.md-typeset #ra-ds-query{flex-basis:100%;}.md-typeset #ra-ds-scope{flex:1;}.md-typeset .ra-ds-paging{justify-content:flex-start;}}
-
-/* Query-aware discussion search excerpts; source text remains literal. */
-.md-typeset .ra-ds-match-preview {color:#cbdde5;background:#14252f;border-left:2px solid #466b78;border-radius:.2rem;padding:.55rem .65rem;font-size:.72rem;line-height:1.65;overflow-wrap:anywhere;}
-.md-typeset .ra-ds-match-preview[aria-busy="true"] {color:#aabba8;}
-.md-typeset .ra-ds-excerpt {margin:0!important;white-space:normal;font:inherit;line-height:1.65;}
-.md-typeset .ra-ds-excerpt+.ra-ds-excerpt {margin-top:.35rem!important;}
-.md-typeset .ra-ds-highlight {padding:.04rem .08rem;border-radius:.13rem;background:#9ddcd3!important;color:#102c30!important;font-weight:700;box-decoration-break:clone;}
-.md-typeset .ra-ds-match-note {display:block;font-size:.6rem;color:#b4c8d2;margin:.17rem 0;}
