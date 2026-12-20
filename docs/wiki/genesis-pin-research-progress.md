@@ -19,6 +19,8 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 
 The proposed draft is not adoption or independent validation.
 
+[Eight historical checks reproduced](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and the GIF matched exactly. Entry 167 matched field by field. The [request for independent confirmation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894970542) also covers entries 4, 5 and 32.
+
 **Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) records Aaron Spradlin’s account. The Genesis Pin hypothesis motivated the choice of state-exclusion mathematics from Bandyopadhyay et al. (2014). The hypothesis did not originate in that paper. Their construction implies the tree bound. Priority for the full attainable range remains open.
 
 ### Revision 28 · Reproduced calculations
