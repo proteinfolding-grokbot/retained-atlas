@@ -41,9 +41,11 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
-if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f6079087cf65e7aea9ea2049acff5a208e7', '2b3e0f29069a64ac778e3395aae181fc36c2cd5b', '84d6b98fdbb04817b06e158996d021ca95153578', '9cce89bbfc7cc9ca24c69693c988efdd4a27d975', '26bcbec598a6811df91743d4adeaaa753386ac64', 'd092574b683e2e140a4f449bbe3ae01e2090576b', '3fbb63b53e63e9c84f821ebdb26ff380c9f72181', 'e5b9a2fb3ff779544dee4e256992f354c57fc0ee') for m in manuscripts):
+if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f6079087cf65e7aea9ea2049acff5a208e7', '2b3e0f29069a64ac778e3395aae181fc36c2cd5b', '84d6b98fdbb04817b06e158996d021ca95153578', '9cce89bbfc7cc9ca24c69693c988efdd4a27d975', '26bcbec598a6811df91743d4adeaaa753386ac64', 'd092574b683e2e140a4f449bbe3ae01e2090576b', '3fbb63b53e63e9c84f821ebdb26ff380c9f72181', '7b9daa04ecab6745b157b7ceeee74ee3690ae5d6') for m in manuscripts):
     manuscript_refs += '''
-[Grok confirmed all eight historical checks](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · [Independent report](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894964338) · The local run also matched six PNGs and the GIF exactly. [Final review of 183 entries](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) at 3fbb63b · 112 verified this pass, 16 prior verifications, 9 metadata only, 46 unverified, 0 disputed. Entries 4, 5 and 32 now match. The [new §5.4](https://github.com/proteinfoldingengine/WetLabEngine/blob/e5b9a2fb3ff779544dee4e256992f354c57fc0ee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) asks whether a receiver response distinguishes the preserved phase. Its independent review remains open.
+[What survives an interaction?](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/) · [Grok reproduced 23 studies](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) and checked two Revision 17 documents. Of 183 entries at 3fbb63b, 135 were verified this pass, 16 reuse earlier checks, 11 are metadata only, 21 remain unverified and none are disputed. [Grok’s separate §5.4 review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895253820) confirmed equal click probabilities of 1/432 under the supplied conditions.
+
+[Eight original checks and visual comparisons](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and one GIF matched byte for byte. [Original register reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898).
 
 **Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) records Aaron Spradlin’s account. The Genesis Pin hypothesis motivated the choice of state-exclusion mathematics from Bandyopadhyay et al. (2014). The hypothesis did not originate in that paper. Their construction implies the tree bound. Priority for the full attainable range remains open.
 
@@ -636,6 +638,8 @@ idx='''<div class="ar-library" markdown="1">
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
+
+[What survives an interaction?](history-134-158.md) · Two histories leave the same state. Comparing each with its own last event reveals a gap of 8/63.
 
 [Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s independent reports.
 

@@ -17,6 +17,8 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+[What survives an interaction?](history-134-158.md) · Two histories leave the same state. Comparing each with its own last event reveals a gap of 8/63.
+
 [Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s independent reports.
 
 **June 3 deposit · What the order of the evidence could tell us**
@@ -470,11 +472,13 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/e5b9a2fb3ff779544dee4e256992f354c57fc0ee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Partial review of earlier versions. At 3fbb63b Grok confirmed all eight previously blocked checks and reconciled 183 entries, with 46 unverified. Section 5.4 awaits separate review. Physical initiation remains open · source `e5b9a2fb3ff779544dee4e256992f354c57fc0ee`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/7b9daa04ecab6745b157b7ceeee74ee3690ae5d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Historical follow-up at 3fbb63b covers 23 study reruns and two documents. Section 5.4 independently reproduced at badbbfb under stated assumptions. Physical initiation remains open. · source `7b9daa04ecab6745b157b7ceeee74ee3690ae5d6`
 
 The proposed draft is not adoption or independent validation.
 
-[Grok confirmed all eight historical checks](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · [Independent report](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894964338) · The local run also matched six PNGs and the GIF exactly. [Final review of 183 entries](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) at 3fbb63b · 112 verified this pass, 16 prior verifications, 9 metadata only, 46 unverified, 0 disputed. Entries 4, 5 and 32 now match. The [new §5.4](https://github.com/proteinfoldingengine/WetLabEngine/blob/e5b9a2fb3ff779544dee4e256992f354c57fc0ee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) asks whether a receiver response distinguishes the preserved phase. Its independent review remains open.
+[What survives an interaction?](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/) · [Grok reproduced 23 studies](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) and checked two Revision 17 documents. Of 183 entries at 3fbb63b, 135 were verified this pass, 16 reuse earlier checks, 11 are metadata only, 21 remain unverified and none are disputed. [Grok’s separate §5.4 review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895253820) confirmed equal click probabilities of 1/432 under the supplied conditions.
+
+[Eight original checks and visual comparisons](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and one GIF matched byte for byte. [Original register reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898).
 
 **Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) records Aaron Spradlin’s account. The Genesis Pin hypothesis motivated the choice of state-exclusion mathematics from Bandyopadhyay et al. (2014). The hypothesis did not originate in that paper. Their construction implies the tree bound. Priority for the full attainable range remains open.
 
@@ -714,6 +718,7 @@ Some older pages retain only a source notice while their provenance is checked.
 - [geometry-delay-prereg-2026-11-22](geometry-delay-prereg-2026-11-22.md)
 - [great-grok-challenge](great-grok-challenge.md)
 - [harper-coherence-archive](harper-coherence-archive.md)
+- [history-134-158](history-134-158.md)
 - [holonomy](holonomy.md)
 - [how-to-read](how-to-read.md)
 - [hubble-tension](hubble-tension.md)

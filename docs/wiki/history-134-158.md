@@ -1,0 +1,65 @@
+# What survives an interaction?
+
+20 December 2026 · [Historical register](r28-replay.md#independent-review) · [Research progress](genesis-pin-research-progress.md)
+
+[Grok reproduced all 23 executable studies](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) in entries 134–158 and checked the two historical documents. The central question became more precise. A system can retain a distinction even when a particular receiver cannot use it. Which part of an event remains available for a later comparison?
+
+## The decisive comparison
+
+In [145](https://github.com/proteinfoldingengine/WetLabEngine/blob/21a5a71458489d8e6bb28aefea916cc150f57d2e/ResearchHistory/UQCF-GEM/research/physical-bridge/event_likelihood_memory/README.md), the histories 001 and 010 used the same three events in different orders. Both ended in the same normalized state, diag(16, 4, 1)/21, with the same total density, 7/8. A fixed next test on that state gave identical predictions. A question about the next event **relative to the last one** gave different answers.
+
+| History | Last-event density | Probability in the overlap tail |
+| --- | ---: | ---: |
+| 001 | 7/12 | 26/63 |
+| 010 | 7/6 | 34/63 |
+
+The gap was 8/63, about 12.7 percentage points. Access to the earlier reference matters. The calculation still assumes a way to use it.
+
+## How the hypothesis changed
+
+| Original evidence | What changed |
+| --- | --- |
+| [134](https://github.com/proteinfoldingengine/WetLabEngine/blob/126d0203beb91ba3a15cb22def4f8ffd2ef8cfee/ResearchHistory/UQCF-GEM/research/physical-bridge/conditional_history_memory/README.md), [135](https://github.com/proteinfoldingengine/WetLabEngine/blob/f6b8807404cd26854e932d981d19838009ccb31b/ResearchHistory/UQCF-GEM/research/physical-bridge/relational_history_read/README.md), [136](https://github.com/proteinfoldingengine/WetLabEngine/blob/9a63ec9fe13d5be0a87bd4f1ed9beaf907cf7a57/ResearchHistory/UQCF-GEM/research/physical-bridge/weak_reference_erasure/README.md) | Matching support and weight could leave distinct states. Earlier directions could reveal the difference, but orthogonal events could also erase order. This prompted the search for a retained record. |
+| [137](https://github.com/proteinfoldingengine/WetLabEngine/blob/544bf9d9288eb5c4966322f832f587954292e0e0/ResearchHistory/UQCF-GEM/research/physical-bridge/first_pointer_minimum/README.md), [138](https://github.com/proteinfoldingengine/WetLabEngine/blob/5b0ab4c0699918558410b7e5c8352ece7b34fbbd/ResearchHistory/UQCF-GEM/research/physical-bridge/unresolved_pointer_bound/README.md), [139](https://github.com/proteinfoldingengine/WetLabEngine/blob/1f85e0319a4fb083cf0b230278fea4e4ad8f0248/ResearchHistory/UQCF-GEM/research/physical-bridge/direct_anchor_write/README.md) | A selected first-event record could suffice. Later conditioning on the system alone had limits. The investigation shifted to what a receiver could actually inherit. |
+| [140](https://github.com/proteinfoldingengine/WetLabEngine/blob/04e2d2d82ee335dd4e6e27b5998937b91cd8c3a5/ResearchHistory/UQCF-GEM/research/physical-bridge/weak_last_ray_memory/README.md), [141](https://github.com/proteinfoldingengine/WetLabEngine/blob/eac23cd26ef60900b552808c933740b2e0fbb954/ResearchHistory/UQCF-GEM/research/physical-bridge/completion_capacity/result.txt), [142](https://github.com/proteinfoldingengine/WetLabEngine/blob/ebb98c608533a531fd937dc142b18d4138d4a88b/ResearchHistory/UQCF-GEM/research/physical-bridge/prefix_defect_space/result.txt), [143](https://github.com/proteinfoldingengine/WetLabEngine/blob/71e95de7de93e7a49d08fc2c488b8ab2bc0fa4f1/ResearchHistory/UQCF-GEM/research/physical-bridge/rolling_relative_memory/README.md), [144](https://github.com/proteinfoldingengine/WetLabEngine/blob/c3a1b0eb8d8eb0008b754024fb415dd519c68e79/ResearchHistory/UQCF-GEM/research/physical-bridge/survivor_provenance/result.txt) | Even a shared last event and equal spectra could leave a gap of 8/1143 in the next relative distribution. The search moved to a compact prediction rule and the conditions under which it resets. |
+| [145](https://github.com/proteinfoldingengine/WetLabEngine/blob/21a5a71458489d8e6bb28aefea916cc150f57d2e/ResearchHistory/UQCF-GEM/research/physical-bridge/event_likelihood_memory/README.md), [146](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf704592130f92a37fe93e03c6b5edd715f91226/ResearchHistory/UQCF-GEM/research/physical-bridge/last_relation_direction/result.json), [147](https://github.com/proteinfoldingengine/WetLabEngine/blob/f10f40d859240f319f4b0f184ea97958bdcb4f60/ResearchHistory/UQCF-GEM/research/physical-bridge/quantum_reference_capacity/README.md), [148](https://github.com/proteinfoldingengine/WetLabEngine/blob/f2b9c6ed2f4676b36d15bd333192c06f8d196a39/ResearchHistory/UQCF-GEM/research/physical-bridge/finite_relational_cap/audit.py), [149](https://github.com/proteinfoldingengine/WetLabEngine/blob/cd6c98576ea6e9bb5898f98f13ad25f3baebc92d/ResearchHistory/UQCF-GEM/research/physical-bridge/relational_transport_consumer/result.json) | The last-event likelihood could carry predictive information. The tests distinguished a mathematical reference from a physically available way to compare it. |
+| [150](https://github.com/proteinfoldingengine/WetLabEngine/blob/80a2a6ea579a990256c93c355962ecb9451696de/ResearchHistory/UQCF-GEM/research/physical-bridge/minimal_weak_event_pointer/README.md), [151](https://github.com/proteinfoldingengine/WetLabEngine/blob/b97dcea44ab33a846e5e228bd9417d2e83a5ce0b/ResearchHistory/UQCF-GEM/research/physical-bridge/pointer_adjoint_handoff/README.md) | The team tested how much of an event a minimal quantum record could retain and how a supplied joint operation could use it. |
+| [152](https://github.com/proteinfoldingengine/WetLabEngine/blob/f78fe801e94d51c4c645af3ae18111a05edbff26/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md), [153](https://github.com/proteinfoldingengine/WetLabEngine/blob/235b79dacc2e1671548669fd7c8db896ba981439/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_17_CANDIDATE_REVIEW_PACKET.md) | The provisional Revision 17 manuscript and its review packet asked what determines activity, idleness, participants and outcomes. They preserve the question and the proposed wording. Neither is an additional experiment. |
+| [154](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), [155](https://github.com/proteinfoldingengine/WetLabEngine/blob/8f4b55db1752e9b897a91d608c20ce6cbe37d8ce/ResearchHistory/UQCF-GEM/research/physical-bridge/compressed_face_guard/README.md), [156](https://github.com/proteinfoldingengine/WetLabEngine/blob/8cabfada12f920799ef4959b223e03e746882d74/ResearchHistory/UQCF-GEM/research/physical-bridge/relational_support_guard/README.md) | An intact joint record could restore an observable difference. The next question was which inputs could remain quiet while the operation stayed available. |
+| [157](https://github.com/proteinfoldingengine/WetLabEngine/blob/2218429ee9cde8d6ac3e39b1b39bf0ba0a1b6b31/ResearchHistory/UQCF-GEM/research/physical-bridge/same_event_coarse_record/README.md), [158](https://github.com/proteinfoldingengine/WetLabEngine/blob/ded07ad5762380f2569c1958f8131f6e117520e8/ResearchHistory/UQCF-GEM/research/physical-bridge/primitive_absorption_boundary/README.md) | A quiet carrier could coexist with a changed joint state. The final tests bounded recovery after discarding a branch distinction and identified when a binary record would suffice. How that record becomes available remains open. |
+
+[Section 5.4 received a separate review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895253820). Under the stated silence condition, the two orthogonal phases both give the receiver a click probability of 1/432. The receiver can respond without revealing the phase. Grok found no counterexample within the specified model. This leaves physical initiation unresolved.
+
+## Reproduction record
+
+| Check | Result |
+| --- | --- |
+| Local rerun | All 111 source files matched their Git identifiers. Twenty primary results matched exactly. For 154–156 the largest absolute difference was 2.23 × 10⁻¹⁶ or less. A separate control for 157 differed by less than 4.15 × 10⁻¹⁶. |
+| Independent rerun | Grok reported 13 fully byte-identical studies, nine numerical matches and one mixed result for 157. The largest numerical difference was 9.367 × 10⁻¹³ in 146. |
+| Archive recovery | The full output for 135 matched the recorded Git identifier. The compact archive for 143 restored 413,509 bytes identical to the new output. The supplemental recovery check for 158 matched locally. |
+
+[Local result hashes](../history-134-158.json) · [Original source versions](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/history_134_158.json) · [Reproduction script](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/replay_history.py)
+
+Run `python scripts/replay_history.py` from the wiki repository in an isolated Python 3.12 environment with the versions in [the dependency list](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/r28-requirements.txt). The script downloads pinned files and executes the original study code in temporary directories. Its numerical comparison checks structure, types and nonfloating values exactly and allows a maximum absolute floating-point difference of 10⁻¹².
+
+## Nine additional historical checks
+
+[Restoring the missing files and arguments](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895301936) reproduced all nine full outputs against the archived files or stored hashes. See [commands, input identifiers and output hashes](../recovered-helpers.json).
+
+- 99 and 123 needed the original support model. The tests distinguish retrospective repair or expanded access from a self-starting operation.
+- 100, 102 and 103 needed the weak-event and geometry helpers. They probe support growth, reversibility and which joint distinctions can be observed.
+- 109, 112, 114 and 117 needed the original engine, pruning, lineage or trigger files. A receipt can retain a local change even when a global increment cannot identify it.
+
+## Chart study 104
+
+[Original draft and data](https://github.com/proteinfoldingengine/WetLabEngine/tree/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge/kl_chart_model_tests_2026-12) · [Labeled comparison](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/check_labeled_history.py) · [Twin calculation](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/recheck_twin.py) · [Reduced support checks](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/recheck_support.py)
+
+The same three edits gave opposite conclusions depending on how the model treated leaf labels. Symmetrizing over labels supplied protection. Keeping labels allowed a single chart to distinguish the histories.
+
+For a fixed chart, exactly three of the 121 translations place a source there. In one history those three translations remove a specific pattern of four leaves. In the other history none does. That gives a diagonal probability gap of **3/121**. Every two-chart test can include this single-chart comparison.
+
+We reran all 2,380 main labeled classes in two ranges. The 2,830 archived lines include 450 repeated rows. All 2,380 unique rows matched the fresh output. The count remains 17,566,780 single and pair cases. A separate enumeration verified coverage of all 287,980 source triples.
+
+In the symmetrized model each original leaf type occurs twice. Distinct types differ in at least eight positions. Removing one position per type and erasing up to two charts cannot merge distinct types. The edited types balance on every second chart. At least one source survives, leaving different complementary records and a vanishing cross term. These checks use the draft’s pair-mixed criterion.
+
+**Limits.** Nine control files matched exactly. The 180-second multichart run reached 58 of 2,380 three-source classes. The timed formula check recorded 86,117 matches and recovered three counterexamples to the broader claim. The dense twin run stopped after seven cases. A sparse calculation reproduced all nine. Two dense validations were stopped after the reduced-support versions reproduced 496 erasure tests and the archived 22-instance validation. Across 24 instances the latter agreed on 150 classifications and left 18 unresolved. These scoped checks do not certify the full draft or reproduce its original timing.

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 99,
+    "version": "cf526ce4362dc7f4fddf71c1fc0a4c389e1d0144",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/clip_prefix_boundary",
+    "inputs": {
+      "audit.py": "cba87b01fe7f8892222f3a7d16e1870c8858d35b",
+      "model.py": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "501dbf3e29aa9dfaac5ff22563ccd3ca9ae30641",
+    "stdout_sha256": "4d30dbeefeed02822c3efab28cd4369a8de0d8de33fc4a03d7c9b5fd1e72d938",
+    "reference": "summary.json",
+    "comparison": "recorded Git blob"
+  },
+  {
+    "id": 100,
+    "version": "e63b71d2bf5c5368a9d8eded5b81bdcd771c5690",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/support_frontier",
+    "inputs": {
+      "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+      "subspace_holonomy.py": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+      "audit.py": "c99a6f47d88fc295b49e63c2910e7c96457d4531"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "ca026abadab9566c6298d7b5a712f4b9bedcac57",
+    "stdout_sha256": "ef9ba53b2e32f8f9d58a427aa60d26835c0717af5293cf00d38a9d5e6560c272",
+    "reference": "result.json",
+    "comparison": "byte equality"
+  },
+  {
+    "id": 102,
+    "version": "1df3edbd7c0e9b9da9960fd63c76345d45ee5237",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/connectivity_reversal",
+    "inputs": {
+      "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+      "audit.py": "5d5c33aff19ffb6accca24d5b58d1c693f58636a"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "cb120a8853ff64093836ad1dd37bbc44b613f3cb",
+    "stdout_sha256": "24cd8a5d879e53579347b616c8df3d395e8c782ba520b32f9c732dddb5dee85b",
+    "reference": "result.json",
+    "comparison": "byte equality"
+  },
+  {
+    "id": 103,
+    "version": "fbf42983def3be78ddb939701fe69bb3c084b3c8",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability",
+    "inputs": {
+      "event_geometry.py": "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+      "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+      "audit.py": "334dd2fe78ce6a23a02a428021d150eab08559f6"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "61c060bf1a6389c4c58179ae8a15323503188752",
+    "stdout_sha256": "71f1ba947c72cbb87c968745a6b2a1508514496fd9a927ca61fcc339f8cdc761",
+    "reference": "result-summary.json",
+    "comparison": "recorded SHA-256"
+  },
+  {
+    "id": 109,
+    "version": "96ce4af2ea09f9ac75330151d66ba6eb812516e7",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/receiver_provenance_compression",
+    "inputs": {
+      "provenance_test.py": "fb3dd86b4b6a1cfcaf99f83e5079c3c7454e843e",
+      "engine.py": "c10ac57f988a439144e21898bd2b33ece0838a9b"
+    },
+    "command": "python -B provenance_test.py engine.py",
+    "stdout_git_blob": "7f6dc434ed2d5086cd0323e3e216741c776cc69f",
+    "stdout_sha256": "2255db855a063418dbc0eb2ffcdbfb91d4ed06d160ee2e0ff2c7244ea667720f",
+    "reference": "README.md",
+    "comparison": "recorded Git blob"
+  },
+  {
+    "id": 112,
+    "version": "3a3804ed4cff9df0421566e1d8afeb3181b0193f",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/p1_access_consumer",
+    "inputs": {
+      "pruning_response.py": "937325efc761d988d3cf34eb3378035a610e0773",
+      "access_audit.py": "169129e83c428d172d02dd77461cdb984c6a7796"
+    },
+    "command": "python -B access_audit.py pruning_response.py",
+    "stdout_git_blob": "2e000188a0f0938bdf918c0446c258e1630f4d59",
+    "stdout_sha256": "99eae8352f8a7e66a917828c280e8802caa47d981fb07aed77a220cbcdba62ef",
+    "reference": "results_summary.json",
+    "comparison": "recorded Git blob"
+  },
+  {
+    "id": 114,
+    "version": "8843a354ca7df7b63ed13ba03aaef3f43105ef56",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/p1_record_continuity",
+    "inputs": {
+      "lineage.py": "e95e3e978779164dd91f09b80e3389247e6320c2",
+      "enumerate_cases.py": "6f2d77d0ceb706acb19cc9adbac0ac6ccded7e65",
+      "audit.py": "40e5e3d001a58a349978d3a5a674da2466c18865"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "38ddecea30e28971675e4f62469d44c4db47c400",
+    "stdout_sha256": "6631e5d5598a3c9aa371ae5d196447fd75096826ee43422045ff42b31fd5b758",
+    "reference": "results_summary.json",
+    "comparison": "recorded Git blob"
+  },
+  {
+    "id": 117,
+    "version": "614811f2ebe06ec372fb39a1de882976c325e8d4",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/local_trigger_handoff",
+    "inputs": {
+      "audit.py": "ce6410578719e9a1548810f1728c345b5100cfd5",
+      "v16.27-increment-attribution-closure/verify.py": "f87d85f5882408af2e6725f0cc8802747e69a4a4",
+      "v16.27-increment-attribution-closure/engine.py": "48f132d141167d9cd85ff79ec41720b5dca4f8bb",
+      "v16.26-consistency-increment-law/verify.py": "91cd1e507e955683e744fbdbb0745cac19d66cb3",
+      "v16.26-consistency-increment-law/engine.py": "c10ac57f988a439144e21898bd2b33ece0838a9b"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "7b2b64188bda6e8c00907072489619597a77391d",
+    "stdout_sha256": "884a7ace9ae164ff6af8a2d43825917ed0d8c0c51047ea53ce15aee0a31c837e",
+    "reference": "README.md",
+    "comparison": "recorded Git blob"
+  },
+  {
+    "id": 123,
+    "version": "99e77f1eb4ba42c2894ba761f888d9c8971dedd3",
+    "directory": "ResearchHistory/UQCF-GEM/research/physical-bridge/shadow_access",
+    "inputs": {
+      "audit.py": "b63e5edea1a49a8df4a1909b08b877ef4b07a85a",
+      "model.py": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8"
+    },
+    "command": "python -B audit.py",
+    "stdout_git_blob": "df9f2fc58b6f7fe2432af4f9c1a825fb02a2efc8",
+    "stdout_sha256": "79fae32f7a25cfb1129bcf4acdac726522fd846c0e95e5afe7666b5d56225b95",
+    "reference": "README.md",
+    "comparison": "recorded Git blob"
+  }
+]

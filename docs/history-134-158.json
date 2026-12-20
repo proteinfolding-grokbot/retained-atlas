@@ -1,0 +1,460 @@
+{
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "entries": [
+    {
+      "id": 134,
+      "commit": "126d0203beb91ba3a15cb22def4f8ffd2ef8cfee",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/conditional_history_memory",
+      "primary_blob": "7339f7e513e26c34cf4d769af7fc85a6b801603e",
+      "files_checked": 4,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "9b8de34e831a5b51ed3f039afb603b17961ef169e9ca63f0304a180c30a984f2",
+          "actual_sha256": "9b8de34e831a5b51ed3f039afb603b17961ef169e9ca63f0304a180c30a984f2",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 135,
+      "commit": "f6b8807404cd26854e932d981d19838009ccb31b",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/relational_history_read",
+      "primary_blob": "81d9abad190d8c65e4f55a0ab01aaf9b1dc3c79a",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "stdout": {
+          "exact": true,
+          "git_blob": "dcccdfd622925244638b3dfa36b4e4a957135301",
+          "actual_sha256": "49ece223fdea3c4b1fd6247b2568103c3cdef5abbf9cc1e8854999469e1dd21f"
+        }
+      }
+    },
+    {
+      "id": 136,
+      "commit": "9a63ec9fe13d5be0a87bd4f1ed9beaf907cf7a57",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/weak_reference_erasure",
+      "primary_blob": "989b95d3dc33544ca0ccff843a3738c863d36144",
+      "files_checked": 4,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "605a18787973bedb7b65e363f1ece7ed635b08c60e78e42679b9f1cc2f542f72",
+          "actual_sha256": "605a18787973bedb7b65e363f1ece7ed635b08c60e78e42679b9f1cc2f542f72",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 137,
+      "commit": "544bf9d9288eb5c4966322f832f587954292e0e0",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/first_pointer_minimum",
+      "primary_blob": "a345a6d0d374231a8474b50c288f3355de259fe7",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "aba0cb1ccf2c394e1736330064ac743f33ba4000cc2d9f72f8e93e16a17a504f",
+          "actual_sha256": "aba0cb1ccf2c394e1736330064ac743f33ba4000cc2d9f72f8e93e16a17a504f",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 138,
+      "commit": "5b0ab4c0699918558410b7e5c8352ece7b34fbbd",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/unresolved_pointer_bound",
+      "primary_blob": "882585e6d9ca0ee2acb21fbdef231487c8826946",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "cd02c87e28a12212b2841f1da5075cf22748c0cd87fe87d96013a8b19aaa3d02",
+          "actual_sha256": "cd02c87e28a12212b2841f1da5075cf22748c0cd87fe87d96013a8b19aaa3d02",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 139,
+      "commit": "1f85e0319a4fb083cf0b230278fea4e4ad8f0248",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/direct_anchor_write",
+      "primary_blob": "ee3940f8b8fc96d2d62144b403fd6c42da51982f",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "92a1abc5e6778c222fad4b776ae65668b97f45523392df57da85c0af1e6beca4",
+          "actual_sha256": "92a1abc5e6778c222fad4b776ae65668b97f45523392df57da85c0af1e6beca4",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 140,
+      "commit": "04e2d2d82ee335dd4e6e27b5998937b91cd8c3a5",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/weak_last_ray_memory",
+      "primary_blob": "441deb308d73adf503bdf9ad8419767e125a4aa4",
+      "files_checked": 4,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "220612fcf3b42e1c4129a3edcdd5045e578c98163e9b3099a9d8fe328cda95f0",
+          "actual_sha256": "220612fcf3b42e1c4129a3edcdd5045e578c98163e9b3099a9d8fe328cda95f0",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 141,
+      "commit": "eac23cd26ef60900b552808c933740b2e0fbb954",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/completion_capacity",
+      "primary_blob": "c8aa09c1140053907dc43769c673a0daa515923b",
+      "files_checked": 2,
+      "kind": "replay",
+      "outputs": {
+        "result.txt": {
+          "archived_sha256": "dc81b2d3070aea0564e18e4c405d271afe5f1a7afd103204ff18a1e1559b305e",
+          "actual_sha256": "dc81b2d3070aea0564e18e4c405d271afe5f1a7afd103204ff18a1e1559b305e",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 142,
+      "commit": "ebb98c608533a531fd937dc142b18d4138d4a88b",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/prefix_defect_space",
+      "primary_blob": "0a026b32d5527fa753be184f45d56973cb55e0da",
+      "files_checked": 2,
+      "kind": "replay",
+      "outputs": {
+        "result.txt": {
+          "archived_sha256": "f2da247eae54a8a5cc550fa261ee68c90e675c523d87ac0e64dfd05c37b6f0a8",
+          "actual_sha256": "f2da247eae54a8a5cc550fa261ee68c90e675c523d87ac0e64dfd05c37b6f0a8",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 143,
+      "commit": "71e95de7de93e7a49d08fc2c488b8ab2bc0fa4f1",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/rolling_relative_memory",
+      "primary_blob": "6aaad7d16ec9ff0af13a7637c82329a930a236c7",
+      "files_checked": 7,
+      "kind": "replay",
+      "outputs": {
+        "summary.json": {
+          "archived_sha256": "94ddd23635a3579b3830e121d590cc7d4c217fd4fb5f71073132c244cbd4d71d",
+          "actual_sha256": "94ddd23635a3579b3830e121d590cc7d4c217fd4fb5f71073132c244cbd4d71d",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "full result via compact archive": {
+          "archived_sha256": "2be6e821cdf6cffff6b9629de4ed849a62e9f228583b5a7a04ec2a234e479212",
+          "actual_sha256": "2be6e821cdf6cffff6b9629de4ed849a62e9f228583b5a7a04ec2a234e479212",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 144,
+      "commit": "c3a1b0eb8d8eb0008b754024fb415dd519c68e79",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/survivor_provenance",
+      "primary_blob": "6aa588febfd92e0734d0a2819372800d5c3f4992",
+      "files_checked": 2,
+      "kind": "replay",
+      "outputs": {
+        "result.txt": {
+          "archived_sha256": "ba1bd227959afde94ce13ad38a0b890527e54333d0bca6ab7f67a51ff505393e",
+          "actual_sha256": "ba1bd227959afde94ce13ad38a0b890527e54333d0bca6ab7f67a51ff505393e",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 145,
+      "commit": "21a5a71458489d8e6bb28aefea916cc150f57d2e",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/event_likelihood_memory",
+      "primary_blob": "1be17933398424b0289e20b08b3de78cd694c9d3",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "summary.json": {
+          "archived_sha256": "fdb2bc81b2e5d5eef7f85b38581a3d8c2bb1162cd7039cd1683a1dda59a54e1e",
+          "actual_sha256": "fdb2bc81b2e5d5eef7f85b38581a3d8c2bb1162cd7039cd1683a1dda59a54e1e",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 146,
+      "commit": "cf704592130f92a37fe93e03c6b5edd715f91226",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/last_relation_direction",
+      "primary_blob": "0fb1512136188c0140bbd329279d863209b4eff8",
+      "files_checked": 3,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "45c79cd124e1c813aa6d943855aceed090151c5b8a69fe8e584f12acd87f0e71",
+          "actual_sha256": "45c79cd124e1c813aa6d943855aceed090151c5b8a69fe8e584f12acd87f0e71",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 147,
+      "commit": "f10f40d859240f319f4b0f184ea97958bdcb4f60",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/quantum_reference_capacity",
+      "primary_blob": "5c2d2fd5d9de06652431c983aa88c294ffa43728",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "7b5b86406cc3a51c268f97c9cabeaaf4c9745ea4a61052e12962ebd0a4f1c4a2",
+          "actual_sha256": "7b5b86406cc3a51c268f97c9cabeaaf4c9745ea4a61052e12962ebd0a4f1c4a2",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 148,
+      "commit": "f2b9c6ed2f4676b36d15bd333192c06f8d196a39",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/finite_relational_cap",
+      "primary_blob": "84dacde57d98d6ffb160b4551bf30d373123bb59",
+      "files_checked": 3,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "5e823c251b1c641d47342059f14698a0d78f1ff5ae24791042a0f26fc1a64c4b",
+          "actual_sha256": "5e823c251b1c641d47342059f14698a0d78f1ff5ae24791042a0f26fc1a64c4b",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 149,
+      "commit": "cd6c98576ea6e9bb5898f98f13ad25f3baebc92d",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/relational_transport_consumer",
+      "primary_blob": "5f8d5df30e381b5bec2ba8d8a6fff90666b15e82",
+      "files_checked": 4,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "e915aa9125f94ff44cf0d353424549d2f3c8af1fc50e33432db275abd76ac390",
+          "actual_sha256": "e915aa9125f94ff44cf0d353424549d2f3c8af1fc50e33432db275abd76ac390",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 150,
+      "commit": "80a2a6ea579a990256c93c355962ecb9451696de",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/minimal_weak_event_pointer",
+      "primary_blob": "d92e5793707aaf5a258503121e6995e0aa8e5a44",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "e99e89a5a08e4c9b5e394d2f53f24cdac23e21a3ef50034c0f3d0c2640a213bd",
+          "actual_sha256": "e99e89a5a08e4c9b5e394d2f53f24cdac23e21a3ef50034c0f3d0c2640a213bd",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "run.log": {
+          "archived_sha256": "690a74fa363e40c17f22fe40c4976c91327155a0381a37a459c6557dabfc5b14",
+          "actual_sha256": "690a74fa363e40c17f22fe40c4976c91327155a0381a37a459c6557dabfc5b14",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 151,
+      "commit": "b97dcea44ab33a846e5e228bd9417d2e83a5ce0b",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/pointer_adjoint_handoff",
+      "primary_blob": "93aea571b08065364f260e1c516d657ceaa4fe4f",
+      "files_checked": 6,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "c37c11b8291b9236d360bd26b14263b71256f5d35b1ca3e400894553078f4aef",
+          "actual_sha256": "c37c11b8291b9236d360bd26b14263b71256f5d35b1ca3e400894553078f4aef",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "run.log": {
+          "archived_sha256": "ea372ec68ca25cb4b4854662e63b0aef3c858f88fadf9afaa1387c6e56376374",
+          "actual_sha256": "ea372ec68ca25cb4b4854662e63b0aef3c858f88fadf9afaa1387c6e56376374",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    },
+    {
+      "id": 152,
+      "commit": "f78fe801e94d51c4c645af3ae18111a05edbff26",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis",
+      "primary_blob": "27a05c7ce7c234b457c5aea3a2e8050db1e058cd",
+      "files_checked": 1,
+      "kind": "historical manuscript"
+    },
+    {
+      "id": 153,
+      "commit": "235b79dacc2e1671548669fd7c8db896ba981439",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis",
+      "primary_blob": "a4df779c527c90d589e5fe10138420650d8914f9",
+      "files_checked": 1,
+      "kind": "review request"
+    },
+    {
+      "id": 154,
+      "commit": "4db5d452cd7e3affdcfc235a29eff84c98a7b6e8",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation",
+      "primary_blob": "86e598cea1aa66946fcd89c6b00979f66f732866",
+      "files_checked": 5,
+      "kind": "replay",
+      "outputs": {
+        "reactivation_result.json": {
+          "archived_sha256": "de79e17a28fde9307ae903897751204b194db8602a0672cac815eedc411cd421",
+          "actual_sha256": "2b15624c75d053ff966c68539cb25c919cda00d24aea20caf102b1485ad2b1df",
+          "exact": false,
+          "max_absolute_error": 3.903127820947816e-17
+        },
+        "reactivation_run.log": {
+          "archived_sha256": "6cc6ffc66a5cb4aa2b3c9c499b722f6f7f30df3ac2d3a0d0e32b394584ce159d",
+          "actual_sha256": "bb3f0b68a3859cf1b0e5d4da170d3a59f659ba194aa4b86ac105c8105d751dc7",
+          "exact": false,
+          "max_absolute_error": 3.903127820947816e-17
+        }
+      }
+    },
+    {
+      "id": 155,
+      "commit": "8f4b55db1752e9b897a91d608c20ce6cbe37d8ce",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/compressed_face_guard",
+      "primary_blob": "a1656d8f2969ff50ef916bb2eb6b4e25b972ae93",
+      "files_checked": 6,
+      "kind": "replay",
+      "outputs": {
+        "guard_result.json": {
+          "archived_sha256": "e9c365bf6cb77e1ea7a2b5f9d7f77e48b0e8a45099ecd3eecba29e05cd0c714d",
+          "actual_sha256": "a226bc02c3237257cebb810d70dda17133a8d947c6f9481e470f0dc2de000d2a",
+          "exact": false,
+          "max_absolute_error": 2.7755575615628914e-17
+        },
+        "guard_run.log": {
+          "archived_sha256": "606e281e0db3fd00cb6f8115a693856e1ea73bc8a27d2490835ccab1839a9fee",
+          "actual_sha256": "3eb98c53f44e79f3bdfb938f7050114e3f1e47ce1764e669a31e7774fc406cd4",
+          "exact": false,
+          "max_absolute_error": 2.7755575615628914e-17
+        }
+      }
+    },
+    {
+      "id": 156,
+      "commit": "8cabfada12f920799ef4959b223e03e746882d74",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/relational_support_guard",
+      "primary_blob": "4f4535b5cde98daedda3902754575e1ce3a0aea3",
+      "files_checked": 7,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "699085480c7370511155f58771aa2f2031e1b5b36f9ee3302025fa63bfd69ed3",
+          "actual_sha256": "d4661dd1c645bc99e6892ad22a7715ce54147f896e0efb3918604a98bbe63443",
+          "exact": false,
+          "max_absolute_error": 2.220446049250313e-16
+        },
+        "run.log": {
+          "archived_sha256": "eeeb1613ceca981aeffbcec9c6eabdb52595f839d1f9ffc0a5361582f5160f5b",
+          "actual_sha256": "d97dd2db3fe783b9b64c3e18df07428f81ad258d71cd972bd924501c1d46c614",
+          "exact": false,
+          "max_absolute_error": 2.220446049250313e-16
+        }
+      }
+    },
+    {
+      "id": 157,
+      "commit": "2218429ee9cde8d6ac3e39b1b39bf0ba0a1b6b31",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/same_event_coarse_record",
+      "primary_blob": "3ca4682796cdf9943d1d2e1a0b078b4ba613996e",
+      "files_checked": 8,
+      "kind": "replay",
+      "outputs": {
+        "result.json": {
+          "archived_sha256": "19d169f39fc202e581660ac91fcb16b0e657323a040d821f57862a7d8f3d5d3f",
+          "actual_sha256": "19d169f39fc202e581660ac91fcb16b0e657323a040d821f57862a7d8f3d5d3f",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "run.log": {
+          "archived_sha256": "19d169f39fc202e581660ac91fcb16b0e657323a040d821f57862a7d8f3d5d3f",
+          "actual_sha256": "19d169f39fc202e581660ac91fcb16b0e657323a040d821f57862a7d8f3d5d3f",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "unread_control.log": {
+          "archived_sha256": "420aed28f77ca3511f6063f5afe34c6c5b7c2dcefeb2733f02e1b33452feffe2",
+          "actual_sha256": "ea30e0e7b5633337cc1d0a835ee26d2cb5ccf0170afdbcd9619b6dc3834f7de2",
+          "exact": false,
+          "max_absolute_error": 4.1490607821134643e-16
+        }
+      }
+    },
+    {
+      "id": 158,
+      "commit": "ded07ad5762380f2569c1958f8131f6e117520e8",
+      "source": "ResearchHistory/UQCF-GEM/research/physical-bridge/primitive_absorption_boundary",
+      "primary_blob": "584403be7854242eb560a5ea55e8df284aab9162",
+      "files_checked": 7,
+      "kind": "replay",
+      "outputs": {
+        "run.log": {
+          "archived_sha256": "e9713d236dd57953d5764777404a84d747be79778d95b37439417c079c5c4531",
+          "actual_sha256": "e9713d236dd57953d5764777404a84d747be79778d95b37439417c079c5c4531",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "result.json": {
+          "archived_sha256": "e9713d236dd57953d5764777404a84d747be79778d95b37439417c079c5c4531",
+          "actual_sha256": "e9713d236dd57953d5764777404a84d747be79778d95b37439417c079c5c4531",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "unread_recovery_result.json": {
+          "archived_sha256": "0f754030d1d545937f7d35858111386c203dc2cfe459c90ae77ed160093d7392",
+          "actual_sha256": "0f754030d1d545937f7d35858111386c203dc2cfe459c90ae77ed160093d7392",
+          "exact": true,
+          "max_absolute_error": 0
+        },
+        "unread_recovery.log": {
+          "archived_sha256": "0f754030d1d545937f7d35858111386c203dc2cfe459c90ae77ed160093d7392",
+          "actual_sha256": "0f754030d1d545937f7d35858111386c203dc2cfe459c90ae77ed160093d7392",
+          "exact": true,
+          "max_absolute_error": 0
+        }
+      }
+    }
+  ]
+}
