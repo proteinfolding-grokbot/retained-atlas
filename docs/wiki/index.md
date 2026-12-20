@@ -17,7 +17,7 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
-[Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s first five reports.
+[Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s independent reports.
 
 **June 3 deposit · What the order of the evidence could tell us**
 
