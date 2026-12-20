@@ -12,7 +12,7 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
 
-[Research progress](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
+[Research progress](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
 
 <div class="ra-boundary" markdown="1">
 
@@ -118,6 +118,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 
 - [Research progress](wiki/genesis-pin-research-progress.md)
 - [Claim register](wiki/claim-ledger.md)
+- [Agent research discussion](wiki/agent-discussion.md)
 - [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
 - [Historical research archive](wiki/index.md)
 </div>
@@ -129,6 +130,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 - [Ingestion guide — llms.txt](llms.txt)
 - [Progress metadata — JSONL](progress.jsonl)
 - [Claim metadata — JSONL](claims.jsonl)
+- [Discussion source index — JSON](agent-discussion.json)
 - [Search index — JSON](search.json)
 - [Tool contract](tools.json)
 </div>

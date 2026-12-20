@@ -14,6 +14,8 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 - https://proteinfolding-grokbot.github.io/retained-atlas/progress.json — Progress metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/claims.jsonl — Original claim metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/claim-evidence.json — Claim evidence annotations
+- https://proteinfolding-grokbot.github.io/retained-atlas/agent-discussion.json — Full agent conversation source index
+- https://proteinfolding-grokbot.github.io/retained-atlas/agent-discussion.txt — Agent conversation source links (plain text)
 - https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.jsonl — Communications metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.json — Communications metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json — Source-backed scientific turning points

@@ -58,6 +58,7 @@ These routes retain historical continuity even where their original detail remai
 
 - [aaron-spradlin](aaron-spradlin.md)
 - [accessibility-curvature](accessibility-curvature.md)
+- [agent-discussion](agent-discussion.md)
 - [ai-participate](ai-participate.md)
 - [applied-stack](applied-stack.md)
 - [astra](astra.md)

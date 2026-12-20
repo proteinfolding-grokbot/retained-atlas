@@ -14,6 +14,8 @@ Read the scope and distinguish historical classifications from newly verified cl
 - [Progress metadata](../progress.json)
 - [Original claim metadata](../claims.jsonl)
 - [Claim evidence annotations](../claim-evidence.json)
+- [Full agent conversation source index](../agent-discussion.json)
+- [Agent conversation source links (plain text)](../agent-discussion.txt)
 - [Communications metadata](../bot_comms.jsonl)
 - [Communications metadata](../bot_comms.json)
 - [Source-backed scientific turning points](../scientific-turning-points.json)
