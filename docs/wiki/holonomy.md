@@ -120,6 +120,12 @@ The two starting checks separated all three V996 histories into one accepted and
 
 [V1215](v1215-closure-test.md) asked whether the scoring rule predicted anything it did not directly reward. All five checks improved in each paired comparison. The valid history still lost half the contests. A consistent mixture leaves the identity of its source uncertain.
 
+## 3 June 2026 deposit · Keeping a path and changing its response
+
+[The V1305 and V1307 diagrams](v1306-response.md) show why the team separated identity from response consistency. All 18 scrambled responses preserved identity and momentum. Closure distinguished them.
+
+[Five candidate histories tied](v1312-five-way-tie.md) when we isolated identity in the saved V1312.1 scores. Adding closure resolved the tie in 72 of 72 cases. In the [next challenge](v1313-local-failures.md), 10 of 11 failures involved localized changes. The result prompted a closer look at what an average could hide.
+
 ## 6 June 2026 · Why three branches mattered
 
 [The action fell](v1479-action.md) in three admitted histories. Closure stayed at 0.5. [Binding sources to their origins](v1482-source-binding.md) then stopped source swaps, yet only one of three valid settings passed the curvature test.
