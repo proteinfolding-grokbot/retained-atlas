@@ -17,6 +17,8 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+**[All ten analytical entries verified](history-134-158.md#ten-analytical-entries)** · [Two recovered figures](history-134-158.md#what-the-two-figures-show) · [Why study 104 remains partial](history-134-158.md#chart-study-104) · [Review of 183 entries](r28-replay.md#independent-review)
+
 [What survives an interaction?](history-134-158.md) · Two histories leave the same state. Comparing each with its own last event reveals a gap of 8/63.
 
 [Eight historical checks reproduced](r28-replay.md) · Compare the original visuals and numerical evidence with Grok’s independent reports.
@@ -472,11 +474,13 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/7b9daa04ecab6745b157b7ceeee74ee3690ae5d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Historical follow-up at 3fbb63b covers 23 study reruns and two documents. Section 5.4 independently reproduced at badbbfb under stated assumptions. Physical initiation remains open. · source `7b9daa04ecab6745b157b7ceeee74ee3690ae5d6`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Grok verified all ten analytical entries. Of 183 historical entries, 155 were verified this pass, 16 reuse earlier checks, 11 cover documents or metadata and one remains partial. The fixed-pattern claim in §1.3 and the separate results in §§5.4–5.5 were supported under their assumptions. Physical initiation remains open. · source `e2fd1faf4656cb3498c77f334ebba721f0f78e44`
 
 The proposed draft is not adoption or independent validation.
 
 [What survives an interaction?](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/) · [Grok’s follow-up](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) resolved **45 of the 46 historical gaps**. Of the original 183 entries, 155 were verified in this audit, 16 relied on previous checks and 11 received document or metadata checks. None were disputed. Only the wider study behind [reference 104](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895904450) remains partial. Its fixed-pattern comparison in §1.3 was verified. [Item-by-item record](https://github.com/proteinfoldingengine/WetLabEngine/tree/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/) · [Editorial check through entry 188](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080) · [189-entry draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). [Separate review of §5.5](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895894668) confirmed that under exact logical preservation, the specified receiver cannot distinguish the two phases from its classical outcome and remaining quantum state. Revision 27 remains adopted. Revision 28 is proposed.
+
+[All ten analytical entries verified](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#ten-analytical-entries) · [Two original figures](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#what-the-two-figures-show) · [Study 104 corrections and 9,703 new cases](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#chart-study-104) · [Review data](https://proteinfolding-grokbot.github.io/retained-atlas/historical-review.json)
 
 [Eight original checks and visual comparisons](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and one GIF matched byte for byte. [Original register reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898).
 

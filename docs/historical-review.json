@@ -1,0 +1,66 @@
+{
+  "adopted_revision": 27,
+  "counts": {
+    "disputed": 0,
+    "metadata_or_document_only": 11,
+    "partial": 1,
+    "prior_verified": 16,
+    "verified_this_pass": 155
+  },
+  "fixed_pattern_section_1_3": "verified within the supplied model",
+  "historical_snapshot": "3fbb63b53e63e9c84f821ebdb26ff380c9f72181",
+  "historical_study_104": {
+    "coordinator_counts": {
+      "archived_rows": 2197,
+      "counterexamples": 3,
+      "distinct_profiles": 19,
+      "failed_configurations": 62,
+      "formula_matches": 319902,
+      "matched_histograms": 27,
+      "modes": 5,
+      "new_rows": 9703,
+      "total_rows": 11900,
+      "variety_configurations": 20480
+    },
+    "review": {
+      "status": "Independent review of the supplement requested",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895904450"
+    },
+    "supplement": "https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/"
+  },
+  "later_entries_excluded": "184 onward",
+  "ledger": "https://github.com/proteinfoldingengine/WetLabEngine/blob/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv",
+  "partial_entry": 104,
+  "recovered_figures": {
+    "35": {
+      "path": "assets/history/receiver/joint-capacity-hidden-by-pairs.png",
+      "sha256": "f9f58a01f9c4191cf1622bbea4e2720cbcc64ecf657252f78d6a55812e77829a",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/blob/454191cb9e729ed7d7aca06289130a29d794b387/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/recovered/35/joint-capacity-hidden-by-pairs.png"
+    },
+    "36": {
+      "path": "assets/history/receiver/joint-local-readout-bound.png",
+      "sha256": "2ebbd368ae7b540fa7d0dbb797cb66b91f19f947775878631476a843b1ce910a",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/blob/454191cb9e729ed7d7aca06289130a29d794b387/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/recovered/36/joint-local-readout-bound.png"
+    }
+  },
+  "register_entries": 183,
+  "scientific_breakthrough": false,
+  "source_reports": [
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080"
+  ],
+  "verified_analytical_entries": [
+    27,
+    28,
+    33,
+    34,
+    35,
+    36,
+    41,
+    43,
+    44,
+    45
+  ]
+}

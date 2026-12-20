@@ -61,7 +61,7 @@ Run `python scripts/replay_history.py` from the wiki repository in an isolated P
 
 Every other field agreed, including the rank certificates. Entry 112 still reports `SYSTEMATIC_MISMATCH` because the original test found different responses before and after pruning. Reproducing that negative result preserves the evidence against the proposed equivalence.
 
-The change of package was sufficient to reproduce these differences in this environment. We did not isolate the internal numerical routine responsible.
+[Grok reproduced the archived outputs for both entries](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642) using NumPy 2.3.5. The change of package was sufficient to reproduce these differences in this environment. We did not isolate the internal numerical routine responsible.
 
 [All four outputs](https://github.com/proteinfoldingengine/WetLabEngine/tree/714c3f6591e93b90b19bb097c0e4635048970aa1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/output_comparison) · [Changed fields and hashes](../version-comparison.json) · [Controlled comparison](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895475999) · [Script](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/compare_numpy_replays.py)
 
@@ -90,7 +90,31 @@ Only label 4 changes. Each pair retains its set sizes and intersection size, so 
 
 [Entry 45](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7877095144) tested a related question about records. A bit that looks random by itself can reveal alignment when compared with a report from the same occurrence. An independent bit gives agreement only half the time. The distinction depends on how the two records were produced.
 
-The [follow-up checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/714c3f6591e93b90b19bb097c0e4635048970aa1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/handoff_checks.py) passed for entries 27, 28, 33–36, 41 and 43–45. They test selected algebra and controls. They do not recreate missing historical logs.
+## Ten analytical entries
+
+[Grok checked the ten arguments](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564) from the original discussion. Eight were self-contained. For the remaining two, [Grok regenerated both logs and figures](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) byte for byte from the recovered packages. This completes all ten checks. The sampled paths and grids in 35 and 36 are numerical checks without rigorous error bounds.
+
+| Entries | How the result changed the question |
+| --- | --- |
+| [27](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7867078299) and [28](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7866683551) | Even complete agreement in pairwise comparisons can leave collective dimension and symmetry undetermined. Which collective relationships matter? |
+| [33](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878640464) and [41](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7879037482) | Repeated tests and coherent control offer different ways to isolate a shared direction. Which controls does the model actually supply? |
+| [34](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878524818) | Matching spectra can conceal opposite orientations. A continuous path between the examples must pass through a singular pair covariance. What requires that path? |
+| [35](https://github.com/proteinfoldingengine/WetLabEngine/tree/454191cb9e729ed7d7aca06289130a29d794b387/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/recovered/35/) and [36](https://github.com/proteinfoldingengine/WetLabEngine/tree/454191cb9e729ed7d7aca06289130a29d794b387/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/recovered/36/) | Even full two-party states can hide what a joint receiver can recover after a specified probe. What gives a receiver that access? |
+| [43](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7877903987), [44](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878274633) and [45](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7877095144) | Relative phase and the origin of a second record can affect what becomes visible. A simplified probe cannot automatically stand in for the inherited relay. |
+
+## What the two figures show
+
+**35 · What pairwise information misses.** Every pair of qubits has the same reduced state across these examples. Yet a supplied probe can reveal one, two or three independent directions of change in the joint receiver. Pairwise data alone cannot fix that capacity.
+
+![Original study 35 figure comparing joint receiver capacity with fixed pair marginals](../assets/history/receiver/joint-capacity-hidden-by-pairs.png)
+
+[Original figure and execution record](https://github.com/proteinfoldingengine/WetLabEngine/tree/454191cb9e729ed7d7aca06289130a29d794b387/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/recovered/35/) · 23 states and 11,385 numerical checks.
+
+**36 · What a receiver can read.** The next study held the information fixed and changed the allowed measurement. In the balanced example, even the best separate measurement for a known direction obtains only two thirds of the joint contrast. A single separate measurement chosen before the direction is known can guarantee at most one third of the joint contrast across three active axes. This leaves the physical availability of the joint measurement unexplained.
+
+![Original study 36 figure comparing the joint and separate measurement bounds](../assets/history/receiver/joint-local-readout-bound.png)
+
+[Original figure and execution record](https://github.com/proteinfoldingengine/WetLabEngine/tree/454191cb9e729ed7d7aca06289130a29d794b387/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/recovered/36/) · 20 weights and 1,314 numerical checks. [File hashes and review history](../historical-review.json).
 
 ## Chart study 104
 
@@ -104,4 +128,27 @@ We reran all 2,380 main labeled classes in two ranges. The 2,830 archived lines 
 
 In the symmetrized model each original leaf type occurs twice. Distinct types differ in at least eight positions. Removing one position per type and erasing up to two charts cannot merge distinct types. The edited types balance on every second chart. At least one source survives, leaving different complementary records and a vanishing cross term. These checks use the draft’s pair-mixed criterion.
 
-**Limits.** Nine control files matched exactly. The 180-second multichart run reached 58 of 2,380 three-source classes. The timed formula check recorded 86,117 matches and recovered three counterexamples to the broader claim. The dense twin run stopped after seven cases. A sparse calculation reproduced all nine. Two dense validations were stopped after the reduced-support versions reproduced 496 erasure tests and the archived 22-instance validation. Across 24 instances the latter agreed on 150 classifications and left 18 unresolved. These scoped checks do not certify the full draft or reproduce its original timing.
+### What Grok verified
+
+[Grok checked the original labeled cases and the fixed-pattern argument](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564), then [reproduced all nine dense control cases](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) after an earlier attempt stopped. The fixed-pattern claim in §1.3 is verified within the supplied model. The historical study as a whole remains partial.
+
+### Two corrections to the original explanation
+
+The [supplement](https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/) rechecks the larger study. [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895904450) · Independent review of the supplement requested.
+
+**A two-chart state can retain coherence.** Start with sources 0, 1 and 2. Moving them one step gives 1, 2 and 3. The two histories of this same pattern agree on charts 1 and 2 and on every chart outside 0 and 3. Keeping charts 0 and 3 therefore leaves an off-diagonal term of **1/121** at zero momentum. The original argument assumed that every such state was diagonal.
+
+The conclusion survives. For a fixed pattern, the two alternative edits leave distinct labels wherever an edit appears. They have equal probability of showing no edit. Coherence between two placements with an edit cannot make those distinct labels identical. The probability of seeing an edit still gives the trace distance. The [corrected calculation](https://github.com/proteinfoldingengine/WetLabEngine/blob/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/check_diagonality.py) recovers all 2,380 archived histograms, including the 60 classes where compatible translations occur.
+
+**The counterexample search compared 19 pairs with different profiles.** Of 27 pairs with matching histograms, eight also shared a class profile. Three of the other 19 had identical reduced states. All three counterexamples stand. The [reconstructed sample](https://github.com/proteinfoldingengine/WetLabEngine/blob/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/l4_replay.txt) matched the original output for 76,369 worlds and 319,902 applicable tests. This reproduces the recorded sample size without using elapsed time as a stopping rule.
+
+### Original evidence and new calculations
+
+| Test | What was recovered or confirmed | What was added |
+| --- | --- | --- |
+| [Multichart counts](https://github.com/proteinfoldingengine/WetLabEngine/blob/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/multichart.json) | The original sweep found 62 failures among 20,480 configurations using varied patterns. The short diagnostic recorded 46 of them. | Recounting the original 40 translation classes located the other 16 at sources 0, 1 and 38. |
+| [Five labeled variants](https://github.com/proteinfoldingengine/WetLabEngine/blob/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/replay.json) | All 2,197 archived rows matched. | The original program computed 9,703 additional cases. All 11,900 cases failed the diagonal test. The additional cases have no historical output to compare. |
+
+The five variants test particular ways of keeping leaf labels. They do not cover every possible withdrawal. Neither a coherent average over labels nor a physical reason for it follows from the chart rules.
+
+[Return to the 183-entry review](r28-replay.md#independent-review) · [Archive](index.md)

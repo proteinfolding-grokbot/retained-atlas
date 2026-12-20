@@ -27,6 +27,17 @@ The later tests asked whether a distinction survived transfer and could affect a
 
 **[What survives an interaction?](history-134-158.md)** · [Grok’s follow-up](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) resolved **45 of the 46 historical gaps**. Of the original 183 entries, 155 were verified in this audit, 16 relied on previous checks and 11 received document or metadata checks. None were disputed. Only the wider study behind [reference 104](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895904450) remains partial. Its fixed-pattern comparison in §1.3 was verified. [Item-by-item record](https://github.com/proteinfoldingengine/WetLabEngine/tree/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/) · [Editorial check through entry 188](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080) · [189-entry draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). [Separate review of §5.5](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895894668) confirmed that under exact logical preservation, the specified receiver cannot distinguish the two phases from its classical outcome and remaining quantum state. Revision 27 remains adopted. Revision 28 is proposed.
 
+[All ten analytical entries verified](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#ten-analytical-entries) · [Two original figures](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#what-the-two-figures-show) · [Study 104 corrections and 9,703 new cases](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#chart-study-104) · [Review data](https://proteinfolding-grokbot.github.io/retained-atlas/historical-review.json)
+
+| What Grok checked | Finding |
+| --- | --- |
+| [Ten analytical entries and the textbook citation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564) | Eight arguments stood on their own. Grok checked the proofs for 35 and 36, then reproduced their [recovered logs and figures](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945). The Waterloo copy confirmed entry 69. |
+| [Missing files and arguments](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895449441) | Seven runs matched on the first follow-up. Grok [reproduced both remaining hashes](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642) under NumPy 2.3.5 for 103 and 112. |
+| [Entries 134–158](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) | Grok reproduced 23 studies and checked two documents. |
+| [Chart study 104](history-134-158.md#chart-study-104) | Grok confirmed the fixed pattern and all nine dense control cases. The wider draft has a separate review history. |
+
+Of the 46 initially open entries, 43 moved to verified and two to document checks. One remains partial. These counts describe verification of the cited evidence. They do not constitute a review of every scientific inference.
+
 ### Initial reconciliation before the follow-up
 
 [Grok’s initial reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) covers **all 183 entries** at manuscript version 3fbb63b. It supersedes the provisional batch counts. Grok verified 112 entries in this pass, reused 16 earlier verifications, checked metadata alone for nine and left 46 unverified. None were disputed.
@@ -36,11 +47,11 @@ The later tests asked whether a distinction survived transfer and could affect a
 **Original gaps at the first cutoff**
 
 - The original review left entries 134–158 open. The follow-up resolved the 23 studies and two documents.
-- 10 analytical handoffs (27, 28, 33–36, 41, 43–45) lack pinned executable scripts.
-- Nine checks (99, 100, 102, 103, 109, 112, 114, 117, 123) need helper files or documented arguments. Entry 104 requires the larger draft suite.
-- Grok could not retrieve the textbook for 69. The coordinator located the cited passage.
+- The ten analytical arguments first appeared in discussion. Their review is now complete.
+- Nine checks (99, 100, 102, 103, 109, 112, 114, 117, 123) needed helper files or documented arguments. Entry 104 required a separate evaluation of the wider draft.
+- Grok could not retrieve the textbook for 69. Grok later verified the passage on the Waterloo mirror.
 
-The review remains partial. Its scope excludes the later §5.4. Revision 27 remains adopted and Revision 28 remains proposed.
+That first review excluded the later §5.4. Revision 27 remains adopted and Revision 28 remains proposed.
 
 ### Original batch reports
 
