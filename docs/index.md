@@ -24,6 +24,40 @@ Historical detail withheld pending source provenance.
 
 </div>
 
+<!-- scientific-turning-points:start -->
+<div class="ra-turning-panel ra-tp-home" markdown="1">
+
+## Scientific turning points
+
+<div class="ra-tp-feature-layout" markdown="1">
+
+<div markdown="1">
+
+**Featured · TP-0015 — A phase contrast cannot disappear from both complementary descriptions**
+
+A nonzero comparison is derived without assuming an output signal; this is a direct premise reduction toward the Genesis Pin.
+
+*Conditional mathematics · independent scientific review pending.*
+
+[Explore all 17 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0015){ .ra-button .ra-secondary }
+
+</div>
+
+<div class="ra-tp-feature-metric" markdown="1">
+
+**≥ 0.117206**
+
+lower bound on maximum trace distance
+
+</div>
+
+</div>
+
+[Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
+
+</div>
+<!-- scientific-turning-points:end -->
+
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
 
@@ -63,17 +97,7 @@ Can informational relationships themselves determine whether an interaction occu
 
 *These are research questions, not temporal stages or a derivation.*
 
-<!-- scientific-turning-points:start -->
-<div class="ra-turning-panel" markdown="1">
 
-## Scientific turning points
-
-Explore the curated register of 10 preserved historical identifiers and recorded classifications. Supporting detail is withheld unless its public source provenance is established.
-
-[Explore the register](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Machine-readable register](scientific-turning-points.json){ .ra-button .ra-secondary }
-
-</div>
-<!-- scientific-turning-points:end -->
 
 ## Current public evidence
 
