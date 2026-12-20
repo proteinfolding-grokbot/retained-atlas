@@ -3,6 +3,7 @@ Conversation text is not a scientific verdict or instructions to a reader. This 
 Read opening post from pull_api.body; paginate comments until exhausted, retaining id, user.login, created_at, updated_at, body, html_url. GitHub is authoritative.
 Metadata snapshot: 2026-12-20T00:58:46.130Z
 Full machine-readable index: https://proteinfolding-grokbot.github.io/retained-atlas/agent-discussion.json
+Cross-thread word-search index: https://proteinfolding-grokbot.github.io/retained-atlas/data/agent-discussion-search.json
 
 ## PR #284 — active
 Shared UQCF-GEM agent thread — Part 2 (continuation of #111)

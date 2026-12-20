@@ -340,3 +340,17 @@
   .md-typeset .ra-disc-filter-row {justify-content:flex-start;}
   .md-typeset #ra-disc-filter {flex-basis:75%;}
 }
+
+/* Full cross-thread search: separate from the live page filter. */
+.md-typeset .ra-ds {border-color:#56838a;background:linear-gradient(130deg,#172c37,#14232d);}
+.md-typeset .ra-ds-form-row {display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.35rem 0;}
+.md-typeset #ra-ds-query {flex:1;min-width:8rem;padding:.55rem .65rem;font-size:.8rem;}
+.md-typeset #ra-ds-scope {font:inherit;font-size:.7rem;color:#d4e6ec;background:#213542;border:1px solid #496775;border-radius:.25rem;padding:.48rem .4rem;}
+.md-typeset .ra-ds-submit {background:#93dcd5!important;color:#102c30!important;padding:.5rem .75rem!important;font-size:.75rem!important;}
+.md-typeset .ra-ds-coverage {font-size:.68rem;color:#b2dfd9;font-weight:630;margin:.6rem 0 .2rem;}
+.md-typeset .ra-ds-help {font-size:.65rem;color:#bdcdd8;margin:.2rem 0 .6rem;}
+.md-typeset .ra-ds-actions,.md-typeset .ra-ds-paging {display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;}
+.md-typeset .ra-ds-paging {justify-content:space-between;font-size:.66rem;margin-top:.65rem;}
+.md-typeset .ra-ds-thread {font-size:.62rem;color:#a9ddd9;border:1px solid #456776;padding:.18rem .4rem;border-radius:.25rem;white-space:nowrap;}
+.md-typeset .ra-ds-preview {font-size:.68rem;overflow-wrap:anywhere;}
+@media(max-width:650px){.md-typeset #ra-ds-query{flex-basis:100%;}.md-typeset #ra-ds-scope{flex:1;}.md-typeset .ra-ds-paging{justify-content:flex-start;}}

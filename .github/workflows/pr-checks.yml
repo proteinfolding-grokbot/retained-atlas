@@ -12,6 +12,16 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install "mkdocs-material" "mkdocs<2" beautifulsoup4 lxml
+      - name: Test complete discussion search indexing
+        run: python scripts/test_discussion_search.py
+      - name: Verify fresh complete public index when its producer changes
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          BASE="${{ github.base_ref || 'main' }}"
+          if git diff --name-only "origin/$BASE" HEAD | grep -qx scripts/build_discussion_search.py; then
+            python scripts/build_discussion_search.py --require-fresh --output /tmp/discussion-search-verification.json
+          fi
       - name: Regenerate machine files
         run: python scripts/build_machine_files.py
       - name: mkdocs build --strict

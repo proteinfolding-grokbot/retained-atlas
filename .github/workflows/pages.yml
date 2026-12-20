@@ -2,6 +2,8 @@ name: Deploy wiki to GitHub Pages
 on:
   push: {branches: [main]}
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 permissions: {contents: read, pages: write, id-token: write}
 concurrency: {group: pages, cancel-in-progress: false}
 jobs:
@@ -15,6 +17,10 @@ jobs:
       - run: pip install "mkdocs-material" "mkdocs<2"
       - run: python scripts/build_machine_files.py
       - run: mkdocs build
+      - name: Build complete public discussion search index
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/build_discussion_search.py --output site/data/agent-discussion-search.json
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
   deploy:
