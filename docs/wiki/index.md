@@ -47,6 +47,7 @@ Historic classifications are retained, not promoted. Detailed records can be res
 - [Recoverability Framework — accessible reserve, constrained geometry and failed closure](recoverability-framework.md) — The May modeling work distinguished nominal recoverable branch volume from actually usable reserve, tested the resulting constraints adversarially, and documented a failed candidate vector-current closure. Its contrast between available and usable information is historically relevant, not a derivation of quantum accessibility or spacetime.
 - [ToI / UQCF-GEM origins — coherence, entropy and emergent order (2024–25)](toi-toe-2025.md) — Selected original public post previews document the transition from the explicitly named Theory of Integration to broader UQCF-GEM cosmology hypotheses. These are valuable historical ideas and proposed predictions, including author caution about AI error, not validated cosmology or a complete theory.
 - [Origin Law / Phase-N — the historical ε* proposal (2025–26)](origin-law.md) — The October 2025 public previews record a proposed cross-system threshold associated with irreversibility, exploratory test plans, and an Ω-Lock announcement. Later public requests proposed further verifier work. The archived proposal is historically important but no universality, threshold crossing, physical identification or completed law is established by these posts.
+- [Early UQCF-GEM cosmology bridge — the April 2026 reproducibility and correction record](early-cosmology-bridge.md) — The original April 2026 research materials reveal the transition from a coherence-memory scaffold to an explicit mathematical audit and cosmology comparisons. The original Planck and DESI calculations are recoverable, including negative evidence: a correction to the fiducial baseline reduced the early Planck claim, and DESI did not favor the added transfer model. These are historical scoped fits, not a physical derivation, empirical confirmation of UQCF-GEM, or a native Genesis Pin result.
 
 [Machine-readable archive](../historical-recoveries.json).
 
@@ -69,6 +70,7 @@ These routes retain historical continuity even where their original detail remai
 - [critical-path](critical-path.md)
 - [dorau-much](dorau-much.md)
 - [draft-heads-2026-11-21](draft-heads-2026-11-21.md)
+- [early-cosmology-bridge](early-cosmology-bridge.md)
 - [emergent-gravity](emergent-gravity.md)
 - [event-binding-screen-2026-11-20](event-binding-screen-2026-11-20.md)
 - [falsification](falsification.md)
