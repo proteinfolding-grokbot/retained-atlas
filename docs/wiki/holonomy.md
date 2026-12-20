@@ -62,6 +62,18 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 *The imposed probe exposed the expected difference in 44 of 48 pairs. Four reversals limit the claim. The experiment sharpened the distinction between having capacity and accessing it, while leaving initiation unexplained.*
 
+## 19 May 2026 · What did a successful prediction tell us?
+
+[V725](v725-atrium-score.md) combined four features of a return to a target. The distance left to recover already ranked the two groups perfectly. [V737](v737-paired-rank.md) then tested a different score across five kinds of disturbance. Every matched pair came out in the expected order, yet the combined score could make a strong system under one disturbance look weaker than a weak system under another. The simpler residual kept the correct ranking in the main sample.
+
+[![Reconstruction from V725 showing identical rankings for two active measures at every positive gap](../assets/history/v725/replay/v725_k_gap_ablation.png)](v725-atrium-score.md)
+
+*December replay of the May plotting code. The response curves coincide at each positive gap. At zero, the script randomized the labels.*
+
+[Watch the original six-second V745 film](v745-omega-film.md). It made the proposed field visible. Its renderer cannot regenerate the numerical tables. Those tables preserve a useful control of their own. When the two capacity labels became indistinguishable, the model could still predict changes in the field. Predicting motion and distinguishing the systems asked different questions.
+
+[The V747–V771 records](v771-ordered-geometry.md) show what the model assumed. Update order came first. The later Genesis Pin question asks what could require one relationship to affect another without a supplied schedule. This comparison traces the change in the question. The May simulations did not derive the later quantum result.
+
 ## 23 May 2026 · The earlier meaning of Genesis Pin
 
 [Five histories, one endpoint](v997-genesis-pin-audit.md) asked whether a final observation could certify its own history. The audit supplied a starting record and rules for checking continuity. The later quantum work asks which distinctions can be recovered from the relationships themselves. The animation illustrates the early question, without assuming these models share a physical mechanism.
@@ -162,9 +174,9 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.37](https://github.com/proteinfoldingengine/WetLabEngine/blob/a746be93509bad42678fae344d03d723393d89df/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§1.3–1.4, 4.4 and 4.22–4.37](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
-Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
+Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Some individual calculations have scoped AI reviews. Whole-draft assessment remains open.
 
 ## Unverified material from the legacy page
 

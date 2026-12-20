@@ -41,11 +41,13 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
-if any(m.get('commit')=='a746be93509bad42678fae344d03d723393d89df' for m in manuscripts):
+if any(m.get('commit')=='f37e39788463bcc308bdba37a85399918c800d7f' for m in manuscripts):
     manuscript_refs += '''
 ### Revision 28 · Reproduced calculations
 
-**[Second literature comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/a746be93509bad42678fae344d03d723393d89df/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT_02.md)** The §4.7 tree bound follows from an earlier recursive construction. In §4.27 the matched qutrit lists remain the candidate contribution. The new §4.35 argument shows that the sharp ratio can only be approached as the denominator tends to zero. At positive excess the deficit from the linear bound is at least quadratic in the denominator, with a constant specific to the geometry. Separate review is pending.
+**[§§1.3–1.4 · What takes a record from one operation to the next?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#13-historical-research-backlog-changes-of-admissibility-versus-native-occurrence-20-december-2026)** The [December inventory](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/BACKLOG_INVENTORY_20261220.csv) marks 37 of 430 research pull requests as read against primary evidence. The other 393 entries record metadata. [Two Bell states](https://github.com/proteinfoldingengine/WetLabEngine/blob/7fa34e23213160dc09d56ea4432b077a66e30685/ResearchHistory/UQCF-GEM/research/physical-bridge/quantum_access_boundary/README.md) share a local state but can produce different responses under a specified joint operation. In a separate [original program](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a3804ed4cff9df0421566e1d8afeb3181b0193f/ResearchHistory/UQCF-GEM/research/physical-bridge/p1_access_consumer/README.md), one routine passes its exact output to an existing solver. What remains open is how the actual event supplies those inputs and invokes the operation. [Historical evidence and review limits](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892953281).
+
+**[Second literature comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT_02.md)** The §4.7 tree bound follows from an earlier recursive construction. In §4.27 the matched qutrit lists remain the candidate contribution. The new §4.35 argument shows that the sharp ratio can only be approached as the denominator tends to zero. At positive excess the deficit from the linear bound is at least quadratic in the denominator, with a constant specific to the geometry. [Grok’s scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892674656) supported the tree deduction and sharp quadratic exponent under the stated assumptions at evidence 45ba49e and manuscript 7715238. It did not establish the best coefficient or scientific priority.
 
 **[§1.2 · Which results may be original?](https://github.com/proteinfoldingengine/WetLabEngine/blob/5fc66172e1718c452fe3368a7f423d41ba70cf3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#12-scientific-novelty-audit)** The [LIT-R28-01 comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/5fc66172e1718c452fe3368a7f423d41ba70cf3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT.md) covers 13 claims. The strongest candidate is the six-copy floor, its triple equality pattern and the attainable limiting ratio. TP-0006’s constrained spectral gap and §4.31’s simultaneous receiver dimension also warrant priority checks. [Grok’s scoped AI audit](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891949936) supported the frozen comparison subject to five citation refinements, now recorded. Scientific priority and physical initiation remain open.
 
@@ -118,6 +120,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 **[4.36 · How much distinction can a receiver gain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/b92e651b4029bfc78454c4bc162aa849afca0dc5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/APPROX_PAIR_RECEIVER.md)** In the supplied block geometry, if a source test retains at least a fraction r of its trace distance in a block, the receiver gets at most √(1 − r²) of a perpendicular contrast there. The supplied example attains the bound. Losing 1/481 of the source X contrast permits 31/481 of the Z contrast at the receiver. Losing 1/5 permits 3/5. These fractions concern different directions. They do not represent a conserved amount passing between systems. Identity remains possible. The exact verifier matched its archive on 20 December 2026. The [§4.36 AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891251974) supported the conditional theorem. The separate corroboration script also matched its archived output. Its unequal-weight example shows that the combined bound can overestimate the attainable contrast. Reviewer-specific scripts were not deposited.
 
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
+
+[May 19 · The Atrium experiments](v725-atrium-score.md) · [A matched-pair comparison](v737-paired-rank.md) distinguished 420 of 420 pairs, yet the same combined score reversed 7,052 pooled comparisons. The [original film](v745-omega-film.md) depicts a supplied rule. The [May proof status](v771-ordered-geometry.md) leaves the source of the ordering open.
 
 [May 18 · V721 original movie](v721-shock.md) · The score samples 16 saved steps after the shock frame, which already includes 16 internal relaxation updates.
 
@@ -500,7 +504,13 @@ for entry in archive['entries']:
  for src in entry['sources']:
   body+='| ['+src['path']+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
  body+='\n[Return to the Historical Research Archive](index.md).\n'
- put('docs/wiki/'+entry['slug']+'.md',core(entry['title'],body))
+ if entry.get('verification_script'):
+  body+='\n[Check the source hashes and saved numerical tables]('+entry['verification_script']+'). The verifier uses the public source folder and the archive register. It does not rerun the simulations.\n'
+  # These newly sourced pages have no retired legacy text.
+  page=front(entry['title'])+'# '+entry['title']+'\n\n'+body
+ else:
+  page=core(entry['title'],body)
+ put('docs/wiki/'+entry['slug']+'.md',page)
 pj('docs/historical-recoveries.json',archive)
 # Restore every preserved progress/claim anchor on the substantive or stub page.
 groups={}
@@ -522,6 +532,10 @@ for x in e['prs']:
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
 # The source date identifies the archived record, including retrospective audits.
 topics={
+ 'AR-0015':('The Atrium score','Did four recovery measures reveal more than one?'),
+ 'AR-0016':('Comparing disturbances','Why did a score that worked for every pair fail across runs?'),
+ 'AR-0017':('The moving surface','What did the original six-second film actually show?'),
+ 'AR-0018':('The limits of the fit','Which patterns came from the equations themselves?'),
  'AR-0014':('Recovery window','When did the probe measure recovery?'),
  'AR-0013':('Active recovery','Can matching histories conceal different responses?'),
  'AR-0011':('Localized defects','What does a stable average leave out?'),
@@ -559,6 +573,10 @@ idx='''<div class="ar-library" markdown="1">
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
+
+**May 19 · From recovery to geometry**
+
+[Two reconstructed figures](v725-atrium-score.md) · [Compare two pairs](v737-paired-rank.md) · [Watch the original film](v745-omega-film.md) · [Read the proof limits](v771-ordered-geometry.md)
 
 ## Recovered investigations
 
