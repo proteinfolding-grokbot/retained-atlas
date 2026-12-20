@@ -17,6 +17,10 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+**June 3 deposit · What the order of the evidence could tell us**
+
+[Eight ties hidden by list order](v1401-origin-tie.md) · [Which measurements mattered?](v1405-compression.md) · [Why the first arrow disappeared](v1417-transport-lineage.md)
+
 **June 3 deposit · How the response changed the hypothesis**
 
 [Two original diagrams](v1306-response.md) · [Five histories tied on identity](v1312-five-way-tie.md) · [The localized failures](v1313-local-failures.md)
@@ -353,6 +357,36 @@ How much did a winning score conceal?
 
 <div class="ar-record" markdown="1">
 
+2026-06-03 · AR-0038
+
+[Eight tied winners](v1401-origin-tie.md)
+
+Which extra check distinguished the source?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-03 · AR-0039
+
+[A shorter description](v1405-compression.md)
+
+What did the scalar measurement add?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-03 · AR-0040
+
+[The missing arrow](v1417-transport-lineage.md)
+
+Did transport have to come before lineage?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
 2026-06-06 · AR-0003
 
 [Higher-order information](l3-l4-retained-recombination.md)
@@ -530,6 +564,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
 
 **[Revision 28 · Partial audit and scoped receiver review](https://github.com/proteinfoldingengine/WetLabEngine/blob/26bcbec598a6811df91743d4adeaaa753386ac64/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#52-a-quantitative-test-of-receiver-silence)** The [partial independent AI audit](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893801175) of manuscript 84d6b98f supported the scoped exact rational results: four calibration tests and trace-three effect give an unread silencing cost 1/33; just precursor/no-writer silence gives a sharp unread probability floor 5/2016. Encoded-plane transfer alone permits a decrease of 1/7560 from baseline 1/35, and trace-two damping permits complete silence. The initial numerical replay differed by three bytes due to floating-point rounding; its label is corrected. The [exact selected-silence proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e5227793b14cd3f28b9c50e56bc93663cd6df6b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/EXACT_RECEIVER_CERTIFICATE.md) and [separate Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894023669) (evidence 1e522779, reviewed manuscript 9cce89bb) certify the selected four-control threshold strictly in (0.00508383095779, 0.00508383095781), sharp trace-t dependence in [0,3], and exact rational controls. [Frozen review](https://github.com/proteinfoldingengine/WetLabEngine/blob/f0de59d60a3ea3d10d21cfcdcdb0ba03a5bf9723/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_SELECTED_SILENCE_REVIEW.md). Whole-paper re-execution remains incomplete for historical refs 1–86,100–132,163–178. These are conditional receiver outcome constraints in the supplied model; neither the receiver, actual invocation, effect trace nor empirical consequence is derived. [TP-0019](scientific-turning-points.md#tp-0019) records this distinction. Revision 27 remains adopted.
+
+[June 3 deposit · AR-0038–0040](v1401-origin-tie.md) · V1401.0 counted eight wins in a setting with eight ties. The supplied origin check broke them. [V1405](v1405-compression.md) retained a combined scalar and continuity check. [V1417](v1417-transport-lineage.md) placed transport and lineage together after their order could not be resolved. Physical initiation remains open.
 
 [June 3 deposit · AR-0035–0037](v1306-response.md) · Scrambling the response preserved identity and momentum in all 18 pairs. [V1312.1](v1312-five-way-tie.md) reproduced all five archived tables. Identity alone tied five histories in every case when shared terms were removed. In [V1313](v1313-local-failures.md), 10 of 11 successful alterations were localized. These are historical simulations.
 
@@ -760,6 +796,9 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v1306-response](v1306-response.md)
 - [v1312-five-way-tie](v1312-five-way-tie.md)
 - [v1313-local-failures](v1313-local-failures.md)
+- [v1401-origin-tie](v1401-origin-tie.md)
+- [v1405-compression](v1405-compression.md)
+- [v1417-transport-lineage](v1417-transport-lineage.md)
 - [v1479-action](v1479-action.md)
 - [v1482-source-binding](v1482-source-binding.md)
 - [v1498-third-branch](v1498-third-branch.md)
