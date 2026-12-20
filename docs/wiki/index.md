@@ -23,7 +23,7 @@ This archive keeps historical research separate from the current Genesis Pin res
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/5f7d295f387f610383214488d38c4c39fde51c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `5f7d295f387f610383214488d38c4c39fde51c0b`
 
 The proposed draft is not adoption or independent validation.
 
@@ -69,7 +69,11 @@ Among 22 candidates, the full X pattern admits 17 partners, each X triple admits
 
 In one exact control the global trace distance was 3/32, yet the largest difference available to this class was zero. In a second control with a rank-one block, the same global distance allowed a difference of 1/32. Even there, a different contrast remained invisible. The model supplies the measurement restriction. It leaves open which operation a physical receiver has and why it acts.
 
-The verification scripts for §§4.24–4.26 reproduced the archived outputs on 20 December 2026. Independent scientific review is deferred. Revision 27 remains adopted.
+**[4.27 · Can pair distances reveal a blind direction?](https://github.com/proteinfoldingengine/WetLabEngine/blob/1d34cd94c78bcfe4d5202dd8e7737acc2b2ddf4b/ResearchHistory/UQCF-GEM/research/physical-bridge/blind-rays/blind_rays.md)** A blind direction is a one-dimensional projection whose probability is identical for every input. In one three-level example, every four-state subset admits such a direction, yet all five states together admit none. Replacing the fifth state preserves its spectrum and all four distances but leaves one blind direction.
+
+Adding a sixth state gives matched spectra, all 15 labeled trace distances and the same linear dependency coefficients. One family still has exactly one blind direction and the other has none. The surviving projection does not commute with every difference. This separates equal readings from the stronger compatibility requirement in §4.26. Neither family satisfies the common-square assumption of §4.25. The example establishes no rule selecting a physical measurement. [Exact controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/1d34cd94c78bcfe4d5202dd8e7737acc2b2ddf4b/ResearchHistory/UQCF-GEM/research/physical-bridge/blind-rays/blind_rays.txt)
+
+The verification scripts for §§4.24–4.27 reproduced the archived outputs on 20 December 2026. Independent scientific review is deferred. Revision 27 remains adopted.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
