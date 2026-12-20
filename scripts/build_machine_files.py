@@ -466,54 +466,86 @@ archive_sources=[]
 for x in e['prs']:
  if x['number']==284:continue
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
-idx='''[May 2026 · Five histories, one endpoint](v997-genesis-pin-audit.md)
+# The source date identifies the archived record, including retrospective audits.
+topics={
+ 'AR-0005':('The origins of UQCF-GEM','How did the Theory of Integration grow into a cosmological hypothesis?'),
+ 'AR-0006':('The proposed ε* threshold','What evidence supported a common threshold for irreversibility?'),
+ 'AR-0007':('The cosmology audit','Which early coherence predictions survived the April checks?'),
+ 'AR-0004':('Recoverable information','How much of a theoretical reserve can a system actually use?'),
+ 'AR-0002':('Five histories, one endpoint','Can a final state tell us which path led to it?'),
+ 'AR-0003':('Higher-order information','What can recombination reveal when pairwise tests agree?'),
+ 'AR-0001':('Quantum compatibility','Can equal distances conceal different collective arrangements?'),
+ 'AR-0008':('The Hofstadter audit','Why did the spectrum reproduce while the lifetime predictions changed?')}
+cards=[]
+for item in sorted(archive['entries'],key=lambda row:row['source_date']):
+ title,question=topics.get(item['id'],(item['title'],item['summary']))
+ cards.append(f"""<div class="ar-record" markdown="1">
 
-[History of discovery · From three-qubit loops to collective readout](holonomy.md)
+{item['source_date']} · {item['id']}
 
-This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
+[{title}]({item['slug']}.md)
 
-<div class="ra-evidence-grid" markdown="1">
+{question}
 
-<div class="ra-panel" markdown="1">
+</div>""")
+idx='''<div class="ar-library" markdown="1">
 
-## Original public research
+<div class="ar-guide" markdown="1">
 
-'''+ '\n'.join(archive_sources)+manuscript_refs+'''
+**History of discovery**
 
-- [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
+[From three-qubit loops to collective readout →](holonomy.md)
 
-Source links are not independent validation or evidence of native physical occurrence.
-
-</div>
-
-<div class="ra-panel" markdown="1">
-
-## Historical registers
-
-- [Claim identifiers and classifications](claim-ledger.md)
-- [Scientific turning points](scientific-turning-points.md)
-- [Communication identifiers and clocks](bot-communications.md)
-- [Current research progress](genesis-pin-research-progress.md)
-
-Historic classifications are retained, not promoted. Detailed records can be restored individually when public provenance is established.
-
-</div>
+Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
 
 ## Recovered investigations
 
-'''+'\n'.join('- ['+x['title']+']('+x['slug']+'.md) — '+x['summary'] for x in archive['entries'])+'''
+Browse by source date. Each record includes the original evidence and its limits.
 
-[Machine-readable archive](../historical-recoveries.json).
+<div class="ar-grid" markdown="1">
+
+'''+'\n\n'.join(cards)+'''
+
+</div>
+
+## Historical registers
+
+[Claim classifications](claim-ledger.md) · [Scientific turning points](scientific-turning-points.md) · [Communications](bot-communications.md) · [Machine-readable archive](../historical-recoveries.json)
+
+## Original public research
+
+'''+manuscript_refs.partition('### Revision 28')[0]+'''
+
+<details markdown="1">
+<summary>Revision 28 calculations and original figures</summary>
+
+### Revision 28'''+manuscript_refs.partition('### Revision 28')[2]+'''
+
+</details>
+
+<details markdown="1">
+<summary>Research pull requests and source revisions</summary>
+
+'''+ '\n'.join(archive_sources)+'''
+- [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
+
+Source links are not independent validation or evidence of native physical occurrence.
+
+</details>
 
 ## Preserved historical routes
 
-These routes retain historical continuity even where their original detail remains withheld.
+Some older pages retain only a source notice while their provenance is checked.
+
+<details class="ar-directory" markdown="1">
+<summary>Browse all historical pages</summary>
 
 '''
 idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
-put('docs/wiki/index.md',core('Historical Research Archive',idx))
+idx+='\n\n</details>\n\n'+W+'\n\n</div>'
+put('docs/wiki/index.md',front('Historical Research Archive').replace('---\n\n','hide: [toc]\n---\n\n')+'# Historical Research Archive\n\n'+idx+'\n')
 surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Original claim metadata','claim-evidence.json':'Claim evidence annotations','agent-discussion.json':'Full agent conversation source index','agent-discussion.txt':'Agent conversation source links (plain text)','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Source-backed scientific turning points','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Source-checked discovery index','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
 links='\n'.join(f'- [{v}](' + ('index.md' if k=='wiki/' else '../'+k) + ')' for k,v in surfaces.items())
 put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.\n\n'+links+'\n\n'+line))
