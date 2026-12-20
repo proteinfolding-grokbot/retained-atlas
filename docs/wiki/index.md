@@ -1,26 +1,117 @@
 ---
 title: "Historical Research Archive"
+hide: [toc]
 ---
 
 # Historical Research Archive
 
-Historical detail withheld pending source provenance.
+<div class="ar-library" markdown="1">
 
-[May 2026 · Five histories, one endpoint](v997-genesis-pin-audit.md)
+<div class="ar-guide" markdown="1">
 
-[History of discovery · From three-qubit loops to collective readout](holonomy.md)
+**History of discovery**
 
-This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
+[From three-qubit loops to collective readout →](holonomy.md)
 
-<div class="ra-evidence-grid" markdown="1">
+Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
-<div class="ra-panel" markdown="1">
+</div>
+
+## Recovered investigations
+
+Browse by source date. Each record includes the original evidence and its limits.
+
+<div class="ar-grid" markdown="1">
+
+<div class="ar-record" markdown="1">
+
+2024-12-17 · AR-0005
+
+[The origins of UQCF-GEM](toi-toe-2025.md)
+
+How did the Theory of Integration grow into a cosmological hypothesis?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2025-10-12 · AR-0006
+
+[The proposed ε* threshold](origin-law.md)
+
+What evidence supported a common threshold for irreversibility?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-04-03 · AR-0007
+
+[The cosmology audit](early-cosmology-bridge.md)
+
+Which early coherence predictions survived the April checks?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-15 · AR-0004
+
+[Recoverable information](recoverability-framework.md)
+
+How much of a theoretical reserve can a system actually use?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-23 · AR-0002
+
+[Five histories, one endpoint](v997-genesis-pin-audit.md)
+
+Can a final state tell us which path led to it?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-06 · AR-0003
+
+[Higher-order information](l3-l4-retained-recombination.md)
+
+What can recombination reveal when pairwise tests agree?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-09-06 · AR-0001
+
+[Quantum compatibility](quantum-compatibility-lab.md)
+
+Can equal distances conceal different collective arrangements?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-11-28 · AR-0008
+
+[The Hofstadter audit](harper-coherence-archive.md)
+
+Why did the spectrum reproduce while the lifetime predictions changed?
+
+</div>
+
+</div>
+
+## Historical registers
+
+[Claim classifications](claim-ledger.md) · [Scientific turning points](scientific-turning-points.md) · [Communications](bot-communications.md) · [Machine-readable archive](../historical-recoveries.json)
 
 ## Original public research
 
-- [PR #355 — Genesis Pin: support-dependent rank-access frontier and inherited operation admissibility](https://github.com/proteinfoldingengine/WetLabEngine/pull/355) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/1cb526840ef90b0f00dccafd82a09c64ae39c89d)
-- [PR #368 — KL chart-model tests against the Knill–Laflamme erasure condition (exploratory package, draft)](https://github.com/proteinfoldingengine/WetLabEngine/pull/368) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/66a31a3384fd28ba18847aa2260341d010dacd8d)
-- [PR #165 — Adjudicate receiver-local branch origin without sibling labels](https://github.com/proteinfoldingengine/WetLabEngine/pull/165) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca)
+
 
 ## Research manuscripts (source links)
 
@@ -28,6 +119,11 @@ This archive keeps historical research separate from the current Genesis Pin res
 - [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/c13419563424e3a4212f8e4a9561415f46b86482/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `c13419563424e3a4212f8e4a9561415f46b86482`
 
 The proposed draft is not adoption or independent validation.
+
+
+
+<details markdown="1">
+<summary>Revision 28 calculations and original figures</summary>
 
 ### Revision 28 · Reproduced calculations
 
@@ -130,43 +226,26 @@ Follow the dashed Z arrow. It points backwards before the crossing, disappears a
 **Connection to the hypothesis.** The early loop separated a fixed orientation sign from a variable angle. Section 4.15 later asked which distances survive a specified informational identity. Sections 4.16–4.20 then tested which joint geometries remain possible when all relationships must coexist. These examples motivate the hypothesis that relationships constrain the capacity for distinguishable consequences. They leave open why an allowed interaction occurs.
 
 
+</details>
+
+<details markdown="1">
+<summary>Research pull requests and source revisions</summary>
+
+- [PR #355 — Genesis Pin: support-dependent rank-access frontier and inherited operation admissibility](https://github.com/proteinfoldingengine/WetLabEngine/pull/355) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/1cb526840ef90b0f00dccafd82a09c64ae39c89d)
+- [PR #368 — KL chart-model tests against the Knill–Laflamme erasure condition (exploratory package, draft)](https://github.com/proteinfoldingengine/WetLabEngine/pull/368) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/66a31a3384fd28ba18847aa2260341d010dacd8d)
+- [PR #165 — Adjudicate receiver-local branch origin without sibling labels](https://github.com/proteinfoldingengine/WetLabEngine/pull/165) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca)
 - [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
 
 Source links are not independent validation or evidence of native physical occurrence.
 
-</div>
-
-<div class="ra-panel" markdown="1">
-
-## Historical registers
-
-- [Claim identifiers and classifications](claim-ledger.md)
-- [Scientific turning points](scientific-turning-points.md)
-- [Communication identifiers and clocks](bot-communications.md)
-- [Current research progress](genesis-pin-research-progress.md)
-
-Historic classifications are retained, not promoted. Detailed records can be restored individually when public provenance is established.
-
-</div>
-
-</div>
-
-## Recovered investigations
-
-- [Quantum Compatibility Lab (v9.167–v9.171)](quantum-compatibility-lab.md) — Matched arrangements can agree in scalar compatibility distance and still differ in the dimensions of their collective completion spaces. The example is a static finite quantum construction, not a physical law.
-- [V997 Genesis Pin — State is not history](v997-genesis-pin-audit.md) — Five constructed histories reach the same observable endpoint; the supplied history-certification filter accepts one. This is an early conceptual ancestor of the Genesis Pin question, not a derivation of a physical law.
-- [From retained-order geometry to higher-order information (V1638, V1686, V1687.21)](l3-l4-retained-recombination.md) — The June retained-bridge work investigated whether third- and fourth-order recombination information can remain outside the span of lower-order branch information. Exact selected-sector certificates survive replay, but the projection counterexample and supplied gates/order are decisive limitations. These are historical mathematical models, not evidence of physical geometry or native occurrence.
-- [Recoverability Framework — accessible reserve, constrained geometry and failed closure](recoverability-framework.md) — The May modeling work distinguished nominal recoverable branch volume from actually usable reserve, tested the resulting constraints adversarially, and documented a failed candidate vector-current closure. Its contrast between available and usable information is historically relevant, not a derivation of quantum accessibility or spacetime.
-- [ToI / UQCF-GEM origins — coherence, entropy and emergent order (2024–25)](toi-toe-2025.md) — Selected original public post previews document the transition from the explicitly named Theory of Integration to broader UQCF-GEM cosmology hypotheses. These are valuable historical ideas and proposed predictions, including author caution about AI error, not validated cosmology or a complete theory.
-- [Origin Law / Phase-N — the historical ε* proposal (2025–26)](origin-law.md) — The October 2025 public previews record a proposed cross-system threshold associated with irreversibility, exploratory test plans, and an Ω-Lock announcement. Later public requests proposed further verifier work. The archived proposal is historically important but no universality, threshold crossing, physical identification or completed law is established by these posts.
-- [Early UQCF-GEM cosmology bridge — the April 2026 reproducibility and correction record](early-cosmology-bridge.md) — The original April 2026 research materials reveal the transition from a coherence-memory scaffold to an explicit mathematical audit and cosmology comparisons. The original Planck and DESI calculations are recoverable, including negative evidence: a correction to the fiducial baseline reduced the early Planck claim, and DESI did not favor the added transfer model. These are historical scoped fits, not a physical derivation, empirical confirmation of UQCF-GEM, or a native Genesis Pin result.
-- [Hofstadter and quantum coherence — the March 2025 proposal and November 2026 audit](harper-coherence-archive.md) — A historically important proposal linked quantum coherence to the Hofstadter spectrum. A reproducible retrospective audit recovered the mathematical spectrum but showed that the spectrum alone cannot determine a physical coherence lifetime. An independently checked correction also separated a real basis-rotation calibration from unsupported earlier experimental attributions. The negative result is central to understanding why the project now distinguishes encoded relationships from physically accessible and consequential relationships.
-
-[Machine-readable archive](../historical-recoveries.json).
+</details>
 
 ## Preserved historical routes
 
-These routes retain historical continuity even where their original detail remains withheld.
+Some older pages retain only a source notice while their provenance is checked.
+
+<details class="ar-directory" markdown="1">
+<summary>Browse all historical pages</summary>
 
 - [aaron-spradlin](aaron-spradlin.md)
 - [accessibility-curvature](accessibility-curvature.md)
@@ -293,3 +372,9 @@ These routes retain historical continuity even where their original detail remai
 - [why-these-gates](why-these-gates.md)
 - [why-this-program](why-this-program.md)
 - [x-notebook](x-notebook.md)
+
+</details>
+
+Historical detail withheld pending source provenance.
+
+</div>
