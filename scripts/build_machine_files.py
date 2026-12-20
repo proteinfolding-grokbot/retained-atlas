@@ -113,6 +113,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 **[4.36 · How much distinction can a receiver gain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/b92e651b4029bfc78454c4bc162aa849afca0dc5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/APPROX_PAIR_RECEIVER.md)** In the supplied block geometry, if a source test retains at least a fraction r of its trace distance in a block, the receiver gets at most √(1 − r²) of a perpendicular contrast there. The supplied example attains the bound. Losing 1/481 of the source X contrast permits 31/481 of the Z contrast at the receiver. Losing 1/5 permits 3/5. These fractions concern different directions. They do not represent a conserved amount passing between systems. Identity remains possible. The exact verifier matched its archive on 20 December 2026. The [§4.36 AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891251974) supported the conditional theorem. The separate corroboration script also matched its archived output. Its unequal-weight example shows that the combined bound can overestimate the attainable contrast. Reviewer-specific scripts were not deposited.
 
+[May 14 · Localized defects](v505-localized-defects.md) and [usable reserve](v513-usable-reserve.md) · Two original replays distinguish recovering a supplied term from predicting an outcome. V513 recovered its own efficiency exactly, yet alternative rules ranked failures slightly better in the adversarial sample.
+
 [May 14 · Retained geometry](v498-retained-geometry.md) · Replaying the six network families reproduced all 27 figures. The code generated observations from its own predictions, limiting what the high scores establish.
 
 [June 7–10 · Directed transport](v1688-directed-transport.md) · The original eight-step animation and the later controls distinguish a directional step from evidence that the whole route matters.
@@ -510,6 +512,8 @@ for x in e['prs']:
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
 # The source date identifies the archived record, including retrospective audits.
 topics={
+ 'AR-0011':('Localized defects','What does a stable average leave out?'),
+ 'AR-0012':('Usable reserve','Does recovering a formula also predict failure?'),
  'AR-0010':('Stress and network geometry','Which apparent predictions were built into the simulation?'),
  'AR-0009':('Directed transport','Does a directional step prove that the whole route matters?'),
  'AR-0005':('The origins of UQCF-GEM','How did the Theory of Integration grow into a cosmological hypothesis?'),
