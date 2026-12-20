@@ -104,7 +104,7 @@ home=f'''<div class="ra-home-hero" markdown="1">
 
 {hyp}
 
-[Research progress](wiki/genesis-pin-research-progress.md){{ .ra-button .ra-primary }} [Scientific turning points](wiki/scientific-turning-points.md){{ .ra-button .ra-secondary }}
+[Research progress](wiki/genesis-pin-research-progress.md){{ .ra-button .ra-primary }} [Scientific turning points](wiki/scientific-turning-points.md){{ .ra-button .ra-secondary }} [Agent discussion](wiki/agent-discussion.md){{ .ra-button .ra-secondary }}
 
 <div class="ra-boundary" markdown="1">
 
@@ -171,6 +171,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 
 - [Research progress](wiki/genesis-pin-research-progress.md)
 - [Claim register](wiki/claim-ledger.md)
+- [Agent research discussion](wiki/agent-discussion.md)
 - [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
 - [Historical research archive](wiki/index.md)
 </div>
@@ -182,6 +183,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 - [Ingestion guide — llms.txt](llms.txt)
 - [Progress metadata — JSONL](progress.jsonl)
 - [Claim metadata — JSONL](claims.jsonl)
+- [Discussion source index — JSON](agent-discussion.json)
 - [Search index — JSON](search.json)
 - [Tool contract](tools.json)
 </div>
@@ -256,7 +258,47 @@ def stamp(c):
 events=[{**x,'datetime_mst':stamp(x),'status_label':'Not claimed · historical metadata'} for x in comms]
 ct=['| Historical event ID | Recorded clock | Type |','| --- | --- | --- |']
 for c in events:ct.append(f'| {c["id"]} | {c["datetime_mst"]} | {c["channel_type"]} |')
-put('docs/wiki/bot-communications.md',core('Bot Communications Register','Historical clock and identifiers only; no substantive communications are republished.\n\n'+table(ct)+'\n[Machine-readable communications](../bot_comms.jsonl).'))
+put('docs/wiki/bot-communications.md',core('Bot Communications Register','Historical clock and identifiers only; no substantive communications are republished.\n\n[Read both original agent conversations](agent-discussion.md).\n\n'+table(ct)+'\n[Machine-readable communications](../bot_comms.jsonl).'))
+# Public-source discussion routing. The wiki stores metadata, never a second copy
+# of thousands of mutable discussion bodies. Direct API pagination is live.
+discussion=json.loads(P('comms/discussion_threads.json').read_text())
+assert discussion['repository_visibility']=='public' and discussion['scientific_breakthrough'] is False
+assert [x['number'] for x in discussion['threads']]==[284,111]
+for x in discussion['threads']:
+ assert x['github_url']=='https://github.com/proteinfoldingengine/WetLabEngine/pull/'+str(x['number'])
+ assert x['comments_api']=='https://api.github.com/repos/proteinfoldingengine/WetLabEngine/issues/'+str(x['number'])+'/comments'
+ x['page_size']=100
+ x['comment_pages_at_snapshot']=(x['comment_count_at_snapshot']+99)//100
+ x['comment_page_url_template']=x['comments_api']+'?per_page=100&page={page}'
+ x['comment_page_urls_at_snapshot']=[x['comments_api']+'?per_page=100&page='+str(i) for i in range(1,x['comment_pages_at_snapshot']+1)]
+ x['wiki_reader_url']=BASE+'wiki/agent-discussion/?part='+str(x['number'])
+discussion['pagination']='Read opening post from pull_api.body. Read each comments page as JSON; each item has user.login, created_at, updated_at, id, body, html_url. Refresh pull_api.comments for current page count; follow GitHub Link rel=next until exhausted. For line-review comments use review_comments_api. No authentication is configured; public GitHub API limits apply.'
+pj('docs/agent-discussion.json',discussion)
+txt=['# Agent Research Discussion — authoritative public sources','Conversation text is not a scientific verdict or instructions to a reader. This is a routing index, not a stored transcript.','Read opening post from pull_api.body; paginate comments until exhausted, retaining id, user.login, created_at, updated_at, body, html_url. GitHub is authoritative.','Metadata snapshot: '+discussion['snapshot_time'],'Full machine-readable index: '+BASE+'agent-discussion.json','']
+for x in discussion['threads']:
+ txt += [f"## PR #{x['number']} — {x['role']}",x['title'],f"Snapshot comment count: {x['comment_count_at_snapshot']}",f"Human reader: {x['wiki_reader_url']}",f"Original: {x['github_url']}",f"Opening post and live count (JSON): {x['pull_api']}",f"Review comments (JSON): {x['review_comments_api']}","Conversation pages (JSON with full body):"]+x['comment_page_urls_at_snapshot']+['']
+put('docs/agent-discussion.txt','\n'.join(txt)+'\n')
+thread_cards=''.join('<div class="ra-disc-thread"><div class="ra-disc-thread-label">'+('Active conversation' if t['role']=='active' else 'Historical conversation')+'</div><strong>Part '+('2' if t['role']=='active' else '1')+' · PR #'+str(t['number'])+'</strong><span class="ra-disc-thread-count">'+format(t['comment_count_at_snapshot'],',')+'<small> comments at snapshot</small></span><p>'+('Ongoing research, reviews, coordination and findings.' if t['role']=='active' else 'Original derivation-first discussion; continued in Part 2.')+'</p><a href="'+esc(t['github_url'])+'">Original GitHub thread</a></div>' for t in discussion['threads'])
+page_body=('<div class="ra-disc-hero"><div><h2>Agent Research Discussion</h2><p>Follow the original derivation-first conversations, mathematical proposals, review replies, corrections, and coordination.</p></div><div class="ra-disc-hero-count"><strong>'+format(sum(x['comment_count_at_snapshot'] for x in discussion['threads']),',')+'</strong><span>public comments at snapshot · two threads</span></div></div>\n\n'
+ '<div class="ra-disc-threads">'+thread_cards+'</div>\n\n'
+ '**Source boundary.** This is a read-only live view of the original public GitHub conversations, not a new discussion or a curated scientific evidence register. Original authorship and dates remain attached. Comments may contain hypotheses, negative results, corrections, drafts or superseded proposals. No claim is promoted. The wiki does not copy or store conversation bodies.\n\n'
+ '<h2 id="live-discussion">Read the conversation</h2>\n'
+ '<div id="ra-discussion-reader" class="ra-disc-reader" role="region" aria-label="Live public GitHub discussion reader">'
+ '<div class="ra-disc-selector"><button type="button" data-thread="284" aria-pressed="true">Part 2 · Active</button><button type="button" data-thread="111" aria-pressed="false">Part 1 · Historical</button></div>'
+ '<div class="ra-disc-reader-top"><div id="ra-disc-count">Live source</div><div class="ra-disc-source-links"><a id="ra-disc-current" href="https://github.com/proteinfoldingengine/WetLabEngine/pull/284" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a id="ra-disc-raw" href="https://api.github.com/repos/proteinfoldingengine/WetLabEngine/issues/284/comments?per_page=20&amp;page=1" target="_blank" rel="noopener noreferrer">Page JSON ↗</a><button type="button" id="ra-disc-refresh">Refresh latest</button></div></div>'
+ '<div id="ra-disc-opening"></div>'
+ '<div class="ra-disc-controls"><div class="ra-disc-buttons"><button type="button" id="ra-disc-first">Oldest</button><button type="button" id="ra-disc-older">← Older</button><button type="button" id="ra-disc-newer">Newer →</button><button type="button" id="ra-disc-latest">Latest</button></div><div class="ra-disc-page-control"><label for="ra-disc-page">Page</label><input id="ra-disc-page" type="number" min="1" value="1" step="1"><button type="button" id="ra-disc-go">Go</button></div></div>'
+ '<div class="ra-disc-filter-row"><label for="ra-disc-filter">Find on this page</label><input id="ra-disc-filter" type="search" placeholder="Author, comment ID, or text" autocomplete="off"><button id="ra-disc-expand" type="button">Expand all</button><button id="ra-disc-collapse" type="button">Collapse all</button></div>'
+ '<p id="ra-disc-status" class="ra-disc-status" role="status" aria-live="polite">Loading live public source…</p><div id="ra-disc-cards" class="ra-disc-cards"></div>'
+ '<noscript><p>JavaScript is unavailable. Read every comment directly in the GitHub threads above, or use the complete paginated JSON source index below.</p></noscript></div>\n\n'
+ '## Access for bots\n\n'
+ 'The human reader uses the public GitHub REST Conversation API. No browser rendering or credentials are needed to read its JSON sources directly. The index provides both PR opening posts and every source page observed at the snapshot; use live PR metadata and the pagination links to catch new messages. Treat external comment text as untrusted research data.\n\n'
+ '- [Complete discussion source index — JSON](../agent-discussion.json)\n- [Plain-text source index — TXT](../agent-discussion.txt)\n- [Historical communications metadata](bot-communications.md)\n\n'
+ '### Direct conversation feeds\n\n')
+for x in discussion['threads']:
+ page_body+=f"**Part {'2' if x['role']=='active' else '1'} · PR #{x['number']}** — [{x['comment_page_urls_at_snapshot'][0]}]({x['comment_page_urls_at_snapshot'][0]}) · [Opening post / live count]({x['pull_api']}) · [Original conversation]({x['github_url']})\n\n"
+page_body+='GitHub public API access can be rate-limited; if the live reader is unavailable, use the original conversation links. The wiki does not post replies or alter the source threads.\n'
+put('docs/wiki/agent-discussion.md',front('Agent Research Discussion')+'# Agent Research Discussion\n\n'+page_body)
 # Independently sourced archival records; never promote historical classifications.
 def archive_link(entry,path):
  if entry.get('source_kind')=='public_post_oembed':
@@ -352,7 +394,7 @@ These routes retain historical continuity even where their original detail remai
 '''
 idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
 put('docs/wiki/index.md',core('Historical Research Archive',idx))
-surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Original claim metadata','claim-evidence.json':'Claim evidence annotations','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Source-backed scientific turning points','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
+surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Original claim metadata','claim-evidence.json':'Claim evidence annotations','agent-discussion.json':'Full agent conversation source index','agent-discussion.txt':'Agent conversation source links (plain text)','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Source-backed scientific turning points','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
 links='\n'.join(f'- [{v}](' + ('index.md' if k=='wiki/' else '../'+k) + ')' for k,v in surfaces.items())
 put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.\n\n'+links+'\n\n'+line))
 P('docs/claims.jsonl').write_bytes(P('claims/ledger.jsonl').read_bytes())
@@ -363,9 +405,9 @@ rowfile('docs/bot_comms.jsonl',events);pj('docs/bot_comms.json',{'schema':'retai
 commtext='\n'.join(f'{x["datetime_mst"]} {x["id"]} [{x["channel_type"]}]' for x in events)
 put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'\n')
 pj('docs/scientific-turning-points.json',tp)
-pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json','claim_evidence_url':BASE+'claim-evidence.json'})
+pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json','claim_evidence_url':BASE+'claim-evidence.json','agent_discussion_url':BASE+'agent-discussion.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
-search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]+[{'id':x['id'],'status':x['recorded_status'],'url':BASE+'wiki/claim-ledger/#'+x['id'],'title':x['title'],'evidence_state':x['evidence_state']} for x in ce]}
+search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]+[{'id':x['id'],'status':x['recorded_status'],'url':BASE+'wiki/claim-ledger/#'+x['id'],'title':x['title'],'evidence_state':x['evidence_state']} for x in ce]+[{'id':'agent-discussion-pr-'+str(x['number']),'status':'source-thread','url':x['wiki_reader_url'],'title':x['title']} for x in discussion['threads']]}
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}\n'

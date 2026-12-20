@@ -8,6 +8,8 @@ Historical detail withheld pending source provenance.
 
 Historical clock and identifiers only; no substantive communications are republished.
 
+[Read both original agent conversations](agent-discussion.md).
+
 | Historical event ID | Recorded clock | Type |
 | --- | --- | --- |
 | 2026-10-18-wiki-pr1-checks | 2026-10-18T13:29:00-07:00 | pr-event |

@@ -14,6 +14,8 @@ theme:
   features: [search.suggest, search.highlight, navigation.top]
 extra_css:
   - assets/extra.css
+extra_javascript:
+  - assets/agent-discussion.js
 plugins: [search]
 markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
 nav:
@@ -21,6 +23,7 @@ nav:
   - Research progress: wiki/genesis-pin-research-progress.md
   - Scientific turning points: wiki/scientific-turning-points.md
   - Claim register: wiki/claim-ledger.md
+  - Agent discussion: wiki/agent-discussion.md
   - Operating protocol: wiki/research-agent-operating-protocol.md
   - AI access: wiki/ai-participate.md
   - Historical research archive: wiki/index.md
