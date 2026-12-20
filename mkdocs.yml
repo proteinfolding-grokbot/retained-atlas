@@ -14,9 +14,10 @@ theme:
   features: [search.suggest, search.highlight, navigation.top]
 extra_css:
   - assets/extra.css
+  - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
   - assets/agent-discussion.js
-  - assets/agent-discussion-search.js
+  - assets/agent-discussion-search-v2.js
 plugins: [search]
 markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
 nav:

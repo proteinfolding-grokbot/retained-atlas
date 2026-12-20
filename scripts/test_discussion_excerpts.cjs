@@ -48,7 +48,7 @@ const fetch=async(url,opts)=>{
   const id=Number(url.split("/").at(-1));if(id===202)return {ok:false,status:403,headers:{get:()=>null}};
   return {ok:true,json:async()=>obj(rows.find(r=>r[1]===id))};
 };
-vm.runInNewContext(fs.readFileSync("docs/assets/agent-discussion-search.js","utf8"),{document,crypto:webcrypto,TextEncoder,Uint8Array,Set,Map,Number,Date,Array,Math,String,Promise,Error,fetch});
+vm.runInNewContext(fs.readFileSync("docs/assets/agent-discussion-search-v2.js","utf8"),{document,crypto:webcrypto,TextEncoder,Uint8Array,Set,Map,Number,Date,Array,Math,String,Promise,Error,fetch});
 const wait=()=>new Promise(r=>setTimeout(r,65));
 async function search(query){el("query").value=query;el("form").listeners.submit({preventDefault(){}});await wait();}
 (async()=>{
