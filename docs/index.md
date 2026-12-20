@@ -10,6 +10,8 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 ## What can information make necessary?
 
+**[Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · Adopted 20 December 2026.** A distinction can survive globally while a particular receiver loses access to it. [Read the decision](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md).
+
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
 
 [Research progress](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
@@ -65,7 +67,7 @@ lower bound on maximum trace distance
 
 **Historical Research Archive · 20 December 2026** · [All ten arguments verified](wiki/history-134-158.md#ten-analytical-entries) · [Original figures](wiki/history-134-158.md#what-the-two-figures-show) · [Study 104 corrections](wiki/history-134-158.md#chart-study-104) · [183 entries reviewed · no open checks](wiki/r28-replay.md#independent-review)
 
-[Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/8558a89f9aa7c70442a755f90b00328873cf6c8f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+[Revision 28 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Revision 27 — previous working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
 
 <!-- genesis-pin-research-progress:end -->
 
