@@ -127,6 +127,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
 
+[May 20–23 · What can an endpoint tell us?](v811-accessibility.md) The [replayed film](v831-ordered-flow.md) uses prescribed motion. In the [original V923 film](v923-source-roles.md), two zero-step records have different source roles. [V925](v925-role-controls.md) separates keeping a label intact from establishing its origin. [V992–V995](v995-first-record.md) and [the two V996 films](v996-three-histories.md) show why an initial reference mattered. This is research history. The later quantum tests have their own assumptions.
+
 [May 19 · The Atrium experiments](v725-atrium-score.md) · [A matched-pair comparison](v737-paired-rank.md) distinguished 420 of 420 pairs, yet the same combined score reversed 7,052 pooled comparisons. The [original film](v745-omega-film.md) depicts a supplied rule. The [May proof status](v771-ordered-geometry.md) leaves the source of the ordering open.
 
 [May 18 · V721 original movie](v721-shock.md) · The score samples 16 saved steps after the shock frame, which already includes 16 internal relaxation updates.
@@ -149,7 +151,7 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 [The May recoverability charts](recoverability-framework.md) trace the earlier distinction between an available reserve and what the model can use.
 
-The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.35 received separate AI reviews of the versions linked above. Other independent scientific reviews and whole-draft assessment remain pending. Revision 27 remains adopted; Revision 28 remains proposed.
+The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.38 received separate AI reviews of the frozen versions linked above. Whole-draft assessment remains pending. Revision 27 remains adopted. Revision 28 remains proposed.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
@@ -484,10 +486,21 @@ def archive_link(entry,path):
  if entry.get('source_kind')=='public_post_oembed':
   return next(x['url'] for x in entry['sources'] if x['path']==path)
  return 'https://github.com/'+entry['source_repository']+'/blob/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+path,safe='/')
+def archive_name(entry,path):
+ if not entry.get('verification_script','').endswith('check_may_archive.py'):
+  return path
+ # Wrap long artifact names without hiding which version a link identifies.
+ folder,_,name=path.rpartition('/')
+ version='Revised · ' if folder=='FullStackProof' else ('First · ' if name.startswith('v996_') else '')
+ if name in ('heldout_accessibility_scores.csv','perturbation_null_scores.csv'):
+  version=folder[:4]+' · '
+ return version+name.replace('_','_\u200b')
 for entry in archive['entries']:
  external=entry.get('source_kind')=='public_post_oembed'
  root=entry['sources'][0]['url'] if external else 'https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
  root_label='Original public post' if external else 'Original complete research package'
+ if entry.get('verification_script','').endswith('check_may_archive.py'):
+  root_label='Browse the pinned source folder'
  body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[{root_label}]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
  if entry.get('visuals'):
   body+='## Original research visuals\n\n'
@@ -502,13 +515,17 @@ for entry in archive['entries']:
   body+='</div>\n\n*Editorial timeline of selected public post previews; not an original experimental figure or a physical sequence.*\n\n'
  for section in entry['sections']:
   body+='## '+section['heading']+'\n\n'+'\n\n'.join(section['paragraphs'])+'\n\n'
-  body+='Sources: '+ ' · '.join('['+path+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
+  body+='Sources: '+ ' · '.join('['+archive_name(entry,path)+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
   for link in section.get('related',[]):body+='- ['+link['label']+']('+link['url']+')\n'
   body+='\n'
+ if entry.get('verification_script','').endswith('check_may_archive.py'):
+  repo='https://github.com/'+entry['source_repository']+'/commit/'
+  dates=re.sub(r'\b[0-9a-f]{40}\b',lambda m:'['+m[0][:8]+']('+repo+m[0]+')',entry['source_date_basis'])
+  body+='## Repository history\n\n'+dates+'\n\n'
  body+=('## Original public posts and preview provenance' if external else '## Original manuscripts, code, data and visuals')+'\n\n'+entry['artifact_note']+'\n\n'
  body+='| Original artifact | Verified provenance |\n| --- | --- |\n'
  for src in entry['sources']:
-  body+='| ['+src['path']+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
+  body+='| ['+archive_name(entry,src['path'])+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
  body+='\n[Return to the Historical Research Archive](index.md).\n'
  if entry.get('verification_script'):
   body+='\n[Check the source hashes and saved numerical tables]('+entry['verification_script']+'). The verifier uses the public source folder and the archive register. It does not rerun the simulations.\n'
@@ -538,6 +555,12 @@ for x in e['prs']:
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
 # The source date identifies the archived record, including retrospective audits.
 topics={
+ 'AR-0019':('Which states remain reachable?','Why did the failed current change the interpretation of the field?'),
+ 'AR-0020':('What makes the picture move?','Could the fitted equations explain the order of the frames?'),
+ 'AR-0021':('Two identical endpoints','Why did two runs with zero steps carry different labels?'),
+ 'AR-0022':('The limits of a perfect score','What happened when an entire category was hidden?'),
+ 'AR-0023':('The first record','Can a history supply its own starting reference?'),
+ 'AR-0024':('Three paths to one point','What did the first Genesis Pin film leave unresolved?'),
  'AR-0015':('The Atrium score','Did four recovery measures reveal more than one?'),
  'AR-0016':('Comparing disturbances','Why did a score that worked for every pair fail across runs?'),
  'AR-0017':('The moving surface','What did the original six-second film actually show?'),
@@ -557,7 +580,7 @@ topics={
  'AR-0001':('Quantum compatibility','Can equal distances conceal different collective arrangements?'),
  'AR-0008':('The Hofstadter audit','Why did the spectrum reproduce while the lifetime predictions changed?')}
 cards=[]
-for item in sorted(archive['entries'],key=lambda row:row['source_date']):
+for item in sorted(archive['entries'],key=lambda row:(row['source_date'],row['id']=='AR-0002')):
  title,question=topics.get(item['id'],(item['title'],item['summary']))
  cards.append(f"""<div class="ar-record" markdown="1">
 
@@ -579,6 +602,14 @@ idx='''<div class="ar-library" markdown="1">
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
+
+**May 20–23 · What could the final state tell us?**
+
+[![V923 compares the same 840 records before and after adding the source role](../assets/history/v923/v923_geometry_information_bridge_full_stack.png)](v923-source-roles.md)
+
+[Watch the original V923 film](v923-source-roles.md) · [Test the labels](v925-role-controls.md) · [Compare both V996 films](v996-three-histories.md)
+
+Start with [the change to accessibility](v811-accessibility.md), follow [the ordered frames](v831-ordered-flow.md) and see [what the first Genesis Pin supplied](v995-first-record.md).
 
 **May 19 · From recovery to geometry**
 

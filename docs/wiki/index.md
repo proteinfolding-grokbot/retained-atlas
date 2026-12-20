@@ -17,6 +17,14 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+**May 20–23 · What could the final state tell us?**
+
+[![V923 compares the same 840 records before and after adding the source role](../assets/history/v923/v923_geometry_information_bridge_full_stack.png)](v923-source-roles.md)
+
+[Watch the original V923 film](v923-source-roles.md) · [Test the labels](v925-role-controls.md) · [Compare both V996 films](v996-three-histories.md)
+
+Start with [the change to accessibility](v811-accessibility.md), follow [the ordered frames](v831-ordered-flow.md) and see [what the first Genesis Pin supplied](v995-first-record.md).
+
 **May 19 · From recovery to geometry**
 
 [Two reconstructed figures](v725-atrium-score.md) · [Compare two pairs](v737-paired-rank.md) · [Watch the original film](v745-omega-film.md) · [Read the proof limits](v771-ordered-geometry.md)
@@ -154,6 +162,66 @@ What did the original six-second film actually show?
 [The limits of the fit](v771-ordered-geometry.md)
 
 Which patterns came from the equations themselves?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-20 · AR-0019
+
+[Which states remain reachable?](v811-accessibility.md)
+
+Why did the failed current change the interpretation of the field?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-20 · AR-0020
+
+[What makes the picture move?](v831-ordered-flow.md)
+
+Could the fitted equations explain the order of the frames?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-22 · AR-0021
+
+[Two identical endpoints](v923-source-roles.md)
+
+Why did two runs with zero steps carry different labels?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-22 · AR-0022
+
+[The limits of a perfect score](v925-role-controls.md)
+
+What happened when an entire category was hidden?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-23 · AR-0023
+
+[The first record](v995-first-record.md)
+
+Can a history supply its own starting reference?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-23 · AR-0024
+
+[Three paths to one point](v996-three-histories.md)
+
+What did the first Genesis Pin film leave unresolved?
 
 </div>
 
@@ -313,6 +381,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
 
+[May 20–23 · What can an endpoint tell us?](v811-accessibility.md) The [replayed film](v831-ordered-flow.md) uses prescribed motion. In the [original V923 film](v923-source-roles.md), two zero-step records have different source roles. [V925](v925-role-controls.md) separates keeping a label intact from establishing its origin. [V992–V995](v995-first-record.md) and [the two V996 films](v996-three-histories.md) show why an initial reference mattered. This is research history. The later quantum tests have their own assumptions.
+
 [May 19 · The Atrium experiments](v725-atrium-score.md) · [A matched-pair comparison](v737-paired-rank.md) distinguished 420 of 420 pairs, yet the same combined score reversed 7,052 pooled comparisons. The [original film](v745-omega-film.md) depicts a supplied rule. The [May proof status](v771-ordered-geometry.md) leaves the source of the ordering open.
 
 [May 18 · V721 original movie](v721-shock.md) · The score samples 16 saved steps after the shock frame, which already includes 16 internal relaxation updates.
@@ -335,7 +405,7 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 [The May recoverability charts](recoverability-framework.md) trace the earlier distinction between an available reserve and what the model can use.
 
-The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.35 received separate AI reviews of the versions linked above. Other independent scientific reviews and whole-draft assessment remain pending. Revision 27 remains adopted; Revision 28 remains proposed.
+The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.38 received separate AI reviews of the frozen versions linked above. Whole-draft assessment remains pending. Revision 27 remains adopted. Revision 28 remains proposed.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
@@ -545,6 +615,12 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v737-paired-rank](v737-paired-rank.md)
 - [v745-omega-film](v745-omega-film.md)
 - [v771-ordered-geometry](v771-ordered-geometry.md)
+- [v811-accessibility](v811-accessibility.md)
+- [v831-ordered-flow](v831-ordered-flow.md)
+- [v923-source-roles](v923-source-roles.md)
+- [v925-role-controls](v925-role-controls.md)
+- [v995-first-record](v995-first-record.md)
+- [v996-three-histories](v996-three-histories.md)
 - [v997-genesis-pin-audit](v997-genesis-pin-audit.md)
 - [validation-week-2025](validation-week-2025.md)
 - [why-these-gates](why-these-gates.md)
