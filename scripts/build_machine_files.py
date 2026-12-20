@@ -131,6 +131,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 **[Revision 28 · Partial audit and scoped receiver review](https://github.com/proteinfoldingengine/WetLabEngine/blob/26bcbec598a6811df91743d4adeaaa753386ac64/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#52-a-quantitative-test-of-receiver-silence)** The [partial independent AI audit](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893801175) of manuscript 84d6b98f supported the scoped exact rational results: four calibration tests and trace-three effect give an unread silencing cost 1/33; just precursor/no-writer silence gives a sharp unread probability floor 5/2016. Encoded-plane transfer alone permits a decrease of 1/7560 from baseline 1/35, and trace-two damping permits complete silence. The initial numerical replay differed by three bytes due to floating-point rounding; its label is corrected. The [exact selected-silence proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e5227793b14cd3f28b9c50e56bc93663cd6df6b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/EXACT_RECEIVER_CERTIFICATE.md) and [separate Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894023669) (evidence 1e522779, reviewed manuscript 9cce89bb) certify the selected four-control threshold strictly in (0.00508383095779, 0.00508383095781), sharp trace-t dependence in [0,3], and exact rational controls. [Frozen review](https://github.com/proteinfoldingengine/WetLabEngine/blob/f0de59d60a3ea3d10d21cfcdcdb0ba03a5bf9723/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_SELECTED_SILENCE_REVIEW.md). Whole-paper re-execution remains incomplete for historical refs 1–86,100–132,163–178. These are conditional receiver outcome constraints in the supplied model; neither the receiver, actual invocation, effect trace nor empirical consequence is derived. [TP-0019](scientific-turning-points.md#tp-0019) records this distinction. Revision 27 remains adopted.
 
+[June 6 deposit · AR-0032–0034](v1479-action.md) · The action fell in three valid histories while closure stayed at 0.5. After [source binding](v1482-source-binding.md), only overlap passed the curvature test. [One growing fit in 25](v1498-third-branch.md) motivated a three-way model. The original film supplies its event order and weights. The necessity of that choice remains open.
+
 [June 3 deposit · AR-0029–0031](v1160-path-validation.md) · The noisy V1152.5 row contradicts the later summary. [V1161](v1161-frozen-test.md) accepted 35/36 valid cases and 0/144 invalid controls. [V1215](v1215-closure-test.md) improved all five measures in all 36 pairs, yet only 18 valid histories ranked first. These simulations supply the rule. Initiation remains open.
 
 **[Revision 28 · Editorial consolidation through §5.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/84d6b98fdbb04817b06e158996d021ca95153578/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)** The draft separates a receiver’s ability to distinguish two inputs from the probability of an outcome. Section 5.3 reports a lower bound of 5/2016 for the specified unread response under the stated preparation, two silence conditions, an operating joint channel and trace budget three. The channel remains supplied. [Editorial record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893568722). Revision 27 remains adopted.
@@ -497,7 +499,7 @@ def archive_link(entry,path):
   return next(x['url'] for x in entry['sources'] if x['path']==path)
  return 'https://github.com/'+entry['source_repository']+'/blob/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+path,safe='/')
 def archive_name(entry,path):
- if not entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py','check_transfer_archive.py')):
+ if not entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py','check_transfer_archive.py','check_order_archive.py')):
   return path
  # Wrap long artifact names without hiding which version a link identifies.
  folder,_,name=path.rpartition('/')
@@ -509,7 +511,7 @@ for entry in archive['entries']:
  external=entry.get('source_kind')=='public_post_oembed'
  root=entry['sources'][0]['url'] if external else 'https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
  root_label='Original public post' if external else 'Original complete research package'
- if entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py','check_transfer_archive.py')):
+ if entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py','check_transfer_archive.py','check_order_archive.py')):
   root_label='Browse the pinned source folder'
  body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[{root_label}]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
  if entry.get('visuals'):
@@ -528,7 +530,7 @@ for entry in archive['entries']:
   body+='Sources: '+ ' · '.join('['+archive_name(entry,path)+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
   for link in section.get('related',[]):body+='- ['+link['label']+']('+link['url']+')\n'
   body+='\n'
- if entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py','check_transfer_archive.py')):
+ if entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py','check_transfer_archive.py','check_order_archive.py')):
   repo='https://github.com/'+entry['source_repository']+'/commit/'
   dates=re.sub(r'\b[0-9a-f]{40}\b',lambda m:'['+m[0][:8]+']('+repo+m[0]+')',entry['source_date_basis'])
   body+='## Repository history\n\n'+dates+'\n\n'
@@ -565,6 +567,9 @@ for x in e['prs']:
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
 # The source date identifies the archived record, including retrospective audits.
 topics={
+ 'AR-0032':('A lower cost','Did the repair change closure?'),
+ 'AR-0033':('A source exchange','Could a correct history predict the wrong pattern?'),
+ 'AR-0034':('One growing error','Why did one of 25 fits turn attention to three branches?'),
  'AR-0029':('The missing path','What did the original noisy example actually show?'),
  'AR-0030':('One wave packet','Which check rejected a valid history?'),
  'AR-0031':('The winning history','Can every error shrink while the wrong history wins?'),
@@ -619,6 +624,10 @@ idx='''<div class="ar-library" markdown="1">
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
+
+**June 6 deposit · Why three branches mattered**
+
+[Ten apparent gains at machine precision](v1479-action.md) · [Which source did the history belong to?](v1482-source-binding.md) · [The growing error and original V1638 film](v1498-third-branch.md)
 
 **June 3 deposit · When a better score still picks the wrong history**
 

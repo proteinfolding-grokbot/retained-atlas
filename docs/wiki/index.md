@@ -17,6 +17,10 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+**June 6 deposit · Why three branches mattered**
+
+[Ten apparent gains at machine precision](v1479-action.md) · [Which source did the history belong to?](v1482-source-binding.md) · [The growing error and original V1638 film](v1498-third-branch.md)
+
 **June 3 deposit · When a better score still picks the wrong history**
 
 [The disputed noisy example](v1160-path-validation.md) · [The wave packet that missed by 0.00000045](v1161-frozen-test.md) · [Five measures improved, yet 18 winners were invalid](v1215-closure-test.md)
@@ -325,6 +329,36 @@ What can recombination reveal when pairwise tests agree?
 
 <div class="ar-record" markdown="1">
 
+2026-06-06 · AR-0032
+
+[A lower cost](v1479-action.md)
+
+Did the repair change closure?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-06 · AR-0033
+
+[A source exchange](v1482-source-binding.md)
+
+Could a correct history predict the wrong pattern?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-06 · AR-0034
+
+[One growing error](v1498-third-branch.md)
+
+Why did one of 25 fits turn attention to three branches?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
 2026-06-07 · AR-0009
 
 [Directed transport](v1688-directed-transport.md)
@@ -462,6 +496,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
 
 **[Revision 28 · Partial audit and scoped receiver review](https://github.com/proteinfoldingengine/WetLabEngine/blob/26bcbec598a6811df91743d4adeaaa753386ac64/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#52-a-quantitative-test-of-receiver-silence)** The [partial independent AI audit](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893801175) of manuscript 84d6b98f supported the scoped exact rational results: four calibration tests and trace-three effect give an unread silencing cost 1/33; just precursor/no-writer silence gives a sharp unread probability floor 5/2016. Encoded-plane transfer alone permits a decrease of 1/7560 from baseline 1/35, and trace-two damping permits complete silence. The initial numerical replay differed by three bytes due to floating-point rounding; its label is corrected. The [exact selected-silence proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e5227793b14cd3f28b9c50e56bc93663cd6df6b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/EXACT_RECEIVER_CERTIFICATE.md) and [separate Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894023669) (evidence 1e522779, reviewed manuscript 9cce89bb) certify the selected four-control threshold strictly in (0.00508383095779, 0.00508383095781), sharp trace-t dependence in [0,3], and exact rational controls. [Frozen review](https://github.com/proteinfoldingengine/WetLabEngine/blob/f0de59d60a3ea3d10d21cfcdcdb0ba03a5bf9723/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_SELECTED_SILENCE_REVIEW.md). Whole-paper re-execution remains incomplete for historical refs 1–86,100–132,163–178. These are conditional receiver outcome constraints in the supplied model; neither the receiver, actual invocation, effect trace nor empirical consequence is derived. [TP-0019](scientific-turning-points.md#tp-0019) records this distinction. Revision 27 remains adopted.
+
+[June 6 deposit · AR-0032–0034](v1479-action.md) · The action fell in three valid histories while closure stayed at 0.5. After [source binding](v1482-source-binding.md), only overlap passed the curvature test. [One growing fit in 25](v1498-third-branch.md) motivated a three-way model. The original film supplies its event order and weights. The necessity of that choice remains open.
 
 [June 3 deposit · AR-0029–0031](v1160-path-validation.md) · The noisy V1152.5 row contradicts the later summary. [V1161](v1161-frozen-test.md) accepted 35/36 valid cases and 0/144 invalid controls. [V1215](v1215-closure-test.md) improved all five measures in all 36 pairs, yet only 18 valid histories ranked first. These simulations supply the rule. Initiation remains open.
 
@@ -685,6 +721,9 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v1161-frozen-test](v1161-frozen-test.md)
 - [v1215-closure-test](v1215-closure-test.md)
 - [v1241-closure](v1241-closure.md)
+- [v1479-action](v1479-action.md)
+- [v1482-source-binding](v1482-source-binding.md)
+- [v1498-third-branch](v1498-third-branch.md)
 - [v1512-history](v1512-history.md)
 - [v1513-events](v1513-events.md)
 - [v1541-connection](v1541-connection.md)
