@@ -36,6 +36,68 @@ for x in e['prs']:
  a.append(f"| [WetLabEngine PR #{x['number']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) | {state} | `{x['head_sha']}` |")
 pub=table(a)
 hyp='**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.'
+# Source-backed turning point views. The record content and numeric labels
+# are shared by HTML, search and the machine-readable register.
+def esc(v): return html.escape(str(v), quote=True)
+featured=next(x for x in tp['entries'] if x['id']==tp['featured_id'])
+def source_links(x):
+ return ' · '.join('<a href="'+esc(v['url'])+'">Primary source '+str(i+1)+'</a>' for i,v in enumerate(x['sources']))
+def tp_visual(x):
+ ident=x['id']
+ if ident in {'TP-0006','TP-0007'}:
+  left,right=('20.01','20.90') if ident=='TP-0006' else ('0.53','0.95')
+  return '<div class="ra-tp-gap" role="img" aria-label="Schematic of the certified excluded interval, not to scale"><span>Feasible side</span><span class="ra-tp-excluded">'+left+' – '+right+'<small>excluded</small></span><span>Feasible side</span></div>'
+ if ident=='TP-0013':
+  return '<div class="ra-tp-segments" role="img" aria-label="At least 14 of 21 retained comparisons decrease">'+''.join('<i class="'+('changed' if i<14 else '')+'"></i>' for i in range(21))+'</div><small class="ra-tp-chart-label">14 decrease at minimum · 7 may survive</small>'
+ if ident=='TP-0010':
+  return '<div class="ra-tp-bar" role="img" aria-label="60 percent outside and 40 percent inside original code"><span style="width:60%">60% outside</span><span style="width:40%">40% inside</span></div>'
+ if ident=='TP-0016':
+  return '<div class="ra-tp-bars" role="img" aria-label="18 patterns before and 9 after"><span>Before <b style="width:100%">18</b></span><span>After <b style="width:50%">9</b></span></div>'
+ if ident=='TP-0008':
+  return '<div class="ra-tp-classes" role="img" aria-label="Two disconnected winding classes, schematic"><span>|W| = 0</span><b>≠</b><span>|W| = 1</span></div>'
+ return ''
+def tp_card(x):
+ key=esc(x['id'].lower())
+ return ('<article class="ra-tp-card" id="'+key+'"><div class="ra-tp-meta"><span>'+esc(x['id'])+' · '+esc(x['date'])+'</span><span>'+esc(x['area'])+'</span></div>'
+  '<h3>'+esc(x['title'])+'</h3><div class="ra-tp-metric"><strong>'+esc(x['metric'])+'</strong><span>'+esc(x['metric_label'])+'</span></div>'+tp_visual(x)+
+  '<p class="ra-tp-result">'+esc(x['result'])+'</p><p><strong>Why it matters.</strong> '+esc(x['significance'])+'</p>'
+  '<dl><dt>Supplied conditions</dt><dd>'+esc(x['premises'])+'</dd><dt>What it does not show</dt><dd>'+esc(x['does_not_show'])+'</dd><dt>Next decisive test</dt><dd>'+esc(x['next_test'])+'</dd></dl>'
+  '<div class="ra-tp-review"><strong>'+esc(x['classification'])+'</strong><br>'+esc(x['independent_review'])+'<br><small>Ledger classification: '+esc(x['claim_status'])+' · '+esc(x['verification'])+'</small></div>'
+  '<div class="ra-tp-sources">'+source_links(x)+' <a class="ra-tp-permalink" href="#'+key+'">Permalink</a></div></article>')
+tp_home=f"""<!-- scientific-turning-points:start -->
+<div class="ra-turning-panel ra-tp-home" markdown="1">
+
+## Scientific turning points
+
+<div class="ra-tp-feature-layout" markdown="1">
+
+<div markdown="1">
+
+**Featured · {featured['id']} — {featured['title']}**
+
+{featured['significance']}
+
+*Conditional mathematics · independent scientific review pending.*
+
+[Explore all {len(tp['entries'])} turning points](wiki/scientific-turning-points.md){{ .ra-button .ra-primary }} [Research evidence](wiki/scientific-turning-points.md#{featured['id'].lower()}){{ .ra-button .ra-secondary }}
+
+</div>
+
+<div class="ra-tp-feature-metric" markdown="1">
+
+**{featured['metric']}**
+
+{featured['metric_label']}
+
+</div>
+
+</div>
+
+[Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
+
+</div>
+<!-- scientific-turning-points:end -->
+"""
 home=f'''<div class="ra-home-hero" markdown="1">
 
 ## What can information make necessary?
@@ -54,6 +116,7 @@ home=f'''<div class="ra-home-hero" markdown="1">
 
 </div>
 
+{tp_home}
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
 
@@ -93,17 +156,7 @@ Can informational relationships themselves determine whether an interaction occu
 
 *These are research questions, not temporal stages or a derivation.*
 
-<!-- scientific-turning-points:start -->
-<div class="ra-turning-panel" markdown="1">
 
-## Scientific turning points
-
-Explore the curated register of {len(tp['entries'])} preserved historical identifiers and recorded classifications. Supporting detail is withheld unless its public source provenance is established.
-
-[Explore the register](wiki/scientific-turning-points.md){{ .ra-button .ra-primary }} [Machine-readable register](scientific-turning-points.json){{ .ra-button .ra-secondary }}
-
-</div>
-<!-- scientific-turning-points:end -->
 
 ## Current public evidence
 
@@ -155,9 +208,16 @@ put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operat
 cl=['| Historical claim ID | Recorded classification |','| --- | --- |']
 for x in ledger:cl.append(f'| <span id="{x["id"]}"></span>{x["id"]} | {x["status"]} |')
 put('docs/wiki/claim-ledger.md',core('Historical Claim Register','These classifications are preserved from the predecessor; the corresponding assertion text is not republished or revalidated.\n\n'+table(cl)+'\n[JSONL register](../claims.jsonl).'))
-tl=[]
-for x in tp['entries']:tl.append(f'| <span id="{x["id"].lower()}"></span>{x["id"]} | {x["date"]} | {x["claim_status"]} |')
-put('docs/wiki/scientific-turning-points.md',core('Scientific Turning Points','Historical identifiers only; no unverified result is promoted.\n\n| ID | Date | Recorded classification |\n| --- | --- | --- |\n'+'\n'.join(tl)+'\n\n[Machine-readable turning-point register](../scientific-turning-points.json).'))
+areas=['Geometry','Recoverability','Consequential access']
+intro=('<div class="ra-tp-hero"><div><p class="ra-tp-eyebrow">Genesis Pin · evidence register</p><h2>What has the mathematics made necessary?</h2>'
+ '<p>Explore source-backed conditional findings, rejecting controls, and the experiments or derivations that would move them forward. The original ten identifiers are preserved; additional curated findings are included as their public sources are inspected.</p>'
+ '<div class="ra-tp-nav">'+''.join('<a href="#tp-area-'+str(i)+'">'+esc(a)+' <strong>'+str(sum(x['area']==a for x in tp['entries']))+'</strong></a>' for i,a in enumerate(areas))+'</div></div>'
+ '<div class="ra-tp-feature-metric"><strong>'+esc(featured['metric'])+'</strong><span>'+esc(featured['metric_label'])+'</span><a href="#'+esc(featured['id'].lower())+'">Featured: '+esc(featured['id'])+'</a></div></div>')
+overview=('<div class="ra-tp-overview"><div><strong>'+str(len(tp['entries']))+'</strong><span>source-backed turning points</span></div><div><strong>R27</strong><span>adopted working hypothesis</span></div><div><strong>R28</strong><span>proposed manuscript</span></div><div><strong>Open</strong><span>native physical initiation</span></div></div>')
+body=intro+'\n\n'+overview+'\n\n'+'**Evidence boundary.** These are scoped mathematics, source-reported calculations and counterexamples, not experimental findings or independent scientific acceptance. All claim classifications remain unchanged. Unsupported historical detail remains withheld; these newly written summaries cite inspected public research. [Revision 28 draft](https://github.com/proteinfoldingengine/WetLabEngine/pull/395) · [Machine-readable register](../scientific-turning-points.json).'+'\n\n'
+for i,area in enumerate(areas):
+ body+='<h2 id="tp-area-'+str(i)+'">'+esc(area)+'</h2>\n<div class="ra-tp-grid">' + ''.join(tp_card(x) for x in tp['entries'] if x['area']==area)+'</div>\n\n'
+put('docs/wiki/scientific-turning-points.md',front('Scientific Turning Points')+'# Scientific Turning Points\n\n'+body)
 def stamp(c):
  if c.get('datetime_mst'):return c['datetime_mst']
  if not c.get('time_mst'):return c['date']
@@ -261,7 +321,7 @@ These routes retain historical continuity even where their original detail remai
 '''
 idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
 put('docs/wiki/index.md',core('Historical Research Archive',idx))
-surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Turning point metadata','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
+surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Source-backed scientific turning points','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
 links='\n'.join(f'- [{v}](' + ('index.md' if k=='wiki/' else '../'+k) + ')' for k,v in surfaces.items())
 put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.\n\n'+links+'\n\n'+line))
 P('docs/claims.jsonl').write_bytes(P('claims/ledger.jsonl').read_bytes())
@@ -271,15 +331,15 @@ rowfile('docs/bot_comms.jsonl',events);pj('docs/bot_comms.json',{'schema':'retai
 commtext='\n'.join(f'{x["datetime_mst"]} {x["id"]} [{x["channel_type"]}]' for x in events)
 put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'\n')
 pj('docs/scientific-turning-points.json',tp)
-pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json'})
+pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
-search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]}
+search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]}
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}\n'
 put('docs/llms.txt',common)
 put('docs/llms-small.txt',common)
-put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Recovered historical investigations\n'+'\n'.join(x['id']+' '+x['title']+' — '+x['archive_classification']+' · '+BASE+'wiki/'+x['slug']+'/' for x in archive['entries'])+'\n\n## Historical communications metadata\n'+commtext+'\n')
+put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Recovered historical investigations\n'+'\n'.join(x['id']+' '+x['title']+' — '+x['archive_classification']+' · '+BASE+'wiki/'+x['slug']+'/' for x in archive['entries'])+'\n\n## Source-backed scientific turning points (independent scientific review pending)\n'+'\n'.join(x['id']+' ['+x['classification']+'] '+x['title']+' — '+x['result']+' Limits: '+x['does_not_show']+' '+BASE+'wiki/scientific-turning-points/#'+x['id'].lower() for x in tp['entries'])+'\n\n## Historical communications metadata\n'+commtext+'\n')
 put('docs/cite.txt','Retained Atlas. Public evidence snapshot.\n'+line+'\nSource-available for noncommercial research and evaluation only.\n')
 put('docs/cantos.txt','Read current public source metadata and scope boundaries first.\n'+resources+'\n')
 for k in ['c01-clocks','c09-retrieve']:put('docs/llms/'+k+'.txt',common)
