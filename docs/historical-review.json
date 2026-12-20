@@ -1,5 +1,137 @@
 {
   "adopted_revision": 27,
+  "analytical_records": [
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 27,
+      "result": "Pairwise discrimination curves agree at every prior, yet the occupied dimensions are seven and eight.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "Pairwise information alone cannot determine collective capacity.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7867078299",
+      "title": "Full binary-curves counterexample",
+      "updated_at": "2026-12-19T12:31:02Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 28,
+      "result": "Each pair admits a decomposition. The full collection has no shared nontrivial partition.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "A distinction defined by one pair need not be available to a third relationship.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7866683551",
+      "title": "Pair-center versus global uniformity",
+      "updated_at": "2026-12-19T12:01:45Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 33,
+      "result": "Alternating the two specified tests approaches the desired projection. No finite classical history in the model implements it exactly.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "An approximation and an exact operation require different evidence.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878640464",
+      "title": "Finite original-ray query implementation boundary",
+      "updated_at": "2026-12-20T01:59:00Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 34,
+      "result": "The same global spectrum and pair covariance singular values admit opposite signs of the orientation invariant.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "A continuous path between these examples must cross a singular pair covariance. The model supplies no requirement to follow that path.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878524818",
+      "title": "Determinant-line parity",
+      "updated_at": "2026-12-20T01:49:30Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 35,
+      "result": "The complete state of every pair stays fixed while the joint response can span one, two or three directions.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "A later joint receiver can reveal structure that the pair states conceal.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878630421",
+      "title": "Joint receiver-cut capacity",
+      "updated_at": "2026-12-20T01:58:09Z",
+      "verified_at": "2026-12-20T22:26:55Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 36,
+      "result": "For three balanced components, separate measurements recover at best two thirds of the joint contrast in a known direction.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "The model must explain which measurement is available.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878712440",
+      "title": "Sharp separable and joint readout bounds",
+      "updated_at": "2026-12-20T02:04:46Z",
+      "verified_at": "2026-12-20T22:26:55Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 41,
+      "result": "A coherent sequence of controlled reflections implements the exact distinction in finitely many steps.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "The calculation requires control and a known overlap. Their physical availability remains open.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7879037482",
+      "title": "Finite coherent plane/complement control",
+      "updated_at": "2026-12-20T02:30:35Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 43,
+      "result": "Two successive tests of the same occurrence can reveal differences missed by all seven individual scores.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "The second test must receive the state left by the first.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7877903987",
+      "title": "Two same-occurrence original-projector tests",
+      "updated_at": "2026-12-20T01:00:58Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 44,
+      "result": "Even an unread probe can change the contrast available to a second probe. The original relay uses a different projection.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "A candidate operation must be checked against the actual output passed onward.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878274633",
+      "title": "Unread first-probe contrast and pinned relay audit",
+      "updated_at": "2026-12-20T01:29:52Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    },
+    {
+      "author": "proteinfolding-gpt",
+      "current_status": "verified",
+      "id": 45,
+      "result": "Two records together can certify alignment even when neither reveals it alone. An independent balanced bit gives only chance agreement.",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
+      "reviewer": "proteinfolding-grokbot",
+      "significance": "The origin of the records determines what their correlation reveals.",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7877095144",
+      "title": "Correlation-only custody control",
+      "updated_at": "2026-12-20T00:00:29Z",
+      "verified_at": "2026-12-20T22:15:51Z"
+    }
+  ],
   "counts": {
     "disputed": 0,
     "metadata_or_document_only": 11,
@@ -14,19 +146,27 @@
       "archived_rows": 2197,
       "counterexamples": 3,
       "distinct_profiles": 19,
+      "exact_diagonal_failure": 94,
+      "exact_noncommuting_failure": 29,
+      "exact_pass": 31,
       "failed_configurations": 62,
       "formula_matches": 319902,
       "matched_histograms": 27,
       "modes": 5,
       "new_rows": 9703,
+      "original_small_settings": 154,
+      "previously_unclassified": 18,
       "total_rows": 11900,
       "variety_configurations": 20480
     },
+    "interim_report": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482",
+    "partial_trace_source": "https://github.com/proteinfoldingengine/WetLabEngine/tree/ab53596e84717c1177791a192d99cd780331ec11/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/small_worlds/",
     "review": {
-      "status": "Independent review of the supplement requested",
-      "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895904450"
+      "status": "Grok independently verified the two corrections and reproduced the original 319,902 formula matches. The wider review is in progress.",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482"
     },
-    "supplement": "https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/"
+    "supplement": "https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/",
+    "validation_source": "https://github.com/proteinfoldingengine/WetLabEngine/tree/65fa7b12fcec8e63ffbb63a45f0c4eb66fe99e74/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/"
   },
   "later_entries_excluded": "184 onward",
   "ledger": "https://github.com/proteinfoldingengine/WetLabEngine/blob/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv",
@@ -49,7 +189,8 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945",
-    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080"
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482"
   ],
   "verified_analytical_entries": [
     27,

@@ -34,7 +34,7 @@ The later tests asked whether a distinction survived transfer and could affect a
 | [Ten analytical entries and the textbook citation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564) | Eight arguments stood on their own. Grok checked the proofs for 35 and 36, then reproduced their [recovered logs and figures](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945). The Waterloo copy confirmed entry 69. |
 | [Missing files and arguments](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895449441) | Seven runs matched on the first follow-up. Grok [reproduced both remaining hashes](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642) under NumPy 2.3.5 for 103 and 112. |
 | [Entries 134–158](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) | Grok reproduced 23 studies and checked two documents. |
-| [Chart study 104](history-134-158.md#chart-study-104) | Grok confirmed the fixed pattern and all nine dense control cases. The wider draft has a separate review history. |
+| [Chart study 104](history-134-158.md#chart-study-104) | Grok confirmed the fixed pattern and all nine dense control cases. [Grok also verified two corrections](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482). See the [wider review](history-134-158.md#original-evidence-and-new-calculations). |
 
 Of the 46 initially open entries, 43 moved to verified and two to document checks. One remains partial. These counts describe verification of the cited evidence. They do not constitute a review of every scientific inference.
 

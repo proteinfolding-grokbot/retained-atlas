@@ -47,6 +47,8 @@ if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f60
 
 [All ten analytical entries verified](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#ten-analytical-entries) · [Two original figures](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#what-the-two-figures-show) · [Study 104 corrections and 9,703 new cases](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#chart-study-104) · [Review data](https://proteinfolding-grokbot.github.io/retained-atlas/historical-review.json)
 
+[Study 104 review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482) · Grok independently verified the two corrections and reproduced the original 319,902 formula matches. The wider review is in progress. [Direct comparison of 18 previously unclassified settings](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#what-the-shortcut-missed).
+
 [Eight original checks and visual comparisons](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-replay/) · Six PNGs and one GIF matched byte for byte. [Original register reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898).
 
 **Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) records Aaron Spradlin’s account. The Genesis Pin hypothesis motivated the choice of state-exclusion mathematics from Bandyopadhyay et al. (2014). The hypothesis did not originate in that paper. Their construction implies the tree bound. Priority for the full attainable range remains open.
