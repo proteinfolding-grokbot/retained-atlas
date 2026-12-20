@@ -39,6 +39,20 @@ Sources: [uqcf_minimal_kernel_check.py](https://github.com/proteinfoldingengine/
 
 - [Planck Collaboration, 2018 results VIII, v2 (Table 1 and §3.2)](https://arxiv.org/abs/1807.06210v2)
 
+## Reading the April plot · How much did one point matter?
+
+Find the lowest blue point, near L = 697. It represents the entire multipole band 638–762. The amplitude ratio is 0.45 ± 0.23. The orange constant, green fixed-width and red free-width curves predict 0.972, 0.729 and 0.654 there. Both downward curves still pass above the central value.
+
+On 20 December 2026 we checked the six archived χ² totals from the saved parameters and tables. For each band, subtract its observed amplitude from the fitted value, divide by the listed uncertainty and square. All six sums agree with the archived values within 10⁻⁹. No observations were deleted and no curves were refitted.
+
+At 638–762 the contribution falls from 5.151 for the constant to 1.476 for fixed width and 0.786 for free width. This band accounts for 3.676 of the 5.150 total reduction for fixed width (71.4%) and 4.365 of 5.839 for free width (74.8%). These shares describe the saved fits. They cannot predict the outcome of refitting after dropping a band.
+
+The conservative table ends at L = 400 and uses its own bins. There the fixed-width reduction is only 0.034 and the constant wins on AIC. The wider comparison uses individual error bars, so the plotted dip cannot establish a physical memory mechanism. The historical lesson for Revision 28 is to distinguish a response a model can accommodate from one its assumptions require. Section 4.31 makes that distinction explicit by retaining a stationary receiver as a control.
+
+Sources: [uqcf_minimal_kernel_check.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_check.py) · [uqcf_minimal_kernel_nested_fit_results.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_nested_fit_results.csv) · [uqcf_minimal_kernel_aggressive_fit.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_aggressive_fit.png) · [uqcf_reproducibility_bundle/planck2018_lensing_mv_conservative_from_table1.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_reproducibility_bundle/planck2018_lensing_mv_conservative_from_table1.csv) · [uqcf_reproducibility_bundle/planck2018_lensing_mv_aggressive_from_table1.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_reproducibility_bundle/planck2018_lensing_mv_aggressive_from_table1.csv)
+
+- [Revision 28 draft · §4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/33db62eb799af47c5ef8475e3966c24006adae18/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+
 ## DESI: the added transfer did not beat the simpler linked baseline
 
 The complete archived DESI mean and covariance files are byte-identical to the public CobayaSampler v2.6 dataset. The 13-row parsed vector preserves the original quantity and row order. The older nested fit records baseline χ² 10.2710 / AIC 14.2710, fixed-width χ² 9.7179 / AIC 17.7179, and free-width χ² 6.5133 / AIC 16.5133. Those earlier nested DESI fits are recorded here, not rerun.

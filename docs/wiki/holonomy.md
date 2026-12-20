@@ -14,6 +14,14 @@ The [March proposal and November 2026 audit](harper-coherence-archive.md) expose
 
 *November reconstruction of the March model. The dots are numerical calculations. The withdrawn hardware attribution is documented with the original audit.*
 
+## April 2026 · How much evidence was in the dip?
+
+The [original cosmology comparison](early-cosmology-bridge.md) tested whether adding a scale-dependent response improved a constant fit. The lowest point in the wider Planck range accounts for 71.4% of the decrease in χ² for the fixed-width curve. The conservative range favored the constant on AIC. The later DESI proxy also fit worse than its unchanged reference.
+
+[![Original April fit to Planck lensing amplitudes with the lowest point near L = 697 and three fitted curves](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_aggressive_fit.png)](early-cosmology-bridge.md)
+
+*The orange line is the constant comparison. The green and red curves allow a dip. This historical fit used individual band uncertainties. It left open why any such response should occur.*
+
 ## 15 May 2026 · What counts as usable information?
 
 [The five original recoverability figures](recoverability-framework.md) show why a positive score was insufficient. Hiding a repair cost still scored +0.276 even though every admissible example ranked higher. The later current test also failed to explain the motion. This distinction between accounting for capacity and explaining its use recurs in Revision 28.
