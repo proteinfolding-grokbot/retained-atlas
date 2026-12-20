@@ -41,6 +41,17 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
+if any(m.get('commit')=='2a9ff8bb263c324bb355a3a419fdc113e029b002' for m in manuscripts):
+    manuscript_refs += '''
+### Revision 28 · Reproduced calculations
+
+**4.13 · Which split preserves the same four states?** Several ways of dividing the system keep one part identical across all four inputs. For unequal strengths, requiring the same distance ratio on all six pairs selects the aligned split. Equal strengths fall outside this argument. The calculation leaves open which split a physical system would use. [Derivation and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/ea2ecad0bdedbdf2481ad8b00b08efca2b1c5898/ResearchHistory/UQCF-GEM/research/physical-bridge/complement-uniqueness/complement_uniqueness.md)
+
+**4.14 · When do local constraints conflict?** Each list admits 814 patterns of equal and unequal scores. Of 441,748 ordered pairs agreeing on whether the endpoints are tied, 55,090 exclude a common state. Every individual pattern still has a compatible partner. The conflict alone gives no rule for initiating a change. [Census and proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/209acae05b6bac8d37926a26b3fc80bb2126887c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/QUALITATIVE_JOINT.md)
+
+All three verification scripts reproduced their archived outputs on 20 December 2026. Independent scientific review remains pending. [Verification record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7887253459)
+'''
+
 hyp='**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.'
 # Source-backed turning point views. The record content and numeric labels
 # are shared by HTML, search and the machine-readable register.
