@@ -91,7 +91,7 @@ The later V798 current test explains the remaining gap. Even a successful accoun
 
 Sources: [Einstein Phase 1/V822_peer_review_packet/V798_RECOVERABILITY_CURRENT_TEST.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/V822_peer_review_packet/V798_RECOVERABILITY_CURRENT_TEST.md) · [V555/v555_defect_aggregate.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/V555/v555_defect_aggregate.csv) · [V555/v555_full_stack_aggregate.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/V555/v555_full_stack_aggregate.csv) · [v549_theorem_boundary_update_bundle/v547_selective_fragility_consolidated_outputs/v547_consolidated_selective_fragility_summary.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/v549_theorem_boundary_update_bundle/v547_selective_fragility_consolidated_outputs/v547_consolidated_selective_fragility_summary.csv)
 
-- [Revision 28 draft · §§4.30–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/0bbba8bc0fd397ce221f1743968d87bbffaabc3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+- [Revision 28 draft · §§4.30–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/5fc66172e1718c452fe3368a7f423d41ba70cf3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
 
 ## Original manuscripts, code, data and visuals
 
