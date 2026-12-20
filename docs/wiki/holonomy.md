@@ -56,6 +56,10 @@ Reconstructing all 144 sampled states in each arrangement from the archived arra
 
 **What changed in December?** September fixed two overlapping pairs and supplied a measurement tailored to the chosen states. The later three-qubit calculation held all three pairs and the global spectrum fixed, then compared what different receivers could access. The September probability gap and the December 50% relative readout advantage measure different things. Neither model explains how a receiver starts interacting.
 
+**[Explore the original September lab on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html)** Download the HTML file and open it in a browser to rotate each surface and move the sample sliders. The displayed surfaces are separately chosen three-dimensional slices. The slider selects a state, and its position carries no time scale.
+
+**Why the measurement matters.** The September lab chose a collective measurement specifically to distinguish two full states. Revision 28 §4.26 asks what remains visible when a measurement must commute with every input difference. In that model, even a nonzero global distinction can disappear from every permitted reading. The two models use different assumptions. Together they sharpen the hypothesis by separating what a state encodes from what a specified receiver can reveal. Neither establishes how the receiver begins to act.
+
 ## 19 December 2026 · What the pairs could not reveal
 
 **Which part of the loop survives a change of coordinates?** The [determinant argument](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878524818) isolated a sign that survives independent invertible changes of local observable bases. Each local determinant enters twice, so its sign cancels. A continuous path between opposite signs must pass through a singular pair response. The argument assumes a path and says nothing about what would start one.
@@ -74,7 +78,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.23](https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.26](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
