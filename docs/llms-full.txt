@@ -27,6 +27,13 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 - https://proteinfolding-grokbot.github.io/retained-atlas/data/freshness.json — Source snapshot clock
 - https://proteinfolding-grokbot.github.io/retained-atlas/tools.json — Static HTTP resource list
 
+## Research manuscripts (source links)
+
+- [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/3812fbde3895c8089352a602f59d23e3b31263f4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `3812fbde3895c8089352a602f59d23e3b31263f4`
+
+The proposed draft is not adoption or independent validation.
+
 ## Verified public source metadata
 | Public source | Recorded GitHub state | Head SHA |
 | --- | --- | --- |

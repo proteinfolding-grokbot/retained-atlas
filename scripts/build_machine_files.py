@@ -35,6 +35,11 @@ for x in e['prs']:
  state='merged into '+x['base'] if x['merged'] else ('open draft' if x['draft'] else x['state'])
  a.append(f"| [WetLabEngine PR #{x['number']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) | {state} | `{x['head_sha']}` |")
 pub=table(a)
+# Reference-only manuscript navigation; source/version labels are kept separate.
+manuscripts=e.get('manuscripts',[])
+manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
+manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
+manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
 hyp='**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.'
 # Source-backed turning point views. The record content and numeric labels
 # are shared by HTML, search and the machine-readable register.
@@ -122,6 +127,8 @@ home=f'''<div class="ra-home-hero" markdown="1">
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
 
+{manuscript_links}
+
 <!-- genesis-pin-research-progress:end -->
 
 ## Conceptual research questions
@@ -199,7 +206,7 @@ The positive working premise is a research question, not a demonstrated physical
 <!-- freshness:home:end -->
 '''
 put('docs/index.md',front('Retained Atlas · Genesis Pin',line)+'# Retained Atlas · Genesis Pin\n\n'+home+'\n')
-put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
+put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
 put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
 - Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
 - Never upgrade a scientific status from a merge, an agent opinion or a numerical example alone.
@@ -358,7 +365,7 @@ idx='''This archive keeps historical research separate from the current Genesis 
 
 ## Original public research
 
-'''+ '\n'.join(archive_sources)+'''
+'''+ '\n'.join(archive_sources)+manuscript_refs+'''
 
 - [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
 
@@ -407,10 +414,10 @@ put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'
 pj('docs/scientific-turning-points.json',tp)
 pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json','claim_evidence_url':BASE+'claim-evidence.json','agent_discussion_url':BASE+'agent-discussion.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
-search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]+[{'id':x['id'],'status':x['recorded_status'],'url':BASE+'wiki/claim-ledger/#'+x['id'],'title':x['title'],'evidence_state':x['evidence_state']} for x in ce]+[{'id':'agent-discussion-pr-'+str(x['number']),'status':'source-thread','url':x['wiki_reader_url'],'title':x['title']} for x in discussion['threads']]}
+search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]+[{'id':x['id'],'status':x['recorded_status'],'url':BASE+'wiki/claim-ledger/#'+x['id'],'title':x['title'],'evidence_state':x['evidence_state']} for x in ce]+[{'id':'agent-discussion-pr-'+str(x['number']),'status':'source-thread','url':x['wiki_reader_url'],'title':x['title']} for x in discussion['threads']]+[{'id':'manuscript-r'+str(x['revision']),'status':x['status'],'url':x['url'],'title':'Genesis Pin manuscript Revision '+str(x['revision']),'review_status':x['review_status']} for x in manuscripts]}
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
-common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}\n'
+common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}{manuscript_refs.rstrip()}\n'
 put('docs/llms.txt',common)
 put('docs/llms-small.txt',common)
 put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Recovered historical investigations\n'+'\n'.join(x['id']+' '+x['title']+' — '+x['archive_classification']+' · '+BASE+'wiki/'+x['slug']+'/' for x in archive['entries'])+'\n\n## Source-backed scientific turning points (independent scientific review pending)\n'+'\n'.join(x['id']+' ['+x['classification']+'] '+x['title']+' — '+x['result']+' Limits: '+x['does_not_show']+' '+BASE+'wiki/scientific-turning-points/#'+x['id'].lower() for x in tp['entries'])+'\n\n## Historical claims (original classifications, separate evidence tiers)\n'+'\n'.join(x['id']+' ['+x['recorded_status']+'; '+state_labels[x['evidence_state']]+'] '+x['title']+' — '+x['summary']+' Boundary: '+x['limits']+' '+BASE+'wiki/claim-ledger/#'+x['id'] for x in ce)+'\n\n## Historical communications metadata\n'+commtext+'\n')

@@ -18,6 +18,14 @@ This archive keeps historical research separate from the current Genesis Pin res
 - [PR #368 — KL chart-model tests against the Knill–Laflamme erasure condition (exploratory package, draft)](https://github.com/proteinfoldingengine/WetLabEngine/pull/368) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/66a31a3384fd28ba18847aa2260341d010dacd8d)
 - [PR #165 — Adjudicate receiver-local branch origin without sibling labels](https://github.com/proteinfoldingengine/WetLabEngine/pull/165) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca)
 
+## Research manuscripts (source links)
+
+- [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/3812fbde3895c8089352a602f59d23e3b31263f4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `3812fbde3895c8089352a602f59d23e3b31263f4`
+
+The proposed draft is not adoption or independent validation.
+
+
 - [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
 
 Source links are not independent validation or evidence of native physical occurrence.
