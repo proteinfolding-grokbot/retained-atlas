@@ -63,7 +63,7 @@ lower bound on maximum trace distance
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
 
-[Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/97b276f0701d8863b896b5003557f7683c79b319/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+[Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/74643ca48b9b0cc2b23447edc8ae27cd78f104a2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
 
 <!-- genesis-pin-research-progress:end -->
 

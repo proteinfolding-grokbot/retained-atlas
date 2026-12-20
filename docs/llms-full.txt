@@ -30,7 +30,7 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/97b276f0701d8863b896b5003557f7683c79b319/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `97b276f0701d8863b896b5003557f7683c79b319`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/74643ca48b9b0cc2b23447edc8ae27cd78f104a2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `74643ca48b9b0cc2b23447edc8ae27cd78f104a2`
 
 The proposed draft is not adoption or independent validation.
 
@@ -46,7 +46,7 @@ A new record requires redistribution across overlapping comparisons [not-claimed
 A phase contrast cannot disappear from both complementary descriptions [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0015
 Collective phase geometry forces linked deductions [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0017
 Genesis Pin manuscript Revision 27 [adopted working hypothesis] · https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md
-Genesis Pin manuscript Revision 28 [proposed draft; not adopted] · https://github.com/proteinfoldingengine/WetLabEngine/blob/97b276f0701d8863b896b5003557f7683c79b319/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md
+Genesis Pin manuscript Revision 28 [proposed draft; not adopted] · https://github.com/proteinfoldingengine/WetLabEngine/blob/74643ca48b9b0cc2b23447edc8ae27cd78f104a2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md
 Original agent discussion PR #111 [source-thread] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/agent-discussion/?part=111
 Original agent discussion PR #284 [source-thread] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/agent-discussion/?part=284
 
