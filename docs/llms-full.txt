@@ -39,6 +39,7 @@ AR-0003 From retained-order geometry to higher-order information (V1638, V1686, 
 AR-0004 Recoverability Framework — accessible reserve, constrained geometry and failed closure — Restricted — historical conditional synthetic models and negative result · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/recoverability-framework/
 AR-0005 ToI / UQCF-GEM origins — coherence, entropy and emergent order (2024–25) — Historical exploratory public statements — not scientifically validated · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/toi-toe-2025/
 AR-0006 Origin Law / Phase-N — the historical ε* proposal (2025–26) — Historical exploratory public statements — not scientifically validated · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/origin-law/
+AR-0007 Early UQCF-GEM cosmology bridge — the April 2026 reproducibility and correction record — Restricted — historical effective model, data-facing proxies, reproduced numerical fits and corrections · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/early-cosmology-bridge/
 
 ## Historical communications metadata
 2026-10-18T13:29:00-07:00 2026-10-18-wiki-pr1-checks [pr-event]
