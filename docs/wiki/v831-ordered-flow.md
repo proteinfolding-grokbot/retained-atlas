@@ -14,6 +14,8 @@ In the animation two centers travel along prescribed paths. The research questio
 
 ## How to read the replay
 
+The May README records a correction to the interpretation of the image. It explicitly removes the earlier “quantum spin” and physical-time claims. The revised code computes two separate quantities, the winding of an angle and the circulation of a flow. This is why the two readouts need to be inspected together.
+
 **December replay from the May code · 90 frames · 4.5 seconds**
 
 <video controls playsinline preload="metadata" poster="../../assets/history/v831/replay/v831_full_stack_accessibility_flow.png" aria-label="Reconstructed V831 ordered slices with phase, curvature, flow and a diagnostic loop" style="width:100%;height:auto" src="../../assets/history/v831/replay/v831_full_stack_accessibility_flow.mp4"></video>

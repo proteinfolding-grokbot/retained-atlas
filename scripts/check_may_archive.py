@@ -101,6 +101,14 @@ def check923(root):
     assert sorted(sizes.values()) == [10, 24, 168, 200, 438]
     for prefix, expected in [("active_or_structured", [54, 172, 212]), ("initial_basin_no_motion", [16, 64, 120])]:
         assert sorted(Counter(x["true_class"] for x in rows if x[q].startswith(prefix)).values()) == expected
+    # December control. Collapse only the two outside categories.
+    outside = [x for x in rows if x["endpoint_E_basin"] == "False"]
+    assert Counter((x[q], x["source_family"]) for x in outside) == {
+        ("structured_origin_failed_basin_observable", "structured_source"): 10,
+        ("outside_basin_rejected_observable", "rejected_or_broken_source"): 164,
+        ("outside_basin_rejected_observable", "active_source"): 4,
+    }
+    merged_scores = defaultdict(list)
     scores = defaultdict(list)
     signatures = set()
     for part in read(proof / "v923_all_source_role_partitions.csv"):
@@ -108,13 +116,19 @@ def check923(root):
         labels = [mapping[f] for f in families]
         signatures.add(tuple(labels.index(t) for t in labels))  # Ignore symbol names.
         groups = defaultdict(Counter)
+        combined = defaultdict(Counter)
         for x in rows:
             groups[x[q], mapping[x["source_family"]]][x["true_class"]] += 1
+            category = x[q] if x["endpoint_E_basin"] == "True" else "all_outside"
+            combined[category, mapping[x["source_family"]]][x["true_class"]] += 1
+        merged_scores[len(set(labels))].append(len(rows) - sum(max(c.values()) for c in combined.values()))
         errors = len(rows) - sum(max(c.values()) for c in groups.values())
         assert errors == int(part["false_cases"]) and len(set(labels)) == int(part["symbol_count"])
         scores[len(set(labels))].append(errors)
     assert len(signatures) == 15 and [len(scores[n]) for n in range(1, 5)] == [1, 7, 6, 1]
     assert [min(scores[n]) for n in range(1, 5)] == [312, 70, 0, 0] and scores[3].count(0) == 1
+
+    assert [min(merged_scores[n]) for n in range(1, 5)] == [322, 70, 0, 0]
 
     # December audit. Compare the first 26 original fields except mode, with no rounding.
     keys = list(rows[0])[:26]

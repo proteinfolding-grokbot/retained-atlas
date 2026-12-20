@@ -50,6 +50,20 @@ The 70-error bound applies to the five-category summary. The 60 rows in the Dece
 Sources: [v923_​all_​source_​role_​partitions.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/v923_full_stack_source_role_closure_proof/outputs/v923_all_source_role_partitions.csv) · [v923_​observable_​quotient_​only_​collision_​groups.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/v923_full_stack_source_role_closure_proof/outputs/v923_observable_quotient_only_collision_groups.csv) · [v923_​full_​stack_​source_​role_​closure_​proof.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/v923_full_stack_source_role_closure_proof/v923_full_stack_source_role_closure_proof.py)
 
 
+## Did the five observation categories already reveal a source clue?
+
+**December control on the archived table.** One category explicitly names a structured origin. All ten entries in it are structured sources outside the accepted region. The other outside category contains 164 rejected or broken sources and four active sources. To check how much that separation mattered, we combined those 178 rows into one category, left the other records alone and repeated all 15 groupings.
+
+| Categories in the saved records | No added label | Best two labels | Best three labels | Best four labels |
+| --- | ---: | ---: | ---: | ---: |
+| Original five | 312 errors | 70 | 0 | 0 |
+| Four after combining the outside cases | 322 errors | 70 | 0 | 0 |
+
+The extra category accounted for ten correct answers in the simplest comparison. The minimum of three labels survived this change because the other two groups still required three answers apiece. The control removes one particular source clue. The records still use supplied families and classification rules.
+
+Sources: [v923_​ternary_​endpoint_​scores.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/v923_full_stack_source_role_closure_proof/outputs/v923_ternary_endpoint_scores.csv) · [v923_​all_​source_​role_​partitions.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/v923_full_stack_source_role_closure_proof/outputs/v923_all_source_role_partitions.csv)
+
+
 ## What the hypothesis still needed
 
 The source role resolved the ambiguity once the experimenter supplied it. A physical account must explain what retains that distinction and how another operation gains access to it. [V925](v925-role-controls.md) asked what happens when the label changes or the reader encounters a new category.
