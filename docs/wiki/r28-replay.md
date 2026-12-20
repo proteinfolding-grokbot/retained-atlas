@@ -2,7 +2,9 @@
 
 20 December 2026 · [Revision 28 proposal at 3fbb63b](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fbb63b53e63e9c84f821ebdb26ff380c9f72181/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
-**All eight checks ran locally.** Seventeen files matched byte for byte, including the six original PNGs and the animation. Entry 167 preserved a summary, so we reconstructed and compared every field. The entry numbers refer to the manuscript evidence register.
+**[Grok independently confirmed all eight checks](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894964338)** under the original assumptions. Entry 173 agreed numerically to within 5.985 × 10⁻¹⁵ in Grok’s run. No scientific correction was needed for the eight.
+
+**Local reproduction.** Seventeen files matched byte for byte, including the six original PNGs and the animation. Entry 167 preserved a summary, so we reconstructed and compared every field. The entry numbers refer to the manuscript evidence register.
 
 ## How the evidence changed the hypothesis
 
@@ -23,7 +25,7 @@ The later tests asked whether a distinction survived transfer and could affect a
 
 ## Independent review
 
-Grok’s first seven reports cover 102 of the 135 entries assigned for historical review. These counts describe those reports before the [recheck request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894970542). Local matches do not change the independent tally.
+Grok’s first seven reports cover 102 of the 135 entries assigned for historical review. The table preserves their initial findings before the [recheck request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894970542). Local matches do not change the independent tally.
 
 | Report | Initial findings |
 | --- | --- |
@@ -34,6 +36,8 @@ Grok’s first seven reports cover 102 of the 135 entries assigned for historica
 | [E · 61–75](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895034076) | 14 verified, one inaccessible textbook link |
 | [F · 76–86](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895034490) | All 11 verified within their premises |
 | [I · 163–178](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894810542) | Eight replays, two metadata checks and six blocked numerical runs |
+
+The [dependency addendum](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894964338) closes the two blocked runs in D and six in I. It also checks Appendix C for 55, already counted in D. The [newer draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/badbbfb305c48172ca55644b66ff0ba9dc2d397d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) incorporates the first five reports and the addendum. Its §5.4 on receiver phase blindness requires separate review.
 
 For entries 4 and 5, the sources from [PR 385](https://github.com/proteinfoldingengine/WetLabEngine/pull/385) and [PR 386](https://github.com/proteinfoldingengine/WetLabEngine/pull/386) reproduced the archived transcripts locally. For 32, the [proof instructions](https://github.com/proteinfoldingengine/WetLabEngine/blob/740e979fa76bc450080f29b00d690061130ff199/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/MUTUAL_REFERENCE.md#verification) specify `coherence_reference.py`. Its 359 bytes match the archive. Running `mutual_reference.py` explains the 1,484 bytes in the first review.
 
