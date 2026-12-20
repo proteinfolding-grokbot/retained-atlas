@@ -30,7 +30,7 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/f39d31711bff51fb44cbc6de8b78bca0c0fe7230/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `f39d31711bff51fb44cbc6de8b78bca0c0fe7230`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/31fb708db67076ffdc577f9968d9f86ea57c034f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `31fb708db67076ffdc577f9968d9f86ea57c034f`
 
 The proposed draft is not adoption or independent validation.
 
@@ -52,9 +52,11 @@ All three verification scripts reproduced their archived outputs on 20 December 
 
 **[4.18 · A shared direction can remain inactive](https://github.com/proteinfoldingengine/WetLabEngine/blob/74ec056c41aee6f7cec0c8a86968bd6163d183aa/ResearchHistory/UQCF-GEM/research/physical-bridge/shared-direction/shared_direction.md)** Every nonzero contrast identifies the same oriented direction, yet its expectation is zero for every original state. At the original scale, the common expectation can range from −1/4 to 3/4. It must become positive above 4/3 of the starting scale. Nothing in this calculation compels that expansion or initiates an interaction.
 
+**[4.19 · Can four states force an imbalance?](https://github.com/proteinfoldingengine/WetLabEngine/blob/e72cdff2b9d67ffb4f20e392e76a3e8b2cda22bb/ResearchHistory/UQCF-GEM/research/physical-bridge/forced-imbalance/forced_imbalance.md)** Every triple permits balance. At the supplied strengths, the four states together restrict the common imbalance to approximately 0.04068–0.64335. Halving all strengths restores balance. The imbalance is shared by all inputs, so it cannot identify the state or explain what initiates a change.
+
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
-All four scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
+All five scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
 
 ### From three-qubit loops to collective compatibility
 
