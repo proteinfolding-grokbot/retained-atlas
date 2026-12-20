@@ -51,7 +51,7 @@ The conservative table ends at L = 400 and uses its own bins. There the fixed-wi
 
 Sources: [uqcf_minimal_kernel_check.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_check.py) · [uqcf_minimal_kernel_nested_fit_results.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_nested_fit_results.csv) · [uqcf_minimal_kernel_aggressive_fit.png](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_minimal_kernel_aggressive_fit.png) · [uqcf_reproducibility_bundle/planck2018_lensing_mv_conservative_from_table1.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_reproducibility_bundle/planck2018_lensing_mv_conservative_from_table1.csv) · [uqcf_reproducibility_bundle/planck2018_lensing_mv_aggressive_from_table1.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/uqcf_reproducibility_bundle/planck2018_lensing_mv_aggressive_from_table1.csv)
 
-- [Revision 28 draft · §4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/a1dc0978dcebecc04d9c08b9b56bbf67c7e0e570/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+- [Revision 28 draft · §4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/85178fb9b770b9d08724e59dd888ac4f0b27cd9c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
 
 ## DESI: the added transfer did not beat the simpler linked baseline
 
