@@ -29,6 +29,7 @@ nav:
   - Operating protocol: wiki/research-agent-operating-protocol.md
   - AI access: wiki/ai-participate.md
   - Historical research archive: wiki/index.md
+  - Scientific history of discovery: wiki/collective-capacity-lineage.md
 validation:
   links: {not_found: warn, unrecognized_links: info, anchors: warn}
   nav: {omitted_files: info}

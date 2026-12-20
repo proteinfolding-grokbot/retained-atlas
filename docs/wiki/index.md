@@ -76,6 +76,7 @@ These routes retain historical continuity even where their original detail remai
 - [c3-governor](c3-governor.md)
 - [causal-stack](causal-stack.md)
 - [claim-ledger](claim-ledger.md)
+- [collective-capacity-lineage](collective-capacity-lineage.md)
 - [compatibility-lab](compatibility-lab.md)
 - [critical-path](critical-path.md)
 - [dorau-much](dorau-much.md)
