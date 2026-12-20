@@ -6,6 +6,14 @@ title: From three-qubit loops to collective readout
 
 How much can we learn about a three-part system by studying its pairs? The first experiments assembled a geometric loop from pair responses. A later example held every pair fixed and asked what a joint receiver could still distinguish.
 
+## December 2024 to March 2025 · Which observation would test the idea?
+
+The [Theory of Integration posts and three original images](toi-toe-2025.md) linked coherence, entropy and emergent order. By January the proposal included curves for a mass proxy. In March it reported lensing residuals. The distinction matters. A plotted agreement can suggest what to test, but assessing the claim requires the measurements, uncertainties and comparison rule.
+
+[![January 2025 comparison of intracluster light mass proxy and redshift](../assets/history/1884979903436931451.jpg)](toi-toe-2025.md)
+
+*The January comparison put a proposed response next to an alternative. Its underlying validation remains unverified.*
+
 ## March 2025 · Can a spectrum predict a lifetime?
 
 The [March proposal and November 2026 audit](harper-coherence-archive.md) exposed a missing assumption. At 100 μs the same pair of energy modes retained anywhere from 13.5% to 100% of the starting phase contrast across four supplied rates. The spectrum alone could not choose the rate. That distinction matters for the later receiver question. What must we specify about an interaction before we can predict an observable consequence?
@@ -13,6 +21,10 @@ The [March proposal and November 2026 audit](harper-coherence-archive.md) expose
 [![The November audit shows one spectrum and four phase contrast curves for the selected modes](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/b09808acf6aac33e6385c4956253b130420a3059/ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit/comparison.png)](harper-coherence-archive.md)
 
 *November reconstruction of the March model. The dots are numerical calculations. The withdrawn hardware attribution is documented with the original audit.*
+
+## October 2025 · What would mark a transition?
+
+The [Origin Law posts and original discussion clips](origin-law.md) proposed a common threshold for irreversibility. The displayed expression has units of inverse time under the stated interpretation. Comparing it with a dimensionless threshold needs another step. This history motivates separating the definition of a detectable change from a mechanism that makes it happen.
 
 ## April 2026 · How much evidence was in the dip?
 
@@ -108,7 +120,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/33db62eb799af47c5ef8475e3966c24006adae18/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/5dcf996e9566a20a718e2830cbe5420c1fcfec63/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
