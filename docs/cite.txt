@@ -1,3 +1,3 @@
 Retained Atlas. Public evidence snapshot.
 Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d59db1 (2026-12-19T03:59:11-07:00); WetLabEngine main be1ab286; research tip 10d78b8f (research branch, not on main). v15.03 release compile date 2026-10-10. scientific_breakthrough: false. Pillar 3 open. Not a completed Theory of Everything.
-Source-available for noncommercial research and evaluation only.
+All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.
