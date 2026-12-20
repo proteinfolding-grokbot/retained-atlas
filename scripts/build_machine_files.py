@@ -329,9 +329,7 @@ home=f'''<div class="ra-home-hero" markdown="1">
 
 **[How the 33 studies fit Revision 28](wiki/r28-followups.md)** · [Scientific review of the working copy](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896874252)
 
-**[From stored capacity to a consequential interaction](wiki/research-ladder.md)** · 30 restored pages · [Original qubit film](wiki/v1241-closure.md) · [A vanished mark redirected a write](wiki/receiver-drafts-2026-12-04.md)
-
-**[From stored capacity to a consequential interaction](wiki/research-ladder.md)** · 30 restored pages · [Original qubit film](wiki/v1241-closure.md) · [A vanished mark redirected a write](wiki/receiver-drafts-2026-12-04.md)
+**[From stored capacity to a consequential interaction](wiki/research-ladder.md)** · 44 restored pages · [Original record film](wiki/v1512-history.md) · [Six event orders](wiki/v1513-events.md) · [A vanished mark redirected a write](wiki/receiver-drafts-2026-12-04.md)
 
 **Historical Research Archive · 20 December 2026** · [All ten arguments verified](wiki/history-134-158.md#ten-analytical-entries) · [Original figures](wiki/history-134-158.md#what-the-two-figures-show) · [Study 104 corrections](wiki/history-134-158.md#chart-study-104) · [183 entries reviewed · no open checks](wiki/r28-replay.md#independent-review)
 
@@ -417,7 +415,7 @@ The positive working premise is a research question, not a demonstrated physical
 <!-- freshness:home:end -->
 '''
 put('docs/index.md',front('Retained Atlas · Genesis Pin',line)+'# Retained Atlas · Genesis Pin\n\n'+home+'\n')
-put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[30 restored pages · From stored capacity to a consequential interaction](research-ladder.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [The original films](v1241-closure.md)\n\n[30 restored pages · From stored capacity to a consequential interaction](research-ladder.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [The original films](v1241-closure.md)\n\n[May · Five histories, one endpoint](v997-genesis-pin-audit.md) · [From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
+put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[44 restored pages · From stored capacity to a consequential interaction](research-ladder.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [Record film](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md)\n\n[May · Five histories, one endpoint](v997-genesis-pin-audit.md) · [From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
 put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
 - Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
 - Never upgrade a scientific status from a merge, an agent opinion or a numerical example alone.
@@ -653,13 +651,7 @@ idx='''<div class="ar-library" markdown="1">
 
 **History of discovery**
 
-[Explore 30 restored pages](research-ladder.md) · [Watch the original qubit animation](v1241-closure.md) · [Compare the galaxy curves](great-grok-challenge.md)
-
-[![Original qubit closure check](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_verification.png)](v1241-closure.md)
-
-The supplied rotation preserves a bracket identity. The broken control reveals the difference.
-
-[Explore 30 restored pages](research-ladder.md) · [Watch the original qubit animation](v1241-closure.md) · [Compare the galaxy curves](great-grok-challenge.md)
+[Explore 44 restored pages](research-ladder.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 
 [![Original qubit closure check](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_verification.png)](v1241-closure.md)
 
