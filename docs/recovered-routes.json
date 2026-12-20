@@ -1,0 +1,354 @@
+{
+  "source_snapshot": "be1ab2865e82cd16857f0a189c75f201cde45577",
+  "scope": "Reconstructed public accounts of selected results on existing routes. These pages overlap the historical investigations register. Earlier classifications are unchanged.",
+  "routes": [
+    {
+      "slug": "retained-atlas",
+      "title": "When can an atlas repair itself?",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/RETAINED_ATLAS_CAPACITY_LAW_REPORT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/retained_atlas_capacity_law_proof.py"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/retained_atlas_animation.gif"
+      ]
+    },
+    {
+      "slug": "battery-atlas",
+      "title": "What can a disturbance reveal about recovery?",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/battery/REALWORLD_TO_SYNTHETIC_BRIDGE_REPORT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/battery/BatterTest.py"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "restricted-bridge",
+      "title": "Which part of a correction follows the old error?",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/finalized_restricted_bridge_theorem_note.md",
+        "quadratic-rg.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/restricted_bridge_fractal_growth.gif"
+      ]
+    },
+    {
+      "slug": "quadratic-rg",
+      "title": "Why a successful first step failed to repeat",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/renormalization_closure_note_positive_one_step_negative_repeated.md",
+        "restricted-bridge.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "c3-governor",
+      "title": "Can earlier history predict a failure the snapshot misses?",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_retained_information_state_research_bundle/04_c3_falsifier_note.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_retained_information_state_research_bundle/08_c3_README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_retained_information_state_research_bundle/09_formal_theorem_note.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "great-grok-challenge",
+      "title": "Three galaxy curves tested outside their fitting sets",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/sparc_bridge_iter8_leave_one_out/leave_one_out_summary.csv",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/sparc_bridge_challenge_push_iter7/iter7_param_summary.csv",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/bridge_prediction_curve/prediction_curve_summary.csv"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/sparc_bridge_iter8_leave_one_out/NGC2403_holdout_overlay.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/sparc_bridge_iter8_leave_one_out/NGC3198_holdout_overlay.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/sparc_bridge_iter8_leave_one_out/NGC6503_holdout_overlay.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/great_grok_challenge_bridge_sparc_holdout_pack/bridge_prediction_curve/prediction_residual_curves.png"
+      ]
+    },
+    {
+      "slug": "v1241-closure",
+      "title": "V12.41 · A qubit identity and a deliberately broken control",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/docs/superpowers/specs/2026-09-10-v1241-public-simulation-design.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_diagnostics.csv",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_run.log",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation.mp4",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/uqcf_v1241_public_sim.py"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_verification.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation.gif"
+      ]
+    },
+    {
+      "slug": "compatibility-lab",
+      "title": "Two indistinguishable pairs can conceal different wholes",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/SIMULATION_REPORT.md",
+        "quantum-compatibility-lab.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_completion_A.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_completion_B.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_global_purity.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png"
+      ]
+    },
+    {
+      "slug": "recoverability",
+      "title": "How much of a reserve can actually be used?",
+      "group": "Origins and tests",
+      "evidence": [
+        "recoverability-framework.md",
+        "v811-accessibility.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/v541_final_theorem_bundle/V541_conformal_recoverability_flow_infographic.png"
+      ]
+    },
+    {
+      "slug": "genesis-pin",
+      "title": "Which history counts when five reach the same endpoint?",
+      "group": "Origins and tests",
+      "evidence": [
+        "v995-first-record.md",
+        "v997-genesis-pin-audit.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%204/v997_genesis_pin_publication_audit/v997_genesis_pin_outputs/v997_genesis_pin_final_frame.png"
+      ]
+    },
+    {
+      "slug": "quantum",
+      "title": "What a spectrum leaves undecided",
+      "group": "Origins and tests",
+      "evidence": [
+        "harper-coherence-archive.md",
+        "v1241-closure.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/b09808acf6aac33e6385c4956253b130420a3059/ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit/comparison.png"
+      ]
+    },
+    {
+      "slug": "may-2026-ladder",
+      "title": "May · From repair capacity to access",
+      "group": "Origins and tests",
+      "evidence": [
+        "v498-retained-geometry.md",
+        "v513-usable-reserve.md",
+        "v724-restoration-test.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/retained_atlas_animation.gif"
+      ]
+    },
+    {
+      "slug": "june-2026-substrate",
+      "title": "June · Could a path carry information beyond its parts?",
+      "group": "Origins and tests",
+      "evidence": [
+        "l3-l4-retained-recombination.md",
+        "v1688-directed-transport.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%208%20v1638_full_stack_retained_bridge_l123_package/v1638_full_stack_retained_bridge_l123/static_full_stack_claimsafe.png"
+      ]
+    },
+    {
+      "slug": "falsification",
+      "title": "Three ways to test a proposed dependency",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_retained_information_state_research_bundle/09_formal_theorem_note.md",
+        "great-grok-challenge.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "representation-gap",
+      "title": "When a summary drops the distinction that matters",
+      "group": "Origins and tests",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/renormalization_closure_note_positive_one_step_negative_repeated.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/SIMULATION_REPORT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/229"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-cover-2026-11-25",
+      "title": "11-25 · One deletion left two different records",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/158",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/544c79e80c27f7e1129642c783f48fff9092ce22/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/receiver_event_order/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/544c79e80c27f7e1129642c783f48fff9092ce22/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-11-26",
+      "title": "11-26 · The address agreed, the contents differed",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/169",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/59944c623217b7bc4b78573b9b16e3723a10ea25/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/receiver_event_order/equal_population_receiver_writes/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/d634420482b634c6d23304ae63be7a190561e5a0/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-11-27",
+      "title": "11-27 · One operation enabled another",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/181",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/48eb8b7faa7b06b8d0ed731999d980e65ad31710/ResearchHistory/UQCF-GEM/research/physical-bridge/archived_generated_balance/FINDING.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/93a474b7c67de21f80a7f6ca04ffc92ccb65a901/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-11-28",
+      "title": "11-28 · The negative result that exposed the role of priority",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/185",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/d57ccd315e9b3000591ef4f0cd00651e457660dd/ResearchHistory/UQCF-GEM/research/physical-bridge/archived_native_receiver_cycle/source_only_continuation/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/d57ccd315e9b3000591ef4f0cd00651e457660dd/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-11-30",
+      "title": "11-30 · Which edit makes another possible?",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/191",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/57f1af8cd95c878d4102c103eddef7e4411045cd/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/57f1af8cd95c878d4102c103eddef7e4411045cd/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-01",
+      "title": "12-01 · A vacancy used after the first anchor",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/212",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/76cf0d7283c8dc1036b63a1c4d1fbb875233f752/ResearchHistory/UQCF-GEM/research/physical-bridge/first_anchor_vacancy/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/e3e78a7deac81feb62bdae3437532928d8e68b3d/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-02",
+      "title": "12-02 · How much history must a predictor keep?",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/225",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-03",
+      "title": "12-03 · Two of six orders produced a remote edit",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/227",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/a0075c01e25ea55f22b5851b478c87d203d5e243/ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/d7f063189306afbbe76ae53d5096d78b0ea36169/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-04",
+      "title": "12-04 · A vanished mark redirected a later write",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/228",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/c5b90b939ba5b00187bc012254c37afc6ca980d8/ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/a016384bf0a1dfa0c703715148af2c4276441c18/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-06",
+      "title": "12-06 · Balancing two groups hides the mover",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/229",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/7c5d029c19f4a633281910477508c8ce487b8356/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-07",
+      "title": "12-07 · Permission to cut and possession of the payload",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/231",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/bf49abf4134a42b2959922bb1f7b45cf86a9e19f/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair/first_handoff_custody/RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/bf49abf4134a42b2959922bb1f7b45cf86a9e19f/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-08",
+      "title": "12-08 · A returned history can differ from forward execution",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/234",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/212cff880035107b7601fec756790df9b9b0f5a6/ResearchHistory/UQCF-GEM/research/physical-bridge/eight_site_parent_removal/REVIEW.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/212cff880035107b7601fec756790df9b9b0f5a6/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-15",
+      "title": "12-15 · What did the chart rules actually protect?",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/368",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-18",
+      "title": "12-18 · Equal global rank, different hiding costs",
+      "group": "Receiver studies · 2026",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/pull/371",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/95a2ad8e1507e499ef78d6422d9a56da2b00fd35/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_support_20261218/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/95a2ad8e1507e499ef78d6422d9a56da2b00fd35/ResearchHistory/UQCF-GEM/research/physical-bridge"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "research-ladder",
+      "title": "From stored capacity to a consequential interaction",
+      "group": "Reading guide",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md",
+        "../recovered-routes.json"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%204/v997_genesis_pin_publication_audit/v997_genesis_pin_outputs/v997_genesis_pin_final_frame.png"
+      ]
+    }
+  ]
+}

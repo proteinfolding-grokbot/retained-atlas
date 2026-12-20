@@ -11,6 +11,12 @@ hide: [toc]
 
 **History of discovery**
 
+[Explore 30 restored pages](research-ladder.md) · [Watch the original qubit animation](v1241-closure.md) · [Compare the galaxy curves](great-grok-challenge.md)
+
+[![Original qubit closure check](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_verification.png)](v1241-closure.md)
+
+The supplied rotation preserves a bracket identity. The broken control reveals the difference.
+
 [From three-qubit loops to collective readout →](holonomy.md)
 
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
