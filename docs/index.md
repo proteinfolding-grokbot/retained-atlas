@@ -69,6 +69,8 @@ lower bound on maximum trace distance
 
 [Revision 28 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Revision 27 — previous working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
 
+[Reviewed §5.6 working-copy extension](https://github.com/proteinfoldingengine/WetLabEngine/blob/f0fd9faf63904461d3027e1dfd1c22f7e8e3d7ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#56-must-the-silent-phase-appear-in-the-complementary-record) · [Scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896755760) (not part of the adopted edition).
+
 <!-- genesis-pin-research-progress:end -->
 
 ## Conceptual research questions
