@@ -65,3 +65,9 @@ This history motivates three separate questions. What distinction is encoded? Wh
 [Revision 28, §§4.4 and 4.22–4.23](https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
+
+## Unverified material from the legacy page
+
+Historical detail withheld pending source provenance.
+
+The account above covers only the linked records. Other claims from the earlier page remain outside this reconstruction.
