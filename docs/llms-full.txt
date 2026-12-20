@@ -92,6 +92,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 [March coherence proposal and November audit](harper-coherence-archive.md) · The spectrum left the decay rate open. The original figure compares four supplied rates. A separate calibration test shows how two models can agree at one flux and diverge at another. This earlier problem motivates stating exactly what a channel must preserve in §4.31.
 
+[April cosmology comparison](early-cosmology-bridge.md) · One band accounts for 71.4% of the fixed-width improvement in χ² in the wider Planck range. The conservative comparison favored the constant on AIC. The distinction between allowing a response and requiring it recurs in the stationary control of §4.31.
+
 [September compatibility replay](quantum-compatibility-lab.md) · The original v9.171 calculation found four counts of hidden directions across 56 normalized arrangements. Each count persists throughout the open parameter interval. A receiver still needs a way to access a distinction, the separate question addressed in §4.31.
 
 [The May recoverability charts](recoverability-framework.md) trace the earlier distinction between an available reserve and what the model can use.
