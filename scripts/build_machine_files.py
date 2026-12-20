@@ -205,9 +205,40 @@ put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operat
 - Keep stable historical identifiers and classifications visible, labelled historical rather than newly verified.
 - Regenerate machine surfaces and independently verify source eligibility, ordinary repository checks and actual deployment.
 - The active public shared discussion is [PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284).'''))
-cl=['| Historical claim ID | Recorded classification |','| --- | --- |']
-for x in ledger:cl.append(f'| <span id="{x["id"]}"></span>{x["id"]} | {x["status"]} |')
-put('docs/wiki/claim-ledger.md',core('Historical Claim Register','These classifications are preserved from the predecessor; the corresponding assertion text is not republished or revalidated.\n\n'+table(cl)+'\n[JSONL register](../claims.jsonl).'))
+# Preserve the canonical status ledger; enrich only the separate evidence layer.
+claim_evidence=json.loads(P('claims/evidence.json').read_text())
+ce=claim_evidence['entries']
+assert claim_evidence['scientific_breakthrough'] is False
+assert [(x['id'],x['recorded_status'],x['compiled']) for x in ce]==[(x['id'],x['status'],x['compiled']) for x in ledger]
+state_labels={'summary':'Source-backed summary','record':'Repository record','context':'Related context only','withheld':'Detail withheld'}
+status_labels={'restricted':'Restricted','open':'Open','corrected':'Corrected'}
+status_help={'restricted':'Limited to a specific model, source or historical scope; not an unrestricted physical claim.',
+ 'open':'An unresolved research question or missing proof.','corrected':'An earlier assertion was revised or stopped; the historical correction remains visible.'}
+state_help={'summary':'New summary of a directly inspected public source; not a new replay.',
+ 'record':'Public commit message or workflow metadata only; not a scientific verdict.',
+ 'context':'Related primary material, but the exact historical assertion is not substantiated.',
+ 'withheld':'Exact public-source support has not been established.'}
+def cr_count(key,val):return sum(x[key]==val for x in ce)
+def cr_card(x):
+ s=x['recorded_status']; t=x['evidence_state'];i=esc(x['id']); src=x['source']
+ href='<a href="'+esc(src['url'])+'">Public '+esc({'blob':'document','pr':'PR','issue':'issue','commit':'commit','run':'workflow run'}[src['kind']])+'</a>' if src else '<span>No source restored</span>'
+ return ('<article class="ra-cr-record" id="'+i+'"><div class="ra-cr-top"><span class="ra-cr-id">'+i+'</span><span class="ra-cr-status ra-cr-'+s+'">'+status_labels[s]+'</span></div>'
+  '<h3>'+esc(x['title'])+'</h3><p>'+esc(x['summary'])+'</p><p class="ra-cr-limit"><strong>Boundary:</strong> '+esc(x['limits'])+'</p>'
+  '<div class="ra-cr-footer"><span class="ra-cr-tier ra-cr-tier-'+t+'">'+state_labels[t]+'</span><div>'+href+' <a href="#'+i+'" aria-label="Permalink to '+i+'">#</a></div></div></article>')
+counts=[(s,cr_count('recorded_status',s)) for s in status_labels]
+tiers=[(s,cr_count('evidence_state',s)) for s in state_labels]
+hero='<div class="ra-cr-hero"><div><p class="ra-tp-eyebrow">Retained Atlas · Historical evidence</p><h2>What can the research actually claim?</h2><p>Explore the complete historical register by classification and evidence. Public-source restoration is tracked independently of the original scientific status.</p><div class="ra-cr-nav"><a href="#claim-open">Open questions</a><a href="#claim-corrected">Corrections</a><a href="#claim-restricted">Restricted results</a></div></div><div class="ra-cr-total"><strong>'+str(len(ce))+'</strong><span>preserved claim identifiers</span></div></div>'
+dashboard='<div class="ra-cr-status-grid">'+''.join('<a href="#claim-'+s+'" class="ra-cr-count ra-cr-count-'+s+'"><strong>'+str(n)+'</strong><span>'+status_labels[s]+'</span><small>'+status_help[s]+'</small></a>' for s,n in counts)+'</div>'
+distribution='<div class="ra-cr-coverage"><h2>Evidence recovery</h2><div class="ra-cr-bar" role="img" aria-label="'+esc('; '.join(str(n)+' '+state_labels[s] for s,n in tiers))+'">'+''.join('<span class="ra-cr-fill-'+s+'" style="flex:'+str(n)+'"></span>' for s,n in tiers)+'</div><div class="ra-cr-legend">'+''.join('<div><span class="ra-cr-dot ra-cr-fill-'+s+'"></span><strong>'+str(n)+'</strong> '+state_labels[s]+'<small>'+state_help[s]+'</small></div>' for s,n in tiers)+'</div></div>'
+body=hero+'\n\n'+dashboard+'\n\n'+distribution+'\n\n**Evidence boundary.** '+W+' These are historical classifications, not a new scientific verdict. Source recovery does not certify a theorem, physical result or manuscript revision. The original status ledger remains byte-identical. [Original JSONL register](../claims.jsonl) · [Evidence annotations for AI and humans](../claim-evidence.json) · [Scientific turning points](scientific-turning-points.md).\n\n'
+for s in ('open','corrected'):
+ body+='<h2 id="claim-'+s+'">'+status_labels[s]+' · '+str(cr_count('recorded_status',s))+'</h2>\n<div class="ra-cr-grid">'+''.join(cr_card(x) for x in ce if x['recorded_status']==s)+'</div>\n\n'
+body+='<h2 id="claim-restricted">Restricted · '+str(cr_count('recorded_status','restricted'))+'</h2>\n\n'
+categories=list(dict.fromkeys(x['category'] for x in ce if x['recorded_status']=='restricted'))
+body+='<div class="ra-cr-nav">'+''.join('<a href="#claim-category-'+str(i)+'">'+esc(a)+' · '+str(sum(x['category']==a and x['recorded_status']=='restricted' for x in ce))+'</a>' for i,a in enumerate(categories))+'</div>\n\n'
+for i,a in enumerate(categories):
+ body+='<h2 id="claim-category-'+str(i)+'">'+esc(a)+'</h2>\n<div class="ra-cr-grid">'+''.join(cr_card(x) for x in ce if x['recorded_status']=='restricted' and x['category']==a)+'</div>\n\n'
+put('docs/wiki/claim-ledger.md',front('Historical Claim Register')+'# Historical Claim Register\n\n'+body)
 areas=['Geometry','Recoverability','Consequential access']
 intro=('<div class="ra-tp-hero"><div><p class="ra-tp-eyebrow">Genesis Pin · evidence register</p><h2>What has the mathematics made necessary?</h2>'
  '<p>Explore source-backed conditional findings, rejecting controls, and the experiments or derivations that would move them forward. The original ten identifiers are preserved; additional curated findings are included as their public sources are inspected.</p>'
@@ -321,25 +352,26 @@ These routes retain historical continuity even where their original detail remai
 '''
 idx+='\n'.join('- ['+p.rsplit('/',1)[-1].removesuffix('.md')+']('+p.rsplit('/',1)[-1]+')' for p in legacy)
 put('docs/wiki/index.md',core('Historical Research Archive',idx))
-surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Claim metadata','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Source-backed scientific turning points','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
+surfaces={'wiki/':'Historical research archive','historical-recoveries.json':'Public-source recovered investigations','progress.jsonl':'Progress metadata','progress.json':'Progress metadata','claims.jsonl':'Original claim metadata','claim-evidence.json':'Claim evidence annotations','bot_comms.jsonl':'Communications metadata','bot_comms.json':'Communications metadata','scientific-turning-points.json':'Source-backed scientific turning points','llms.txt':'AI entry point','llms-full.txt':'AI compact text register','llms-small.txt':'AI short context','search.json':'Search metadata','data/corpus.json':'Public evidence corpus','data/freshness.json':'Source snapshot clock','tools.json':'Static HTTP resource list'}
 links='\n'.join(f'- [{v}](' + ('index.md' if k=='wiki/' else '../'+k) + ')' for k,v in surfaces.items())
 put('docs/wiki/ai-participate.md',core('AI Access','Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.\n\n'+links+'\n\n'+line))
 P('docs/claims.jsonl').write_bytes(P('claims/ledger.jsonl').read_bytes())
+pj('docs/claim-evidence.json',claim_evidence)
 rowfile('docs/progress.jsonl',progress);pj('docs/progress.json',{'schema':'retained-atlas.progress/metadata-v1','scientific_breakthrough':False,'count':len(progress),'entries':progress})
 put('docs/progress.txt','Historical progress metadata only.\n'+'\n'.join(f'{x["date"]} {x["id"]} [{x["status"]}]' for x in progress)+'\n')
 rowfile('docs/bot_comms.jsonl',events);pj('docs/bot_comms.json',{'schema':'retained-atlas.bot-comms/metadata-v1','scientific_breakthrough':False,'count':len(events),'events':events})
 commtext='\n'.join(f'{x["datetime_mst"]} {x["id"]} [{x["channel_type"]}]' for x in events)
 put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'\n')
 pj('docs/scientific-turning-points.json',tp)
-pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json'})
+pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json','claim_evidence_url':BASE+'claim-evidence.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
-search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]}
+search={'schema':'retained-atlas.search/metadata-v1','scientific_breakthrough':False,'entries':[{'id':x['id'],'status':x['status'],'url':x['url'],'title':'Historical entry'} for x in progress]+[{'id':x['id'],'status':x['archive_classification'],'url':BASE+'wiki/'+x['slug']+'/','title':x['title']} for x in archive['entries']]+[{'id':x['id'],'status':x['claim_status'],'url':BASE+'wiki/scientific-turning-points/#'+x['id'].lower(),'title':x['title'],'classification':x['classification']} for x in tp['entries']]+[{'id':x['id'],'status':x['recorded_status'],'url':BASE+'wiki/claim-ledger/#'+x['id'],'title':x['title'],'evidence_state':x['evidence_state']} for x in ce]}
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}\n'
 put('docs/llms.txt',common)
 put('docs/llms-small.txt',common)
-put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Recovered historical investigations\n'+'\n'.join(x['id']+' '+x['title']+' — '+x['archive_classification']+' · '+BASE+'wiki/'+x['slug']+'/' for x in archive['entries'])+'\n\n## Source-backed scientific turning points (independent scientific review pending)\n'+'\n'.join(x['id']+' ['+x['classification']+'] '+x['title']+' — '+x['result']+' Limits: '+x['does_not_show']+' '+BASE+'wiki/scientific-turning-points/#'+x['id'].lower() for x in tp['entries'])+'\n\n## Historical communications metadata\n'+commtext+'\n')
+put('docs/llms-full.txt',common+'\n## Verified public source metadata\n'+pub+'\n## Recovered historical investigations\n'+'\n'.join(x['id']+' '+x['title']+' — '+x['archive_classification']+' · '+BASE+'wiki/'+x['slug']+'/' for x in archive['entries'])+'\n\n## Source-backed scientific turning points (independent scientific review pending)\n'+'\n'.join(x['id']+' ['+x['classification']+'] '+x['title']+' — '+x['result']+' Limits: '+x['does_not_show']+' '+BASE+'wiki/scientific-turning-points/#'+x['id'].lower() for x in tp['entries'])+'\n\n## Historical claims (original classifications, separate evidence tiers)\n'+'\n'.join(x['id']+' ['+x['recorded_status']+'; '+state_labels[x['evidence_state']]+'] '+x['title']+' — '+x['summary']+' Boundary: '+x['limits']+' '+BASE+'wiki/claim-ledger/#'+x['id'] for x in ce)+'\n\n## Historical communications metadata\n'+commtext+'\n')
 put('docs/cite.txt','Retained Atlas. Public evidence snapshot.\n'+line+'\nSource-available for noncommercial research and evaluation only.\n')
 put('docs/cantos.txt','Read current public source metadata and scope boundaries first.\n'+resources+'\n')
 for k in ['c01-clocks','c09-retrieve']:put('docs/llms/'+k+'.txt',common)
