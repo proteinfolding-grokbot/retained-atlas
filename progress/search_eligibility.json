@@ -138,10 +138,10 @@
       "kind": "manuscript",
       "sources": [
         {
-          "byte_count": 61571,
-          "git_blob": "7e30c03adf9d29f31ee04971b738b0b4bd366a80",
-          "sha256": "791327df6ab5e5580b125f14dd878f531b8d484029525be7b0c68aa70706e447",
-          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/74643ca48b9b0cc2b23447edc8ae27cd78f104a2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md"
+          "byte_count": 68088,
+          "git_blob": "71b0fc57eebfd261e1aa1d2c7404dff557738ecc",
+          "sha256": "d5cb955e2ba7f41500e2b826ed1cc254aaf73c7221ee3ee29861d6e2f822da22",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/64864216c2af4bb1c9f0d639797068b17709c7a2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md"
         }
       ]
     },
