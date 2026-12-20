@@ -48,6 +48,7 @@ Historic classifications are retained, not promoted. Detailed records can be res
 - [ToI / UQCF-GEM origins — coherence, entropy and emergent order (2024–25)](toi-toe-2025.md) — Selected original public post previews document the transition from the explicitly named Theory of Integration to broader UQCF-GEM cosmology hypotheses. These are valuable historical ideas and proposed predictions, including author caution about AI error, not validated cosmology or a complete theory.
 - [Origin Law / Phase-N — the historical ε* proposal (2025–26)](origin-law.md) — The October 2025 public previews record a proposed cross-system threshold associated with irreversibility, exploratory test plans, and an Ω-Lock announcement. Later public requests proposed further verifier work. The archived proposal is historically important but no universality, threshold crossing, physical identification or completed law is established by these posts.
 - [Early UQCF-GEM cosmology bridge — the April 2026 reproducibility and correction record](early-cosmology-bridge.md) — The original April 2026 research materials reveal the transition from a coherence-memory scaffold to an explicit mathematical audit and cosmology comparisons. The original Planck and DESI calculations are recoverable, including negative evidence: a correction to the fiducial baseline reduced the early Planck claim, and DESI did not favor the added transfer model. These are historical scoped fits, not a physical derivation, empirical confirmation of UQCF-GEM, or a native Genesis Pin result.
+- [Hofstadter and quantum coherence — the March 2025 proposal and November 2026 audit](harper-coherence-archive.md) — A historically important proposal linked quantum coherence to the Hofstadter spectrum. A reproducible retrospective audit recovered the mathematical spectrum but showed that the spectrum alone cannot determine a physical coherence lifetime. An independently checked correction also separated a real basis-rotation calibration from unsupported earlier experimental attributions. The negative result is central to understanding why the project now distinguishes encoded relationships from physically accessible and consequential relationships.
 
 [Machine-readable archive](../historical-recoveries.json).
 
@@ -81,6 +82,7 @@ These routes retain historical continuity even where their original detail remai
 - [genesis-pin](genesis-pin.md)
 - [geometry-delay-prereg-2026-11-22](geometry-delay-prereg-2026-11-22.md)
 - [great-grok-challenge](great-grok-challenge.md)
+- [harper-coherence-archive](harper-coherence-archive.md)
 - [holonomy](holonomy.md)
 - [how-to-read](how-to-read.md)
 - [hubble-tension](hubble-tension.md)
