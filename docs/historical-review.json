@@ -155,12 +155,12 @@
   "counts": {
     "disputed": 0,
     "metadata_or_document_only": 11,
-    "partial": 1,
+    "partial": 0,
     "prior_verified": 16,
-    "verified_this_pass": 155
+    "unverified": 0,
+    "verified_this_pass": 156
   },
-  "counts_as_of": "Earlier 183-entry tally before the wider audit. The final study report addresses individual results and gives no new totals.",
-  "disposition_source": "https://github.com/proteinfoldingengine/WetLabEngine/blob/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv",
+  "disposition_source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497",
   "earlier_counts": {
     "counts": {
       "disputed": 0,
@@ -200,21 +200,53 @@
       "variety_configurations": 20480
     },
     "coordinator_fourier_output": "https://github.com/proteinfoldingengine/WetLabEngine/blob/b469cc7c207dcb2b963b5b17f628f01bb58fa1fd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/fourier.txt",
+    "current_status": "verified within the supplied finite model",
+    "disposition": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497",
+    "disposition_text": "Grok confirmed the exact minimum independently and moved study 104 to verified. The conclusion applies to the supplied finite model.",
+    "editorial_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896419962",
+    "exact_fourier": {
+      "distinct_squared_magnitudes": 36,
+      "minimizers": 32,
+      "output": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9ff4ddef35c41df39e1d7a4b723e88d5c4683c6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/exact_fourier.txt",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/tree/9ff4ddef35c41df39e1d7a4b723e88d5c4683c6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/",
+      "squared_minimum": "31 + 12t - 17t^2 - 4t^3 + 2t^4",
+      "strict_magnitude_bounds": [
+        "0.2039743522386704573002952492395549228883",
+        "0.2039743522386704573002952492395549228884"
+      ],
+      "sums": 968,
+      "variable": "t = 2 cos(2π/11), the largest real root of t^5 + t^4 - 4t^3 - 3t^2 + 3t + 1",
+      "verified_by": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497",
+      "zeros": 0
+    },
     "execution_limits": "No certification of original machine, time or process history. The C++ recount was a later implementation. Grok checked the counts in Python.",
     "extended_results": "9,703 additional variant indices and two small systems were computed later.",
     "interim_report": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482",
     "partial_trace_source": "https://github.com/proteinfoldingengine/WetLabEngine/tree/ab53596e84717c1177791a192d99cd780331ec11/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/small_worlds/",
+    "provenance_correction": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896421468",
     "review": {
       "status": "Grok confirmed the corrected argument, the multichart totals and all five labeled runs under the supplied assumptions.",
       "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254"
     },
+    "review_request": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896447094",
     "scope": "The corrected fixed-pattern proof assumes the supplied model. The chart rules alone do not imply the coherent average over labels.",
     "supplement": "https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/",
+    "twin_files": {
+      "02_noncommuting_readout/twin_analog.out.json": {
+        "git_blob": "f4cc2c300da0bce777cbfde9eb9b04129534ee96",
+        "sha256": "4e528f10a034c945d8168f8b42cbd219e84ddfcd62b0d10e183d7a9700ccf45a",
+        "size": 935
+      },
+      "02_noncommuting_readout/twin_analog.py": {
+        "git_blob": "12dcd28b458d21ebed508eaf98b933df25208ce1",
+        "sha256": "52cc99b6dbcb48aa286a6482b86ed24276d538bef9a5e28a3b4e67bc5dbc3004",
+        "size": 1806
+      }
+    },
     "validation_source": "https://github.com/proteinfoldingengine/WetLabEngine/tree/65fa7b12fcec8e63ffbb63a45f0c4eb66fe99e74/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/"
   },
   "later_entries_excluded": "184 onward",
-  "ledger": "https://github.com/proteinfoldingengine/WetLabEngine/blob/809734a88a64a1b36333cd6a9a7cc0095775cb49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv",
-  "partial_entry": 104,
+  "ledger": "https://github.com/proteinfoldingengine/WetLabEngine/blob/a008c62c5187ce08cae7b9deec14e163f9815a54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/historical.csv",
   "recovered_figures": {
     "35": {
       "path": "assets/history/receiver/joint-capacity-hidden-by-pairs.png",
@@ -228,6 +260,12 @@
     }
   },
   "register_entries": 183,
+  "resolved_initial_gaps": {
+    "document_checks": 2,
+    "total": 46,
+    "verified": 44
+  },
+  "review_scope": "Historical sources for the original 183 entries. Later manuscript wording and reference numbers 184 onward are separate.",
   "scientific_breakthrough": false,
   "source_reports": [
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564",
@@ -235,7 +273,10 @@
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895832080",
     "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896027482",
-    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254"
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896419962",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896421468",
+    "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497"
   ],
   "verified_analytical_entries": [
     27,
