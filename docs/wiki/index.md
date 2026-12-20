@@ -21,9 +21,17 @@ This archive keeps historical research separate from the current Genesis Pin res
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/fc668449b6b8b56111d957bebe6a4eb7828b0bc1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `fc668449b6b8b56111d957bebe6a4eb7828b0bc1`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/2a9ff8bb263c324bb355a3a419fdc113e029b002/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `2a9ff8bb263c324bb355a3a419fdc113e029b002`
 
 The proposed draft is not adoption or independent validation.
+
+### Revision 28 · Reproduced calculations
+
+**4.13 · Which split preserves the same four states?** Several ways of dividing the system keep one part identical across all four inputs. For unequal strengths, requiring the same distance ratio on all six pairs selects the aligned split. Equal strengths fall outside this argument. The calculation leaves open which split a physical system would use. [Derivation and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/ea2ecad0bdedbdf2481ad8b00b08efca2b1c5898/ResearchHistory/UQCF-GEM/research/physical-bridge/complement-uniqueness/complement_uniqueness.md)
+
+**4.14 · When do local constraints conflict?** Each list admits 814 patterns of equal and unequal scores. Of 441,748 ordered pairs agreeing on whether the endpoints are tied, 55,090 exclude a common state. Every individual pattern still has a compatible partner. The conflict alone gives no rule for initiating a change. [Census and proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/209acae05b6bac8d37926a26b3fc80bb2126887c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/QUALITATIVE_JOINT.md)
+
+All three verification scripts reproduced their archived outputs on 20 December 2026. Independent scientific review remains pending. [Verification record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7887253459)
 
 
 - [Rank-access frontier: primary manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md)
