@@ -122,6 +122,24 @@
       ]
     },
     {
+      "id": "TP-0018",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 9963,
+          "git_blob": "84180071c649908735ea5a9cb8c8d3a122dd77f6",
+          "sha256": "532126ed860fb4e958e23f1b06af167870ae268bd61b8844d5ee46d43f39b0f6",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECEIVER_SIGN_CONSTRAINTS.md"
+        },
+        {
+          "byte_count": 14257,
+          "git_blob": "cd7f71efdd1dd516a2d5f9056010155f6a387571",
+          "sha256": "a22fdacc018c0bcfec1f5200b20e0fe5642d66c0b22d2f95972307686dd2e1c0",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9d5438ea2b88b514bf8ac59273e2e5074a7c898e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_SIGN_SUPPORT_RECEIVER_REVIEW.md"
+        }
+      ]
+    },
+    {
       "id": "manuscript-r27",
       "kind": "manuscript",
       "sources": [
@@ -138,10 +156,10 @@
       "kind": "manuscript",
       "sources": [
         {
-          "byte_count": 222857,
-          "git_blob": "aae15ef5c27b13dce0d9c4e00847ce850029e2fa",
-          "sha256": "5f4985460ee5ccc5b737084c1513118a14910da79d2a273565babfb913033580",
-          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md"
+          "byte_count": 256367,
+          "git_blob": "e63cc24036a23d12e0ec44182ccc81daf4086662",
+          "sha256": "51b73e8cd278e1b394beb32b12bb89deab41dba889ada9e565a968c88ee799f9",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2f415f6079087cf65e7aea9ea2049acff5a208e7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md"
         }
       ]
     },
