@@ -17,6 +17,10 @@ Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current
 
 </div>
 
+**June 3 deposit · The limits of a valid history**
+
+[The shuffled source](v1011-source-alignment.md) · [Two error measures](v1025-continuity.md) · [Three original films and a failed test](v1152-holdout.md) · [Watch the weights change](v1153-weights.md)
+
 **May 20–23 · What could the final state tell us?**
 
 [![V923 compares the same 840 records before and after adding the source role](../assets/history/v923/v923_geometry_information_bridge_full_stack.png)](v923-source-roles.md)
@@ -237,6 +241,46 @@ Can a final state tell us which path led to it?
 
 <div class="ar-record" markdown="1">
 
+2026-06-03 · AR-0025
+
+[A scrambled source](v1011-source-alignment.md)
+
+Could a valid starting record explain the wrong pattern?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-03 · AR-0026
+
+[The denominator mattered](v1025-continuity.md)
+
+Why did the raw and relative errors disagree?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-03 · AR-0027
+
+[Forty valid cases rejected](v1152-holdout.md)
+
+Which test ruled out every reserved example?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-06-03 · AR-0028
+
+[How weights accumulated](v1153-weights.md)
+
+Why did the lowest final cost lose?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
 2026-06-06 · AR-0003
 
 [Higher-order information](l3-l4-retained-recombination.md)
@@ -288,7 +332,7 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/2b3e0f29069a64ac778e3395aae181fc36c2cd5b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Scoped AI reviews through §4.38 and frozen literature comparison; historical review receipts in §§1.3–1.5 and §5.1. Whole-draft assessment pending · source `2b3e0f29069a64ac778e3395aae181fc36c2cd5b`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/84d6b98fdbb04817b06e158996d021ca95153578/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Editorial consolidation through §5.3. Scoped AI reviews through §4.38 and the second literature comparison retain their original limits. Whole-draft assessment pending · source `84d6b98fdbb04817b06e158996d021ca95153578`
 
 The proposed draft is not adoption or independent validation.
 
@@ -380,6 +424,10 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 **[4.36 · How much distinction can a receiver gain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/b92e651b4029bfc78454c4bc162aa849afca0dc5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/APPROX_PAIR_RECEIVER.md)** In the supplied block geometry, if a source test retains at least a fraction r of its trace distance in a block, the receiver gets at most √(1 − r²) of a perpendicular contrast there. The supplied example attains the bound. Losing 1/481 of the source X contrast permits 31/481 of the Z contrast at the receiver. Losing 1/5 permits 3/5. These fractions concern different directions. They do not represent a conserved amount passing between systems. Identity remains possible. The exact verifier matched its archive on 20 December 2026. The [§4.36 AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891251974) supported the conditional theorem. The separate corroboration script also matched its archived output. Its unequal-weight example shows that the combined bound can overestimate the attainable contrast. Reviewer-specific scripts were not deposited.
 
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
+
+**[Revision 28 · Editorial consolidation through §5.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/84d6b98fdbb04817b06e158996d021ca95153578/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)** The draft separates a receiver’s ability to distinguish two inputs from the probability of an outcome. Section 5.3 reports a lower bound of 5/2016 for the specified unread response under the stated preparation, two silence conditions, an operating joint channel and trace budget three. The channel remains supplied. [Editorial record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893568722). Revision 27 remains adopted.
+
+[June 3 deposit · AR-0025–0028](v1011-source-alignment.md) · The [continuity comparison](v1025-continuity.md) changed with normalization. In [V1152.5](v1152-holdout.md), all 40 reserved valid cases fell below the flow threshold. [V1153](v1153-weights.md) redistributed weight over 160 supplied updates. Its replay reproduced the two numerical tables. These earlier models illustrate why a rule that scores a history still needs an account of what makes the next update happen.
 
 [May 20–23 · What can an endpoint tell us?](v811-accessibility.md) The [replayed film](v831-ordered-flow.md) uses prescribed motion. In the [original V923 film](v923-source-roles.md), two zero-step records have different source roles. [V925](v925-role-controls.md) separates keeping a label intact from establishing its origin. [V992–V995](v995-first-record.md) and [the two V996 films](v996-three-histories.md) show why an initial reference mattered. This is research history. The later quantum tests have their own assumptions.
 
@@ -589,6 +637,10 @@ Some older pages retain only a source notice while their provenance is checked.
 - [two-stacks](two-stacks.md)
 - [uqcf-gem-reader](uqcf-gem-reader.md)
 - [uqcf-gem](uqcf-gem.md)
+- [v1011-source-alignment](v1011-source-alignment.md)
+- [v1025-continuity](v1025-continuity.md)
+- [v1152-holdout](v1152-holdout.md)
+- [v1153-weights](v1153-weights.md)
 - [v1241-closure](v1241-closure.md)
 - [v1512-history](v1512-history.md)
 - [v1513-events](v1513-events.md)

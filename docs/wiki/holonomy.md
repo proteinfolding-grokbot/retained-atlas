@@ -102,6 +102,16 @@ The two starting checks separated all three V996 histories into one accepted and
 
 [Five histories, one endpoint](v997-genesis-pin-audit.md) asked whether a final observation could certify its own history. The audit supplied a starting record and rules for checking continuity. The later quantum work asks which distinctions can be recovered from the relationships themselves. The animation illustrates the early question, without assuming these models share a physical mechanism.
 
+## 3 June 2026 deposit · When a valid history failed the next test
+
+[V1011](v1011-source-alignment.md) left the accepted history intact and shuffled its source. All 40 such cases still passed the old rule. The revision checked whether the source lined up with the pattern it was meant to explain. [V1025](v1025-continuity.md) then found that even the choice of how to measure mismatch could reverse which group looked better.
+
+[![Original V1152.5 comparison of the nine main histories](../assets/history/june03/v1152_5_static_3d.png)](v1152-holdout.md)
+
+*The separate set of 40 valid cases matters as much as this display. Every case passed the pattern and provenance tests. All 40 failed flow alignment. [Compare the three films and the held-out results](v1152-holdout.md).*
+
+[V1153](v1153-weights.md) gave each competing history a weight. A history could finish with the lower cost and still lose because earlier costs had accumulated. The program chose the penalty and the update sequence. This sharpened the question of how one event could constrain the next without an externally chosen rule. The June date records repository deposit, not the dates of the simulations.
+
 ## 6 June 2026 · What must recombination preserve?
 
 [The original L3 and L4 films and data](l3-l4-retained-recombination.md) show successive orders becoming visible under a supplied sequence. A projection could pass a pairwise test while erasing a fourth-order distinction. That failure motivates a more precise question for the hypothesis today. Which collective comparisons remain available when individual tests agree?
@@ -198,7 +208,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§1.3–1.5, 4.4, 4.22–4.38 and 5.1](https://github.com/proteinfoldingengine/WetLabEngine/blob/2b3e0f29069a64ac778e3395aae181fc36c2cd5b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§1.3–1.5, 4.4, 4.22–4.38 and 5.1–5.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/84d6b98fdbb04817b06e158996d021ca95153578/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 The May 20–23 archive entries use UTC repository deposit dates. Other dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Some individual calculations have scoped AI reviews. Whole-draft assessment remains open.
 
