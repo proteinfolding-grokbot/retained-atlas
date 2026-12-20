@@ -10,6 +10,10 @@ How much can we learn about a three-part system by studying its pairs? The first
 
 [Five histories, one endpoint](v997-genesis-pin-audit.md) asked whether a final observation could certify its own history. The audit supplied a starting record and rules for checking continuity. The later quantum work asks which distinctions can be recovered from the relationships themselves. The animation illustrates the early question, without assuming these models share a physical mechanism.
 
+## 6 June 2026 · What must recombination preserve?
+
+[The original L3 and L4 films and data](l3-l4-retained-recombination.md) show successive orders becoming visible under a supplied sequence. A projection could pass a pairwise test while erasing a fourth-order distinction. That failure motivates a more precise question for the hypothesis today. Which collective comparisons remain available when individual tests agree?
+
 ## 2 August 2026 · A loop that reverses one direction
 
 The [August generalized-W simulation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/README.md) followed three pairwise response maps around a loop. In the original example the X and Y directions return unchanged while Z reverses. The loop preserves length.
@@ -82,7 +86,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.27](https://github.com/proteinfoldingengine/WetLabEngine/blob/5f7d295f387f610383214488d38c4c39fde51c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.28](https://github.com/proteinfoldingengine/WetLabEngine/blob/4078ecf4b347c3ce3f56747b6df423a65747e5e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
