@@ -46,6 +46,14 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 [The original L3 and L4 films and data](l3-l4-retained-recombination.md) show successive orders becoming visible under a supplied sequence. A projection could pass a pairwise test while erasing a fourth-order distinction. That failure motivates a more precise question for the hypothesis today. Which collective comparisons remain available when individual tests agree?
 
+## 7–10 June 2026 · Did the loop itself matter?
+
+[The V1688 animation and review](v1688-directed-transport.md) followed a correction around eight nodes. Reversing direction changed the result. Shuffling the edge weights preserved nearly the same average asymmetry. What can be attributed to the entire loop once the individual steps are accounted for?
+
+[![Original June visualizer with the eight-step transport and correction scores](../assets/history/V1688_v4_static_proof.png)](v1688-directed-transport.md)
+
+*The original title records the proposed interpretation. The review left the loop claim unresolved.*
+
 ## 2 August 2026 · A loop that reverses one direction
 
 The [August generalized-W simulation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/README.md) followed three pairwise response maps around a loop. In the original example the X and Y directions return unchanged while Z reverses. The loop preserves length.
@@ -130,7 +138,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.33](https://github.com/proteinfoldingengine/WetLabEngine/blob/5b9abfe477ac441b66165d8fe7d004ab6ab65682/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.34](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a97140ac23c6c70bb2ff602351140a3e70a1694/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
