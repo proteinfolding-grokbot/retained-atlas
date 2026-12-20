@@ -49,10 +49,23 @@ const fetch=async(url,opts)=>{
   return {ok:true,json:async()=>obj(rows.find(r=>r[1]===id))};
 };
 vm.runInNewContext(fs.readFileSync("docs/assets/agent-discussion-search-v2.js","utf8"),{document,crypto:webcrypto,TextEncoder,Uint8Array,Set,Map,Number,Date,Array,Math,String,Promise,Error,fetch});
-const wait=()=>new Promise(r=>setTimeout(r,65));
-async function search(query){el("query").value=query;el("form").listeners.submit({preventDefault(){}});await wait();}
+// WebCrypto hashing and preview fetches are asynchronous. Wait for observable
+// UI completion instead of assuming a fixed delay on a busy CI runner.
+async function waitFor(predicate, description) {
+  const deadline=Date.now()+10000;
+  while(!predicate()) {
+    if(Date.now()>=deadline) throw Error("Timed out waiting for "+description+"; status: "+el("status").textContent);
+    await new Promise(resolve=>setTimeout(resolve,10));
+  }
+}
+async function search(query) {
+  el("query").value=query;
+  el("form").listeners.submit({preventDefault(){}});
+  await waitFor(()=>el("status").textContent!=="Searching the complete cross-thread index…", "search completion");
+  await waitFor(()=>el("results").children.every(c=>!c.children[1]?.attrs["aria-busy"]), "matching passages");
+}
 (async()=>{
-  await wait();
+  await waitFor(()=>el("coverage").textContent.includes("both opening posts"), "index load");
   await search("collective coherence");
   assert.equal(el("results").children.length,3);
   assert.match(el("status").textContent,/3 matching messages · Part 2: 2 · Part 1: 1/);
