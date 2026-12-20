@@ -6,6 +6,14 @@ title: From three-qubit loops to collective readout
 
 How much can we learn about a three-part system by studying its pairs? The first experiments assembled a geometric loop from pair responses. A later example held every pair fixed and asked what a joint receiver could still distinguish.
 
+## March 2025 · Can a spectrum predict a lifetime?
+
+The [March proposal and November 2026 audit](harper-coherence-archive.md) exposed a missing assumption. At 100 μs the same pair of energy modes retained anywhere from 13.5% to 100% of the starting phase contrast across four supplied rates. The spectrum alone could not choose the rate. That distinction matters for the later receiver question. What must we specify about an interaction before we can predict an observable consequence?
+
+[![The November audit shows one spectrum and four phase contrast curves for the selected modes](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/b09808acf6aac33e6385c4956253b130420a3059/ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit/comparison.png)](harper-coherence-archive.md)
+
+*November reconstruction of the March model. The dots are numerical calculations. The withdrawn hardware attribution is documented with the original audit.*
+
 ## 15 May 2026 · What counts as usable information?
 
 [The five original recoverability figures](recoverability-framework.md) show why a positive score was insufficient. Hiding a repair cost still scored +0.276 even though every admissible example ranked higher. The later current test also failed to explain the motion. This distinction between accounting for capacity and explaining its use recurs in Revision 28.
