@@ -13,7 +13,7 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/2a9ff8bb263c324bb355a3a419fdc113e029b002/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `2a9ff8bb263c324bb355a3a419fdc113e029b002`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/f39d31711bff51fb44cbc6de8b78bca0c0fe7230/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `f39d31711bff51fb44cbc6de8b78bca0c0fe7230`
 
 The proposed draft is not adoption or independent validation.
 
@@ -24,6 +24,30 @@ The proposed draft is not adoption or independent validation.
 **4.14 · When do local constraints conflict?** Each list admits 814 patterns of equal and unequal scores. Of 441,748 ordered pairs agreeing on whether the endpoints are tied, 55,090 exclude a common state. Every individual pattern still has a compatible partner. The conflict alone gives no rule for initiating a change. [Census and proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/209acae05b6bac8d37926a26b3fc80bb2126887c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/QUALITATIVE_JOINT.md)
 
 All three verification scripts reproduced their archived outputs on 20 December 2026. Independent scientific review remains pending. [Verification record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7887253459)
+
+### Revision 28 · What the new calculations establish
+
+**[4.15 · Identity and distance](https://github.com/proteinfoldingengine/WetLabEngine/blob/4c2ded1a2db238cec51e174bed53d4a21d712c8d/ResearchHistory/UQCF-GEM/research/physical-bridge/identity-order/identity_order.md)** Two lists of four states agree on spectra, the weighted center, exclusion score and which matrix combinations are positive. Yet a triangle with equal sides in one list has two sides shrink by about 4.6% and the third grow by about 3.9% in the other. Preserving those features of identity leaves relative distinguishability undetermined.
+
+**[4.16 · Every pair can work while the triple fails](https://github.com/proteinfoldingengine/WetLabEngine/blob/a0bd44f46b5418204f11e3e6ff9a3adae1545438/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/TRIPLE_COMPATIBILITY.md)** Three overlapping copies of a four-ray arrangement share two endpoints. Each copy requires its own private pair to have equal scores while the shared endpoints remain distinct. Any two copies admit a common state. Together the three equalities force the endpoints to tie. Changing the relative geometry restores compatibility in the control. The model excludes a joint assignment without prescribing a physical response.
+
+**[4.17 · One missing direction](https://github.com/proteinfoldingengine/WetLabEngine/blob/2258761d06a894bdb9790e1fa2a10976fca6460a/ResearchHistory/UQCF-GEM/research/physical-bridge/contrast-parts/contrast_parts.md)** In the two four-state examples, the positive and negative parts of a nonzero difference lie outside the original four-dimensional span. Adding either part supplies one extra direction and makes every such decomposition available. This mathematical extension requires an additional assumption.
+
+**[4.18 · A shared direction can remain inactive](https://github.com/proteinfoldingengine/WetLabEngine/blob/74ec056c41aee6f7cec0c8a86968bd6163d183aa/ResearchHistory/UQCF-GEM/research/physical-bridge/shared-direction/shared_direction.md)** Every nonzero contrast identifies the same oriented direction, yet its expectation is zero for every original state. At the original scale, the common expectation can range from −1/4 to 3/4. It must become positive above 4/3 of the starting scale. Nothing in this calculation compels that expansion or initiates an interaction.
+
+**Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
+
+All four scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
+
+### From three-qubit loops to collective compatibility
+
+The [August generalized-W simulation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/README.md) followed three pairwise response maps around a loop. In the original example the X and Y directions return unchanged while Z reverses. The loop preserves length.
+
+[![Original three-qubit response loop with unchanged X and Y and reversed Z](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)
+
+The [Phase 2 survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/README.md) corrected the scope of that picture. General full-rank loops can also rotate or combine rotation with reflection. The orientation sign survives a continuous deformation as long as every edge retains full rank.
+
+The later compatibility question asks what can be inferred from checking pairs alone. Section 4.16 gives a separate example where the obstruction appears only when the full set is imposed. The two results share a research question. The loop calculation does not derive the later constraint or explain spontaneous change.
 
 
 | Public source | Recorded GitHub state | Head SHA |
