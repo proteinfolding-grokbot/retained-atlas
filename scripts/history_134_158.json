@@ -1,0 +1,868 @@
+[
+  {
+    "id": 134,
+    "rev": "126d0203beb91ba3a15cb22def4f8ffd2ef8cfee",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/conditional_history_memory",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "7339f7e513e26c34cf4d769af7fc85a6b801603e",
+        9862,
+        "file"
+      ],
+      [
+        "audit.py",
+        "ee34befd9b9d003aa2fa1611f6731accf8829ed2",
+        4788,
+        "file"
+      ],
+      [
+        "branch_order.py",
+        "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+        2877,
+        "file"
+      ],
+      [
+        "result.json",
+        "3d36c54d80551f1446113de49126fc51beada1e4",
+        2061,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "rev": "f6b8807404cd26854e932d981d19838009ccb31b",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/relational_history_read",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "81d9abad190d8c65e4f55a0ab01aaf9b1dc3c79a",
+        9063,
+        "file"
+      ],
+      [
+        "audit.py",
+        "07c2109b3242bb1e4ea490ea900a5c325d7f1d76",
+        5063,
+        "file"
+      ],
+      [
+        "branch_order.py",
+        "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+        2877,
+        "file"
+      ],
+      [
+        "event_geometry.py",
+        "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+        1588,
+        "file"
+      ],
+      [
+        "summary.json",
+        "a5bd4dfb3c5b591691824485a001ee0ed0062c66",
+        1772,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "rev": "9a63ec9fe13d5be0a87bd4f1ed9beaf907cf7a57",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/weak_reference_erasure",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "989b95d3dc33544ca0ccff843a3738c863d36144",
+        6267,
+        "file"
+      ],
+      [
+        "audit.py",
+        "c3d2254d876e57bebb2f3c4e0c1d3b483dfb733e",
+        5405,
+        "file"
+      ],
+      [
+        "result.json",
+        "c9d77ad69959235385c945f677d8e0b1ef497007",
+        1339,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "rev": "544bf9d9288eb5c4966322f832f587954292e0e0",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/first_pointer_minimum",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "a345a6d0d374231a8474b50c288f3355de259fe7",
+        10460,
+        "file"
+      ],
+      [
+        "audit.py",
+        "580deb520d18ab56fcf536a829fb3f6bbf9a30b6",
+        9798,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ],
+      [
+        "result.json",
+        "e4c966372aa1562a1b28abec26df06ecc8b03753",
+        5352,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "rev": "5b0ab4c0699918558410b7e5c8352ece7b34fbbd",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/unresolved_pointer_bound",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "882585e6d9ca0ee2acb21fbdef231487c8826946",
+        5964,
+        "file"
+      ],
+      [
+        "audit.py",
+        "30987fa95ac803f37f3997647210148ed4760093",
+        5497,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ],
+      [
+        "result.json",
+        "595e39c0b4d89708fac615c599eed07fc497f1f0",
+        2090,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "rev": "1f85e0319a4fb083cf0b230278fea4e4ad8f0248",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/direct_anchor_write",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "ee3940f8b8fc96d2d62144b403fd6c42da51982f",
+        7720,
+        "file"
+      ],
+      [
+        "audit.py",
+        "81f2432a91e1f99732fe4e56d0b6c7297b9fd121",
+        5860,
+        "file"
+      ],
+      [
+        "branch_order.py",
+        "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+        2877,
+        "file"
+      ],
+      [
+        "defect_handoff.py",
+        "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+        8244,
+        "file"
+      ],
+      [
+        "result.json",
+        "4499a17d61f10901bd51b10765b58b7d90e85830",
+        2984,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "rev": "04e2d2d82ee335dd4e6e27b5998937b91cd8c3a5",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/weak_last_ray_memory",
+    "n": "README.md",
+    "files": [
+      [
+        "ARTIFACT.zip",
+        "b9862fb78ed9637c08a844e91883f92718d1f507",
+        6177,
+        "file"
+      ],
+      [
+        "README.md",
+        "441deb308d73adf503bdf9ad8419767e125a4aa4",
+        7936,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "2c3a07881acf8387c82a50547aa611b66e694234",
+        4552,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "rev": "eac23cd26ef60900b552808c933740b2e0fbb954",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/completion_capacity",
+    "n": "result.txt",
+    "files": [
+      [
+        "audit.py",
+        "ae53920d01fd26091f969ec34f43fec696fc00d9",
+        3599,
+        "file"
+      ],
+      [
+        "result.txt",
+        "c8aa09c1140053907dc43769c673a0daa515923b",
+        1532,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "rev": "ebb98c608533a531fd937dc142b18d4138d4a88b",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/prefix_defect_space",
+    "n": "result.txt",
+    "files": [
+      [
+        "audit.py",
+        "9f9a96f284484720f744cc1a36e31f7adb5f2452",
+        3637,
+        "file"
+      ],
+      [
+        "result.txt",
+        "0a026b32d5527fa753be184f45d56973cb55e0da",
+        984,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "rev": "71e95de7de93e7a49d08fc2c488b8ab2bc0fa4f1",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/rolling_relative_memory",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "6aaad7d16ec9ff0af13a7637c82329a930a236c7",
+        7015,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "0e0c7893218921ab6ddfc5c009f8c07731238957",
+        4921,
+        "file"
+      ],
+      [
+        "audit.py",
+        "bec2478b2f4e28b49868d9c005d51b5c3b9b4851",
+        6226,
+        "file"
+      ],
+      [
+        "restore_result.py",
+        "01d23cff50b3be4e93699a868c989c3e72827208",
+        3006,
+        "file"
+      ],
+      [
+        "result_compact.json",
+        "2a0f4e2d0272e3720caa3e34ce3e26712ae66d72",
+        4050,
+        "file"
+      ],
+      [
+        "summary.json",
+        "2387d4b27e3231237c9e9deadadd6a35c41b87c5",
+        825,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "rev": "c3a1b0eb8d8eb0008b754024fb415dd519c68e79",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/survivor_provenance",
+    "n": "result.txt",
+    "files": [
+      [
+        "audit.py",
+        "c48cdf52a06e1c39c7949a122108c135ea4fccf9",
+        3740,
+        "file"
+      ],
+      [
+        "result.txt",
+        "6aa588febfd92e0734d0a2819372800d5c3f4992",
+        965,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "rev": "21a5a71458489d8e6bb28aefea916cc150f57d2e",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/event_likelihood_memory",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "1be17933398424b0289e20b08b3de78cd694c9d3",
+        8264,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "31bf096af113d08677f090b0e6dcbe4154808ff3",
+        3747,
+        "file"
+      ],
+      [
+        "audit.py",
+        "edcd33f9c0885eac0d729699df77090577129fab",
+        7963,
+        "file"
+      ],
+      [
+        "summary.json",
+        "a85877d8fca2101f0149a2239fb07472cca99e51",
+        1600,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "rev": "cf704592130f92a37fe93e03c6b5edd715f91226",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/last_relation_direction",
+    "n": "result.json",
+    "files": [
+      [
+        "audit.py",
+        "406df0fd787c5f77771e562f4690dd3ea1354f0e",
+        4064,
+        "file"
+      ],
+      [
+        "result.json",
+        "0fb1512136188c0140bbd329279d863209b4eff8",
+        1271,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "rev": "f10f40d859240f319f4b0f184ea97958bdcb4f60",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/quantum_reference_capacity",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "5c2d2fd5d9de06652431c983aa88c294ffa43728",
+        10537,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "25f5114a27556bcab0f83d81a9f26191d13e4c2b",
+        5017,
+        "file"
+      ],
+      [
+        "audit.py",
+        "a922a83e2c440d9b5a2f60d37180408b6e986a0d",
+        7019,
+        "file"
+      ],
+      [
+        "result.json",
+        "278ad19af56929174a42fccbda4459cb9c003a99",
+        983,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "rev": "f2b9c6ed2f4676b36d15bd333192c06f8d196a39",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/finite_relational_cap",
+    "n": "audit.py",
+    "files": [
+      [
+        "audit.py",
+        "84dacde57d98d6ffb160b4551bf30d373123bb59",
+        5107,
+        "file"
+      ],
+      [
+        "result.json",
+        "d264b06ac4b37dee0c8c3276fd3ee55aba7b7820",
+        844,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "rev": "cd6c98576ea6e9bb5898f98f13ad25f3baebc92d",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/relational_transport_consumer",
+    "n": "result.json",
+    "files": [
+      [
+        "audit.py",
+        "7a2b0af17b951cfb8fe72159d3ac8db90b963fd9",
+        5681,
+        "file"
+      ],
+      [
+        "event_geometry.py",
+        "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+        1588,
+        "file"
+      ],
+      [
+        "result.json",
+        "5f8d5df30e381b5bec2ba8d8a6fff90666b15e82",
+        4705,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "rev": "80a2a6ea579a990256c93c355962ecb9451696de",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/minimal_weak_event_pointer",
+    "n": "README.md",
+    "files": [
+      [
+        "EXECUTED.zip",
+        "b4f6339acef8743d75fbbf0a5b96aaa4da5943c2",
+        5606,
+        "file"
+      ],
+      [
+        "README.md",
+        "d92e5793707aaf5a258503121e6995e0aa8e5a44",
+        11580,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "fa7b42eb4e0e5d388c296745205c46d59d1599ca",
+        4672,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "rev": "b97dcea44ab33a846e5e228bd9417d2e83a5ce0b",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/pointer_adjoint_handoff",
+    "n": "README.md",
+    "files": [
+      [
+        "EXECUTED.zip",
+        "295ca8791c5deedd5d93e621d2ff63bf38ac5b1c",
+        5405,
+        "file"
+      ],
+      [
+        "README.md",
+        "93aea571b08065364f260e1c516d657ceaa4fe4f",
+        10769,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "1668d595d05f76e77ad51c1afbceaebb7675b8df",
+        5314,
+        "file"
+      ],
+      [
+        "atomic_actualization.py",
+        "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+        3488,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 152,
+    "rev": "f78fe801e94d51c4c645af3ae18111a05edbff26",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis",
+    "n": "README.md",
+    "files": [
+      [
+        "README.md",
+        "27a05c7ce7c234b457c5aea3a2e8050db1e058cd",
+        62521,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 153,
+    "rev": "235b79dacc2e1671548669fd7c8db896ba981439",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis",
+    "n": "REVISION_17_CANDIDATE_REVIEW_PACKET.md",
+    "files": [
+      [
+        "REVISION_17_CANDIDATE_REVIEW_PACKET.md",
+        "a4df779c527c90d589e5fe10138420650d8914f9",
+        9477,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 154,
+    "rev": "4db5d452cd7e3affdcfc235a29eff84c98a7b6e8",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation",
+    "n": "README.md",
+    "files": [
+      [
+        "REACTIVATION_EXECUTED.zip",
+        "2daa5a9d54555e8fedc423f921115efc8d92afda",
+        5449,
+        "file"
+      ],
+      [
+        "README.md",
+        "86e598cea1aa66946fcd89c6b00979f66f732866",
+        9394,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "15954059e5c4b7bae05d57923d298c263e467843",
+        4538,
+        "file"
+      ],
+      [
+        "atomic_actualization.py",
+        "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+        3488,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 155,
+    "rev": "8f4b55db1752e9b897a91d608c20ce6cbe37d8ce",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/compressed_face_guard",
+    "n": "README.md",
+    "files": [
+      [
+        "COMPRESSED_FACE_EXECUTED.zip",
+        "f102130a92669bd82260feade725613c0820155e",
+        5203,
+        "file"
+      ],
+      [
+        "README.md",
+        "a1656d8f2969ff50ef916bb2eb6b4e25b972ae93",
+        10048,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "dfb74ece008e8fdcafc8678a93ba284f10d57c49",
+        3310,
+        "file"
+      ],
+      [
+        "atomic_actualization.py",
+        "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+        3488,
+        "file"
+      ],
+      [
+        "event_geometry.py",
+        "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+        1588,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 156,
+    "rev": "8cabfada12f920799ef4959b223e03e746882d74",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/relational_support_guard",
+    "n": "README.md",
+    "files": [
+      [
+        "EXECUTED.zip",
+        "5a8644bb8f13f8d9bfb01fe6ca391ef516243773",
+        5441,
+        "file"
+      ],
+      [
+        "README.md",
+        "4f4535b5cde98daedda3902754575e1ce3a0aea3",
+        13905,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "9283a86715f977f1cc785ebb486e66357e35beb1",
+        4908,
+        "file"
+      ],
+      [
+        "atomic_actualization.py",
+        "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+        3488,
+        "file"
+      ],
+      [
+        "event_geometry.py",
+        "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+        1588,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 157,
+    "rev": "2218429ee9cde8d6ac3e39b1b39bf0ba0a1b6b31",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/same_event_coarse_record",
+    "n": "README.md",
+    "files": [
+      [
+        "EXECUTED.zip",
+        "c4f7edebd9fed468cfa5b34fbca9bb7918483cab",
+        4521,
+        "file"
+      ],
+      [
+        "README.md",
+        "3ca4682796cdf9943d1d2e1a0b078b4ba613996e",
+        13434,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "a2db75639c83db919f6c4d1df3ff8e40df90dadc",
+        4439,
+        "file"
+      ],
+      [
+        "atomic_actualization.py",
+        "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+        3488,
+        "file"
+      ],
+      [
+        "record_dilation.py",
+        "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+        3326,
+        "file"
+      ],
+      [
+        "unread_control.log",
+        "fdbce20e0fac5d8efefed220b0ee44452fe09211",
+        113,
+        "file"
+      ],
+      [
+        "unread_control.py",
+        "c08322a23801118ec6165874268333ad5caeabe7",
+        2120,
+        "file"
+      ],
+      [
+        "weak_ray.py",
+        "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+        2549,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": 158,
+    "rev": "ded07ad5762380f2569c1958f8131f6e117520e8",
+    "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/primitive_absorption_boundary",
+    "n": "README.md",
+    "files": [
+      [
+        "EXECUTED.zip",
+        "a4c029c8bbe9b86ae6cb1af09fe6fec75bb494e9",
+        4731,
+        "file"
+      ],
+      [
+        "README.md",
+        "584403be7854242eb560a5ea55e8df284aab9162",
+        12698,
+        "file"
+      ],
+      [
+        "SCOPE.md",
+        "941398ec03f2da765c7661c85ea09e2969104bb9",
+        4245,
+        "file"
+      ],
+      [
+        "SUPPLEMENT_EXECUTED.zip",
+        "1c9065fb9e536a8e2e26d8efbe9a7af3f00c37cf",
+        4981,
+        "file"
+      ],
+      [
+        "SUPPLEMENT_SCOPE.md",
+        "853319a2490d423c767e413acce3d362a3fa107b",
+        2573,
+        "file"
+      ],
+      [
+        "atomic_actualization.py",
+        "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+        3488,
+        "file"
+      ],
+      [
+        "predictive_consumer.py",
+        "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+        8284,
+        "file"
+      ]
+    ]
+  }
+]
