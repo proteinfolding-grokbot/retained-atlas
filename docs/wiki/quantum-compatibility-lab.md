@@ -63,7 +63,19 @@ Reconstructing all 144 sampled states in each arrangement from the archived arra
 Sources: [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_A.npz) · [output/arrangement_B.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_B.npz) · [uqcf_quantum_lab.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/uqcf_quantum_lab.py) · [output/validation.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/validation.json)
 
 - [From three-qubit loops to collective readout](holonomy.md)
-- [Revision 28 §4.4](https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+- [Revision 28 §4.4](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+
+## The original interactive lab and the choice of receiver
+
+**[Explore the original September lab on GitHub](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html)** Download the HTML file and open it in a browser to rotate each surface and move the sample sliders. The displayed surfaces are separately chosen three-dimensional slices. The slider selects a state, and its position carries no time scale.
+
+**Why the measurement matters.** The September lab chose a collective measurement specifically to distinguish two full states. Revision 28 §4.26 asks what remains visible when a measurement must commute with every input difference. In that model, even a nonzero global distinction can disappear from every permitted reading. The two models use different assumptions. Together they sharpen the hypothesis by separating what a state encodes from what a specified receiver can reveal. Neither establishes how the receiver begins to act.
+
+Data check on 20 December 2026. All 1,653 surface points and 144 path points per arrangement matched the archived coordinates exactly. Each sample slider has 24 positions. The HTML data were checked without running its interface.
+
+Sources: [output/UQCF_Quantum_Lab.html](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html) · [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_A.npz) · [output/arrangement_B.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_B.npz)
+
+- [Revision 28 §4.26](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
 
 ## Selected exact replay
 
@@ -105,7 +117,7 @@ Sources: [README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/b
 | [notebook_execution_check.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/notebook_execution_check.json) | complete text read; git blob checked |
 | [environment.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/environment.json) | complete text read; git blob checked |
 | [requirements.txt](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/requirements.txt) | complete text read; git blob checked |
-| [output/UQCF_Quantum_Lab.html](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html) | pinned Git tree entry; original artifact linked, not copied or independently rendered |
+| [output/UQCF_Quantum_Lab.html](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html) | Git blob and SHA-256 matched. Both embedded surfaces and paths matched the numerical archives exactly. Browser interaction was not tested. |
 | [output/UQCF_Quantum_Simulation.mp4](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Simulation.mp4) | Git blob and SHA-256 matched. 438 frames decoded, selected frames inspected. |
 | [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_A.npz) | Git blob and SHA-256 matched. 144 sample states reconstructed and both pair reductions checked. |
 | [output/arrangement_B.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_B.npz) | Git blob and SHA-256 matched. 144 sample states reconstructed and both pair reductions checked. |
