@@ -41,11 +41,17 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
-if any(m.get('commit')=='f37e39788463bcc308bdba37a85399918c800d7f' for m in manuscripts):
+if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f6079087cf65e7aea9ea2049acff5a208e7', '2b3e0f29069a64ac778e3395aae181fc36c2cd5b', '84d6b98fdbb04817b06e158996d021ca95153578') for m in manuscripts):
     manuscript_refs += '''
 ### Revision 28 · Reproduced calculations
 
 **[§§1.3–1.4 · What takes a record from one operation to the next?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#13-historical-research-backlog-changes-of-admissibility-versus-native-occurrence-20-december-2026)** The [December inventory](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/BACKLOG_INVENTORY_20261220.csv) marks 37 of 430 research pull requests as read against primary evidence. The other 393 entries record metadata. [Two Bell states](https://github.com/proteinfoldingengine/WetLabEngine/blob/7fa34e23213160dc09d56ea4432b077a66e30685/ResearchHistory/UQCF-GEM/research/physical-bridge/quantum_access_boundary/README.md) share a local state but can produce different responses under a specified joint operation. In a separate [original program](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a3804ed4cff9df0421566e1d8afeb3181b0193f/ResearchHistory/UQCF-GEM/research/physical-bridge/p1_access_consumer/README.md), one routine passes its exact output to an existing solver. What remains open is how the actual event supplies those inputs and invokes the operation. [Historical evidence and review limits](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892953281).
+
+**[§1.5 · Which retained records can actually support continuation?](https://github.com/proteinfoldingengine/WetLabEngine/blob/2f415f6079087cf65e7aea9ea2049acff5a208e7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#15-historical-dependency-chain-predictive-memory-actual-records-and-quantum-continuation-20-december-2026)** The third historical batch traces 23 scientific source records (#322–346) and two superseded manuscript/review records, raising primary-read scientific coverage to 60 of 430 (two governance records; 368 metadata only). [Inventory](https://github.com/proteinfoldingengine/WetLabEngine/blob/524cde16a19a07141ac2ab15e8414b478dd41cde/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/BACKLOG_INVENTORY_20261220.csv). The original [pointer handoff](https://github.com/proteinfoldingengine/WetLabEngine/blob/b97dcea44ab33a846e5e228bd9417d2e83a5ce0b/ResearchHistory/UQCF-GEM/research/physical-bridge/pointer_adjoint_handoff/README.md) shows a supplied joint test can use a pointer, while the [settled-state obstruction](https://github.com/proteinfoldingengine/WetLabEngine/blob/ded07ad5762380f2569c1958f8131f6e117520e8/ResearchHistory/UQCF-GEM/research/physical-bridge/primitive_absorption_boundary/README.md) shows the archived primitive instrument cannot in general supply its own settled completion. Historical exact-head scoped ACCEPTED verdicts preserved in [three review receipts](https://github.com/proteinfoldingengine/WetLabEngine/blob/2f415f6079087cf65e7aea9ea2049acff5a208e7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#evidence-register) and [handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893126784). These are historical conditional findings, not newly run experiments or evidence of native occurrence.
+
+**[§5.1 · Accessibility, recoverability and initiation are different](https://github.com/proteinfoldingengine/WetLabEngine/blob/2b3e0f29069a64ac778e3395aae181fc36c2cd5b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#51-accessibility-recoverability-and-actual-initiation-are-different-propositions)** Fourth historical synthesis: [inventory](https://github.com/proteinfoldingengine/WetLabEngine/blob/2b3e0f29069a64ac778e3395aae181fc36c2cd5b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/BACKLOG_INVENTORY_20261220.csv) now records 74 primary-read scientific scopes, four governance records and 352 metadata-only of 430. [PR349 correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbb9182c527fec7b2dbb207311c47d77253b11bf/ResearchHistory/UQCF-GEM/research/physical-bridge/successor_coordinate_consumption/README.md#4-correction-to-the-original-repeated-instrument-interpretation-of-the-markov-helper): the stipulated Markov law assigns the outcome word 012 probability 1/48; unchanged repeated quantum updates assign zero. For uniform input the quantum history law is a stationary mixture of three fair binary sources, rate 1 bit/event instead of 1.5; original no-selector theorem intact. Historical accepted scope also shows a prescribed weak-ray history contrast/recovery tradeoff, that support geometry alone cannot fix attenuation or irreversible entropy, and that specified access to retained records can recover otherwise locally unavailable quantum information. [Exact-head historical dispositions and limits](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893276918): 13 of the 14 newly mapped science scopes previously ACCEPTED; #365 NO VERDICT despite successful repaired replay, not promoted. No new experiments or independent review of the synthesis as a whole; next test actual retained occurrence-owned output used by unchanged inherited consumer under matched idle, global-only, inverse-word and recontact controls.
+
+**[4.38 · Four preserved contrasts can force a silent receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECEIVER_SIGN_CONSTRAINTS.md)** Within a supplied common finite-QM isometry, every receiver effect must have zero cross-block between positive and negative Jordan supports of source contrasts preserved in trace norm. Each compatible effect is individually attainable by a supplied flagged isometry. The R27 three-dimensional four-ray encoding needs only four tests: the 12 triangle-plus-pendant sets force scalar effects everywhere on its support; three four-cycles permit receiver gaps, including on preserved pairs. All 63 nonempty subsets checked exactly. No common centered-square line is required. [Grok scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893147738) conditionally supported evidence 0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f and reviewed manuscript a6b42526386b723128fb2545a426320a2e67a0c4; [frozen review receipt](https://github.com/proteinfoldingengine/WetLabEngine/blob/9d5438ea2b88b514bf8ac59273e2e5074a7c898e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_SIGN_SUPPORT_RECEIVER_REVIEW.md) records the independent reported replay and spectral check plus separate coordinator corroboration of three cycle witnesses and singular-gap control. Source split, exact local source retention and channel remain supplied; no physical receiver, law of initiation, scientific priority, whole-draft verdict or empirical result follows. Next: actual inherited source retention or quantified disturbance with quiet and global-only controls.
 
 **[Second literature comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37e39788463bcc308bdba37a85399918c800d7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT_02.md)** The §4.7 tree bound follows from an earlier recursive construction. In §4.27 the matched qutrit lists remain the candidate contribution. The new §4.35 argument shows that the sharp ratio can only be approached as the denominator tends to zero. At positive excess the deficit from the linear bound is at least quadratic in the denominator, with a constant specific to the geometry. [Grok’s scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892674656) supported the tree deduction and sharp quadratic exponent under the stated assumptions at evidence 45ba49e and manuscript 7715238. It did not establish the best coefficient or scientific priority.
 
@@ -121,6 +127,12 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 **[4.37 · Can the adopted writer satisfy the receiver theorem?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f50b4ed88c02be83f120875d7fb77e4f13535913/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_BRIDGE.md)** On their actual joint support, pure-ray families cannot satisfy the nonzero common centered-square line across all pair contrasts; neither can a common maximally mixed amplification. The adopted R27 writer has pure support dimension 3 and spectator-unread support dimension 9. The exact correlation of two anchored centered squares is −763/1541 for both, excluding the hypothesis of §§4.25, 4.31 and 4.36. Its original calculated response remains valid. A common global isometry preserves the obstruction. [Grok's scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892161209) supported evidence f50b4ed88c02be83f120875d7fb77e4f13535913, reviewed manuscript 5593f6fee564e5f3f273630b9eb8b3480f4cbacd, and clarified that an arbitrary common full-rank factor still cannot repair the obstruction when the pure-ray base dimension exceeds two; a nonuniform factor on a qubit can produce a genuine nonzero shared line. In dimension four complementary planes may align if only non-anchored pairs are tested. The author replay matched exactly; [separate corroboration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4de3d95328fca3173cf80584fdf2e5edb876a4f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PURE_SQUARE_REVIEW_SCOPE_REPLAY.txt) confirmed all 15 original pair-of-pair comparisons are noncollinear and the mixed-factor and plane controls. No scientific priority, supplied mechanism, physical occurrence or new adoption is established. Next: identify an existing genuinely mixed source with nonzero retention and the geometry, or weaken the receiver theorem for the actual writer.
 
+**[Revision 28 · Editorial consolidation through §5.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/84d6b98fdbb04817b06e158996d021ca95153578/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)** The draft separates a receiver’s ability to distinguish two inputs from the probability of an outcome. Section 5.3 reports a lower bound of 5/2016 for the specified unread response under the stated preparation, two silence conditions, an operating joint channel and trace budget three. The channel remains supplied. [Editorial record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893568722). Revision 27 remains adopted.
+
+[June 3 deposit · AR-0025–0028](v1011-source-alignment.md) · The [continuity comparison](v1025-continuity.md) changed with normalization. In [V1152.5](v1152-holdout.md), all 40 reserved valid cases fell below the flow threshold. [V1153](v1153-weights.md) redistributed weight over 160 supplied updates. Its replay reproduced the two numerical tables. These earlier models illustrate why a rule that scores a history still needs an account of what makes the next update happen.
+
+[May 20–23 · What can an endpoint tell us?](v811-accessibility.md) The [replayed film](v831-ordered-flow.md) uses prescribed motion. In the [original V923 film](v923-source-roles.md), two zero-step records have different source roles. [V925](v925-role-controls.md) separates keeping a label intact from establishing its origin. [V992–V995](v995-first-record.md) and [the two V996 films](v996-three-histories.md) show why an initial reference mattered. This is research history. The later quantum tests have their own assumptions.
+
 [May 19 · The Atrium experiments](v725-atrium-score.md) · [A matched-pair comparison](v737-paired-rank.md) distinguished 420 of 420 pairs, yet the same combined score reversed 7,052 pooled comparisons. The [original film](v745-omega-film.md) depicts a supplied rule. The [May proof status](v771-ordered-geometry.md) leaves the source of the ordering open.
 
 [May 18 · V721 original movie](v721-shock.md) · The score samples 16 saved steps after the shock frame, which already includes 16 internal relaxation updates.
@@ -143,7 +155,7 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 [The May recoverability charts](recoverability-framework.md) trace the earlier distinction between an available reserve and what the model can use.
 
-The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.35 received separate AI reviews of the versions linked above. Other independent scientific reviews and whole-draft assessment remain pending. Revision 27 remains adopted; Revision 28 remains proposed.
+The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.38 received separate AI reviews of the frozen versions linked above. Whole-draft assessment remains pending. Revision 27 remains adopted. Revision 28 remains proposed.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
@@ -478,10 +490,21 @@ def archive_link(entry,path):
  if entry.get('source_kind')=='public_post_oembed':
   return next(x['url'] for x in entry['sources'] if x['path']==path)
  return 'https://github.com/'+entry['source_repository']+'/blob/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory']+'/'+path,safe='/')
+def archive_name(entry,path):
+ if not entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py')):
+  return path
+ # Wrap long artifact names without hiding which version a link identifies.
+ folder,_,name=path.rpartition('/')
+ version='Revised · ' if folder=='FullStackProof' else ('First · ' if name.startswith('v996_') else '')
+ if name in ('heldout_accessibility_scores.csv','perturbation_null_scores.csv'):
+  version=folder[:4]+' · '
+ return version+name.replace('_','_\u200b')
 for entry in archive['entries']:
  external=entry.get('source_kind')=='public_post_oembed'
  root=entry['sources'][0]['url'] if external else 'https://github.com/'+entry['source_repository']+'/tree/'+entry['source_commit']+'/'+urllib.parse.quote(entry['source_directory'],safe='/')
  root_label='Original public post' if external else 'Original complete research package'
+ if entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py')):
+  root_label='Browse the pinned source folder'
  body=f"**{entry['id']} · {entry['archive_classification']} · Original source date {entry['source_date']}**\n\n{entry['summary']}\n\n**Scientific review:** {entry['scientific_review']}\n\n[{root_label}]({root}) · [Machine-readable archive](../historical-recoveries.json)\n\n"
  if entry.get('visuals'):
   body+='## Original research visuals\n\n'
@@ -496,13 +519,17 @@ for entry in archive['entries']:
   body+='</div>\n\n*Editorial timeline of selected public post previews; not an original experimental figure or a physical sequence.*\n\n'
  for section in entry['sections']:
   body+='## '+section['heading']+'\n\n'+'\n\n'.join(section['paragraphs'])+'\n\n'
-  body+='Sources: '+ ' · '.join('['+path+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
+  body+='Sources: '+ ' · '.join('['+archive_name(entry,path)+']('+archive_link(entry,path)+')' for path in section['evidence'])+'\n\n'
   for link in section.get('related',[]):body+='- ['+link['label']+']('+link['url']+')\n'
   body+='\n'
+ if entry.get('verification_script','').endswith(('check_may_archive.py','check_june_archive.py')):
+  repo='https://github.com/'+entry['source_repository']+'/commit/'
+  dates=re.sub(r'\b[0-9a-f]{40}\b',lambda m:'['+m[0][:8]+']('+repo+m[0]+')',entry['source_date_basis'])
+  body+='## Repository history\n\n'+dates+'\n\n'
  body+=('## Original public posts and preview provenance' if external else '## Original manuscripts, code, data and visuals')+'\n\n'+entry['artifact_note']+'\n\n'
  body+='| Original artifact | Verified provenance |\n| --- | --- |\n'
  for src in entry['sources']:
-  body+='| ['+src['path']+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
+  body+='| ['+archive_name(entry,src['path'])+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
  body+='\n[Return to the Historical Research Archive](index.md).\n'
  if entry.get('verification_script'):
   body+='\n[Check the source hashes and saved numerical tables]('+entry['verification_script']+'). The verifier uses the public source folder and the archive register. It does not rerun the simulations.\n'
@@ -532,6 +559,16 @@ for x in e['prs']:
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
 # The source date identifies the archived record, including retrospective audits.
 topics={
+ 'AR-0025':('A scrambled source','Could a valid starting record explain the wrong pattern?'),
+ 'AR-0026':('The denominator mattered','Why did the raw and relative errors disagree?'),
+ 'AR-0027':('Forty valid cases rejected','Which test ruled out every reserved example?'),
+ 'AR-0028':('How weights accumulated','Why did the lowest final cost lose?'),
+ 'AR-0019':('Which states remain reachable?','Why did the failed current change the interpretation of the field?'),
+ 'AR-0020':('What makes the picture move?','Could the fitted equations explain the order of the frames?'),
+ 'AR-0021':('Two identical endpoints','Why did two runs with zero steps carry different labels?'),
+ 'AR-0022':('The limits of a perfect score','What happened when an entire category was hidden?'),
+ 'AR-0023':('The first record','Can a history supply its own starting reference?'),
+ 'AR-0024':('Three paths to one point','What did the first Genesis Pin film leave unresolved?'),
  'AR-0015':('The Atrium score','Did four recovery measures reveal more than one?'),
  'AR-0016':('Comparing disturbances','Why did a score that worked for every pair fail across runs?'),
  'AR-0017':('The moving surface','What did the original six-second film actually show?'),
@@ -551,7 +588,7 @@ topics={
  'AR-0001':('Quantum compatibility','Can equal distances conceal different collective arrangements?'),
  'AR-0008':('The Hofstadter audit','Why did the spectrum reproduce while the lifetime predictions changed?')}
 cards=[]
-for item in sorted(archive['entries'],key=lambda row:row['source_date']):
+for item in sorted(archive['entries'],key=lambda row:(row['source_date'],row['id']=='AR-0002')):
  title,question=topics.get(item['id'],(item['title'],item['summary']))
  cards.append(f"""<div class="ar-record" markdown="1">
 
@@ -573,6 +610,18 @@ idx='''<div class="ar-library" markdown="1">
 Follow the experiments that shaped the Genesis Pin hypothesis. [Read the current research progress](genesis-pin-research-progress.md).
 
 </div>
+
+**June 3 deposit · The limits of a valid history**
+
+[The shuffled source](v1011-source-alignment.md) · [Two error measures](v1025-continuity.md) · [Three original films and a failed test](v1152-holdout.md) · [Watch the weights change](v1153-weights.md)
+
+**May 20–23 · What could the final state tell us?**
+
+[![V923 compares the same 840 records before and after adding the source role](../assets/history/v923/v923_geometry_information_bridge_full_stack.png)](v923-source-roles.md)
+
+[Watch the original V923 film](v923-source-roles.md) · [Test the labels](v925-role-controls.md) · [Compare both V996 films](v996-three-histories.md)
+
+Start with [the change to accessibility](v811-accessibility.md), follow [the ordered frames](v831-ordered-flow.md) and see [what the first Genesis Pin supplied](v995-first-record.md).
 
 **May 19 · From recovery to geometry**
 
