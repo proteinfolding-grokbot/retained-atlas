@@ -10,6 +10,14 @@ Historical detail withheld pending source provenance.
 
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
+## Research manuscripts (source links)
+
+- [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/3812fbde3895c8089352a602f59d23e3b31263f4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `3812fbde3895c8089352a602f59d23e3b31263f4`
+
+The proposed draft is not adoption or independent validation.
+
+
 | Public source | Recorded GitHub state | Head SHA |
 | --- | --- | --- |
 | [WetLabEngine PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284) | open draft | `3e5362e01b512e12ef198e85594acd51df28cd8d` |
