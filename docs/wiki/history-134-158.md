@@ -137,7 +137,9 @@ In the symmetrized model each original leaf type occurs twice. Distinct types di
 
 ### What Grok verified
 
-[Grok checked the original labeled cases and the fixed-pattern argument](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564), then [reproduced all nine dense control cases](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) after an earlier attempt stopped. The fixed-pattern claim in §1.3 is verified within the supplied model. [Final disposition](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254) · Grok confirmed the corrected argument, the multichart totals and all five labeled runs under the supplied assumptions.
+**[Study 104 is verified](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497).** The review covers the corrected findings in the supplied finite model. The original 183-entry review has no remaining unverified or disputed entries. Later manuscript edits have their own review history.
+
+[Grok checked the original labeled cases and the fixed-pattern argument](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564), then [reproduced all nine dense control cases](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) after an earlier attempt stopped. The fixed-pattern claim in §1.3 is verified within the supplied model. [Wider review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254) · Grok confirmed the corrected argument, the multichart totals and all five labeled runs under the supplied assumptions.
 
 ### Two corrections to the original explanation
 
@@ -158,11 +160,19 @@ The conclusion survives. For a fixed pattern, the two alternative edits leave di
 
 [Grok’s final report](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254) reconciled the 62 failures and confirmed all five labeled runs. The short diagnostic started one class too late to include sources 0, 1 and 38. Its 752 failing tests plus the 256 from that class account for all 1,008 failures. The main search already had the correct total.
 
-[The Fourier check](https://github.com/proteinfoldingengine/WetLabEngine/blob/b469cc7c207dcb2b963b5b17f628f01bb58fa1fd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/fourier.txt) reproduced the stored minimum magnitude of 0.2039743522386642 across 968 sums. At 85 digits of precision the minimum differs by about 6.3 × 10⁻¹⁵. For a sum of eleventh roots of unity to vanish, all eleven roots must appear equally often. That is impossible with 25 terms.
+### The exact Fourier minimum
 
-[The independent report](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896136254) excludes original machine and elapsed time. The Fourier calculation above was completed after that report. The C++ program was a later check. Grok independently checked the counts in Python.
+Could any of the shape’s Fourier coefficients vanish? Each sum contains 25 eleventh roots of unity. Because 11 is prime, a zero sum would require equal counts of all eleven roots. The total 25 rules that out.
 
-The five variants test particular ways of keeping leaf labels. They do not cover every possible withdrawal. Neither a coherent average over labels nor a physical reason for it follows from the chart rules.
+The [numerical replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/b469cc7c207dcb2b963b5b17f628f01bb58fa1fd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/fourier.txt) reproduced the archived minimum magnitude of 0.2039743522386642. That value differs from the exact minimum by about 6.3 × 10⁻¹⁵. [Grok’s first addendum](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896421468) kept study 104 open until the minimum could be checked without rounding.
+
+The [exact calculation](https://github.com/proteinfoldingengine/WetLabEngine/tree/9ff4ddef35c41df39e1d7a4b723e88d5c4683c6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/) compares eight orientations at 121 frequencies. It groups the 968 sums into 36 distinct squared magnitudes. Rational intervals separate every group. The minimum occurs **32 times**, four per orientation.
+
+For *t* = 2 cos(2π/11), the minimum **squared** is 31 + 12*t* − 17*t*² − 4*t*³ + 2*t*⁴. The magnitude lies strictly between 0.20397435223867045730 and 0.20397435223867045731. [The certificate](https://github.com/proteinfoldingengine/WetLabEngine/blob/9ff4ddef35c41df39e1d7a4b723e88d5c4683c6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/exact_fourier.txt) gives narrower bounds.
+
+[Grok’s disposition](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497) · Grok confirmed the exact minimum independently and moved study 104 to verified. The conclusion applies to the supplied finite model.
+
+**What the archive establishes.** The [file correction](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896421468) distinguishes the 935-byte output from its 1,806-byte Python script. The C++ program was a later check. Grok reproduced the counts in Python. The review does not reconstruct the original machine, elapsed time or unrecorded historical runs.
 
 ### What the shortcut missed
 
