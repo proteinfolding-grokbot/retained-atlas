@@ -41,7 +41,7 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
-if any(m.get('commit')=='f39d31711bff51fb44cbc6de8b78bca0c0fe7230' for m in manuscripts):
+if any(m.get('commit')=='31fb708db67076ffdc577f9968d9f86ea57c034f' for m in manuscripts):
     manuscript_refs += '''
 ### Revision 28 · Reproduced calculations
 
@@ -61,9 +61,11 @@ All three verification scripts reproduced their archived outputs on 20 December 
 
 **[4.18 · A shared direction can remain inactive](https://github.com/proteinfoldingengine/WetLabEngine/blob/74ec056c41aee6f7cec0c8a86968bd6163d183aa/ResearchHistory/UQCF-GEM/research/physical-bridge/shared-direction/shared_direction.md)** Every nonzero contrast identifies the same oriented direction, yet its expectation is zero for every original state. At the original scale, the common expectation can range from −1/4 to 3/4. It must become positive above 4/3 of the starting scale. Nothing in this calculation compels that expansion or initiates an interaction.
 
+**[4.19 · Can four states force an imbalance?](https://github.com/proteinfoldingengine/WetLabEngine/blob/e72cdff2b9d67ffb4f20e392e76a3e8b2cda22bb/ResearchHistory/UQCF-GEM/research/physical-bridge/forced-imbalance/forced_imbalance.md)** Every triple permits balance. At the supplied strengths, the four states together restrict the common imbalance to approximately 0.04068–0.64335. Halving all strengths restores balance. The imbalance is shared by all inputs, so it cannot identify the state or explain what initiates a change.
+
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
-All four scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
+All five scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
 
 ### From three-qubit loops to collective compatibility
 
