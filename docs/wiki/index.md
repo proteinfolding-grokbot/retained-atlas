@@ -6,6 +6,8 @@ title: "Historical Research Archive"
 
 Historical detail withheld pending source provenance.
 
+[History of discovery · From three-qubit loops to collective readout](holonomy.md)
+
 This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
 
 <div class="ra-evidence-grid" markdown="1">

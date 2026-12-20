@@ -1,11 +1,67 @@
 ---
-title: Historical record
+title: From three-qubit loops to collective readout
 ---
 
-# Historical record
+# From three-qubit loops to collective readout
 
-Historical detail withheld pending source provenance.
+How much can we learn about a three-part system by studying its pairs? The first experiments assembled a geometric loop from pair responses. A later example held every pair fixed and asked what a joint receiver could still distinguish.
 
-This legacy route remains available. The public research index contains verified public repository metadata only.
+## 2 August 2026 · A loop that reverses one direction
+
+The [August generalized-W simulation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/README.md) followed three pairwise response maps around a loop. In the original example the X and Y directions return unchanged while Z reverses. The loop preserves length.
+
+[![Original three-qubit response loop with unchanged X and Y and reversed Z](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/02_loop_reflection_3d.png)
+
+The [Phase 2 survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/README.md) corrected the scope of that picture. General full-rank loops can also rotate or combine rotation with reflection. The orientation sign survives a continuous deformation as long as every edge retains full rank.
+
+### The original noise experiment · What changes at the boundary?
+
+[![Original generalized-W triangle with the three pair-derived response maps](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/01_edge_transport_triangle.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/01_edge_transport_triangle.png)
+
+The triangle shows how the August team assembled three pair responses into a loop. The noise experiment used a separate example with probabilities 0.8, 0.1 and 0.1.
+
+[![One edge response crosses zero at a white-noise fraction of 0.0625](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/03_noise_threshold.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/03_noise_threshold.png)
+
+In the [original output](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/verification_summary.json), the loop acts as a reflection below 6.25% white noise. At exactly 6.25% one edge loses rank. Above that crossing the loop acts as the identity in the tested range.
+
+[![Original phase diagram showing the boundary moving with the dominant probability](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)
+
+The phase diagram varies the dominant probability. The boundary moves, so 6.25% belongs to the specified example. The later Phase 2 interpolation uses a different path and parameter.
 
 
+**[Watch the original 49-frame simulation](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/05_transition.gif)** · [Original Python source](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_w_holonomy_simulation.py)
+
+Follow the dashed Z arrow. It points backwards before the crossing, disappears at frame 25 when its mapped length vanishes, then coincides with the starting arrow. The [simulation output](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/verification_summary.json) records a loss of rank at that middle frame. The animation steps through chosen noise values. Its playback speed has no physical meaning.
+
+
+## Phase 2 · A counterexample narrows the claim
+
+[![Original Phase 2 distribution of loop angles for pure and mixed samples](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)
+
+**Orientation leaves the angle open.** In the [archived survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/phase2_results.json), all 500 pure samples had negative orientation. The mixed samples split 251 negative and 249 positive. A separate [pure-state counterexample](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/pure_rotoreflection_counterexample.json) retained negative orientation with a rotation of about 2.024°. This ruled out extending the exact generalized-W reflection to every pure state.
+
+[![Original edge covariance determinants along the interpolation, with rank loss marked near 0.211332](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)
+
+**Where orientation changes.** Near interpolation parameter 0.211332, the response on edge 1–2 drops from rank three to two. The other two edges retain rank three. The horizontal axis describes an interpolation chosen by the researchers. It supplies no physical clock.
+
+## 19 December 2026 · What the pairs could not reveal
+
+**Which part of the loop survives a change of coordinates?** The [determinant argument](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878524818) isolated a sign that survives independent invertible changes of local observable bases. Each local determinant enters twice, so its sign cancels. A continuous path between opposite signs must pass through a singular pair response. The argument assumes a path and says nothing about what would start one.
+
+**Could identical pairs hide different collective capacities?** The earlier loop comparisons still allowed different two-qubit states. The [receiver calculation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878630421) closed that loophole in a separate three-qubit model. Each pair is maximally mixed, and the global eigenvalues remain 7/32 and 1/32, each repeated four times. Yet a specified source measurement can produce one, two or three independent directions of conditional response in the joint receiver.
+
+Each receiver alone sees the same state for either outcome. If the source outcome goes unread, the joint receiver state also stays unchanged. The distinction becomes accessible through the specified conditional comparison.
+
+**How much does joint access add?** In the [single-copy readout example](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878712440), the input is fully separable. With three balanced contributions and a known direction, the best separable measurement retains two thirds of the distinguishability available to a joint measurement. If the separable distance is 2 units, the joint distance is 3. That is a **50% relative gain in distinguishability**. It says nothing about a 50 percentage point increase in success probability.
+
+The source effect, the comparison of outcomes and the joint measurement are supplied. In particular, the joint advantage does not demonstrate that the receiver acquires this access spontaneously.
+
+## 20 December 2026 · How the hypothesis changed
+
+The loop experiment asked which geometric feature survives a change of description. The receiver example showed that complete pair information can still miss a collective capacity. Section 4.22 pushed the question further. Even when every one of 484 compatibility answers stays fixed, a mixture can become indistinguishable in one sector while remaining distinguishable in another.
+
+This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
+
+[Revision 28, §§4.4 and 4.22–4.23](https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+
+Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
