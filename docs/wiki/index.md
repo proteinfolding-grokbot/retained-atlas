@@ -11,7 +11,7 @@ hide: [toc]
 
 **History of discovery**
 
-[Explore 30 restored pages](research-ladder.md) · [Watch the original qubit animation](v1241-closure.md) · [Compare the galaxy curves](great-grok-challenge.md)
+[Explore 44 restored pages](research-ladder.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 
 [![Original qubit closure check](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_verification.png)](v1241-closure.md)
 

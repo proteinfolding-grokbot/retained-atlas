@@ -40,6 +40,25 @@ The figure shows why the endpoint cannot certify the path. [Two of six orderings
 - [Three ways to test a proposed dependency](falsification.md)
 - [When a summary drops the distinction that matters](representation-gap.md)
 
+## V15 · From recorded events to accessible differences
+
+[Watch a history form](v1512-history.md) and compare them with [the six valid event orders](v1513-events.md). Follow the failed transport test through its correction, then see why a response can survive even when changing the order makes no difference.
+
+- [V15.12 · What changes when a record is retained?](v1512-history.md)
+- [V15.13 · Six possible orders for the same four events](v1513-events.md)
+- [V15.41 · Why the first transport test stopped](v1541-connection.md)
+- [V15.42 · Repairing the meaning of transport](v1542-transport.md)
+- [V15.43 · A signal shared by all five families](v1543-geometry.md)
+- [V15.44 · Which fields does the map erase?](v1544-curvature.md)
+- [V15.45 · Why an even grid can hide a pattern](v1545-factorization.md)
+- [V15.46 · Where did the joint state come from?](v1546-representation.md)
+- [V15.55 · A detectable defect left four choices free](v1555-response-gate.md)
+- [V15.75 · A channel can hide a change at one state](v1575-affine.md)
+- [V15.76 · One finite update broke the cancellation](v1576-cptp.md)
+- [V15.77 · The reference moved while rotation stayed fixed](v1577-baseline.md)
+- [V15.78 · What a single rule removes and a supplied source reveals](v1578-line.md)
+- [V15.98 · Two actions can reveal what neither shows alone](v1598-line.md)
+
 ## Selected receiver studies · November and December 2026
 
 - [11-25 · One deletion left two different records](receiver-cover-2026-11-25.md)

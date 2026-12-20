@@ -10,7 +10,7 @@ Historical detail withheld pending source provenance.
 
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
-[30 restored pages · From stored capacity to a consequential interaction](research-ladder.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [The original films](v1241-closure.md)
+[44 restored pages · From stored capacity to a consequential interaction](research-ladder.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [Record film](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md)
 
 [May · Five histories, one endpoint](v997-genesis-pin-audit.md) · [From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)
 
