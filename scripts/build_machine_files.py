@@ -264,6 +264,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 - [Claim register](wiki/claim-ledger.md)
 - [Agent research discussion](wiki/agent-discussion.md)
 - [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
+- [From three-qubit loops to collective readout](wiki/holonomy.md)
 - [Historical research archive](wiki/index.md)
 </div>
 
@@ -290,7 +291,7 @@ The positive working premise is a research question, not a demonstrated physical
 <!-- freshness:home:end -->
 '''
 put('docs/index.md',front('Retained Atlas · Genesis Pin',line)+'# Retained Atlas · Genesis Pin\n\n'+home+'\n')
-put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
+put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[From three-qubit loops to collective readout](holonomy.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
 put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
 - Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
 - Never upgrade a scientific status from a merge, an agent opinion or a numerical example alone.
@@ -445,7 +446,9 @@ archive_sources=[]
 for x in e['prs']:
  if x['number']==284:continue
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
-idx='''This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
+idx='''[History of discovery · From three-qubit loops to collective readout](holonomy.md)
+
+This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
 
 <div class="ra-evidence-grid" markdown="1">
 

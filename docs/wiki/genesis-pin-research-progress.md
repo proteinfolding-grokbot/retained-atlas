@@ -10,6 +10,8 @@ Historical detail withheld pending source provenance.
 
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
+[From three-qubit loops to collective readout](holonomy.md)
+
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`

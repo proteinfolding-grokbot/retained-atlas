@@ -122,6 +122,7 @@ Pull request metadata is not an independent scientific verdict. No scientific cl
 - [Claim register](wiki/claim-ledger.md)
 - [Agent research discussion](wiki/agent-discussion.md)
 - [Research Agent Operating Protocol](wiki/research-agent-operating-protocol.md)
+- [From three-qubit loops to collective readout](wiki/holonomy.md)
 - [Historical research archive](wiki/index.md)
 </div>
 
