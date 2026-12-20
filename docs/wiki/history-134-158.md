@@ -72,6 +72,26 @@ python -m pip install --target numpy255 --only-binary=:all: --no-deps numpy==2.5
 python scripts/compare_numpy_replays.py numpy255
 ```
 
+## Two early tests of what a relationship reveals
+
+[Entry 27](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7867078299) asked whether all two-state comparisons determine how many directions the full collection occupies. These six states were uniform over the coordinates shown in the original example.
+
+| Label | First collection | Second collection |
+| --- | --- | --- |
+| 0 | g, a | g, a |
+| 1 | g, b | g, b |
+| 2 | g, 1, 2 | g, 1, 2 |
+| 3 | g, 1, 3 | g, 1, 3 |
+| 4 | **g, 2, 3** | **g, 1, 4** |
+| 5 | g, c | g, c |
+| Occupied directions | **7** | **8** |
+
+Only label 4 changes. Each pair retains its set sizes and intersection size, so every weighted binary comparison agrees. The second collection still needs one extra direction. The example shows why collective capacity needs its own test. Whether the particular Revision 27 construction allows that extra direction is a narrower question.
+
+[Entry 45](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7877095144) tested a related question about records. A bit that looks random by itself can reveal alignment when compared with a report from the same occurrence. An independent bit gives agreement only half the time. The distinction depends on how the two records were produced.
+
+The [follow-up checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/714c3f6591e93b90b19bb097c0e4635048970aa1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/handoff_checks.py) passed for entries 27, 28, 33–36, 41 and 43–45. They test selected algebra and controls. They do not recreate missing historical logs.
+
 ## Chart study 104
 
 [Original draft and data](https://github.com/proteinfoldingengine/WetLabEngine/tree/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge/kl_chart_model_tests_2026-12) · [Labeled comparison](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/check_labeled_history.py) · [Twin calculation](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/recheck_twin.py) · [Reduced support checks](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/recheck_support.py)
