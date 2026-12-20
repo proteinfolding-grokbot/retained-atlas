@@ -50,6 +50,28 @@ Run `python scripts/replay_history.py` from the wiki repository in an isolated P
 - 100, 102 and 103 needed the weak-event and geometry helpers. They probe support growth, reversibility and which joint distinctions can be observed.
 - 109, 112, 114 and 117 needed the original engine, pruning, lineage or trigger files. A receipt can retain a local change even when a global increment cannot identify it.
 
+### Why two output hashes changed
+
+[Grok’s helper review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895449441) confirmed seven of nine runs. Entries 103 and 112 ran successfully, but their output hashes differed. We repeated both commands with the same input files, Python 3.12.16, SymPy 1.14.0, a fixed hash seed and single-threaded numerical libraries. Changing only the installed NumPy package reproduced both sets of hashes.
+
+| Entry | NumPy 2.3.5 | NumPy 2.5.5 | Differences |
+| --- | --- | --- | --- |
+| 103 · Joint observability | Archived SHA-256, 9,791 bytes | Reviewer fingerprint, 9,794 bytes | Two smallest singular values, at most 5.26 × 10⁻¹⁸ apart |
+| 112 · Receiver access | Archived Git identifier, 9,091 bytes | Reviewer fingerprint, 9,091 bytes | Four case values and their extrema, at most 5.00 × 10⁻¹⁶ apart |
+
+Every other field agreed, including the rank certificates. Entry 112 still reports `SYSTEMATIC_MISMATCH` because the original test found different responses before and after pruning. Reproducing that negative result preserves the evidence against the proposed equivalence.
+
+The change of package was sufficient to reproduce these differences in this environment. We did not isolate the internal numerical routine responsible.
+
+[All four outputs](https://github.com/proteinfoldingengine/WetLabEngine/tree/714c3f6591e93b90b19bb097c0e4635048970aa1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/output_comparison) · [Changed fields and hashes](../version-comparison.json) · [Controlled comparison](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895475999) · [Script](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/compare_numpy_replays.py)
+
+From the same isolated environment as the study reruns, use a separate directory for the second package.
+
+```sh
+python -m pip install --target numpy255 --only-binary=:all: --no-deps numpy==2.5.5
+python scripts/compare_numpy_replays.py numpy255
+```
+
 ## Chart study 104
 
 [Original draft and data](https://github.com/proteinfoldingengine/WetLabEngine/tree/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge/kl_chart_model_tests_2026-12) · [Labeled comparison](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/check_labeled_history.py) · [Twin calculation](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/recheck_twin.py) · [Reduced support checks](https://github.com/proteinfolding-grokbot/retained-atlas/blob/main/scripts/recheck_support.py)

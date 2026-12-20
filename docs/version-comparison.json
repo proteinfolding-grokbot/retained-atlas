@@ -1,0 +1,89 @@
+{
+  "python": "3.12.16",
+  "checks": [
+    {
+      "id": 103,
+      "outputs": {
+        "2.3.5": {
+          "bytes": 9791,
+          "git_blob": "61c060bf1a6389c4c58179ae8a15323503188752",
+          "sha256": "71f1ba947c72cbb87c968745a6b2a1508514496fd9a927ca61fcc339f8cdc761"
+        },
+        "2.5.5": {
+          "bytes": 9794,
+          "git_blob": "ceb65894597707cb3723189ea95a27e7ba84e20d",
+          "sha256": "a097eb0ed1bbdc6a8588b54c417df76f2afd4136bbdbd52efd97e42b4503a3f7"
+        }
+      },
+      "archive_hash_matched": true,
+      "differences": [
+        {
+          "field": "/calibrated/numerical_smallest_singular_value",
+          "archive": 9.9323080243354e-05,
+          "alternate": 9.932308024334875e-05,
+          "absolute_difference": 5.2583805365546965e-18
+        },
+        {
+          "field": "/original/numerical_smallest_singular_value",
+          "archive": 5.411710678314763e-05,
+          "alternate": 5.4117106783150326e-05,
+          "absolute_difference": 2.6969529040576923e-18
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "outputs": {
+        "2.3.5": {
+          "bytes": 9091,
+          "git_blob": "2e000188a0f0938bdf918c0446c258e1630f4d59",
+          "sha256": "99eae8352f8a7e66a917828c280e8802caa47d981fb07aed77a220cbcdba62ef"
+        },
+        "2.5.5": {
+          "bytes": 9091,
+          "git_blob": "bbedfbb0f18980cf6bd14eeec206b7b24f3b688a",
+          "sha256": "78e5b9ccada8f9d426069b40f74b29df9744c3ed308899732d2ef3bf529eaf84"
+        }
+      },
+      "archive_hash_matched": true,
+      "differences": [
+        {
+          "field": "/historical_run/max_projective_response_mismatch",
+          "archive": 0.24785662045906803,
+          "alternate": 0.24785662045906834,
+          "absolute_difference": 3.0531133177191805e-16
+        },
+        {
+          "field": "/historical_run/min_projective_response_mismatch",
+          "archive": 0.06702061843354655,
+          "alternate": 0.06702061843354622,
+          "absolute_difference": 3.3306690738754696e-16
+        },
+        {
+          "field": "/historical_run/per_case_projective_mismatch/0",
+          "archive": 0.06702061843354655,
+          "alternate": 0.06702061843354622,
+          "absolute_difference": 3.3306690738754696e-16
+        },
+        {
+          "field": "/historical_run/per_case_projective_mismatch/1",
+          "archive": 0.24785662045906803,
+          "alternate": 0.24785662045906834,
+          "absolute_difference": 3.0531133177191805e-16
+        },
+        {
+          "field": "/historical_run/per_case_projective_mismatch/2",
+          "archive": 0.21951049458484548,
+          "alternate": 0.21951049458484498,
+          "absolute_difference": 4.996003610813204e-16
+        },
+        {
+          "field": "/historical_run/per_case_projective_mismatch/3",
+          "archive": 0.08380894550612024,
+          "alternate": 0.08380894550612031,
+          "absolute_difference": 6.938893903907228e-17
+        }
+      ]
+    }
+  ]
+}
