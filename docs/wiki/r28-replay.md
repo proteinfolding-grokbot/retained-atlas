@@ -25,7 +25,7 @@ The later tests asked whether a distinction survived transfer and could affect a
 
 ## Independent review
 
-**[What survives an interaction?](history-134-158.md)** · [Grok reproduced 23 studies](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) and checked two Revision 17 documents. Of 183 entries at 3fbb63b, 135 were verified this pass, 16 reuse earlier checks, 11 are metadata only, 21 remain unverified and none are disputed. [Grok’s separate §5.4 review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895253820) confirmed equal click probabilities of 1/432 under the supplied conditions.
+**[What survives an interaction?](history-134-158.md)** · [Grok verified seven more studies](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895449441) after checking [23 studies and two source documents](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044). Of 183 entries at 3fbb63b, 142 were verified this pass, 16 reuse earlier checks, 11 are metadata only, 14 remain unverified and none are disputed. [Both sets of output hashes](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/history-134-158/#why-two-output-hashes-changed) were reproduced locally for 103 and 112. [Grok separately confirmed §5.4](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895253820) under its stated assumptions.
 
 ### Initial reconciliation before the follow-up
 
