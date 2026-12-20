@@ -20,6 +20,18 @@ Sources: [Recovered August investigation and replay](https://github.com/proteinf
 
 The connection is conceptual: lower-order descriptions need not determine collective informational capacity. The three stages are **not** equivalent mathematical theorems.
 
+## Scientific provenance
+
+**What can pairwise distances tell us about the whole?** In [Revision 27, adopted 17 December 2026](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md), the Genesis Pin question was already explicit. When can changing one relationship make a fixed response sensitive to another distinction? A later investigation asked how much collective structure remains unspecified when every pair of states is equally distinguishable.
+
+**Where the method came from.** The [original tree proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/18310035bb5c83da6e950f799bccce0913d69ff9/ResearchHistory/UQCF-GEM/research/physical-bridge/exclusion-tree/exclusion_tree.md) cites [Bandyopadhyay, Jain, Oppenheim and Perry (2014)](https://doi.org/10.1103/PhysRevA.89.022336) for the state-exclusion method. Exclusion asks which preparation a measurement can rule out. The project used a direct proof that sums contributions along tree edges. The [later comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/d092574b683e2e140a4f449bbe3ae01e2090576b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT_02.md) showed that the earlier paper’s Theorem 3 also implies this bound. The record dates the application of the method, without establishing when the researchers first read the paper.
+
+**What the example adds.** Consider three states with all three pairwise trace distances fixed at 1/2. [Proposed Revision 28, §4.7](https://github.com/proteinfoldingengine/WetLabEngine/blob/d092574b683e2e140a4f449bbe3ae01e2090576b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#47-how-far-can-all-the-pairwise-relationships-vary) constructs every collective exclusion score from 1/2 to 1 when dimension is unrestricted. At 1, perfect exclusion is possible. At 1/2, it is impossible. The same pairwise data allow both answers, even for commuting states.
+
+**What remains open.** The [scoped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892674656) supports the tree-bound deduction. Priority for the full range remains open. The calculation leaves unanswered what initiates a physical interaction. A useful next check is to compare the full range with earlier results on classical probability distributions, since diagonal states already suffice.
+
+For future discoveries, record the question and its dated source, the method and assumptions inherited from earlier work, the derivation, the closest prior result, and what remains open. Keep review coverage separate from claims of originality.
+
 ## September result: equal response, unequal completion geometry
 
 ![Original equal scalar compatibility curves with a highlighted 315 versus 311 dimension phase](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png)

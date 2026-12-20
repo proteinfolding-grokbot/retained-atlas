@@ -366,9 +366,11 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/26bcbec598a6811df91743d4adeaaa753386ac64/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Partial whole-paper review at 84d6b98f; §§5.2–5.3 conditionally supported. Separate exact selected-silence certificate reviewed and reproduced at 1e522779 / 9cce89bb. Historical register re-execution and physical initiation remain open · source `26bcbec598a6811df91743d4adeaaa753386ac64`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/d092574b683e2e140a4f449bbe3ae01e2090576b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Partial whole-paper review at 84d6b98f; §§5.2–5.3 conditionally supported. Separate exact selected-silence certificate reviewed and reproduced at 1e522779 / 9cce89bb. Historical register re-execution and physical initiation remain open · source `d092574b683e2e140a4f449bbe3ae01e2090576b`
 
 The proposed draft is not adoption or independent validation.
+
+**Scientific provenance · §4.7.** [The history of the question and the method](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/collective-capacity-lineage/#scientific-provenance) traces the adopted hypothesis to Revision 27 and the later collective exclusion calculation to Bandyopadhyay et al. (2014). Their construction implies the tree bound. Priority for the full attainable range remains open.
 
 
 
