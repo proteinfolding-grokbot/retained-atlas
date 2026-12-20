@@ -65,6 +65,26 @@ Which apparent predictions were built into the simulation?
 
 <div class="ar-record" markdown="1">
 
+2026-05-14 · AR-0011
+
+[Localized defects](v505-localized-defects.md)
+
+What does a stable average leave out?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
+2026-05-14 · AR-0012
+
+[Usable reserve](v513-usable-reserve.md)
+
+Does recovering a formula also predict failure?
+
+</div>
+
+<div class="ar-record" markdown="1">
+
 2026-05-15 · AR-0004
 
 [Recoverable information](recoverability-framework.md)
@@ -214,6 +234,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 **[4.35 · Must triples stay equal above the floor?](https://github.com/proteinfoldingengine/WetLabEngine/blob/0bbba8bc0fd397ce221f1743968d87bbffaabc3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#435-must-participation-remain-equal-in-triples-above-the-floor)** All six scores can differ arbitrarily close to the §4.34 floor. The two triples still have the same signed differences between corresponding columns. If one score is ε above the floor, each companion in its triple is at most about 2.317383061243 ε above it. This sharp factor recovers compulsory equality at ε = 0. The [proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/855dba7cfdfc83776158d0c5fdc53da811e537e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TRIPLE_SPLITTING.md) keeps the archived matched residual directions, reference ratio, unit trace, both intersection scores and specified gaps. It supplies no mechanism selecting a state. [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7890976642) supported the result at 855dba7c within those assumptions and reported an exact replay and five independent checks.
 
 **[4.36 · How much distinction can a receiver gain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/b92e651b4029bfc78454c4bc162aa849afca0dc5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/APPROX_PAIR_RECEIVER.md)** In the supplied block geometry, if a source test retains at least a fraction r of its trace distance in a block, the receiver gets at most √(1 − r²) of a perpendicular contrast there. The supplied example attains the bound. Losing 1/481 of the source X contrast permits 31/481 of the Z contrast at the receiver. Losing 1/5 permits 3/5. These fractions concern different directions. They do not represent a conserved amount passing between systems. Identity remains possible. The exact verifier matched its archive on 20 December 2026. The [§4.36 AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891251974) supported the conditional theorem. The separate corroboration script also matched its archived output. Its unequal-weight example shows that the combined bound can overestimate the attainable contrast. Reviewer-specific scripts were not deposited.
+
+[May 14 · Localized defects](v505-localized-defects.md) and [usable reserve](v513-usable-reserve.md) · Two original replays distinguish recovering a supplied term from predicting an outcome. V513 recovered its own efficiency exactly, yet alternative rules ranked failures slightly better in the adversarial sample.
 
 [May 14 · Retained geometry](v498-retained-geometry.md) · Replaying the six network families reproduced all 27 figures. The code generated observations from its own predictions, limiting what the high scores establish.
 
@@ -431,6 +453,8 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v1688-directed-transport](v1688-directed-transport.md)
 - [v1696-5-p1-action-link](v1696-5-p1-action-link.md)
 - [v498-retained-geometry](v498-retained-geometry.md)
+- [v505-localized-defects](v505-localized-defects.md)
+- [v513-usable-reserve](v513-usable-reserve.md)
 - [v997-genesis-pin-audit](v997-genesis-pin-audit.md)
 - [validation-week-2025](validation-week-2025.md)
 - [why-these-gates](why-these-gates.md)

@@ -40,6 +40,14 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 [![Original V498 comparison of predicted and simulated curvature scores](../assets/history/v498/aggregate_metric_curvature.png)](v498-retained-geometry.md)
 
+## 14 May 2026 · From a local correction to usable capacity
+
+[V505](v505-localized-defects.md) recovered a concentrated correction that the simulation had put into the data. A nearly steady mean concealed a growing average gradient. [V513](v513-usable-reserve.md) went further and distinguished nominal capacity from what remained usable after repair. The rule that reproduced the simulated efficiency perfectly did not rank failures best in every sample.
+
+[![Original V505 residual comparison](../assets/history/v505/weak_form_conservation.png)](v505-localized-defects.md)
+
+*The lowest residual belongs to the model that includes the supplied correction. The next question was whether a reserve calculation could predict a different outcome.*
+
 ## 15 May 2026 · What counts as usable information?
 
 [The five original recoverability figures](recoverability-framework.md) show why a positive score was insufficient. Hiding a repair cost still scored +0.276 even though every admissible example ranked higher. The later current test also failed to explain the motion. This distinction between accounting for capacity and explaining its use recurs in Revision 28.
