@@ -30,7 +30,7 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `dcdf22745690d08429844f2c5ee887d6bb08a8f8`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44`
 
 The proposed draft is not adoption or independent validation.
 
@@ -68,9 +68,15 @@ Among 22 candidates, the full X pattern admits 17 partners, each X triple admits
 
 [Mixture controls](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/a4fa23ce21e66c3b1c122d9952e4a2e429995c4f/ResearchHistory/UQCF-GEM/research/physical-bridge/mixture-dependence/mixture_dependence.txt) · [Exact gap thresholds](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/3e6873226c82eaed73fe17c28ce88a914857df6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/PRIVATE_GAPS_REPLAY.txt)
 
+**[4.24 · Compulsory distinctions without a strength floor](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fcf29ce59ef1349de85d7e9d1ae282e027c3a83/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/SCALE_FREE.md)** A nonzero shared score gap can approach zero while preserving its qualitative distinctions. In the supplied three-dimensional placement, four distinct copies in one intersection group or six across both force at least two nonzero private gaps. In two equally spaced triples the second-largest private gap is at least 59/69 of the shared magnitude. A matched four-dimensional placement at the same nonzero shared gap permits all six private ties. This is a conditional count of differences, not independent records or events. [Exact controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fcf29ce59ef1349de85d7e9d1ae282e027c3a83/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/SCALE_FREE_REPLAY.txt).
+
+**[4.25 · The shared direction can be blind](https://github.com/proteinfoldingengine/WetLabEngine/blob/c340a086d01e277ef2b40530e0e76c1618fe89c5/ResearchHistory/UQCF-GEM/research/physical-bridge/shared-blindness/shared_blindness.md)** For at least two independent differences whose centered squares span a single nonzero line, all input states have identical weights on the derived spectral blocks. In the original example the two sectors each retain every nonzero mixture distinction; the Y block contributes 17.19–31.50% of the total contrast trace norm. That share is not a readout success probability. A larger commuting algebra can still distinguish the inputs in a control. No restriction to a physically accessible algebra or persistence is established. [Exact controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/c340a086d01e277ef2b40530e0e76c1618fe89c5/ResearchHistory/UQCF-GEM/research/physical-bridge/shared-blindness/shared_blindness.txt).
+
+Both archived script outputs were independently reproduced byte-for-byte on 20 December 2026; this is a replay check, not an independent scientific verdict. The current manuscript link includes §4.26, whose scientific review remains pending; its new claim is not independently validated or republished here.
+
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
-All nine scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
+All eleven scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
 
 ### From three-qubit loops to collective compatibility
 
