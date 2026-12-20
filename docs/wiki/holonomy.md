@@ -78,7 +78,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.26](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e3d5ea3536efccb2c0f95084afdc8e8fde9ed44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.27](https://github.com/proteinfoldingengine/WetLabEngine/blob/5f7d295f387f610383214488d38c4c39fde51c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
