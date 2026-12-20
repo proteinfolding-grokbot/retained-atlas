@@ -6,6 +6,10 @@ title: From three-qubit loops to collective readout
 
 How much can we learn about a three-part system by studying its pairs? The first experiments assembled a geometric loop from pair responses. A later example held every pair fixed and asked what a joint receiver could still distinguish.
 
+## 23 May 2026 · The earlier meaning of Genesis Pin
+
+[Five histories, one endpoint](v997-genesis-pin-audit.md) asked whether a final observation could certify its own history. The audit supplied a starting record and rules for checking continuity. The later quantum work asks which distinctions can be recovered from the relationships themselves. The animation illustrates the early question, without assuming these models share a physical mechanism.
+
 ## 2 August 2026 · A loop that reverses one direction
 
 The [August generalized-W simulation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/README.md) followed three pairwise response maps around a loop. In the original example the X and Y directions return unchanged while Z reverses. The loop preserves length.
