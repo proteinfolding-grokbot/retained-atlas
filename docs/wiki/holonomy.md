@@ -44,6 +44,18 @@ Follow the dashed Z arrow. It points backwards before the crossing, disappears a
 
 **Where orientation changes.** Near interpolation parameter 0.211332, the response on edge 1–2 drops from rank three to two. The other two edges retain rank three. The horizontal axis describes an interpolation chosen by the researchers. It supplies no physical clock.
 
+## 6 September 2026 · What the pair measurements missed
+
+The August loop was built from pair responses. The [Quantum Compatibility Lab](quantum-compatibility-lab.md) asked the reverse question. Once two overlapping pair states are fixed, how much freedom remains in the full state of three five-level systems?
+
+Two arrangements gave the same optimal distance at the selected target, yet the families of possible full states had 315 and 311 independent real dimensions. The original figures show three-dimensional slices chosen separately. Comparing their apparent sizes cannot establish the dimension difference.
+
+[Arrangement A · original section](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_completion_A.png) · [Arrangement B · original section](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/hidden_completion_B.png) · [Watch the original 27-second film](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Simulation.mp4)
+
+Reconstructing all 144 sampled states in each arrangement from the archived arrays gave less than 10⁻¹⁷ trace-distance drift in either prescribed pair relative to its first sample. Yet for samples 0 and 72 in arrangement A, the same collective yes/no measurement gave probabilities of 48.03% and 46.55%. The difference of about 1.47 percentage points matched the global trace distance before rounding.
+
+**What changed in December?** September fixed two overlapping pairs and supplied a measurement tailored to the chosen states. The later three-qubit calculation held all three pairs and the global spectrum fixed, then compared what different receivers could access. The September probability gap and the December 50% relative readout advantage measure different things. Neither model explains how a receiver starts interacting.
+
 ## 19 December 2026 · What the pairs could not reveal
 
 **Which part of the loop survives a change of coordinates?** The [determinant argument](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878524818) isolated a sign that survives independent invertible changes of local observable bases. Each local determinant enters twice, so its sign cancels. A continuous path between opposite signs must pass through a singular pair response. The argument assumes a path and says nothing about what would start one.

@@ -291,7 +291,7 @@ The positive working premise is a research question, not a demonstrated physical
 <!-- freshness:home:end -->
 '''
 put('docs/index.md',front('Retained Atlas · Genesis Pin',line)+'# Retained Atlas · Genesis Pin\n\n'+home+'\n')
-put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[From three-qubit loops to collective readout](holonomy.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
+put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
 put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
 - Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
 - Never upgrade a scientific status from a merge, an agent opinion or a numerical example alone.

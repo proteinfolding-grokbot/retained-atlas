@@ -10,7 +10,7 @@ Historical detail withheld pending source provenance.
 
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
-[From three-qubit loops to collective readout](holonomy.md)
+[From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)
 
 ## Research manuscripts (source links)
 
