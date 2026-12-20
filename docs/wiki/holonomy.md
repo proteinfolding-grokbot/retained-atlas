@@ -126,6 +126,12 @@ The two starting checks separated all three V996 histories into one accepted and
 
 [Five candidate histories tied](v1312-five-way-tie.md) when we isolated identity in the saved V1312.1 scores. Adding closure resolved the tie in 72 of 72 cases. In the [next challenge](v1313-local-failures.md), 10 of 11 failures involved localized changes. The result prompted a closer look at what an average could hide.
 
+## 3 June 2026 deposit · Which relationship came first?
+
+[The V1401.0 replay](v1401-origin-tie.md) exposed eight ties behind eight reported wins. Only the supplied origin check distinguished the otherwise identical histories. [The compression tests](v1405-compression.md) kept a scalar check alongside current alignment.
+
+[Three original diagrams](v1401-origin-tie.md) trace the change from a proposed sequence through [a smaller model](v1405-compression.md) to [a joint first step](v1417-transport-lineage.md). The evidence left transport and lineage unordered.
+
 ## 6 June 2026 · Why three branches mattered
 
 [The action fell](v1479-action.md) in three admitted histories. Closure stayed at 0.5. [Binding sources to their origins](v1482-source-binding.md) then stopped source swaps, yet only one of three valid settings passed the curvature test.
