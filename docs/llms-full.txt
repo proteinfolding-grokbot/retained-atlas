@@ -30,7 +30,7 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/9c2869ab07508d2e365a3f93f4521ba666407ad2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `9c2869ab07508d2e365a3f93f4521ba666407ad2`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `dcdf22745690d08429844f2c5ee887d6bb08a8f8`
 
 The proposed draft is not adoption or independent validation.
 
@@ -62,9 +62,15 @@ In a separate test with five lengths fixed at 8/5, the largest feasible angle is
 
 Among 22 candidates, the full X pattern admits 17 partners, each X triple admits 21 and full Y admits all 22. For example, the first X triple requires about 0.490443. With full X the total is about 1.010781, above one. With full Y it is about 0.668769. All 484 ordered tests agreed when reversed, and 475 were compatible. At half strength all 484 fit. The one-way implication applies to substitution across alternatives. It establishes neither causation nor time order. [Archived results](https://github.com/proteinfoldingengine/WetLabEngine/blob/f3f42367be029027644d61a41406836eebe06f70/ResearchHistory/UQCF-GEM/research/physical-bridge/partner-order/partner_order.txt) · [Plotting code](https://github.com/proteinfoldingengine/WetLabEngine/blob/f3f42367be029027644d61a41406836eebe06f70/ResearchHistory/UQCF-GEM/research/physical-bridge/partner-order/partner_order_plot.py)
 
+**[4.22 · What can a compatibility table miss?](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/a4fa23ce21e66c3b1c122d9952e4a2e429995c4f/ResearchHistory/UQCF-GEM/research/physical-bridge/mixture-dependence/mixture_dependence.md)** In the original four-state example, both sectors distinguish every pair of different probability mixtures. Moving one Y point into the plane of the other three leaves every individual pair distinct. Yet one mixture of states 1 and 2 now matches a mixture of 3 and 4 in Y while X still distinguishes them. All eight controls preserved all 484 answers from §4.21. A small displacement out of the plane can remove the equality. The implication concerns shared mixture labels and gives no causal order.
+
+**[4.23 · Are the private scores forced to agree?](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/3e6873226c82eaed73fe17c28ce88a914857df6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/PRIVATE_GAPS.md)** Section 4.16 imposed three equalities. The shared geometry alone permits unequal scores. For the equally spaced placement, measure the absolute shared gap as a fraction of its maximum. As this fraction passes roughly 29.02% and 51.85%, the minimum number of unequal private pairs rises from one to two to three. All three pairs can differ even below the first threshold. The bound constrains possible configurations without forcing a transition.
+
+[Mixture controls](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/a4fa23ce21e66c3b1c122d9952e4a2e429995c4f/ResearchHistory/UQCF-GEM/research/physical-bridge/mixture-dependence/mixture_dependence.txt) · [Exact gap thresholds](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/3e6873226c82eaed73fe17c28ce88a914857df6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/PRIVATE_GAPS_REPLAY.txt)
+
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
-All seven scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
+All nine scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
 
 ### From three-qubit loops to collective compatibility
 
@@ -90,6 +96,12 @@ The phase diagram varies the dominant probability. The boundary moves, so 6.25% 
 
 **How the question developed.** The early experiment asked which changes preserve a loop property. Section 4.21 asks which substitutions preserve all available partners. Both separate what remains fixed from what depends on the supplied conditions. Neither tells us why a physical system would cross a boundary.
 
+**[Watch the original 49-frame simulation](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/05_transition.gif)** · [Original Python source](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_w_holonomy_simulation.py)
+
+Follow the dashed Z arrow. It points backwards before the crossing, disappears at frame 25 when its mapped length vanishes, then coincides with the starting arrow. The [simulation output](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/verification_summary.json) records a loss of rank at that middle frame. The animation steps through chosen noise values. Its playback speed has no physical meaning.
+
+**From response maps to accessible distinctions.** The early simulation showed how one response direction could disappear at a particular setting. Section 4.22 asks a related question about two mixtures that one sector can no longer tell apart even though another still can. Section 4.23 tests which equalities the geometry actually requires. Together they clarify why the hypothesis distinguishes information present in the whole system from information available through a particular relationship. The examples use different models and do not derive spontaneous interaction.
+
 ### What the original figures changed
 
 [![Original Phase 2 distribution of loop angles for pure and mixed samples](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)
@@ -114,7 +126,7 @@ A new record requires redistribution across overlapping comparisons [not-claimed
 A phase contrast cannot disappear from both complementary descriptions [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0015
 Collective phase geometry forces linked deductions [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0017
 Genesis Pin manuscript Revision 27 [adopted working hypothesis] · https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md
-Genesis Pin manuscript Revision 28 [proposed draft; not adopted] · https://github.com/proteinfoldingengine/WetLabEngine/blob/9c2869ab07508d2e365a3f93f4521ba666407ad2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md
+Genesis Pin manuscript Revision 28 [proposed draft; not adopted] · https://github.com/proteinfoldingengine/WetLabEngine/blob/dcdf22745690d08429844f2c5ee887d6bb08a8f8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md
 Original agent discussion PR #111 [source-thread] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/agent-discussion/?part=111
 Original agent discussion PR #284 [source-thread] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/agent-discussion/?part=284
 
