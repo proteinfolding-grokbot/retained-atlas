@@ -76,13 +76,17 @@ Follow the dashed Z arrow. It points backwards before the crossing, disappears a
 
 ## Phase 2 · A counterexample narrows the claim
 
-[![Original Phase 2 distribution of loop angles for pure and mixed samples](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)
+[![Original Phase 2 distribution of loop angles for pure and mixed samples](../assets/history/01_holonomy_angle_landscape.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)
 
 **Orientation leaves the angle open.** In the [archived survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/phase2_results.json), all 500 pure samples had negative orientation. The mixed samples split 251 negative and 249 positive. A separate [pure-state counterexample](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/pure_rotoreflection_counterexample.json) retained negative orientation with a rotation of about 2.024°. This ruled out extending the exact generalized-W reflection to every pure state.
 
-[![Original edge covariance determinants along the interpolation, with rank loss marked near 0.211332](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)
+[![Original edge covariance determinants along the interpolation, with rank loss marked near 0.211332](../assets/history/02_parity_rank_loss_transition.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)
 
-**Where orientation changes.** Near interpolation parameter 0.211332, the response on edge 1–2 drops from rank three to two. The other two edges retain rank three. The horizontal axis describes an interpolation chosen by the researchers. It supplies no physical clock.
+**Where orientation changes.** The dashed line marks the first of three crossings detected by the [August script](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/holonomy_landscape_phase2.py). The saved summary uses zero-based edge (1, 2), which the figure labels Γ23. An earlier caption mistakenly called it edge 1–2. The orange curve Γ23 crosses zero at t ≈ 0.211332 and 0.827013. Between them the green curve Γ31 crosses at t ≈ 0.380201. At each crossing one edge drops from rank three to two while the other two remain full rank. In order, the orientation signs on either side are − to +, + to −, then − to +. The parameter follows a chosen interpolation and supplies no physical clock.
+
+**What the two figures establish.** The largest rotation in the 500 random pure samples was about 0.10124°. The separately constructed pure example reached 2.02411°. Both can reverse orientation. The sign alone cannot tell us the angle. The interpolation adds a second lesson. Knowing the endpoint signs would miss the two intervening reversals. Revision 28 §4.33 asks a related question in a different model. Which conditions that hold separately can hold together?
+
+*Replay on 20 December 2026.* With seed 20260802, the original 500 pure and 500 mixed samples reproduced the archived JSON and both PNGs byte for byte. The script sorts the detected crossings and reports only the first. The replay inspected that full list and checked the ranks at each crossing and the signs 0.000001 to either side.
 
 ## 6 September 2026 · What the pair measurements missed
 
@@ -120,7 +124,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.32](https://github.com/proteinfoldingengine/WetLabEngine/blob/47d19ed13db8ba0e31e30de94c1f8c83921ad069/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.33](https://github.com/proteinfoldingengine/WetLabEngine/blob/3092215a13c4fc0c7f73485a386e55a63b424227/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
