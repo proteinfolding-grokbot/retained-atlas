@@ -223,7 +223,13 @@ In the [original output](https://raw.githubusercontent.com/proteinfoldingengine/
 
 [![Original phase diagram showing the boundary moving with the dominant probability](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_output/04_noise_phase_diagram.png)
 
-The phase diagram varies the dominant probability. The boundary moves, so 6.25% belongs to the specified example. The later Phase 2 interpolation uses a different path and parameter.
+**Why 6.25%?** The triangle and reflection images use probabilities (0.47, 0.32, 0.21). No component exceeds one half, so the [original model](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/w_holonomy_core.py) predicts no sign reversal for that state below complete white noise. The animation deliberately switches to (0.8, 0.1, 0.1). On the edge opposite the dominant node, the sign is set by 0.64ε − 0.04. It vanishes at ε = 1/16. The other two edges stay negative.
+
+On the symmetric slice in the phase diagram, the dominant probability p leaves (1 − p)/2 on each other node. For p > 1/2 the crossing is at ((1 − p)/p)². At p = 0.6 it lies at about 44.44% noise. At p = 0.8 it lies at 6.25%. The plot stops at 50% noise, so some crossings fall outside the picture. The [plotting code](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_W_Holonomy_Visual_Simulation/visual_w_holonomy_simulation.py) marks values within 0.0001 of zero. That display tolerance does not define a physical threshold.
+
+**What changed in the hypothesis?** A loop can lose a response direction under specified mixing. Its geometry alone does not supply the mixing. The later Phase 2 scan uses a different path. Revision 28 §4.33 likewise distinguishes a constraint on allowed states from an event that changes them.
+
+*20 December 2026 replay.* The four PNGs, the 49-frame GIF and the numerical summary matched the August files byte for byte.
 
 **How the question developed.** The early experiment asked which changes preserve a loop property. Section 4.21 asks which substitutions preserve all available partners. Both separate what remains fixed from what depends on the supplied conditions. Neither tells us why a physical system would cross a boundary.
 
