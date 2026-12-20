@@ -34,6 +34,12 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 *The orange line is the constant comparison. The green and red curves allow a dip. This historical fit used individual band uncertainties. It left open why any such response should occur.*
 
+## 14 May 2026 · What did the network predict?
+
+[V498 and its 27 original plots](v498-retained-geometry.md) connected stress and usable reserve to deformation in six simulated networks. The code generated its observations by adding variation to its own predictions. A reproducible fit still left the physical origin of the relationship open. The next audit asked whether a system could use the reserve it appeared to have.
+
+[![Original V498 comparison of predicted and simulated curvature scores](../assets/history/v498/aggregate_metric_curvature.png)](v498-retained-geometry.md)
+
 ## 15 May 2026 · What counts as usable information?
 
 [The five original recoverability figures](recoverability-framework.md) show why a positive score was insufficient. Hiding a repair cost still scored +0.276 even though every admissible example ranked higher. The later current test also failed to explain the motion. This distinction between accounting for capacity and explaining its use recurs in Revision 28.
@@ -138,7 +144,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.34](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a97140ac23c6c70bb2ff602351140a3e70a1694/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.36](https://github.com/proteinfoldingengine/WetLabEngine/blob/85178fb9b770b9d08724e59dd888ac4f0b27cd9c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
