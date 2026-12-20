@@ -41,7 +41,7 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
-if any(m.get('commit')=='5f7d295f387f610383214488d38c4c39fde51c0b' for m in manuscripts):
+if any(m.get('commit')=='4078ecf4b347c3ce3f56747b6df423a65747e5e2' for m in manuscripts):
     manuscript_refs += '''
 ### Revision 28 · Reproduced calculations
 
@@ -89,7 +89,11 @@ In one exact control the global trace distance was 3/32, yet the largest differe
 
 Adding a sixth state gives matched spectra, all 15 labeled trace distances and the same linear dependency coefficients. One family still has exactly one blind direction and the other has none. The surviving projection does not commute with every difference. This separates equal readings from the stronger compatibility requirement in §4.26. Neither family satisfies the common-square assumption of §4.25. The example establishes no rule selecting a physical measurement. [Exact controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/1d34cd94c78bcfe4d5202dd8e7737acc2b2ddf4b/ResearchHistory/UQCF-GEM/research/physical-bridge/blind-rays/blind_rays.txt)
 
-The verification scripts for §§4.24–4.27 reproduced the archived outputs on 20 December 2026. Independent scientific review is deferred. Revision 27 remains adopted.
+**[4.28 · Where does the difference remain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/e739eb655fc814cdb22d0948f19934c4c2af0951/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/CAPACITY_ESCAPE.md)** In a supplied four-dimensional arrangement, two states with identical spectra have opposite shared gaps d. Each private pair ties and the added direction shows no difference in population or coherence. Yet the contrast q between two original planes is (36/67)(d + p), where p is the private gap. Thus at p = 0 the planes retain 36/67 of the signed shared gap. In general max(|p|, |q|) ≥ (36/103)|d|, a sharp bound. Escaping the earlier obstruction requires changing some cross-copy geometry. This static result establishes neither transfer nor spontaneous record creation.
+
+[The June films and their original tables](l3-l4-retained-recombination.md) trace the earlier question of which distinctions survive a restricted comparison.
+
+The verification scripts for §§4.24–4.28 reproduced the archived outputs on 20 December 2026. Independent scientific review is deferred. Revision 27 remains adopted.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 

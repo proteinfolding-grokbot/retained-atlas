@@ -30,7 +30,7 @@ Last wiki update: public evidence snapshot 2026-12-19; predecessor wiki main f6d
 ## Research manuscripts (source links)
 
 - [Revision 27 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · independent scientific assessment pending · source `af5d8e1f8166767e13d0202421c6fc2693649661`
-- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/5f7d295f387f610383214488d38c4c39fde51c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `5f7d295f387f610383214488d38c4c39fde51c0b`
+- [Revision 28 — proposed draft; not adopted](https://github.com/proteinfoldingengine/WetLabEngine/blob/4078ecf4b347c3ce3f56747b6df423a65747e5e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · independent exact-version review pending · source `4078ecf4b347c3ce3f56747b6df423a65747e5e2`
 
 The proposed draft is not adoption or independent validation.
 
@@ -80,7 +80,11 @@ In one exact control the global trace distance was 3/32, yet the largest differe
 
 Adding a sixth state gives matched spectra, all 15 labeled trace distances and the same linear dependency coefficients. One family still has exactly one blind direction and the other has none. The surviving projection does not commute with every difference. This separates equal readings from the stronger compatibility requirement in §4.26. Neither family satisfies the common-square assumption of §4.25. The example establishes no rule selecting a physical measurement. [Exact controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/1d34cd94c78bcfe4d5202dd8e7737acc2b2ddf4b/ResearchHistory/UQCF-GEM/research/physical-bridge/blind-rays/blind_rays.txt)
 
-The verification scripts for §§4.24–4.27 reproduced the archived outputs on 20 December 2026. Independent scientific review is deferred. Revision 27 remains adopted.
+**[4.28 · Where does the difference remain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/e739eb655fc814cdb22d0948f19934c4c2af0951/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/CAPACITY_ESCAPE.md)** In a supplied four-dimensional arrangement, two states with identical spectra have opposite shared gaps d. Each private pair ties and the added direction shows no difference in population or coherence. Yet the contrast q between two original planes is (36/67)(d + p), where p is the private gap. Thus at p = 0 the planes retain 36/67 of the signed shared gap. In general max(|p|, |q|) ≥ (36/103)|d|, a sharp bound. Escaping the earlier obstruction requires changing some cross-copy geometry. This static result establishes neither transfer nor spontaneous record creation.
+
+[The June films and their original tables](l3-l4-retained-recombination.md) trace the earlier question of which distinctions survive a restricted comparison.
+
+The verification scripts for §§4.24–4.28 reproduced the archived outputs on 20 December 2026. Independent scientific review is deferred. Revision 27 remains adopted.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
