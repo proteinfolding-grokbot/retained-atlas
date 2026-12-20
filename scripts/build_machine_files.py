@@ -41,7 +41,7 @@ manuscripts=e.get('manuscripts',[])
 manuscript_links=' · '.join(f"[Revision {x['revision']} — {x['status']}]({x['url']})" for x in manuscripts)
 manuscript_text='\n'.join(f"- [Revision {x['revision']} — {x['status']}]({x['url']}) · {x['review_status']} · source `{x['commit']}`" for x in manuscripts)
 manuscript_refs='\n\n## Research manuscripts (source links)\n\n'+manuscript_text+'\n\nThe proposed draft is not adoption or independent validation.\n' if manuscripts else ''
-if any(m.get('commit')=='31fb708db67076ffdc577f9968d9f86ea57c034f' for m in manuscripts):
+if any(m.get('commit')=='561538c75cb8a38f3224148e5e4dbe9de15ec0d5' for m in manuscripts):
     manuscript_refs += '''
 ### Revision 28 · Reproduced calculations
 
@@ -49,7 +49,7 @@ if any(m.get('commit')=='31fb708db67076ffdc577f9968d9f86ea57c034f' for m in manu
 
 **4.14 · When do local constraints conflict?** Each list admits 814 patterns of equal and unequal scores. Of 441,748 ordered pairs agreeing on whether the endpoints are tied, 55,090 exclude a common state. Every individual pattern still has a compatible partner. The conflict alone gives no rule for initiating a change. [Census and proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/209acae05b6bac8d37926a26b3fc80bb2126887c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/QUALITATIVE_JOINT.md)
 
-All three verification scripts reproduced their archived outputs on 20 December 2026. Independent scientific review remains pending. [Verification record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7887253459)
+All three verification scripts reproduced their archived outputs on 20 December 2026. Independent review is deferred. [Verification record](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7887253459)
 
 ### Revision 28 · What the new calculations establish
 
@@ -63,9 +63,13 @@ All three verification scripts reproduced their archived outputs on 20 December 
 
 **[4.19 · Can four states force an imbalance?](https://github.com/proteinfoldingengine/WetLabEngine/blob/e72cdff2b9d67ffb4f20e392e76a3e8b2cda22bb/ResearchHistory/UQCF-GEM/research/physical-bridge/forced-imbalance/forced_imbalance.md)** Every triple permits balance. At the supplied strengths, the four states together restrict the common imbalance to approximately 0.04068–0.64335. Halving all strengths restores balance. The imbalance is shared by all inputs, so it cannot identify the state or explain what initiates a change.
 
+**[4.20 · How one constraint limits another](https://github.com/proteinfoldingengine/WetLabEngine/blob/bba555290d764285426b488e7045b02bb7ff4bc5/ResearchHistory/UQCF-GEM/research/physical-bridge/cross-geometry/cross_geometry.md)** In §4.19 the four states require a common imbalance. That leaves less weight for the second sector. In the original example all six normalized distances there are at least 4.24% larger than the balanced formula would predict. Their raw differences and relative distance ratios stay fixed.
+
+In a separate test with five lengths fixed at 8/5, the largest feasible angle is about 58.52°. At 60° every triple permits balance, but the four states together require the same imbalance to be at least 0.04068 and at most 0.03852 (rounded). At 53.13° a joint realization exists. Weakening the supplied strengths can remove the obstruction. The constraint works both ways and leaves the cause of an interaction open. [Original plotting code](https://github.com/proteinfoldingengine/WetLabEngine/blob/bba555290d764285426b488e7045b02bb7ff4bc5/ResearchHistory/UQCF-GEM/research/physical-bridge/cross-geometry/cross_geometry_plot.py)
+
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
-All five scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
+All six scripts reproduced the archived outputs on 20 December 2026. The scripts check the stated examples and controls. The general claims rely on the linked arguments. Independent review is deferred.
 
 ### From three-qubit loops to collective compatibility
 
@@ -75,7 +79,17 @@ The [August generalized-W simulation](https://github.com/proteinfoldingengine/We
 
 The [Phase 2 survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/README.md) corrected the scope of that picture. General full-rank loops can also rotate or combine rotation with reflection. The orientation sign survives a continuous deformation as long as every edge retains full rank.
 
-The later compatibility question asks what can be inferred from checking pairs alone. Section 4.16 gives a separate example where the obstruction appears only when the full set is imposed. The two results share a research question. The loop calculation does not derive the later constraint or explain spontaneous change.
+### What the original figures changed
+
+[![Original Phase 2 distribution of loop angles for pure and mixed samples](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/01_holonomy_angle_landscape.png)
+
+**Orientation leaves the angle open.** In the [archived survey](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/phase2_results.json), all 500 pure samples had negative orientation. The mixed samples split 251 negative and 249 positive. A separate [pure-state counterexample](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/pure_rotoreflection_counterexample.json) retained negative orientation with a rotation of about 2.024°. This ruled out extending the exact generalized-W reflection to every pure state.
+
+[![Original edge covariance determinants along the interpolation, with rank loss marked near 0.211332](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_w_holonomy_replication/UQCF_Holonomy_Landscape_Phase2/phase2_output/02_parity_rank_loss_transition.png)
+
+**Where orientation changes.** Near interpolation parameter 0.211332, the response on edge 1–2 drops from rank three to two. The other two edges retain rank three. The horizontal axis describes an interpolation chosen by the researchers. It supplies no physical clock.
+
+**Connection to the hypothesis.** The early loop separated a fixed orientation sign from a variable angle. Section 4.15 later asked which distances survive a specified informational identity. Sections 4.16–4.20 then tested which joint geometries remain possible when all relationships must coexist. These examples motivate the hypothesis that relationships constrain the capacity for distinguishable consequences. They leave open why an allowed interaction occurs.
 '''
 
 hyp='**Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.'
