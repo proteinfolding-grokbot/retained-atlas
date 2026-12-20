@@ -33,4 +33,4 @@ nav:
 validation:
   links: {not_found: warn, unrecognized_links: info, anchors: warn}
   nav: {omitted_files: info}
-copyright: Source-available for noncommercial research and evaluation only. No commercial, product, platform, or service use without written permission.
+copyright: All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.

@@ -1,5 +1,7 @@
 # Retained Atlas
 
+All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.
+
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.

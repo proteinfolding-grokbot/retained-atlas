@@ -271,7 +271,7 @@ def main():
     banner=open('overrides/main.html').read()
     for p in ['scientific_breakthrough: false','Pillar 3 open','Not a completed Theory of Everything']:
         if p not in banner: ERR.append(f'site banner lost: "{p}"')
-    if 'Source-available for noncommercial research and evaluation only' not in open('mkdocs.yml').read(): ERR.append('license line removed from mkdocs.yml')
+    if 'All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.' not in open('mkdocs.yml').read(): ERR.append('license line removed from mkdocs.yml')
     # 6 future run-log / progress stamps
     stamp_errs,nstamp,ceil,which=future_stamp_errors()
     ERR.extend(stamp_errs)
