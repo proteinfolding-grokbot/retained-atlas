@@ -6,6 +6,10 @@ title: From three-qubit loops to collective readout
 
 How much can we learn about a three-part system by studying its pairs? The first experiments assembled a geometric loop from pair responses. A later example held every pair fixed and asked what a joint receiver could still distinguish.
 
+## 15 May 2026 · What counts as usable information?
+
+[The five original recoverability figures](recoverability-framework.md) show why a positive score was insufficient. Hiding a repair cost still scored +0.276 even though every admissible example ranked higher. The later current test also failed to explain the motion. This distinction between accounting for capacity and explaining its use recurs in Revision 28.
+
 ## 23 May 2026 · The earlier meaning of Genesis Pin
 
 [Five histories, one endpoint](v997-genesis-pin-audit.md) asked whether a final observation could certify its own history. The audit supplied a starting record and rules for checking continuity. The later quantum work asks which distinctions can be recovered from the relationships themselves. The animation illustrates the early question, without assuming these models share a physical mechanism.
@@ -86,7 +90,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.29](https://github.com/proteinfoldingengine/WetLabEngine/blob/c13419563424e3a4212f8e4a9561415f46b86482/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/33db62eb799af47c5ef8475e3966c24006adae18/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 

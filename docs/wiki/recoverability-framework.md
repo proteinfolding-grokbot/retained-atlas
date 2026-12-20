@@ -79,6 +79,20 @@ Strongest next test: seek a static, basis-invariant distinguishability/compatibi
 Sources: [v541_final_theorem_bundle/V541_FORMAL_THEOREM_REPORT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/v541_final_theorem_bundle/V541_FORMAL_THEOREM_REPORT.md) · [v549_theorem_boundary_update_bundle/V549_THEOREM_BOUNDARY_UPDATE.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/v549_theorem_boundary_update_bundle/V549_THEOREM_BOUNDARY_UPDATE.md) · [Einstein Phase 1/V822_peer_review_packet/V798_RECOVERABILITY_CURRENT_TEST.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/V822_peer_review_packet/V798_RECOVERABILITY_CURRENT_TEST.md)
 
 
+## Reading the five original figures · What a perfect ranking missed
+
+Start with V541. Its proposed accounting separated what could in principle be recovered from what remained usable after repair. The V549 diagram asks which changes respect those rules. The red bars in V547 show why the distinction mattered.
+
+In the original V547 table all four admissible scenarios scored at least 0.884. All five violations ranked below them, giving perfect separation by rank. Yet hiding the repair burden scored +0.276. A rule accepting any positive score would admit that violation. Ranking the examples correctly did not by itself justify a zero threshold.
+
+Read the two V555 plots separately. In the full model the four admissible scores were at least 0.853 and the five violations at most −0.036. In the defect test three admissible scores were positive and two violations negative. These are different synthetic scenario sets. The charts cannot establish that every hidden cost will be caught.
+
+The later V798 current test explains the remaining gap. Even a successful accounting check does not supply an equation of motion. Its best reported mean R² values were only 0.042 and 0.026. The historical lesson for Revision 28 is to ask separately whether a difference can be identified (§4.30), whether a receiver can retain it under stated constraints (§4.31), and what would initiate the interaction. The May model supplies no derivation of the quantum results.
+
+Sources: [Einstein Phase 1/V822_peer_review_packet/V798_RECOVERABILITY_CURRENT_TEST.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/V822_peer_review_packet/V798_RECOVERABILITY_CURRENT_TEST.md) · [V555/v555_defect_aggregate.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/V555/v555_defect_aggregate.csv) · [V555/v555_full_stack_aggregate.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/V555/v555_full_stack_aggregate.csv) · [v549_theorem_boundary_update_bundle/v547_selective_fragility_consolidated_outputs/v547_consolidated_selective_fragility_summary.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/v549_theorem_boundary_update_bundle/v547_selective_fragility_consolidated_outputs/v547_consolidated_selective_fragility_summary.csv)
+
+- [Revision 28 draft · §§4.30–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/33db62eb799af47c5ef8475e3966c24006adae18/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
+
 ## Original manuscripts, code, data and visuals
 
 All 20 selected public source blobs and SHA-256 digests verified. Five original images embedded directly by immutable link; the V541/549 infographics are authors’ conceptual diagrams and V547/555 plots show constructed simulation scores, not experimental measurements. Source links recover selected original manuscripts, scripts and outputs, not every constituent of the older archive.
