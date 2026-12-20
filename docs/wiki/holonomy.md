@@ -54,6 +54,8 @@ The [original cosmology comparison](early-cosmology-bridge.md) tested whether ad
 
 ## 18 May 2026 · Could the same history hide different responses?
 
+[Watch the original V721 simulation](v721-shock.md). Its two groups experienced different restoring forces even between shocks. A visible difference after a shock left open whether the shock was necessary to tell them apart.
+
 [V723 and V724](v724-restoration-test.md) corrected a weakness in V722. When every measure distinguished the groups, the experiment could not tell what recovery alone revealed. Matching the passive history made that question testable.
 
 [![Original V724 paired differences](../assets/history/v724/paired_delta_adm_z_vs_passive.png)](v724-restoration-test.md)
@@ -160,7 +162,7 @@ The loop experiment asked which geometric feature survives a change of descripti
 
 This history motivates three separate questions. What distinction is encoded? Which available operation can reveal it? What makes that operation occur and affect another relationship? The calculations address the first two under specified conditions. The third remains open.
 
-[Revision 28, §§4.4 and 4.22–4.37](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0642c0658fd55f9fe95bb0d93b21aa1d812a555/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
+[Revision 28, §§4.4 and 4.22–4.37](https://github.com/proteinfoldingengine/WetLabEngine/blob/a746be93509bad42678fae344d03d723393d89df/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Research progress](genesis-pin-research-progress.md)
 
 Dates use Arizona time. Revision 27 remains the adopted hypothesis. Revision 28 is a proposed draft. Independent scientific review is deferred.
 
