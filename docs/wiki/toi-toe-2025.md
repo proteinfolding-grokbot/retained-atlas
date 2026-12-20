@@ -51,6 +51,29 @@ The July 1 post describes structure arising through geometry regulated by entrop
 Sources: [2025-03-03 · X post 1896580012410814698](https://x.com/aaronspradlin/status/1896580012410814698) · [2025-03-05 · X post 1897157607183602025](https://x.com/aaronspradlin/status/1897157607183602025) · [2025-03-05 · X post 1897415973680156686](https://x.com/aaronspradlin/status/1897415973680156686) · [2025-03-07 · X post 1898081598387708259](https://x.com/aaronspradlin/status/1898081598387708259) · [2025-07-01 · X post 1940063133885960629](https://x.com/aaronspradlin/status/1940063133885960629)
 
 
+## 2025 · What the original images actually show
+
+**30 January · Mass scaling**
+
+[![Intracluster light mass proxy versus redshift with two model curves](../assets/history/1884979903436931451.jpg)](https://pbs.twimg.com/media/GijLOwPWwAAII7R.jpg?name=orig)
+
+The blue points scatter above and below the red coherence curve and the nearly flat green comparison. The plot labels the vertical quantity as a proxy. The post claims validation, but the picture alone supplies neither error bars nor a test of predictive accuracy.
+
+**5 March · Lensing residuals**
+
+[![Grouped bars comparing RMS residuals across five model labels and three ranges](../assets/history/1897415973680156686.jpg)](https://pbs.twimg.com/media/GlT5vjVa4AYW90O.jpg?name=orig)
+
+The current model’s green bar reads 0.0054 for the full plotted range. That is a reported residual, not a probability that the model is correct. The April 2026 lensing comparison used another statistic and different inputs. It cannot retrospectively validate these bars.
+
+**7 March · A mismatch between caption and image**
+
+[![Spatial density map with a bright center and scattered points](../assets/history/1898081598387708259.jpg)](https://pbs.twimg.com/media/GldXC6zbwAIWLXq.jpg?name=orig)
+
+The post describes a scale-dependent Hubble chart. The attached image shows a spatial density map. It supplies no readable curve of the Hubble rate against scale. We preserve the image and leave the claimed resolution of the Hubble tension unverified.
+
+Sources: [2025-01-30 · X post 1884979903436931451](https://x.com/aaronspradlin/status/1884979903436931451) · [2025-03-05 · X post 1897415973680156686](https://x.com/aaronspradlin/status/1897415973680156686) · [2025-03-07 · X post 1898081598387708259](https://x.com/aaronspradlin/status/1898081598387708259)
+
+
 ## Connection and next test
 
 The current Genesis Pin program is narrower: distinguish information encoded in a state, available to a physically possible interaction, and consequential in another occurrence. The historical claim about information loss is not a finding of destruction; current scientific work must test accessibility separately from global preservation. Preserve the historical aspiration while rejecting unwarranted cosmology/physical-law promotion.
@@ -62,7 +85,7 @@ Sources: [2024-12-18 · X post 1869192343947244020](https://x.com/aaronspradlin/
 
 ## Original public posts and preview provenance
 
-Official public X previews may truncate longer posts. The exact HTML and normalized paragraph-body SHA-256 digests, post dates and IDs are preserved in the machine registry; only preview-supported context is summarized. Linked original posts may contain further material beyond the reviewed scope. The timeline above is a new editorial navigation illustration. Original attached images, code, manuscripts and underlying data not independently retrieved from these previews are not republished as evidence.
+Official public X previews may truncate longer posts. The exact HTML and normalized paragraph-body SHA-256 digests, post dates and IDs are preserved in the machine registry; only preview-supported context is summarized. Linked original posts may contain further material beyond the reviewed scope. The timeline above is a new editorial navigation illustration. Original attached images, code, manuscripts and underlying data not independently retrieved from these previews are not republished as evidence. On 20 December 2026 all archived preview HTML hashes matched. FXTwitter metadata connected each listed attachment to the account, post ID and original X short link. The files came from the X media servers. The machine archive records their URLs and SHA-256 hashes. The wiki preserves byte-identical copies of the three images. Their data and scientific claims remain unverified.
 
 | Original artifact | Verified provenance |
 | --- | --- |

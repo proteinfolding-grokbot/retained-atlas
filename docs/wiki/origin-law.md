@@ -44,6 +44,29 @@ The following previews propose a bath-subtracted entropy-flow crossing test and 
 Sources: [2025-10-14 · X post 1977921231497376108](https://x.com/aaronspradlin/status/1977921231497376108) · [2025-10-14 · X post 1978150033066455131](https://x.com/aaronspradlin/status/1978150033066455131) · [2025-10-14 · X post 1978170079826366957](https://x.com/aaronspradlin/status/1978170079826366957) · [2025-10-14 · X post 1978234156762189899](https://x.com/aaronspradlin/status/1978234156762189899)
 
 
+## October 2025 · Three original discussion clips
+
+**12 October · Galaxy holdout**
+
+[Original clip · 56.5 seconds](https://video.twimg.com/amplify_video/1977485529374765056/vid/avc1/1440x1080/pD19ubuEc8MGwHEm.mp4?tag=21)
+
+The proposed holdout raised a useful question about prediction on unseen galaxies. The clip does not supply the registration or held-out results.
+
+**13 October · Hofstadter resemblance**
+
+[Original clip · 28.646 seconds](https://video.twimg.com/amplify_video/1977561010887348224/vid/avc1/1440x1080/Ukfr-2UjoEMP0pWo.mp4?tag=21)
+
+The post connected two patterns by resemblance. The later spectrum audit showed why reproducing energy levels would still leave the decay rate unspecified.
+
+**14 October · Threshold challenge**
+
+[Original clip · 37.335 seconds](https://video.twimg.com/amplify_video/1978149759526309888/vid/avc1/1440x1080/qvntPJHEBoh4tlQZ.mp4?tag=21)
+
+The challenge asked for a sign change under a specified bath condition. The clip does not establish a crossing. The displayed rate and a dimensionless threshold still need a common normalization.
+
+Sources: [2025-10-12 · X post 1977485726293139897](https://x.com/aaronspradlin/status/1977485726293139897) · [2025-10-13 · X post 1977561218723496065](https://x.com/aaronspradlin/status/1977561218723496065) · [2025-10-14 · X post 1978150033066455131](https://x.com/aaronspradlin/status/1978150033066455131)
+
+
 ## Later verification requests and next test
 
 March 26 and 29, 2026 previews request a Berry-phase two-level Hamiltonian sweep and use of official Planck lensing data. These establish that follow-up tests were requested, not that a solver succeeded. Physical claims made in prior announcements remain historical and unverified in this archive.
@@ -55,7 +78,7 @@ Sources: [2026-03-26 · X post 2037014620138070252](https://x.com/aaronspradlin/
 
 ## Original public posts and preview provenance
 
-Official public X previews may truncate longer posts. The exact HTML and normalized paragraph-body SHA-256 digests, post dates and IDs are preserved in the machine registry; only preview-supported context is summarized. Linked original posts may contain further material beyond the reviewed scope. The timeline above is a new editorial navigation illustration. Original attached images, code, manuscripts and underlying data not independently retrieved from these previews are not republished as evidence.
+Official public X previews may truncate longer posts. The exact HTML and normalized paragraph-body SHA-256 digests, post dates and IDs are preserved in the machine registry; only preview-supported context is summarized. Linked original posts may contain further material beyond the reviewed scope. The timeline above is a new editorial navigation illustration. Original attached images, code, manuscripts and underlying data not independently retrieved from these previews are not republished as evidence. On 20 December 2026 all archived preview HTML hashes matched. FXTwitter metadata connected each listed attachment to the account, post ID and original X short link. The files came from the X media servers. The machine archive records their URLs and SHA-256 hashes. The clips were decoded and sampled visually. They are commentary, not experimental data. Video links depend on the original host.
 
 | Original artifact | Verified provenance |
 | --- | --- |
