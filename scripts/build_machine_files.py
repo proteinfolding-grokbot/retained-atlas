@@ -305,7 +305,7 @@ The positive working premise is a research question, not a demonstrated physical
 <!-- freshness:home:end -->
 '''
 put('docs/index.md',front('Retained Atlas · Genesis Pin',line)+'# Retained Atlas · Genesis Pin\n\n'+home+'\n')
-put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
+put('docs/wiki/genesis-pin-research-progress.md',core('Genesis Pin Research Progress',hyp+'\n\n'+BOUND+'\n\n[May · Five histories, one endpoint](v997-genesis-pin-audit.md) · [From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)'+manuscript_refs+'\n\n'+pub+'\nNo new scientific finding is asserted by this reduced publication. [Machine-readable progress register](../progress.jsonl).'))
 put('docs/wiki/research-agent-operating-protocol.md',core('Research Agent Operating Protocol','''- Use public primary evidence and immutable references where available.
 - Separate assumptions, conditional models, mathematical results, independent reviews and physical findings.
 - Never upgrade a scientific status from a merge, an agent opinion or a numerical example alone.
@@ -460,7 +460,9 @@ archive_sources=[]
 for x in e['prs']:
  if x['number']==284:continue
  archive_sources.append(f"- [PR #{x['number']} — {x['title']}](https://github.com/proteinfoldingengine/WetLabEngine/pull/{x['number']}) · [Recorded source revision](https://github.com/proteinfoldingengine/WetLabEngine/commit/{x['head_sha']})")
-idx='''[History of discovery · From three-qubit loops to collective readout](holonomy.md)
+idx='''[May 2026 · Five histories, one endpoint](v997-genesis-pin-audit.md)
+
+[History of discovery · From three-qubit loops to collective readout](holonomy.md)
 
 This archive keeps historical research separate from the current Genesis Pin research register. Begin with the original public sources, or browse the preserved historical records below.
 
