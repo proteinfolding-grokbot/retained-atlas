@@ -75,6 +75,8 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 **[4.31 · What can a receiver retain?](https://github.com/proteinfoldingengine/WetLabEngine/blob/c964899a8122bcaf5ded75b78e33fff82e1409cb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PAIR_PRESERVING_RECEIVER.md)** Under the stated square geometry and a common deterministic quantum channel, preserving source trace distances for a spanning set of original pair differences limits even an unrestricted receiver. Only rank-one sectors contribute to the sharp receiver bound. A supplied construction attains it. Preserving just one nonspanning pair can leave another source distinction unprotected. Identity with a constant receiver still satisfies preservation, so a response is optional.
 
+[September compatibility replay](quantum-compatibility-lab.md) · The original v9.171 calculation found four counts of hidden directions across 56 normalized arrangements. Each count persists throughout the open parameter interval. A receiver still needs a way to access a distinction, the separate question addressed in §4.31.
+
 [The May recoverability charts](recoverability-framework.md) trace the earlier distinction between an available reserve and what the model can use.
 
 The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. The §4.31 exact controls passed on the same date. Independent scientific review is deferred. Revision 27 remains adopted. The latest proposed manuscript link above is version metadata; further results are not independently assessed here.

@@ -10,7 +10,7 @@ Historical detail withheld pending source provenance.
 
 Matched arrangements can agree in scalar compatibility distance and still differ in the dimensions of their collective completion spaces. The example is a static finite quantum construction, not a physical law.
 
-**Scientific review:** Original numerical reproduction and exact selected-model certificate; coordinator replay of the A/B exact certificate only. No new independent scientific verdict or physical identification.
+**Scientific review:** The selected v9.170 checks for A and B and the v9.171 symbolic rank check for all 56 normalized arrangements were replayed. The full numerical notebook was not rerun. Physical interpretation remains open.
 
 [Original complete research package](https://github.com/proteinfoldingengine/WetLabEngine/tree/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab) · [Machine-readable archive](../historical-recoveries.json)
 
@@ -71,18 +71,32 @@ Sources: [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetL
 
 **Why the measurement matters.** The September lab chose a collective measurement specifically to distinguish two full states. Revision 28 §4.26 asks what remains visible when a measurement must commute with every input difference. In that model, even a nonzero global distinction can disappear from every permitted reading. The two models use different assumptions. Together they sharpen the hypothesis by separating what a state encodes from what a specified receiver can reveal. Neither establishes how the receiver begins to act.
 
-Data check on 20 December 2026. All 1,653 surface points and 144 path points per arrangement matched the archived coordinates exactly. Each sample slider has 24 positions. The HTML data were checked without running its interface.
+Data check on 20 December 2026. All 1,653 surface points and 144 path points per arrangement matched the archived coordinates exactly. Each sample slider has 24 positions. In offline Chromium, calling the embedded animation steps directly reproduced all 24 marker coordinates per arrangement. A separate click test showed a viewer issue. On A, selecting the second position first changed the label but the marker did not match even after 2.2 seconds. Seven other sampled selections matched. Both charts emitted an unspecified browser error. For precise comparisons use the archived arrays. The original viewer remains unmodified.
 
 Sources: [output/UQCF_Quantum_Lab.html](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html) · [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_A.npz) · [output/arrangement_B.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_B.npz)
 
 - [Revision 28 §4.26](https://github.com/proteinfoldingengine/WetLabEngine/blob/33db62eb799af47c5ef8475e3966c24006adae18/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
 
-## Selected exact replay
+## Selected v9.170 replay at the original target
 
-All fetched text files matched their pinned Git blob IDs; the four reference certificates also matched their recorded SHA-256 digests. The coordinator reran the v9.170 exact algebraic-number routines for A and B with assertions enabled: both optimal-support and unique-marginal checks, pair-map rank/nullity, and swap-parity/symmetric-support checks passed. A = (310,315), parity/symmetric support = (210,105,185); B = (314,311), parity/symmetric support = (206,105,181). This was the selected two-arrangement replay, not the full 56-arrangement census, all-parameter proof, or full numerical notebook rerun.
+All fetched text files matched their pinned Git blob IDs; the four reference certificates also matched their recorded SHA-256 digests. The coordinator reran the v9.170 exact algebraic-number routines for A and B with assertions enabled: both optimal-support and unique-marginal checks, pair-map rank/nullity, and swap-parity/symmetric-support checks passed. A = (310,315), parity/symmetric support = (210,105,185); B = (314,311), parity/symmetric support = (206,105,181).
 
 Sources: [reference/SHA256.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/SHA256.json) · [reference/v9170_higher_incidence_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9170_higher_incidence_certificate.py) · [exact_dimension_check.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/exact_dimension_check.json)
 
+
+## Beyond the two plots · The September rank calculation
+
+The original surfaces show three chosen directions each. How much information do those pictures leave out? The v9.171 script asks how many independent changes to a joint operator disappear from both prescribed pair reductions. On the supplied supports this count is 625 minus the rank of the combined pair map.
+
+The 20 December 2026 replay counted all 56 normalized arrangements. Ten had 311 invisible directions, twenty had 313, six had 315 and twenty had 321. A and B differ by four directions. Across the entire catalog the spread is ten. These counts describe linear freedom, not a number of readable messages.
+
+Why does the interval matter? The symbolic elimination checked the factors used to divide the rows. None vanishes inside 9/19 < t < 6/11. Each arrangement keeps its rank throughout that open interval, including the original target 21/41. The endpoint proof would require a separate check. The parameter labels static targets and has no interpretation as elapsed time here.
+
+This sharpens the question behind Revision 28. The pair map tells us what stays hidden. Section 4.30 asks how reference scores identify a contrast, and §4.31 asks which contrasts an available channel can convey while preserving source distances. Neither the number of hidden directions nor their persistence supplies a channel or starts an interaction. The later results use a different geometry.
+
+Sources: [reference/v9170_higher_incidence_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9170_higher_incidence_certificate.py) · [reference/v9171_phase_persistence_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9171_phase_persistence_certificate.py)
+
+- [Revision 28 draft · §§4.30–4.31](https://github.com/proteinfoldingengine/WetLabEngine/blob/33db62eb799af47c5ef8475e3966c24006adae18/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)
 
 ## Research connection and limits
 
@@ -112,12 +126,12 @@ Sources: [README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/b
 | [reference/v9167_weighted_layer_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9167_weighted_layer_certificate.py) | complete text read; git blob checked |
 | [reference/v9168_unique_completion_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9168_unique_completion_certificate.py) | complete text read; git blob checked |
 | [reference/v9170_higher_incidence_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9170_higher_incidence_certificate.py) | complete text read; git blob checked |
-| [reference/v9171_phase_persistence_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9171_phase_persistence_certificate.py) | complete text read; git blob checked |
+| [reference/v9171_phase_persistence_certificate.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/reference/v9171_phase_persistence_certificate.py) | Verified and reran with assertions enabled for all 56 normalized arrangements on 20 December 2026. |
 | [UQCF_Quantum_Compatibility_Lab.ipynb](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/UQCF_Quantum_Compatibility_Lab.ipynb) | complete text read; git blob checked |
 | [notebook_execution_check.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/notebook_execution_check.json) | complete text read; git blob checked |
 | [environment.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/environment.json) | complete text read; git blob checked |
 | [requirements.txt](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/requirements.txt) | complete text read; git blob checked |
-| [output/UQCF_Quantum_Lab.html](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html) | Git blob and SHA-256 matched. Both embedded surfaces and paths matched the numerical archives exactly. Browser interaction was not tested. |
+| [output/UQCF_Quantum_Lab.html](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Lab.html) | Git blob and SHA-256 matched. All 48 programmed positions reproduced. See the click-test caveat above. |
 | [output/UQCF_Quantum_Simulation.mp4](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/UQCF_Quantum_Simulation.mp4) | Git blob and SHA-256 matched. 438 frames decoded, selected frames inspected. |
 | [output/arrangement_A.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_A.npz) | Git blob and SHA-256 matched. 144 sample states reconstructed and both pair reductions checked. |
 | [output/arrangement_B.npz](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/arrangement_B.npz) | Git blob and SHA-256 matched. 144 sample states reconstructed and both pair reductions checked. |
