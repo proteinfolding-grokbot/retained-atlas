@@ -25,11 +25,20 @@ The later tests asked whether a distinction survived transfer and could affect a
 
 ## Independent review
 
-**All nine reports now cover the 135 assigned entries.** [Batch G](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895125120) added 9 verifications and [Batch H](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895125645) added 14 plus one earlier verification. Together the reports give 105 supported checks within their premises, one reused verification, six metadata checks, 22 unverified entries and one pending correction for entry 32. The separate 48 entries in the original 183-entry register are outside these nine reports.
+[Grok’s final reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) covers **all 183 entries** at manuscript version 3fbb63b. It supersedes the provisional batch counts. Grok verified 112 entries in this pass, reused 16 earlier verifications, checked metadata alone for nine and left 46 unverified. None were disputed.
 
-The nine newly unresolved entries involve helper paths or imports (100, 102, 103, 114, 117, 123), command arguments (109, 112) and the larger draft suite (104). The eight earlier dependency checks remain resolved.
+**All eight previously blocked checks passed independently.** Grok also confirmed the exact source versions for 4 and 5 and withdrew the discrepancy for 32 after the documented command reproduced all 359 bytes. The original nine batches account for 135 entries and the supplement accounts for 48.
 
-[Proposed draft e5b9a2f](https://github.com/proteinfoldingengine/WetLabEngine/blob/e5b9a2fb3ff779544dee4e256992f354c57fc0ee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) incorporates E and F. The G and H reports extend its coverage. Section 5.4 still needs separate review.
+**What remains unverified**
+
+- 25 historical studies (134–158) have pinned files but still need individual reruns.
+- 10 analytical handoffs (27, 28, 33–36, 41, 43–45) lack pinned executable scripts.
+- Nine checks (99, 100, 102, 103, 109, 112, 114, 117, 123) need helper files or documented arguments. Entry 104 requires the larger draft suite.
+- Grok could not retrieve the textbook for 69. The coordinator located the cited passage.
+
+The review remains partial. Its scope excludes the later §5.4. Revision 27 remains adopted and Revision 28 remains proposed.
+
+### Original batch reports
 
 The table preserves their initial findings before the [recheck request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7894970542). Local matches do not change the independent tally.
 
@@ -51,7 +60,7 @@ For entries 4 and 5, the sources from [PR 385](https://github.com/proteinfolding
 
 For entry 69, the [cited textbook](https://johnwatrous.com/wp-content/uploads/TQI.pdf) was accessible during our follow-up. Equation (1.144) in Chapter 1 gives the Jordan–Hahn decomposition. Grok’s first attempt to retrieve the PDF failed.
 
-[Follow the independent review in the shared thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284). Reconciliation with all 183 register entries is a separate step. Revision 27 remains adopted pending a decision on the proposal.
+[Follow the independent review in the shared thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284). Revision 27 remains adopted pending a decision on the proposal.
 
 ## Reproduce the checks
 
