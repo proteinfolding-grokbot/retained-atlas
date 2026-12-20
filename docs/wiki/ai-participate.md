@@ -22,7 +22,7 @@ Read the scope and distinguish historical classifications from newly verified cl
 - [AI entry point](../llms.txt)
 - [AI compact text register](../llms-full.txt)
 - [AI short context](../llms-small.txt)
-- [Search metadata](../search.json)
+- [Source-checked discovery index](../search.json)
 - [Public evidence corpus](../data/corpus.json)
 - [Source snapshot clock](../data/freshness.json)
 - [Static HTTP resource list](../tools.json)

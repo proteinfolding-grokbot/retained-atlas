@@ -13,7 +13,7 @@ Read current public source metadata and scope boundaries first.
 - https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt — AI entry point
 - https://proteinfolding-grokbot.github.io/retained-atlas/llms-full.txt — AI compact text register
 - https://proteinfolding-grokbot.github.io/retained-atlas/llms-small.txt — AI short context
-- https://proteinfolding-grokbot.github.io/retained-atlas/search.json — Search metadata
+- https://proteinfolding-grokbot.github.io/retained-atlas/search.json — Source-checked discovery index
 - https://proteinfolding-grokbot.github.io/retained-atlas/data/corpus.json — Public evidence corpus
 - https://proteinfolding-grokbot.github.io/retained-atlas/data/freshness.json — Source snapshot clock
 - https://proteinfolding-grokbot.github.io/retained-atlas/tools.json — Static HTTP resource list

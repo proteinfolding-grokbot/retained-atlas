@@ -1,0 +1,175 @@
+{
+  "base_wiki_commit": "c0522a184b003ac7c04ec028a727f36a71a2cfda",
+  "entries": [
+    {
+      "id": "TP-0001",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 4675,
+          "git_blob": "ab9c4d8a154591959ab8a5afb474b7dd743a31df",
+          "sha256": "51f3823b7dcb3faceac64ffc5aef049134e56b75f11a3e09cf5d0393c4cee2f5",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/71533e187571e21ba31add41069a3427dfa48357/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/DROP.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0002",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 5953,
+          "git_blob": "34163c9932ce09a9e1e21916fcedc9c72f18941e",
+          "sha256": "2d0cc6d3f41a4bac935d7ec1dc6d217470c10d3430d5e2165d4c69bd933d82e3",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/59a541b47f734819fa279e4b1f794b9266dcac01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/TRIANGLE_RESTORE.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0003",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 5336,
+          "git_blob": "bc10dabad3ee9f3b1b015278c45982e8b5d40c44",
+          "sha256": "0ad5b57cacd529c1de1139a3a7b3c423fbb6580ec34ca56ba3ae6c9bef3a84cb",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/6d079613cebe7399e71c01a55037848006410923/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/MUTUAL.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0006",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 16857,
+          "git_blob": "150c7cee433107260b22f51e96f9e5d2c58b780a",
+          "sha256": "74232f04d979bcbb2baa9e7406cfbf57e4c40937a244d42db73ecb0ec5488ed4",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/f91c89ca577344589a8bd4fb90799697faa56a20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/GAPS.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0007",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 5385,
+          "git_blob": "941642a3e15e446d5f314251ed7061d97216503b",
+          "sha256": "89dad72ba90b81e24310add4a834ad6aed623f0efd04a0863c4ef8419d8dc8ab",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0e18e3a831126b69455e1729979ee3fd9cd95b7f/ResearchHistory/UQCF-GEM/research/physical-bridge/five-ray-spectral-gap/five_ray_gap.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0008",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 6960,
+          "git_blob": "54bde6f81a8036fe0b789b57af0e1d2f3f9f4460",
+          "sha256": "5c9c9567dedd4ee03c63eeb5ad97dd283157dd97903390038841f2ca962bbd7f",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/255508af7f544c7ba6a9bf3ce51ba8c840bdcf5b/ResearchHistory/UQCF-GEM/research/physical-bridge/four-ray-winding/four_ray_winding.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0011",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 6454,
+          "git_blob": "9d57e766c8c88a5273ace99e3739c0ef199ad6a6",
+          "sha256": "1fba20e5708d224e9fda36c9170d876348e03a5a18a9a10f07e48b7ae51809f9",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c64ef007134f70e033867b6d63ccae7302ee0a7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/FACTORIZATION.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0013",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 7209,
+          "git_blob": "a6433fd4cc5aa9f23e8f6d3503258fa68093899a",
+          "sha256": "da736f61f54ceb7f0f9389b8b923d7f7327f83b05575512859009ba538607e0e",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/438cf49a91ad0261a0731c85e317c8d764f3559e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/OVERLAP_COST.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0015",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 7092,
+          "git_blob": "fb670c7786cb9aa12d496d7d630e54c7ff3a5483",
+          "sha256": "5f5db8798bfc740b3ba41e802ffe68ce07f62d23cac3416fd87a3ab2e87633d6",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/71dd265f0e496e74072da4c4179bca06dd0f491c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/INTRINSIC_VISIBILITY.md"
+        }
+      ]
+    },
+    {
+      "id": "TP-0017",
+      "kind": "turning-point",
+      "sources": [
+        {
+          "byte_count": 7806,
+          "git_blob": "185c3c48ba12faacd61f5abcfc412ea32677b37e",
+          "sha256": "c528fc16463c6de58877a2978d3cf78744f08b0066199893231dbe7fc3deafb0",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/96678f2bc602bc0ddd41e75e78371b143473119c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/COMPLETION_OVERLAP.md"
+        }
+      ]
+    },
+    {
+      "id": "manuscript-r27",
+      "kind": "manuscript",
+      "sources": [
+        {
+          "byte_count": 10415,
+          "git_blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
+          "sha256": "363594d12417ab3e3160c356c2ca3f9b6e2d5d0fbab5678bba902a267f72f711",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md"
+        }
+      ]
+    },
+    {
+      "id": "manuscript-r28",
+      "kind": "manuscript",
+      "sources": [
+        {
+          "byte_count": 57513,
+          "git_blob": "8f4fd689af9a72c7f6e48d26f93ecb22d393e7f4",
+          "sha256": "18cf4164036c14a43f5aaaebfb5e397449c51fb03c7e4d04b93e390bbfd2550e",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/97b276f0701d8863b896b5003557f7683c79b319/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md"
+        }
+      ]
+    },
+    {
+      "id": "agent-discussion-pr-111",
+      "kind": "discussion",
+      "sources": [
+        {
+          "number": 111,
+          "public_repository": true,
+          "resource_id": 4959656850,
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/111"
+        }
+      ]
+    },
+    {
+      "id": "agent-discussion-pr-284",
+      "kind": "discussion",
+      "sources": [
+        {
+          "number": 284,
+          "public_repository": true,
+          "resource_id": 5780231376,
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284"
+        }
+      ]
+    }
+  ],
+  "schema": "retained-atlas.verified-search-eligibility/v1",
+  "scope": "Explicit source-checked discovery projection; not independent scientific validation. This manifest does not authorize publication of underlying withheld material. Original history remains in source registers."
+}
