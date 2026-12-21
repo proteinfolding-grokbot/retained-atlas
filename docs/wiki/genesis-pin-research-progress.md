@@ -10,7 +10,7 @@ Historical detail withheld pending source provenance.
 
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
-**[Historical discoveries and counterexamples](historical-discoveries.md)** · Organized mathematical findings, controls and original visuals. **[Research coverage](research-coverage.md)** · Explore 207 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
+**[Historical discoveries and counterexamples](historical-discoveries.md)** · Organized mathematical findings, controls and original visuals. **[Research coverage](research-coverage.md)** · Explore 208 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
 [106 reconstructed pages and guides · From stored capacity to a consequential interaction](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Reading a fork](receiver-record-2026-11-24.md) · [Local leaf count](four-leaf-receiver-2026-11-26.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [Record film](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md)
 
