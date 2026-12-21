@@ -13,3 +13,6 @@ The browser sends one count per page load for each time threshold reached (15, 3
 An engaged view means at least 30 seconds and 50% article depth after an interaction. These are estimates. Scrolling past a section does not prove it was read. No keystrokes, pointer locations, article text or full referring URLs are sent. Counts are grouped by UTC day, site, page, source and milestone. AI referral labels describe links, not who read the page. Crawler names are unverified.
 
 To exclude your browser, open the wiki directly with #atlas-ignore at the end of the address on a fresh page load. To resume, use #atlas-include. The preference is stored locally and is specific to this browser and storage partition. A separate embedded view may have its own storage.
+
+Team verification visits
+Our automation labels each direct browser check with one atlas_bot query parameter (genesis, c3, followup or wiki-check). The current page skips browser visit and reading counters and leaves local preferences unchanged. The label is removed from the visible URL when possible. Each navigation requires its own label. Use clean links for publication. These labels are self-declared and confer no access. The static resource image remains available for crawler detection. We keep a separate private record of team checks.
