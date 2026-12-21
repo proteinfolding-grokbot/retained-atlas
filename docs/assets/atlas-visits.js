@@ -5,7 +5,7 @@ function atlasVisit() {
   // beacon independent. Never persist a bot label in a shared browser.
   const pageURL = new URL(location.href);
   const labels = pageURL.searchParams.getAll('atlas_bot');
-  if (labels.length === 1 && ['genesis','c3','followup','wiki-check'].includes(labels[0])) {
+  if (labels.length === 1 && ['genesis','c3','followup','wiki-check','grok'].includes(labels[0])) {
     window.atlasVisitSent = true;
     document.documentElement.dataset.atlasBot = labels[0];
     // Avoid passing an exclusion along when a person copies the address.
