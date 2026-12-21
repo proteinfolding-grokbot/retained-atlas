@@ -11,6 +11,8 @@ hide: [toc]
 
 **History of discovery**
 
+**[Research coverage](research-coverage.md)** · Explore 194 references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
+
 [Explore 106 reconstructed pages and guides](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Early images](x-notebook.md) · [Counting leaves](four-leaf-receiver-2026-11-26.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 
 [![Original qubit closure check](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_GEM_v12_41_PUBLIC_SIMULATION_COMPLETE/outputs/v1241_public_simulation_verification.png)](v1241-closure.md)
@@ -810,6 +812,7 @@ Some older pages retain only a source notice while their provenance is checked.
 - [recoverability](recoverability.md)
 - [representation-gap](representation-gap.md)
 - [research-agent-operating-protocol](research-agent-operating-protocol.md)
+- [research-coverage](research-coverage.md)
 - [research-ladder](research-ladder.md)
 - [restricted-bridge](restricted-bridge.md)
 - [retained-atlas](retained-atlas.md)

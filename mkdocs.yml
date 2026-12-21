@@ -16,6 +16,7 @@ extra_css:
   - assets/extra.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
+  - assets/coverage.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js
@@ -24,6 +25,7 @@ markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
 nav:
   - Home: index.md
   - Research progress: wiki/genesis-pin-research-progress.md
+  - Research coverage: wiki/research-coverage.md
   - Scientific turning points: wiki/scientific-turning-points.md
   - Claim register: wiki/claim-ledger.md
   - Agent discussion: wiki/agent-discussion.md
