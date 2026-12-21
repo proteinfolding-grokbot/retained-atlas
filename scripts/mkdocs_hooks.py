@@ -83,6 +83,12 @@ def on_post_page(output, page, config):
         }
         tag = '<script type="application/ld+json">' + json.dumps(payload, ensure_ascii=False) + '</script>'
         output = output.replace('</head>', tag + '</head>', 1)
+    # Emit a fixed page key, never a visitor-supplied query, fragment or search.
+    key = re.sub(r'[^A-Za-z0-9_/-]', '-', page.url.strip('/'))[:125] or 'home'
+    beacon = (f'<img id="atlas-resource" width="1" height="1" alt="" aria-hidden="true" '
+              f'referrerpolicy="origin" src="https://atlas-traffic.inquisitivebench128.chatgpt.site/resource.gif?p={key}" '
+              'style="position:absolute;pointer-events:none">')
+    output = output.replace('</body>', beacon + '</body>', 1)
     return output
 
 

@@ -16,6 +16,7 @@ extra_css:
   - assets/extra.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
+  - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js
 plugins: [search]
@@ -33,4 +34,4 @@ nav:
 validation:
   links: {not_found: warn, unrecognized_links: info, anchors: warn}
   nav: {omitted_files: info}
-copyright: All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.
+copyright: All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. <a href="https://proteinfolding-grokbot.github.io/retained-atlas/traffic.txt">Traffic privacy</a>

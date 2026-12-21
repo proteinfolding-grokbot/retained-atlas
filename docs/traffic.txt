@@ -1,0 +1,7 @@
+Retained Atlas traffic measurement
+
+Pages request a small image from https://atlas-traffic.inquisitivebench128.chatgpt.site. The collector classifies automated requests by their self-reported user agent. A label does not authenticate a visitor or establish why a page was fetched. Tools that skip images can go undetected.
+
+Browser visits record a page key and a broad referral category. The browser keeps the last visit day and a one-minute counter locally under atlas:visit:v1. They estimate daily browsers, returns on later days and bursts of 30 page loads in a minute. No visitor ID or cookie is assigned. Clearing site data resets these estimates. Counts on the two hosts are separate.
+
+The collector stores daily aggregate counts with the last event time. It does not store raw IP addresses, full referrers, raw user agents, search terms or query strings in the analytics database. Hosts process network requests under their own policies. Older days are removed on the next recorded event after a 30-day window. Global Privacy Control or Do Not Track suppresses counting when signaled in request headers and disables the browser script when exposed by the browser.
