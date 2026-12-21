@@ -1,0 +1,20 @@
+name: Check published wiki destinations
+on:
+  push:
+    branches: [bot/wiki-destination-review-20261221]
+    paths: [scripts/review_public_targets.py]
+permissions: {contents: read, pull-requests: read, issues: read}
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install mkdocs-material "mkdocs<2" requests lxml
+      - run: python scripts/build_machine_files.py && mkdocs build --strict
+      - name: Check source identities and external responses
+        run: python -u scripts/review_public_targets.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
