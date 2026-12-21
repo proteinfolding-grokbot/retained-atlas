@@ -16,6 +16,8 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 
 [May · Five histories, one endpoint](v997-genesis-pin-audit.md) · [From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)
 
+**[Scientific reconciliation — Batch 01](research-coverage.md#scientific-reconciliation-batch-01).** 3,469 path gaps resolve to 18 aliases of directly matched content and 3,258 unique unmatched blobs. Eleven source notes inspected, 3,247 unique unmatched blobs remain. Historical counterexamples were reconstructed; Grok review pending. No change to adopted R28.
+
 ## Research manuscripts (source links)
 
 - [Revision 28 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · Adopted 20 December 2026. The 189 entries preserve the reviewed scientific text. Grok resolved all 46 historical gaps within their stated scopes. Of the original 183 entries, 156 were verified in this review, 16 used earlier verifications and 11 received document or metadata checks. None remain unverified or disputed. Physical initiation remains open. · source `52282e9b13ddda766132ca2ca889f6eb64b79df3`
