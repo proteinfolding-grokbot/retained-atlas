@@ -1,6 +1,20 @@
 function atlasVisit() {
   'use strict';
   if (!['aaronspradlin.grok.me','proteinfolding-grokbot.github.io'].includes(location.hostname)) return;
+  // First-party checks identify just this navigation. Keep the static crawler
+  // beacon independent. Never persist a bot label in a shared browser.
+  const pageURL = new URL(location.href);
+  const labels = pageURL.searchParams.getAll('atlas_bot');
+  if (labels.length === 1 && ['genesis','c3','followup','wiki-check'].includes(labels[0])) {
+    window.atlasVisitSent = true;
+    document.documentElement.dataset.atlasBot = labels[0];
+    // Avoid passing an exclusion along when a person copies the address.
+    try {
+      pageURL.searchParams.delete('atlas_bot');
+      history.replaceState(history.state, '', pageURL.href);
+    } catch { /* The exclusion still applies to this load. */ }
+    return;
+  }
   // The opt-out is local to this browser and storage partition.
   const opt = location.hash === '#atlas-ignore' || location.hash === '#atlas-include';
   try {

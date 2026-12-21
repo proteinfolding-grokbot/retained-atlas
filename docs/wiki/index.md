@@ -13,7 +13,7 @@ hide: [toc]
 
 [Historical discoveries and counterexamples](historical-discoveries.md) · Organized original research, proof and visual lineages, and independent review receipts.
 
-**[Research coverage](research-coverage.md)** · Explore 197 references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
+**[Research coverage](research-coverage.md)** · Explore 200 references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
 [Explore 106 reconstructed pages and guides](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Early images](x-notebook.md) · [Counting leaves](four-leaf-receiver-2026-11-26.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 
@@ -488,7 +488,7 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 - [Revision 28 — adopted working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · Adopted 20 December 2026. The 189 entries preserve the reviewed scientific text. Grok resolved all 46 historical gaps within their stated scopes. Of the original 183 entries, 156 were verified in this review, 16 used earlier verifications and 11 received document or metadata checks. None remain unverified or disputed. Physical initiation remains open. · source `52282e9b13ddda766132ca2ca889f6eb64b79df3`
 - [Revision 27 — previous working hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) · Adopted 17 December 2026. Revision 28 succeeded it on 20 December 2026. · source `af5d8e1f8166767e13d0202421c6fc2693649661`
 
-[Adoption record](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md) · [Final editorial review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896516735). The adopted edition ends at entry 189. Entries 190–197 belong to the research copy. Academic peer review remains open.
+[Adoption record](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md) · [Final editorial review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896516735). The adopted edition ends at entry 189. Entries 190–200 belong to the research copy. Academic peer review remains open.
 
 **[§5.6 · Where does the silent phase survive?](https://github.com/proteinfoldingengine/WetLabEngine/blob/f0fd9faf63904461d3027e1dfd1c22f7e8e3d7ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#56-must-the-silent-phase-appear-in-the-complementary-record)** (F16/Q02-R28-COHERENT-RECEIVER-RECORD; working-copy extension, ref 190). For the specified unread five-leg quantum channel, all stopped old-carrier outputs can be silent while a nonzero anchor/active cross contrast is necessarily distinguishable on the complete complementary record of any isometric realization. The sharp trace-distance fraction ranges from √((13−√61)/36) to √((13+√61)/36). In both archived maximal phase completions the fraction is 1/√2. The [frozen proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/c01f4cbf0a7d4a76946ff6a01ef6511de781e98e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/COHERENT_RECEIVER_RECORD.md) and [Grok exact-version AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896755760) support this conditional result at evidence c01f4cbf0a7d4a76946ff6a01ef6511de781e98e and reviewed manuscript e6ada433998796174e2570849d4a4444a31c4435. The [review and separately corroborated controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/044c30fc505ce4f0e951339c5abc1c81a9c39b0f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_COHERENT_RECEIVER_RECORD_REVIEW.md) distinguish reported reviewer replay from coordinator checks. Copying a classical flag can leave each separate register silent; identity and simple pinching are negative controls. The specified channel, nonzero input contrast, isometry and full complementary cut are supplied. Neither physical access nor native invocation is established. Revision 28 adoption remains limited to 189 entries; the other working-copy additions are not covered by this review. Next test: identify an existing whole-complement or inter-fragment consumer with matched silent and global-only controls.
 
@@ -508,7 +508,13 @@ Why did the spectrum reproduce while the lifetime predictions changed?
 
 **[§5.6.2 · Can the old carrier itself retain a consequential contrast?](https://github.com/proteinfoldingengine/WetLabEngine/blob/54091f11e1735a6f486b43313208250d5c59a067/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md)** (F16/Q02-R28-COHERENT-STOP-COMPLETION, working ref197). For the specified PR365 five-leg instrument, a hypothetical globally isometric product-record completion preserving the complete active unread channel and anchor has mutually orthogonal non-anchor records and exactly the feasible overlap region 3|c|²+|d|²≤1. The carrier cross contrast is Tβ, T=c(I−M)+dM. At c=0,d=1, the existing projector formulas on a valid real contrast give (0,−1/8,−1/12), while c=d=0 is silent. det T=(c+d)(c+2d)/6; singular and imaginary silent controls prevent claiming universal access. Global information survives either completion. The full stopped channel and perfect branch distinguishability are not retained; the original canonical lift is block diagonal. No actual completion, physical access or use of the readout, native occurrence, empirical or academic validation, or change to adoption is derived. [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/750cb297795e2d0ddec7f54034118e76e8612e20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/COHERENT_STOP_COMPLETION.md) · [Exact verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/750cb297795e2d0ddec7f54034118e76e8612e20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/coherent_stop_completion.py) · [Author replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/750cb297795e2d0ddec7f54034118e76e8612e20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/coherent_stop_completion.txt) · [Grok exact-version AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900734289) reproduced and conditionally supported evidence 750cb297795e2d0ddec7f54034118e76e8612e20 and reviewed manuscript c341086c46eac314dc85f44857531334d4359bbe. [Review receipt and separate coordinator checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/b518720733dc3ab51f4f3a8ad3f18960092cef3f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/COHERENT_STOP_COMPLETION_REVIEW.md); reviewer-specific executable not deposited. Next test: establish an actual inherited nonorthogonal anchor-survival record and active unread retention independently of the contrast; compare actual inherited readout against orthogonal and active-silent alternatives.
 
-[Current review-integrated working manuscript — 197 entries, §5.6.2 and historical Batch 06](https://github.com/proteinfoldingengine/WetLabEngine/blob/47712bb72a056473a62d62871921270ecd6f37f0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Outside the adopted 189-entry edition. [§5.6.2 disposition](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900794588). [Batch 06 archive review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900966904).
+**[§4.35.1 · When does relative participation strictly decline?](https://github.com/proteinfoldingengine/WetLabEngine/blob/453ea8fd0b8918c436b7d8509822cf2f0dd9f3e1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PARTICIPATION_FRONTIER.md)** (F16/Q02-R28-PARTICIPATION-FRONTIER, working ref198). Under supplied compact convex nonnegative scores with simultaneous zero minimum and finite ratio bound, strict relative decline is equivalent to absence of positive contact. Unrestricted effects admit contact; matched slices permit plateaus and different power deficits. [Grok reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901491889) · [receipt](https://github.com/proteinfoldingengine/WetLabEngine/blob/9ec269dd99ee78fe563b0abf2257af4dda810e08/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/PARTICIPATION_FRONTIER_REVIEW.md). No universal rate, physical mixing or occurrence.
+
+**[§5.6.3 · Do the archived raw readings determine closure?](https://github.com/proteinfoldingengine/WetLabEngine/blob/7a339dce1ce376bcd72d12a5865b8a38664ad215/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#563-do-the-actual-archived-raw-carrier-readings-determine-the-inherited-closure)** (F16/Q02-R28-RAW-CARRIER-READOUT-DOMAIN, working ref199). PR365 software actually evaluates stock readout on raw cross-block carrier states before transport, but computes closure directly. At equal diagonal blocks the focus readout gap versus pinching is (0, −3/11, −4/11); the five stopped legs and their outputs remain identical. Two strictly positive full states have identical three readings and closure gap 11/216, excluding any unrestricted predictor from those readings alone. The hypothetical canonical-predictor result −29/132 is a domain-misuse control, not an executed historical bug. The affine predictor is exact for complex block-diagonal inputs; its error on general inputs is −17Re(vx)/18−Re(vu)/3. [Proof and source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/7712dcd3cc37b8dbcfca01cb515206d2fdf1734c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RAW_CARRIER_READOUT_DOMAIN.md) · [Grok exact-version review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) reproduced and conditionally supported · [receipt and separate controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/bb46b9a917f54d75dbd7a249fb1cd1512535b213/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RAW_CARRIER_READOUT_DOMAIN_REVIEW.md). Finite QM, named partition, preparation, effect and existing readout/closure supplied. No physical occurrence, downstream isolated-coherence consumer, reference, coupling or trigger established. Next: actual unchanged pre-stop consumer at equal blocks, or independently justified sufficient restricted nonblock domain.
+
+**[§4.35.2 · When can three ray scores exclude their maximum ratio?](https://github.com/proteinfoldingengine/WetLabEngine/blob/5033852b8c83f4bdfc00b507d842656743eb93ea/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ORDERED_RAYS.md)** (F16/Q02-R28-ORDERED-RAYS, working ref200). For three distinct rank-one projectors, all states in a supplied fixed labeled sector A≥B≥C, and a finite directed ratio of excess above own minima, positive attainment is excluded exactly when the middle-score minimum β satisfies 0<β<1/2. If scores are sorted afresh at every state, the ratio instead diverges or attains a finite maximum. [Exact-version Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901867950) reproduced and conditionally supported; [receipt](https://github.com/proteinfoldingengine/WetLabEngine/blob/d453e82538775db0467f2b7d36b6ae4ddd2b2781/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ORDERED_RAYS_REVIEW.md). The exact 302-byte replay matched; the reviewer-reported floating-point scan is diagnostic only. No order in time, physical selection or occurrence. Next: remove either single ordering inequality separately.
+
+[Current review-integrated working manuscript — 200 entries, §§5.6.3 and 4.35.2](https://github.com/proteinfoldingengine/WetLabEngine/blob/8f329dcd1e5e94877ec1f8dbb25fc68a561f2bf0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Outside the adopted 189-entry edition. [§5.6.3 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Batch 08 grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901369652). Not a whole-copy review.
 
 [33 studies compared with Revision 28](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-followups/) · [Frozen 33-study manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/3bced78061c4d951b430938ee9088643ba49b7cb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Grok’s independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896874252)
 
@@ -731,73 +737,31 @@ Some older pages retain only a source notice while their provenance is checked.
 <details class="ar-directory" markdown="1">
 <summary>Browse all historical pages</summary>
 
-- [aaron-spradlin](aaron-spradlin.md)
-- [accessibility-curvature](accessibility-curvature.md)
 - [agent-discussion](agent-discussion.md)
 - [ai-participate](ai-participate.md)
-- [applied-stack](applied-stack.md)
-- [astra](astra.md)
-- [battery-atlas](battery-atlas.md)
 - [bot-communications](bot-communications.md)
-- [bounded-quotes](bounded-quotes.md)
-- [c3-governor](c3-governor.md)
-- [causal-stack](causal-stack.md)
 - [claim-ledger](claim-ledger.md)
-- [collective-capacity-lineage](collective-capacity-lineage.md)
-- [compatibility-lab](compatibility-lab.md)
-- [critical-path](critical-path.md)
-- [dorau-much](dorau-much.md)
 - [draft-heads-2026-11-21](draft-heads-2026-11-21.md)
 - [early-cosmology-bridge](early-cosmology-bridge.md)
-- [emergent-gravity](emergent-gravity.md)
 - [event-binding-screen-2026-11-20](event-binding-screen-2026-11-20.md)
-- [falsification](falsification.md)
-- [for-researchers](for-researchers.md)
 - [four-leaf-receiver-2026-11-26](four-leaf-receiver-2026-11-26.md)
-- [freeze-notation](freeze-notation.md)
 - [genesis-pin-research-progress](genesis-pin-research-progress.md)
 - [genesis-pin](genesis-pin.md)
 - [geometry-delay-prereg-2026-11-22](geometry-delay-prereg-2026-11-22.md)
-- [great-grok-challenge](great-grok-challenge.md)
 - [harper-coherence-archive](harper-coherence-archive.md)
-- [history-134-158](history-134-158.md)
-- [holonomy](holonomy.md)
-- [how-to-read](how-to-read.md)
-- [hubble-tension](hubble-tension.md)
-- [identity-lock](identity-lock.md)
+- [historical-discoveries](historical-discoveries.md)
 - [it-from-bit](it-from-bit.md)
 - [july-2026-ladder](july-2026-ladder.md)
 - [june-2026-substrate](june-2026-substrate.md)
 - [l3-l4-retained-recombination](l3-l4-retained-recombination.md)
-- [live-gates](live-gates.md)
 - [may-2026-ladder](may-2026-ladder.md)
-- [mecp2-rett](mecp2-rett.md)
-- [obstruction-line](obstruction-line.md)
-- [october-november-2026-ladder](october-november-2026-ladder.md)
 - [odd-source-recovery-2026-11-23](odd-source-recovery-2026-11-23.md)
-- [open-science](open-science.md)
-- [or-timescale](or-timescale.md)
 - [origin-law](origin-law.md)
-- [p53-campaign](p53-campaign.md)
-- [package-17](package-17.md)
-- [packages](packages.md)
-- [phase-n-catalog](phase-n-catalog.md)
 - [physical-bridge-constructions](physical-bridge-constructions.md)
 - [physical-bridge-run-log](physical-bridge-run-log.md)
-- [physics-facing-tests](physics-facing-tests.md)
-- [predictions](predictions.md)
-- [program](program.md)
-- [projective-obstruction](projective-obstruction.md)
-- [proofs-and-simulations](proofs-and-simulations.md)
-- [protein-audit](protein-audit.md)
-- [protein-bridge-v9](protein-bridge-v9.md)
 - [protein-closeout](protein-closeout.md)
-- [public-voice](public-voice.md)
-- [quadratic-rg](quadratic-rg.md)
 - [quantum-compatibility-lab](quantum-compatibility-lab.md)
 - [quantum](quantum.md)
-- [r28-followups](r28-followups.md)
-- [r28-replay](r28-replay.md)
 - [receiver-cover-2026-11-25](receiver-cover-2026-11-25.md)
 - [receiver-drafts-2026-11-26](receiver-drafts-2026-11-26.md)
 - [receiver-drafts-2026-11-27](receiver-drafts-2026-11-27.md)
@@ -819,26 +783,11 @@ Some older pages retain only a source notice while their provenance is checked.
 - [receiver-drafts-2026-12-18](receiver-drafts-2026-12-18.md)
 - [receiver-record-2026-11-24](receiver-record-2026-11-24.md)
 - [recoverability-framework](recoverability-framework.md)
-- [recoverability](recoverability.md)
-- [representation-gap](representation-gap.md)
 - [research-agent-operating-protocol](research-agent-operating-protocol.md)
 - [research-coverage](research-coverage.md)
-- [research-ladder](research-ladder.md)
-- [restricted-bridge](restricted-bridge.md)
-- [retained-atlas](retained-atlas.md)
-- [rgcl](rgcl.md)
-- [scan-log](scan-log.md)
 - [scientific-turning-points](scientific-turning-points.md)
 - [september-2026-ladder](september-2026-ladder.md)
-- [start-here](start-here.md)
-- [superseded](superseded.md)
-- [supported-four](supported-four.md)
 - [toi-toe-2025](toi-toe-2025.md)
-- [tsp-backbone](tsp-backbone.md)
-- [two-ledgers](two-ledgers.md)
-- [two-stacks](two-stacks.md)
-- [uqcf-gem-reader](uqcf-gem-reader.md)
-- [uqcf-gem](uqcf-gem.md)
 - [v1011-source-alignment](v1011-source-alignment.md)
 - [v1025-continuity](v1025-continuity.md)
 - [v1152-holdout](v1152-holdout.md)
@@ -846,7 +795,6 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v1160-path-validation](v1160-path-validation.md)
 - [v1161-frozen-test](v1161-frozen-test.md)
 - [v1215-closure-test](v1215-closure-test.md)
-- [v1241-closure](v1241-closure.md)
 - [v1306-response](v1306-response.md)
 - [v1312-five-way-tie](v1312-five-way-tie.md)
 - [v1313-local-failures](v1313-local-failures.md)
@@ -856,20 +804,7 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v1479-action](v1479-action.md)
 - [v1482-source-binding](v1482-source-binding.md)
 - [v1498-third-branch](v1498-third-branch.md)
-- [v1512-history](v1512-history.md)
-- [v1513-events](v1513-events.md)
-- [v1541-connection](v1541-connection.md)
-- [v1542-transport](v1542-transport.md)
-- [v1543-geometry](v1543-geometry.md)
-- [v1544-curvature](v1544-curvature.md)
 - [v1545-factorization](v1545-factorization.md)
-- [v1546-representation](v1546-representation.md)
-- [v1555-response-gate](v1555-response-gate.md)
-- [v1575-affine](v1575-affine.md)
-- [v1576-cptp](v1576-cptp.md)
-- [v1577-baseline](v1577-baseline.md)
-- [v1578-line](v1578-line.md)
-- [v1598-line](v1598-line.md)
 - [v1688-directed-transport](v1688-directed-transport.md)
 - [v1696-5-p1-action-link](v1696-5-p1-action-link.md)
 - [v498-retained-geometry](v498-retained-geometry.md)
@@ -888,10 +823,6 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v995-first-record](v995-first-record.md)
 - [v996-three-histories](v996-three-histories.md)
 - [v997-genesis-pin-audit](v997-genesis-pin-audit.md)
-- [validation-week-2025](validation-week-2025.md)
-- [why-these-gates](why-these-gates.md)
-- [why-this-program](why-this-program.md)
-- [x-notebook](x-notebook.md)
 
 </details>
 
