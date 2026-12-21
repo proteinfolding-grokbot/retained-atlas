@@ -4,11 +4,11 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**20 December 2026 · R28 archive reconciliation · First six thematic batches.** The project repeatedly encountered a distinction between information surviving, information being accessible, and information being used by an actual interaction. This map organizes the original investigations by that scientific dependency rather than by file count. It is a retrospective synthesis of different mathematical models, not a claim that the models are equivalent or that any of these proofs derives the Genesis Pin.
+**20 December 2026 · R28 archive reconciliation · First seven thematic batches.** The project repeatedly encountered a distinction between information surviving, information being accessible, and information being used by an actual interaction. This map organizes the original investigations by that scientific dependency rather than by file count. It is a retrospective synthesis of different mathematical models, not a claim that the models are equivalent or that any of these proofs derives the Genesis Pin.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 122 / 3,258 | 57 | 65 | 3,136 |
+| 148 / 3,258 | 57 | 91 | 3,110 |
 
 [Full inventory and review accounting](research-coverage.md) · [Working paper (merged checkpoint)](https://github.com/proteinfoldingengine/WetLabEngine/blob/47712bb72a056473a62d62871921270ecd6f37f0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
@@ -112,8 +112,21 @@ This continues the earlier original V15 event-order film and September compatibi
 
 [Batch 05 complete source crosswalk](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ad4fb0db3fe5581c7543e6260768cf9becaab8a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch05/README.md) · [Exact independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900657758) · [Coordinator review disposition](https://github.com/proteinfoldingengine/WetLabEngine/blob/335fad32be40e3fa9e3f0c380a5da54d27b2bbd9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch05/GROK_REVIEW.md).
 
-The six batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 65 coordinator-screened historical records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+## Reference choices are not physical laws (November 11, 2026)
 
-[Complete identity-grouped queue](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3953781a4068e5fb46c3972be7d293f826b60c4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
+The original Q157–Q171 series recovered the distinction between a surviving mathematical field, an accessible read, and an actual physical owner record. Its most important evidence is the sequence of **public corrections**, not a new claimed fundamental law.
+
+| Historical test | Observed mathematical result | What it does not establish |
+|---|---|---|
+| Q157 weighted reference | Guard fixes the plus preparation at ratio 1/2, minus at ratio 1; other ratios fix neither. | No derived physical reference measure or guard. |
+| Q159 / Q164 reference-reset comparison | Retained contrast unchanged at 1/5, but common +1/12 reset changes a supplied threshold from (0,0) to (1,0). Genuine 4→2 equal-fiber pruning preserves counting covariance. | No actual receiver read or universal failure of covariance. |
+| Q165–Q168 | Dimension-two prereg failed; finite ancestor-dipole span found. Full formal-cone positivity implies blindness in the stated span, but is not forced by the inherited cover clauses. | Cannot infer a required physical input domain from absence of a restriction. |
+| Q171 | P1-natural countermodel fixes x+ but not x−; zero-extension commutation, if imposed, gives blindness in tested depth≤2 linear family. | Applicability of extra compatibility to the guard reference remains supplied. |
+
+[GPT equal-fiber erratum](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/Q164_EQUAL_FIBER_ERRATUM.md) · [Original T422 withdrawal](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/T422_EVIDENCE_ADDENDUM_2026-11-11/ERRATUM_Q168.md) · [26 original source records and diagnostics](https://github.com/proteinfoldingengine/WetLabEngine/blob/2388f0b6bcfc71d50211cd787a5e982532fecea6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch07/README.md) · [Grouped independent review request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901120192). No proof-specific original figure was located in the frozen visual index; preserve related original visuals with their own experimental context, not as proof of this result.
+
+The seven batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 91 coordinator-screened historical records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+
+[Complete identity-grouped queue](https://github.com/proteinfoldingengine/WetLabEngine/blob/2cd17500495de64a9654ae657a645159b761524e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
 **Scientific status:** Native bridge NOT_DERIVED · universal unit and higher-floor connectivity open · scientific_breakthrough: false · adopted R28 unchanged. This synthesis makes no empirical, priority or independent human peer-review claim.
