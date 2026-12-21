@@ -5,7 +5,22 @@
  const $=s=>node.querySelector(s)
  const el=(type,txt)=>{const x=document.createElement(type);x.textContent=txt;return x}
  const kind=$('select'), query=$('input'), output=$('ol'), status=$('output'), more=$('button')
- const link=(u,t)=>{const a=el('a',t); if(u.startsWith('https://'))a.href=u;return a}
+ // Source references are relative to docs/wiki, not the published explorer URL.
+ const wiki=slug=>new URL(slug==='index'?'wiki/':'wiki/'+slug+'/',root).href
+ function evidence(u){
+  if(/^[a-z0-9-]+\.md$/.test(u))return wiki(u.slice(0,-3))
+  if(u==='../recovered-routes.json')return new URL('recovered-routes.json',root).href
+  return u
+ }
+ function visualLinks(u){
+  // Preserve the exact revision and the encoded file path, even for large films.
+  const match=u.match(/^https:\/\/github\.com\/([^/]+\/[^/]+)\/blob\/([0-9a-f]{40}\/[^?#\s]+)$/)
+  return match?['https://raw.githubusercontent.com/'+match[1]+'/'+match[2],u]:[u]
+ }
+ function link(u,t){
+  if(typeof u!=='string'||!(u.startsWith('https://')||u.startsWith(root.href)))return el('span','Source unavailable')
+  const a=el('a',t); a.href=u; return a
+ }
  const get=async n=>{const r=await fetch(new URL(n+'.json',root));if(!r.ok)throw Error(n);return r.json()}
  const dispositionNames={review_supported:'Fresh direct independent review (bounded scope)',screened_historical:'Coordinator historical screening (not individually recertified)',unread:'Awaiting scientific screening',alias_only:'Same blob as directly path-matched content; not a review'}
  const queueChecks=(m,q)=>{
@@ -24,16 +39,23 @@
  Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null)]).then(([d,m,p,c,b,q])=>{
  d.progress=p.entries; d.claims=c.entries; d.communications=b.events
  const rows={}
- rows.paper=d.paper.map(x=>[x.number+' · '+x.title,x.scope,[x.url,x.review]])
+ // Keep the exact cited edition and offer the authors' open copy alongside it.
+ const preprints={
+  'https://doi.org/10.1103/PhysRevA.89.022336':'1306.4683',
+  'https://doi.org/10.1103/PhysRevLett.92.060402':'quant-ph/0308043',
+  'https://faculty.sites.iastate.edu/ytpoon/files/inline-files/GNR%20of%20set%20of%20matrices%20LAA_1.pdf':'1805.00602'
+ }
+ rows.paper=d.paper.map(x=>[x.number+' · '+x.title,x.scope,
+    [x.url,x.review,...(preprints[x.url]?['https://arxiv.org/abs/'+preprints[x.url]]:[])]])
  rows.claims=d.claims.map(x=>[x.id+' · '+x.title,x.recorded_status+' · '+x.evidence_state+' · '+x.summary+' '+x.limits,[x.source.url]])
  rows.progress=d.progress.map(x=>[x.id,x.date+' · '+x.status+' · historical pointers',x.sources])
  rows.communications=d.communications.map(x=>[x.id,x.date+(x.refs.length?' · coordination only':' · private source withheld'),x.refs])
- rows.routes=d.routes.routes.map(x=>[x.title,x.slug+' · '+x.group,[new URL('wiki/'+x.slug+'/',root).href,...x.evidence]]).concat(d.routes.withdrawals.map(x=>[x.slug,'Withdrawn '+x.date,[x.source]]))
- rows.visuals=d.visuals.map(x=>[x.path,x.collection+' · '+x.bytes+' bytes · '+x.blob,[x.url]])
+ rows.routes=d.routes.routes.map(x=>[x.title,x.slug+' · '+x.group,[wiki(x.slug),...x.evidence.map(evidence)]]).concat(d.routes.withdrawals.map(x=>[x.slug,'Withdrawn '+x.date,[x.source]]))
+ rows.visuals=d.visuals.map(x=>[x.path,x.collection+' · '+x.bytes+' bytes · '+x.blob,visualLinks(x.url)])
  const seen=new Set()
  rows.unique=rows.visuals.filter((x,i)=>{let b=d.visuals[i].blob;if(seen.has(b))return false;seen.add(b);return true})
  const paper='https://github.com/proteinfoldingengine/WetLabEngine/blob/'+d.cutoff+'/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md'
- rows.documents=m.documents.map(([k,p,b,n,w,a])=>[p,k+' · '+(w.length||a.length?'also cited':'inventory only')+' · '+b,[m.roots[k]+p.split('/').map(encodeURIComponent).join('/'),...w.map(slug=>new URL('wiki/'+slug+'/',root).href),...a.map(i=>paper+'#L'+i)]])
+ rows.documents=m.documents.map(([k,p,b,n,w,a])=>[p,k+' · '+(w.length||a.length?'also cited':'inventory only')+' · '+b,[m.roots[k]+p.split('/').map(encodeURIComponent).join('/'),...w.map(wiki),...a.map(i=>paper+'#L'+i)]])
  rows.gaps=rows.documents.filter(x=>x[1].includes('inventory only'))
  const queueKinds=['groups','direct','coordinator','unread','aliases']
  try {
@@ -66,7 +88,13 @@
  output.replaceChildren()
  for(const [title,scope,links] of f.slice(0,count)){
  const li=el('li','');li.append(el('strong',title),el('div',scope))
- links.forEach((u,i)=>li.append(link(u,(k=='paper'&&i==1?'Review':i?'Link '+(i+1):'Open')+' ↗ ')))
+ links.forEach((u,i)=>{
+  let label=i?'Link '+(i+1):'Open'
+  if(k==='paper'&&i===1)label='Review'
+  if(k==='paper'&&i===2)label='Open preprint'
+  if((k==='visuals'||k==='unique')&&links.length===2)label=i?'GitHub source':'Open original'
+  li.append(link(u,label+' ↗ '))
+ })
  output.append(li)
  }
  more.hidden=f.length<=count

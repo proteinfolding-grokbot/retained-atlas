@@ -12,6 +12,21 @@ JSON-LD dateModified from the generated date_modified front matter.
 import html as html_lib
 import json, os, re, subprocess
 from datetime import datetime, timezone, timedelta
+from progress_anchors import render_progress_anchors
+from source_views import views, destinations, file_alternatives
+
+
+def on_files(files, config):
+    views(config, files)
+
+
+def on_page_markdown(markdown, page, config, files):
+    return destinations(markdown, page, config, files)
+
+
+def on_page_content(html, page, config, files):
+    return file_alternatives(render_progress_anchors(html, page.url))
+
 
 _DATES = None
 
@@ -51,6 +66,8 @@ def _commit_dates():
 
 def on_pre_page(page, config, files):
     src = getattr(page.file, 'src_path', '') or ''
+    if not page.file.abs_src_path:
+        return page
     rel = 'docs/' + src.replace('\\', '/')
     iso = _commit_dates().get(rel)
     if not iso:

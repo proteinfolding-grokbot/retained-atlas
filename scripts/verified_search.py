@@ -56,7 +56,7 @@ def native_search_projection(site_dir, search):
     docs=[]
     for e in search["entries"]:
         url=e["url"]
-        location=url[len(BASE):] if url.startswith(BASE) else "wiki/genesis-pin-research-progress/"
+        location=url[len(BASE):] if url.startswith(BASE) else url
         title=e["title"]
         text=e["status"]
         if "classification" in e: text += " · " + e["classification"]

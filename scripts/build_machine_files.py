@@ -713,6 +713,10 @@ for entry in archive['entries']:
  body+=('## Original public posts and preview provenance' if external else '## Original manuscripts, code, data and visuals')+'\n\n'+entry['artifact_note']+'\n\n'
  body+='| Original artifact | Verified provenance |\n| --- | --- |\n'
  for src in entry['sources']:
+  if src.get('git_blob') == 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391':
+   folder=archive_link(entry,src['path']).rsplit('/',1)[0].replace('/blob/','/tree/',1)
+   body+='| `'+src['path']+'` · [Containing folder]('+folder+') | Empty file (0 bytes). '+src['inspection']+' |\n'
+   continue
   body+='| ['+archive_name(entry,src['path'])+']('+archive_link(entry,src['path'])+') | '+src['inspection']+' |\n'
  body+='\n[Return to the Historical Research Archive](index.md).\n'
  if entry.get('verification_script'):

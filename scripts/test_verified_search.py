@@ -32,5 +32,8 @@ if p.exists():
     data=json.loads(p.read_text())
     assert len(data['docs'])==len(result['entries'])
     assert all(x['title']==e['title'] for x,e in zip(data['docs'],result['entries']))
+    from urllib.parse import urljoin
+    for doc, entry in zip(data["docs"], result["entries"]):
+        assert urljoin(BASE, doc["location"]) == entry["url"], entry["id"]
     assert clean(data['docs'])
 print(f"Verified search projection: {len(ids)} entries; negative controls passed; full source registers unchanged")
