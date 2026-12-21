@@ -1,7 +1,7 @@
 {
   "current_working_manuscript": "995c831f23dbca75d68a8713156e7499ffdd75bf",
   "current_working_reference_count": 226,
-  "current_working_status": "review-integrated through ref226; Batch 21 verdict integrated and Batch 22 coordinator-screened; not adopted",
+  "current_working_status": "review-integrated through ref226; Batch 22 independent verdict integrated; ref227 separately reviewed and integrated at archive checkpoint; not adopted",
   "cutoff": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
   "feeds": [
     "claim-evidence.json",
