@@ -376,3 +376,21 @@
 .ar-library .ar-directory ul {columns:12rem;overflow-wrap:anywhere}
 .ar-library .ar-directory li {break-inside:avoid}
 .ar-library .ar-directory a {color:#a8d9ff}
+
+/* Source metadata at preserved section links, including direct fragment visits. */
+.md-typeset .ra-source-record {
+  display: block;
+  margin-block: .75rem;
+  padding: .6rem .8rem;
+  border-inline-start: .15rem solid var(--md-default-fg-color--lightest);
+  overflow-wrap: anywhere;
+  scroll-margin-top: 5rem;
+}
+.md-typeset .ra-source-record:target {
+  border-color: var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+}
+.md-typeset .ra-file-view code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

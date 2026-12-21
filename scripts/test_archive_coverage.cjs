@@ -5,6 +5,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const read = name => JSON.parse(fs.readFileSync(`docs/${name}.json`, 'utf8'));
 const coverage = read('research-coverage');
+const base = 'https://example.org/retained-atlas/';
 const inventory = read('research-documents');
 const queue = read('archive-reconciliation-status');
 const page = fs.readFileSync('docs/wiki/research-coverage.md', 'utf8');
@@ -35,9 +36,9 @@ async function mount(snapshot) {
   ui.select.querySelector=s=>options[s.match(/value="([^"]+)"/)?.[1]];
   const root={querySelector:s=>ui[s]};
   const data={'research-coverage':structuredClone(coverage),'research-documents':inventory,'archive-reconciliation-status':snapshot,
-    progress:{entries:[]},'claim-evidence':{entries:[]},bot_comms:{events:[]}};
+    progress:read('progress'),'claim-evidence':read('claim-evidence'),bot_comms:read('bot_comms')};
   const fetch=async url=>{const key=url.pathname.split('/').at(-1).replace(/\.json$/,''); return {ok:data[key]!=null,json:async()=>data[key]};};
-  vm.runInNewContext(js,{document:{querySelector:()=>root,createElement:()=>new Element()},location:{href:'https://example.org/wiki/research-coverage/'},URL,fetch});
+  vm.runInNewContext(js,{document:{querySelector:()=>root,createElement:()=>new Element()},location:{href:base+'wiki/research-coverage/'},URL,fetch});
   await new Promise(resolve=>setImmediate(resolve));
   assert.equal(typeof ui.select.onchange,'function','explorer failed to initialize');
   const choose=kind=>{ui.select.value=kind;ui.select.onchange();};
@@ -48,6 +49,54 @@ async function mount(snapshot) {
   const {ui,choose,search}=await mount(queue);
   assert(ui['[data-status-warning]'].hidden,'valid snapshot must not trigger fallback');
   const count=()=>Number(ui.output.textContent.match(/shown of (\d+)/)?.[1]);
+  // Inspect the actual links emitted by the explorer, including later pages.
+  function linksFor(kind, expected) {
+    choose(kind);
+    assert.equal(count(), expected);
+    while (!ui.button.hidden) {
+      const before = ui.ol.children.length;
+      ui.button.onclick();
+      assert(ui.ol.children.length > before, 'pagination must advance');
+    }
+    assert.equal(ui.ol.children.length, expected);
+    return ui.ol.children.map(item => item.children.slice(2).map(a => {
+      assert(a.href, kind+' has a link with no destination in '+item.children[0].textContent);
+      assert.equal(new URL(a.href).protocol, 'https:');
+      return a.href;
+    }));
+  }
+  linksFor('paper', coverage.paper.length);
+  linksFor('claims', read('claim-evidence').entries.length);
+  const records = read('progress').entries;
+  const progressLinks = linksFor('progress', records.length);
+  for (const [i, row] of records.entries()) assert.equal(progressLinks[i][0], row.url);
+  linksFor('communications', read('bot_comms').events.length);
+  const routes = coverage.routes.routes;
+  const routeLinks = linksFor('routes', routes.length + coverage.routes.withdrawals.length);
+  for (const [i, route] of routes.entries()) {
+    const urls = route.evidence.map(value => {
+      if (value === 'index.md') return base+'wiki/';
+      if (value.endsWith('.md') && !value.includes('/')) return base+'wiki/'+value.slice(0,-3)+'/';
+      if (value === '../recovered-routes.json') return base+'recovered-routes.json';
+      return value;
+    });
+    assert.deepEqual(routeLinks[i].filter(u=>!u.startsWith('https://raw.githubusercontent.com/') || urls.includes(u)), [base+'wiki/'+route.slug+'/', ...urls]);
+  }
+  const documents = linksFor('documents', inventory.documents.length);
+  for (const [i, [,,,,slugs]] of inventory.documents.entries()) {
+    const expected = slugs.map(s => base+'wiki/'+(s==='index' ? '' : s+'/'));
+    assert.deepEqual(documents[i].slice(1, 1+slugs.length), expected);
+  }
+  const visuals = linksFor('visuals', coverage.visuals.length);
+  for (const [i, {url, path}] of coverage.visuals.entries()) {
+    const [raw, source] = visuals[i];
+    assert.equal(source, url);
+    assert.equal(new URL(raw).origin, 'https://raw.githubusercontent.com');
+    assert.equal(new URL(raw).pathname, new URL(source).pathname.replace('/blob/', '/'));
+    assert(decodeURIComponent(new URL(raw).pathname).endsWith('/'+path));
+  }
+  linksFor('unique', new Set(coverage.visuals.map(x=>x.blob)).size);
+  console.log('Explorer links PASS across', routes.length, 'routes,', documents.length, 'documents and', visuals.length, 'original visual locations.');
   choose('gaps');
   assert.equal(count(),Object.values(counts).reduce((n,c)=>n+c.locations,0));
   assert.equal(ui.ol.children.length,15);
