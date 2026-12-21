@@ -1062,6 +1062,177 @@
         "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md"
       ],
       "original_visuals": []
+    },
+    {
+      "slug": "critical-path",
+      "title": "May · What should survive a change of plan?",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "tsp-backbone.md",
+        "applied-stack.md",
+        "https://x.com/aaronspradlin/status/2050029681517433047",
+        "https://x.com/aaronspradlin/status/2050567909290942760"
+      ],
+      "original_visuals": [
+        "https://video.twimg.com/amplify_video/2050028953373663232/vid/avc1/2400x1350/fOEjnJGDOVqT73Zm.mp4?tag=27",
+        "https://pbs.twimg.com/media/HHUUpVObUAAWl2X.jpg"
+      ]
+    },
+    {
+      "slug": "july-2026-ladder",
+      "title": "July · Can compatible pieces choose their own order?",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "v1513-events.md",
+        "september-2026-ladder.md",
+        "https://x.com/aaronspradlin/status/2078640040943796716",
+        "https://x.com/aaronspradlin/status/2079039351451951450",
+        "https://x.com/aaronspradlin/status/2080402637212770404",
+        "https://x.com/aaronspradlin/status/2081025020642636001",
+        "https://x.com/aaronspradlin/status/2081027378298728714"
+      ],
+      "original_visuals": [
+        "https://pbs.twimg.com/media/HOFLXxTbMAE_DOY.jpg"
+      ]
+    },
+    {
+      "slug": "dorau-much",
+      "title": "August · Can a later entropy description be recovered?",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "recoverability.md",
+        "projective-obstruction.md",
+        "https://x.com/aaronspradlin/status/2090074782452912163",
+        "https://x.com/aaronspradlin/status/2090080839954755778"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "or-timescale",
+      "title": "September · Which quantity would set the time scale?",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "v1241-closure.md",
+        "physics-facing-tests.md",
+        "https://x.com/aaronspradlin/status/2095864433482641675"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "astra",
+      "title": "September · The compatibility question before the Genesis Pin",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "compatibility-lab.md",
+        "september-2026-ladder.md",
+        "https://x.com/aaronspradlin/status/2096286033415717310",
+        "https://x.com/aaronspradlin/status/2096691247041892601",
+        "https://x.com/aaronspradlin/status/2097030907198906776",
+        "https://x.com/aaronspradlin/status/2098145800949776410"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png",
+        "https://video.twimg.com/amplify_video/2096691232538001408/vid/avc1/1100x770/E589kEiJboPT3Ssr.mp4?tag=29",
+        "https://video.twimg.com/amplify_video/2098145792859201536/vid/avc1/1200x480/DRr7lr1HzKW1nPgQ.mp4?tag=29"
+      ]
+    },
+    {
+      "slug": "supported-four",
+      "title": "Four early tests and what each could establish",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein_12_V1698_valid_only_slow_atlas_closure_mp4_package/DetailReport.md",
+        "accessibility-curvature.md",
+        "holonomy.md",
+        "https://x.com/aaronspradlin/status/2057148853426794507",
+        "https://x.com/aaronspradlin/status/2064485348433179128",
+        "https://x.com/aaronspradlin/status/2084012674065809622",
+        "https://x.com/aaronspradlin/status/2083648015144018326"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein_12_V1698_valid_only_slow_atlas_closure_mp4_package/V1698_valid_only_slow_3D_global_atlas_closure_static.png",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein_12_V1698_valid_only_slow_atlas_closure_mp4_package/V1698_valid_only_slow_3D_global_atlas_closure.mp4",
+        "https://video.twimg.com/amplify_video/2064480019964125184/vid/avc1/1200x800/bFKKj1pxJ7BtxaWI.mp4?tag=27",
+        "https://pbs.twimg.com/media/HOvme32a0AAIX_5.jpg"
+      ]
+    },
+    {
+      "slug": "bounded-quotes",
+      "title": "Two quotations and the evidence behind them",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "compatibility-lab.md",
+        "claim-ledger.md",
+        "https://x.com/aaronspradlin/status/2097035989130846521",
+        "https://x.com/aaronspradlin/status/2096691247041892601"
+      ],
+      "original_visuals": [
+        "https://video.twimg.com/amplify_video/2096691232538001408/vid/avc1/1100x770/E589kEiJboPT3Ssr.mp4?tag=29"
+      ]
+    },
+    {
+      "slug": "public-voice",
+      "title": "Separating professional remarks from scientific evidence",
+      "group": "From public questions to testable comparisons",
+      "evidence": [
+        "aaron-spradlin.md",
+        "x-notebook.md",
+        "https://x.com/aaronspradlin/status/2095314028969275500"
+      ],
+      "original_visuals": [
+        "https://pbs.twimg.com/media/HRQNAQuaMAAUlyl.jpg"
+      ]
+    },
+    {
+      "slug": "protein-audit",
+      "title": "Which historical computation could be verified?",
+      "group": "Historical decisions and corrections",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/protein/PROGRAM_DECISION.md",
+        "two-ledgers.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "protein-bridge-v9",
+      "title": "The April v9 figures and their provenance limit",
+      "group": "Historical decisions and corrections",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/protein/PROGRAM_DECISION.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_bridge_v9_trajectory_packet_bundle",
+        "https://github.com/proteinfoldingengine/WetLabEngine/tree/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_bridge_v9_update_bundle"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_bridge_v9_trajectory_packet_bundle/uqcf_bridge_v9_1l2y_closure_trace.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_bridge_v9_trajectory_packet_bundle/uqcf_bridge_v9_1l2y_rmsd_trace_compare.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_bridge_v9_trajectory_packet_bundle/uqcf_bridge_v9_1l2y_sigma_trace.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_bridge_v9_trajectory_packet_bundle/uqcf_bridge_v9_1uao_rmsd_trace_compare.png"
+      ]
+    },
+    {
+      "slug": "protein-closeout",
+      "title": "September 17 · Why development stopped",
+      "group": "Historical decisions and corrections",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/protein/PROGRAM_DECISION.md",
+        "protein-audit.md",
+        "protein-bridge-v9.md"
+      ],
+      "original_visuals": []
+    }
+  ],
+  "withdrawals": [
+    {
+      "slug": "p53-campaign",
+      "status": "withdrawn",
+      "date": "2026-09-16",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Labs/README.md"
+    },
+    {
+      "slug": "mecp2-rett",
+      "status": "withdrawn",
+      "date": "2026-09-16",
+      "source": "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Labs/README.md"
     }
   ]
 }

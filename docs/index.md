@@ -69,7 +69,7 @@ lower bound on maximum trace distance
 
 **[How the 33 studies fit Revision 28](wiki/r28-followups.md)** · [Scientific review of the working copy](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896874252)
 
-**[From stored capacity to a consequential interaction](wiki/research-ladder.md)** · 95 restored pages · [Start here](wiki/start-here.md) · [Four-leaf test](wiki/four-leaf-receiver-2026-11-26.md) · [Original record film](wiki/v1512-history.md) · [Six event orders](wiki/v1513-events.md) · [A vanished mark redirected a write](wiki/receiver-drafts-2026-12-04.md)
+**[From stored capacity to a consequential interaction](wiki/research-ladder.md)** · 106 reconstructed pages and guides · [Two withdrawal notices](wiki/research-ladder.md#withdrawal-notices) · [Start here](wiki/start-here.md) · [Four-leaf test](wiki/four-leaf-receiver-2026-11-26.md) · [Original record film](wiki/v1512-history.md) · [Six event orders](wiki/v1513-events.md) · [A vanished mark redirected a write](wiki/receiver-drafts-2026-12-04.md)
 
 **Historical Research Archive · 20 December 2026** · [All ten arguments verified](wiki/history-134-158.md#ten-analytical-entries) · [Original figures](wiki/history-134-158.md#what-the-two-figures-show) · [Study 104 corrections](wiki/history-134-158.md#chart-study-104) · [183 entries reviewed · no open checks](wiki/r28-replay.md#independent-review)
 

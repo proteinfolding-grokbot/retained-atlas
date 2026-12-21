@@ -139,6 +139,27 @@ The figure shows why the endpoint cannot certify the path. [Two of six orderings
 - [How to trace a review across both discussions](scan-log.md)
 - [Which record belongs to which research claim?](identity-lock.md)
 
+## From public questions to testable comparisons
+
+- [May · What should survive a change of plan?](critical-path.md)
+- [July · Can compatible pieces choose their own order?](july-2026-ladder.md)
+- [August · Can a later entropy description be recovered?](dorau-much.md)
+- [September · Which quantity would set the time scale?](or-timescale.md)
+- [September · The compatibility question before the Genesis Pin](astra.md)
+- [Four early tests and what each could establish](supported-four.md)
+- [Two quotations and the evidence behind them](bounded-quotes.md)
+- [Separating professional remarks from scientific evidence](public-voice.md)
+
+## Historical decisions and corrections
+
+- [Which historical computation could be verified?](protein-audit.md)
+- [The April v9 figures and their provenance limit](protein-bridge-v9.md)
+- [September 17 · Why development stopped](protein-closeout.md)
+
+## Withdrawal notices
+
+The [p53](p53-campaign.md) and [MECP2](mecp2-rett.md) findings were withdrawn on 16 September. Their pages preserve the correction and are excluded from the 106 reconstructed accounts and guides.
+
 ## What this changed for the hypothesis
 
 The current hypothesis asks when a relationship becomes consequential for an actual receiver. The next test needs a process that uses a record produced within the same system. What selects that process and causes it to begin remains open.
