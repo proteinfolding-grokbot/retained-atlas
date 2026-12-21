@@ -33,9 +33,15 @@ What evidence can a reader follow from the paper to the original work? The table
 <option value="progress">Progress entries</option>
 <option value="communications">Coordination</option>
 <option value="documents">Research documents</option>
-<option value="gaps">Documents with no direct path match</option>
+<option value="gaps">All 3,469 unmatched locations with review status</option>
+<option value="groups">All unmatched identity groups (duplicates collapsed)</option>
+<option value="direct">Fresh direct independent reviews</option>
+<option value="coordinator">Coordinator historical screening</option>
+<option value="unread">Awaiting scientific screening</option>
+<option value="aliases">Aliases of path-matched content (not review)</option>
 </select></label>
 <input type="search" aria-label="Search collection" placeholder="Search by topic, ID, filename or source" style="width:100%;padding:.65em;margin:1em 0;border:1px solid #8096a580;color:inherit;background:transparent">
+<p data-status-warning hidden>Review-status snapshot unavailable or inconsistent. No review status has been inferred; use the original inventory or pinned ledger below.</p>
 <output aria-live="polite">Loading records…</output>
 <ol style="max-height:28rem;overflow:auto"></ol>
 <button type="button" class="md-button" hidden>Show more</button>
@@ -44,6 +50,20 @@ What evidence can a reader follow from the paper to the original work? The table
 [Download coverage and visual links](../research-coverage.json) · [Download document index](../research-documents.json) · [Jump to review limits](#what-remains-unresolved)
 
 [Progress feed](../progress.json) · [Claim evidence](../claim-evidence.json) · [Communication metadata](../bot_comms.json)
+
+### Review status by source identity
+
+The explorer's review categories come from the [exact Batch 16 reconciliation ledger](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json), mirrored locally as [machine-readable status data](../archive-reconciliation-status.json). Each of the 3,469 unmatched locations is joined by its frozen row index and Git blob. Select a review category to see distinct content groups, or all unmatched locations to see individual file paths and review status. Search can match alternate paths for duplicate content. The status explorer is an inventory tool, not the verified scientific search index.
+
+| Status (Batch 16 cutoff) | Distinct groups | Unmatched file locations |
+| --- | ---: | ---: |
+| Fresh direct independent review, bounded scope | 128 | 130 |
+| Coordinator historical screening, not individually recertified | 221 | 224 |
+| Awaiting scientific screening | 2,909 | 3,097 |
+| Alias of already path-matched content; no review inferred | 16 | 18 |
+| **Total** | **3,274** | **3,469** |
+
+The 16 alias groups are outside the 3,258-content scientific screening denominator. A path match, alias or artifact link is not proof of a scientific claim. Unread content is not represented as verified research.
 
 The explorer links to original files at fixed commits. In the document list, follow **Open** for the original and the additional links for matching pages or manuscript lines. Historical pointers retain their original scope and some point to moving branches. A link alone cannot establish a finding.
 
@@ -159,7 +179,7 @@ The November reviewer packet preserved the June files and a matching replay tabl
 
 Four records still have only related context. They concern [review authorship](claim-ledger.md#atlas:grok-v15-45), [historical wording](claim-ledger.md#atlas:forced-geometry), [the original next-step decision](claim-ledger.md#atlas:v13-next) and [the breadth of earlier review](claim-ledger.md#atlas:physical-bridge-gpt-accepted). [Grok’s source review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7898595380) confirms the V15.41 correction and the limits on historical attribution. Two [withdrawal notices](research-ladder.md#withdrawal-notices) remain in place.
 
-[The original 183-entry audit](../historical-review.json) records 156 checks, 16 prior verifications and 11 document or metadata checks. The [33-study comparison](r28-followups.md) distinguishes new citations from earlier ones. The [adopted paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) ends at 189. Entries 190–217 are working-copy extensions with scoped review dispositions. [Current review-integrated working manuscript — 211 entries, §§5.6.13 and 4.35.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/58297a7c2423d0b2215ff73684d638f98493c886/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Outside the adopted 189-entry edition. [§5.6.3 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Batch 08 grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901369652). [§5.6.13 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7913770590). Not a whole-copy review. External academic review and physical initiation remain open.
+[The original 183-entry audit](../historical-review.json) records 156 checks, 16 prior verifications and 11 document or metadata checks. The [33-study comparison](r28-followups.md) distinguishes new citations from earlier ones. The [adopted paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) ends at 189. Entries 190–217 are working-copy extensions with scoped review dispositions. [Earlier review-integrated working manuscript — 211 entries, §§5.6.13 and 4.35.3](https://github.com/proteinfoldingengine/WetLabEngine/blob/58297a7c2423d0b2215ff73684d638f98493c886/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Outside the adopted 189-entry edition. [§5.6.3 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Batch 08 grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901369652). [§5.6.13 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7913770590). Not a whole-copy review. External academic review and physical initiation remain open.
 
 ## Counting method
 
