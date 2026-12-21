@@ -1,0 +1,101 @@
+---
+title: "Historical discoveries and counterexamples"
+---
+
+# Historical discoveries and counterexamples
+
+**20 December 2026 · R28 archive reconciliation · First five thematic batches.** The project repeatedly encountered a distinction between information surviving, information being accessible, and information being used by an actual interaction. This map organizes the original investigations by that scientific dependency rather than by file count. It is a retrospective synthesis of different mathematical models, not a claim that the models are equivalent or that any of these proofs derives the Genesis Pin.
+
+| Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
+| ---: | ---: | ---: | ---: |
+| 95 / 3,258 | 50 | 45 | 3,163 |
+
+[Full inventory and review accounting](research-coverage.md) · [Working paper (merged checkpoint)](https://github.com/proteinfoldingengine/WetLabEngine/blob/99d79fa15554cd19221606e72edf1f7c61c2d1e5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## 1. Local agreement is not collective compatibility
+
+**Original question:** Can local information determine the structure of the whole? The September quantum compatibility laboratory found that nearly identical scalar compatibility curves can conceal different affine completion-family dimensions (315 and 311). It also supplied a collective readout distinguishing two completions with matching specified pair marginals.
+
+[![Original September compatibility curves and dimension comparison](https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png)](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/compatibility_curve.png)
+
+*Original laboratory figure, previously byte-verified. The parameter is not time and the scalar curves are not the full pair density matrices.* [Original report, figures and certificate lineage](collective-capacity-lineage.md).
+
+**Recovered v16.23 counterexample:** In a different, finite common-root prefix-tree model, three local one-leaf views each report root mass 1 and leaf mass 1. Every two views admit a nonnegative completion. Together they do not.
+
+| Views included | Root and leaf coordinates of the unique signed completion | Nonnegative? |
+| --- | --- | --- |
+| Any two | (0, 1, 1) | Yes |
+| All three | (−1, 1, 1, 1) | No |
+
+The result is about nonnegative rational feasibility. Signed gluing is unique on the actual union; directions outside that union remain undetermined. This is **not** a theorem of quantum contextuality. The historical verifier originally allowed mislabeled unchanged data to pass as a relabeling; corrected guards check genuinely reversed coordinates and retained-array storage order. The original green run does not receive credit for the corrected tests.
+
+[Original proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/PROOFS.md) · [Original review and validator defect](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/REVIEW.md) · [Fresh independent Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900657758).
+
+**Relevance to R28:** Pairwise constraints can be inadequate for collective information. The quantum and signed-tree results exemplify different mechanisms, not the same theorem. The next question is which physically justified collective relationship would forbid or determine a consequential interaction.
+
+## 2. A history is more than its endpoint
+
+**Earlier experiments:** V15.12 supplied outcomes 1, 0, 1 and restricted an eight-dimensional sector to dimensions 4, 2, 1. V15.13 then compared six legal interleavings of two independent supplied chains for all 16 assignments; states and joint weights agreed at checkpoints with the same completed events.
+
+<video controls playsinline preload="metadata" style="display:block;width:100%;height:auto" aria-label="Original V15.13 four-event simulation" src="../../assets/history/records/UQCF_GEM_v15_13_independent_events.mp4"></video>
+
+*Original 21-second V15.13 film; playback order and outcomes are supplied.* [Original V15.12 film and evidence](v1512-history.md) · [V15.13 film and evidence](v1513-events.md).
+
+**Recovered v16.28 result:** For legal same-union deletion prefixes on a fixed endpoint interval, actual event increments have unique order-independent additivity precisely when every enabled two-event mixed difference vanishes. The following counterexamples show why an unchanged net effect does not suffice.
+
+| Actual cover values (before, e, f, both) | Mixed difference | Closed-loop total |
+| --- | ---: | ---: |
+| (1, 2, 2, 2) | −1 | 0 |
+| (1, 1, 1, 2) | +1 | 0 |
+
+Mixed difference means h(both) − h(e) − h(f) + h(before). It is not curvature. The historical invalid fixture changed the union; the verifier correctly rejected it. The corrected fixture retains the intended union.
+
+[Original proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.28-diamond-attribution-closure/PROOFS.md) · [Fixture correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.28-diamond-attribution-closure/FIXTURE_CORRECTION.md) · [Fresh grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900657758).
+
+**Relevance to R28:** Event attribution, a retained historical record, and equal final quantities must be kept distinct. A receipt can contain information absent from the adopted state; the original compositional boundary tests show the importance of actually consuming that event-specific distinction. [Batch 03 source packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/e123ba97a2564276b9d7149f2d6d693abd93b4fc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch03/README.md) · [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7899959730).
+
+## 3. Information surviving does not imply a receiver can use it
+
+**Recovered owner and access studies:** The first two batches distinguish formal source-owner differences from operational readout. The complete complement can stay silent despite a formal owner gap of 1/5; the fixed nonproduct joint interface has initial zero contrast and contrast 1/20 on the supplied pair without a nontrivial source-only observable. A separate partial-receiver gap is 4/25. These are conditional receiver/interface results, not a derived physical access law.
+
+[Batch 01 original-source map and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/08e193b6f1014596dba0663575d652907ea3ce15/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch01/README.md) · [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7899655583) · [Batch 02 source map and ledger recovery](https://github.com/proteinfoldingengine/WetLabEngine/blob/1b4c655c98a458c39a584ac2fc222144c70f5627/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch02/README.md) · [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7899696250).
+
+**Related original visual control — supplied memory can manufacture apparent structure.**
+
+[![Original June phase 50.1d comparison of instantaneous and retained-readout slopes](../assets/phase50/phase_50_1d_retained_register_proof.png)](../assets/phase50/phase_50_1d_retained_register_proof.png)
+
+*The original comparison used the same memory filter on leakage and Gaussian inputs. Mean instantaneous/retained slopes were −0.077046/−0.891273 and −0.012311/−0.996834, respectively. Earlier author and separate Grok replays matched the figure and table byte-for-byte.* [Original data, script and replay context](research-coverage.md#what-made-the-spectrum-change). The filter and its time scales are supplied; the figure does not establish a physical horizon or explain the quantum owner examples.
+
+**Relevance to R28:** Neither a preserved distinction nor a pattern in an output identifies the physical operation that grants access. We must test a supplied access mechanism against silent controls and then ask whether its availability is inherited.
+
+## 4. Permitted transformations are not compulsory transformations
+
+**Recovered construction and counterexamples, in version order:**
+
+| Investigation | Supported result or counterexample | What it does not establish |
+| --- | --- | --- |
+| v16.39 nested supports | A sufficient saturation condition yields unit excursions. Two isolated exact-fiber endpoints nevertheless connect with four child-deficit or eight parent-deficit moves. | Universal unit-barrier law. |
+| v16.53 four-child structure | Guarded normalization connects exact endpoints with a one-unit excursion in the declared carrier. Unguarded moves can change hitting number 2→4 or 3→1. | Event-bound invocation of the normalization. |
+| v16.54 and higher-floor stress tests | Equivalent-degree cloning can lower hitting number; two disjoint copies give 6→5→4. The exact contraction guard distinguishes safe clones. Seven labels and 12 roots do not fit a 20-slot complete triple-module normal form. | Universal higher-floor connectivity or proof that no other path exists. |
+| C3 escape and control closeout | A static reserve can exist without a first escape, and a permitted first escape can occur without a vacant endpoint. A safe deletion certificate still permits identity. | Necessity of action, selection, or native physical connection. |
+
+[Original v16.39 theorem](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.39-theorem-validation/STRUCTURAL_THEOREM.md) · [Original five-vertex example](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.39-theorem-validation/OBSTRUCTION_EXAMPLE.md) · [Batch 04 source packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/c41ec7add6026be8d9bda87596f12a8943486e9e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch04/README.md) · [Batch 04 Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900477388) · [Batch 05 Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900657758) · [Batch 03 C3 source packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/e123ba97a2564276b9d7149f2d6d693abd93b4fc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch03/README.md).
+
+**Relevance to R28:** The archive establishes narrower constructive results and increasingly precise exclusions. Local permission, downstream endpoint existence, actual adoption and intrinsic physical necessity are four different questions. The next meaningful falsifier is a genuine inherited occurrence that consumes a retained event-specific distinction and effects the next write without a supplied receiver, coupling, trigger or time.
+
+## 5. Corrections are part of the scientific record
+
+| Original problem | Scientific disposition |
+| --- | --- |
+| v16.23 relabeling verification | Substantive validator weakness; old pass does not prove corrected controls. |
+| v16.28 deleted only holder | Invalid test fixture; unchanged validator correctly rejected changed union. |
+| v16.39 missing false-positive checks | Separate source review required two more rejection tests; scientific method unchanged. |
+| v16.23, v16.28, v16.39 publication failures | Packaging/provenance issues, distinct from underlying mathematical results; historical final-merge proof not newly checked. |
+
+[Batch 05 complete source crosswalk](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ad4fb0db3fe5581c7543e6260768cf9becaab8a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch05/README.md) · [Exact independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900657758) · [Coordinator review disposition](https://github.com/proteinfoldingengine/WetLabEngine/blob/335fad32be40e3fa9e3f0c380a5da54d27b2bbd9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch05/GROK_REVIEW.md).
+
+The five batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 45 historical supporting records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+
+[Complete identity-grouped queue](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf58c3913921fa3f766de294a0ad961ca3b4653/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
+
+**Scientific status:** Native bridge NOT_DERIVED · universal unit and higher-floor connectivity open · scientific_breakthrough: false · adopted R28 unchanged. This synthesis makes no empirical, priority or independent human peer-review claim.
