@@ -30,6 +30,8 @@ jobs:
         run: python scripts/build_machine_files.py
       - name: mkdocs build --strict
         run: mkdocs build --strict
+      - name: Verify embedded source links on Research Progress
+        run: node scripts/test_embedded_links.cjs
       - name: Verify public science usage signals
         run: |
           mkdir -p site/.well-known
