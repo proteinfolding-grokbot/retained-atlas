@@ -44,6 +44,12 @@ What evidence can a reader follow from the paper to the original work? The table
 
 The explorer links to original files at fixed commits. In the document list, follow **Open** for the original and the additional links for matching pages or manuscript lines. Historical pointers retain their original scope and some point to moving branches. A link alone cannot establish a finding.
 
+## Scientific reconciliation · Batch 01
+
+**Scientific reconciliation · Batch 01 (20 December 2026).** The frozen index separates 18 unmatched locations that share 16 already path-matched blobs, leaving 3,451 locations and 3,258 distinct unmatched blobs (193 additional copies). All 11 admission-record texts in this batch were read and their original blob identities checked; 3,247 distinct unmatched blobs remain for content screening. The exact coordinator reconstruction confirmed the historical owner-block counterexample (complete complement silent despite 1/5 formal owner gap), product-component/mixture distinction and partial receiver gap 4/25, append-only ledger local gain without global gain, and the supplied unital composition boundary. These are recovered historical arguments, not new physical discoveries. [Frozen reconciliation and reproduction](https://github.com/proteinfoldingengine/WetLabEngine/blob/08e193b6f1014596dba0663575d652907ea3ce15/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch01/README.md) · [Shared review request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7899579143). Grok review is pending; the adopted paper remains unchanged. No new claim promotion.
+
+The 3,469-location view remains the frozen path-gap inventory. Duplicate identity and source-screen status are separately recorded in the linked packet; these counts do not imply independent verification or change the 195-entry manuscript register.
+
 ## What made the spectrum change?
 
 In the June experiment the team changed the input while keeping the same memory filter. Even independent Gaussian samples produced a spectrum close to 1/f after filtering. That control matters for the Genesis Pin. A pattern in the output may reflect the mechanism supplied to the model. We have to ask which distinctions the input itself forced.
