@@ -4,13 +4,13 @@ title: Research coverage
 
 # Research coverage
 
-**20 December 2026 · Revision 28** · [Research progress](genesis-pin-research-progress.md) · [Claim register](claim-ledger.md) · [Historical archive](index.md)
+**21 December 2026 · Revision 28** · [Research progress](genesis-pin-research-progress.md) · [Claim register](claim-ledger.md) · [Historical archive](index.md)
 
 What evidence can a reader follow from the paper to the original work? The table counts each collection separately. One experiment can appear in several collections.
 
 | Collection | Accounted for | What the count means |
 | --- | ---: | --- |
-| Manuscript | **219** | 189 adopted references and 30 later working-copy entries with scoped review dispositions |
+| Manuscript | **220** | 189 adopted references and 31 later working-copy entries with scoped review dispositions |
 | Historical pages | **108** | 106 reconstructions or guides and 2 withdrawal notices |
 | Claim register | **111** | 71 source summaries, 36 repository records and 4 with related context only |
 | Progress | **301** | 277 with historical pointers and 24 linked through the claim register |
