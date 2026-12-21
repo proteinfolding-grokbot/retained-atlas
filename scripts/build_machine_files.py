@@ -804,7 +804,6 @@ pj('docs/scientific-turning-points.json',tp)
 pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json','claim_evidence_url':BASE+'claim-evidence.json','agent_discussion_url':BASE+'agent-discussion.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
 search=project(json.loads(P('progress/search_eligibility.json').read_text()),tp['entries'],manuscripts,discussion['threads'])
-if e.get('current_working_manuscript'): search['current_working_manuscript']=e['current_working_manuscript']
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\nAll rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected.\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}{manuscript_refs.rstrip()}\n'
