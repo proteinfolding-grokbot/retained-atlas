@@ -65,6 +65,8 @@ lower bound on maximum trace distance
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
 
+**[Can the four states require change?](https://github.com/proteinfoldingengine/WetLabEngine/blob/9772390b8125c52f251b4891ca9501019b882a3e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#57-does-the-four-preparation-structure-require-a-change)** · The only symmetry-respecting alternative to rest under exact return reverses a sign across all four states. [Proof and review](wiki/genesis-pin-research-progress.md)
+
 **[How the 33 studies fit Revision 28](wiki/r28-followups.md)** · [Scientific review of the working copy](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896874252)
 
 **[From stored capacity to a consequential interaction](wiki/research-ladder.md)** · 44 restored pages · [Original record film](wiki/v1512-history.md) · [Six event orders](wiki/v1513-events.md) · [A vanished mark redirected a write](wiki/receiver-drafts-2026-12-04.md)
