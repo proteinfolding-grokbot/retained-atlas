@@ -7,7 +7,21 @@
  const kind=$('select'), query=$('input'), output=$('ol'), status=$('output'), more=$('button')
  const link=(u,t)=>{const a=el('a',t); if(u.startsWith('https://'))a.href=u;return a}
  const get=async n=>{const r=await fetch(new URL(n+'.json',root));if(!r.ok)throw Error(n);return r.json()}
- Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms')]).then(([d,m,p,c,b])=>{
+ const dispositionNames={review_supported:'Fresh direct independent review (bounded scope)',screened_historical:'Coordinator historical screening (not individually recertified)',unread:'Awaiting scientific screening',alias_only:'Same blob as directly path-matched content; not a review'}
+ const queueChecks=(m,q)=>{
+  const seen=new Set(), groups=new Set(), counts={}
+  for(const [blob,locations,matches,state,priority] of q.groups){
+   if(groups.has(blob)||!Object.hasOwn(dispositionNames,state)||!locations.length)throw Error('invalid status snapshot')
+   groups.add(blob)
+   if(state==='alias_only'&&!matches.length)throw Error('missing alias match')
+   counts[state]=(counts[state]||0)+1
+   for(const i of locations){const doc=m.documents[i];if(!doc||seen.has(i)||doc[2]!==blob||doc[4].length||doc[5].length)throw Error('invalid inventory row');seen.add(i)}
+   for(const i of matches){const doc=m.documents[i];if(!doc||doc[2]!==blob||!(doc[4].length||doc[5].length))throw Error('invalid direct-match row')}
+  }
+  if(seen.size!==m.documents.filter(x=>!x[4].length&&!x[5].length).length)throw Error('incomplete inventory crosswalk')
+  for(const state of Object.keys(dispositionNames)){const expected=state==='unread'?Object.entries(q.counts).filter(([k])=>/^[1-6]$/.test(k)).reduce((s,[k,v])=>s+v,0):(q.counts[state]||0);if((counts[state]||0)!==expected)throw Error('incorrect group counts')}
+ }
+ Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null)]).then(([d,m,p,c,b,q])=>{
  d.progress=p.entries; d.claims=c.entries; d.communications=b.events
  const rows={}
  rows.paper=d.paper.map(x=>[x.number+' · '+x.title,x.scope,[x.url,x.review]])
@@ -21,11 +35,34 @@
  const paper='https://github.com/proteinfoldingengine/WetLabEngine/blob/'+d.cutoff+'/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md'
  rows.documents=m.documents.map(([k,p,b,n,w,a])=>[p,k+' · '+(w.length||a.length?'also cited':'inventory only')+' · '+b,[m.roots[k]+p.split('/').map(encodeURIComponent).join('/'),...w.map(slug=>new URL('wiki/'+slug+'/',root).href),...a.map(i=>paper+'#L'+i)]])
  rows.gaps=rows.documents.filter(x=>x[1].includes('inventory only'))
+ const queueKinds=['groups','direct','coordinator','unread','aliases']
+ try {
+  if(!q)throw Error('missing status snapshot')
+  queueChecks(m,q)
+  rows.groups=[];rows.direct=[];rows.coordinator=[];rows.unread=[];rows.aliases=[]
+  const kindByStatus={review_supported:'direct',screened_historical:'coordinator',unread:'unread',alias_only:'aliases'}
+  const byRow=new Map()
+  for(const [blob,locations,matches,state,priority] of q.groups){
+   const label=dispositionNames[state],doc=rows.documents[locations[0]]
+   const scope=label+' · '+locations.length+' unmatched '+(locations.length===1?'location':'locations')+' · '+blob+(state==='unread'?' · triage priority '+priority:'')
+   const links=[...locations,...matches].map(i=>rows.documents[i][2][0])
+   const titles=locations.map(i=>rows.documents[i][0])
+   const item=[titles[0],scope,links,titles.join(' ')]
+   rows.groups.push(item);rows[kindByStatus[state]].push(item)
+   for(const i of locations)byRow.set(i,label+(state==='unread'?' · triage priority '+priority:''))
+  }
+  rows.documents=rows.documents.map((x,i)=>[x[0],x[1]+' · '+(byRow.get(i)||'Direct path match; review status not inferred'),x[2]])
+  rows.gaps=rows.documents.filter((x,i)=>byRow.has(i))
+ } catch(e) {
+  for(const k of queueKinds){const option=kind.querySelector('option[value="'+k+'"]');if(option)option.disabled=true}
+  const warning=node.querySelector('[data-status-warning]');if(warning)warning.hidden=false
+ }
+
  let count=15
  function draw(reset){
  if(reset)count=15
  const q=query.value.toLowerCase().trim(),k=kind.value
- const f=rows[k].filter(x=>!q||x.flat().join(' ').toLowerCase().includes(q))
+ const f=(rows[k]||[]).filter(x=>!q||x.flat().join(' ').toLowerCase().includes(q))
  output.replaceChildren()
  for(const [title,scope,links] of f.slice(0,count)){
  const li=el('li','');li.append(el('strong',title),el('div',scope))
@@ -33,7 +70,7 @@
  output.append(li)
  }
  more.hidden=f.length<=count
- status.textContent=Math.min(f.length,count)+' shown of '+f.length+' matches'
+ status.textContent=Math.min(f.length,count)+' shown of '+f.length+' '+(queueKinds.includes(k)?'identity groups':'matches')
  }
  query.oninput=()=>draw(true);kind.onchange=()=>{query.value='';draw(true)}
  more.onclick=()=>{count+=30;draw(false)};draw(true)
