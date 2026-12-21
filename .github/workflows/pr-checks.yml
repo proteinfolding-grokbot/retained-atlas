@@ -28,6 +28,11 @@ jobs:
         run: python scripts/build_machine_files.py
       - name: mkdocs build --strict
         run: mkdocs build --strict
+      - name: Verify public science usage signals
+        run: |
+          mkdir -p site/.well-known
+          cp docs/tdmrep.json site/.well-known/tdmrep.json
+          python scripts/check_usage_signals.py
       - name: Verify source-checked search and fail-closed negative controls
         run: python scripts/test_verified_search.py
       - name: Internal link check (built site)

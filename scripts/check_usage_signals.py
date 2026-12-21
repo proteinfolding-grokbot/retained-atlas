@@ -13,7 +13,11 @@ for ua in ("Amazonbot", "GPTBot", "Google-Extended", "ClaudeBot", "Claude-Search
 for ua in ("Googlebot", "bingbot", "OAI-SearchBot", "Amzn-SearchBot", "Amzn-User"):
     assert robots.can_fetch(ua, url), ua
 assert json.loads((site / ".well-known/tdmrep.json").read_text())[0]["tdm-reservation"] == 1
-assert json.loads((site / "ai-usage.json").read_text())["tdm_reservation"] == 1
+policy = json.loads((site / "ai-usage.json").read_text())
+assert policy["tdm_reservation"] == 1
+assert policy["independent_noncommercial_verification"].startswith("permitted")
+assert policy["commercial_exploitation_of_protected_material"].startswith("permission not granted")
+assert policy["model_training"] == "permission not granted"
 assert (site / "rights.txt").read_bytes() == Path("LICENSE").read_bytes()
 
 class HeadSignals(HTMLParser):
