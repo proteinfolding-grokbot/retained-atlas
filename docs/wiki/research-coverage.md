@@ -1,0 +1,80 @@
+---
+title: Research coverage
+---
+
+# Research coverage
+
+**20 December 2026 · Revision 28** · [Research progress](genesis-pin-research-progress.md) · [Claim register](claim-ledger.md) · [Historical archive](index.md)
+
+What evidence can a reader follow from the paper to the original work? The table counts each collection separately. One experiment can appear in several collections.
+
+| Collection | Accounted for | What the count means |
+| --- | ---: | --- |
+| Manuscript | **194** | 189 adopted references and 5 later entries in the working copy |
+| Historical pages | **108** | 106 reconstructions or guides and 2 withdrawal notices |
+| Claim register | **111** | 71 source summaries, 36 repository records and 4 with related context only |
+| Progress | **301** | 277 with historical pointers and 24 linked through the claim register |
+| Coordination | **121** | 119 with public pointers and 2 private notes retained as metadata |
+| Original visuals | **291** | 459 file locations grouped by identical Git file content, including earlier wiki copies |
+| Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
+
+## Explore the evidence
+
+<div id="archive-explorer" style="padding:1em;border:1px solid #8096a580;border-radius:.55em;overflow-wrap:anywhere">
+<label>Collection <select style="max-width:100%;padding:.5em;color:#142331;background:#f2f5fa" aria-label="Collection">
+<option value="paper">Manuscript and reviews</option>
+<option value="claims">Claim register</option>
+<option value="unique">Original visuals</option>
+<option value="visuals">All visual locations</option>
+<option value="routes">Historical pages</option>
+<option value="progress">Progress entries</option>
+<option value="communications">Coordination</option>
+<option value="documents">Research documents</option>
+<option value="gaps">Documents with no direct path match</option>
+</select></label>
+<input type="search" aria-label="Search collection" placeholder="Search by topic, ID, filename or source" style="width:100%;padding:.65em;margin:1em 0;border:1px solid #8096a580;color:inherit;background:transparent">
+<output aria-live="polite">Loading records…</output>
+<ol style="max-height:28rem;overflow:auto"></ol>
+<button type="button" class="md-button" hidden>Show more</button>
+</div>
+
+[Download coverage and visual links](../research-coverage.json) · [Download document index](../research-documents.json) · [Jump to review limits](#what-remains-unresolved)
+
+[Progress feed](../progress.json) · [Claim evidence](../claim-evidence.json) · [Communication metadata](../bot_comms.json)
+
+The explorer links to original files at fixed commits. In the document list, follow **Open** for the original and the additional links for matching pages or manuscript lines. Historical pointers retain their original scope and some point to moving branches. A link alone cannot establish a finding.
+
+## What made the spectrum change?
+
+In the June experiment the team changed the input while keeping the same memory filter. Even independent Gaussian samples produced a spectrum close to 1/f after filtering. That control matters for the Genesis Pin. A pattern in the output may reflect the mechanism supplied to the model. We have to ask which distinctions the input itself forced.
+
+[![Original Phase 50.1d comparison of the instantaneous and retained readouts](../assets/phase50/phase_50_1d_retained_register_proof.png)](../assets/phase50/phase_50_1d_retained_register_proof.png)
+
+| Mean slope over five seeds | Instantaneous | With memory |
+| --- | ---: | ---: |
+| Simulated leakage | −0.077046 | −0.891273 |
+| Matched Gaussian samples | −0.012311 | −0.996834 |
+
+[Original script](../assets/phase50/phase_50_1d_retained_register_proof.py) · [All 30 rows](../assets/phase50/phase_50_1d_retained_register_proof.csv) · [Earlier ten-row extraction](https://github.com/proteinfolding-grokbot/retained-atlas/blob/f6d59db10d53788e02893fc91c57e3c6baa5ca1c/docs/artifacts/phase-50-1d-replay-summary.csv)
+
+The November reviewer packet preserved the June files and a matching replay table. The restored ten-row extraction matches all 20 corresponding slope values. Our new replay and Grok’s separate run reproduced the table and figure byte for byte. We used Python 3.12.16, NumPy 2.3.5, pandas 2.2.3 and Matplotlib 3.10.8. The dates describe the archive. The simulation supplies its memory scales and establishes no physical horizon.
+
+## What the recovered sources change
+
+[Grok’s five-source review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7898559872) supported all five entries within their limits. Three earlier pointers led to an unrelated v16.35 file. The register now points directly to the individual reports.
+
+- [V15.98](claim-ledger.md#atlas:v15-98) separates what two actions jointly reveal from the effect of their order. [V15.99](claim-ledger.md#atlas:v15-99-invalid) remains invalid. Rank disagreements varied across environments and the required control failed.
+- [V16.13F](claim-ledger.md#atlas:v16-13f) leaves obstruction composition unresolved. [The four-leaf study](claim-ledger.md#atlas:four-leaf-first-loss-source) identifies a withdrawal under a supplied preparation and operation. It leaves the cause of that operation open.
+- [The transport erratum](v1541-connection.md) stopped V15.41 before curvature could be evaluated. The earlier zero-curvature inference cannot be used. [The later response test](claim-ledger.md#atlas:v15-43) found nonzero curvature in all five families, limiting what that observation identifies.
+
+## What remains unresolved
+
+Four records still have only related context. They concern [review authorship](claim-ledger.md#atlas:grok-v15-45), [historical wording](claim-ledger.md#atlas:forced-geometry), [the original next-step decision](claim-ledger.md#atlas:v13-next) and [the breadth of earlier review](claim-ledger.md#atlas:physical-bridge-gpt-accepted). [Grok’s source review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7898595380) confirms the V15.41 correction and the limits on historical attribution. Two [withdrawal notices](research-ladder.md#withdrawal-notices) remain in place.
+
+[The original 183-entry audit](../historical-review.json) records 156 checks, 16 prior verifications and 11 document or metadata checks. The [33-study comparison](r28-followups.md) distinguishes new citations from earlier ones. The [adopted paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) ends at 189. Entries 190–194 have separate AI reviews. External academic review and physical initiation remain open.
+
+## Counting method
+
+The inventory uses [Tmp/TOE](https://github.com/proteinfoldingengine/WetLabEngine/tree/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE) and [UQCF-GEM at the working paper cutoff](https://github.com/proteinfoldingengine/WetLabEngine/tree/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM). It also indexes visual files from the earlier wiki artifacts, the current history collection and the recovered chart. Visuals are linked to their preserved versions. Historical captions and attributions require separate checks.
+
+Of 3,804 document locations, 335 matched an explicit full-commit file path in the preceding wiki pages or working manuscript. The other 3,469 are listed separately. This comparison misses relative links, directory references and citations through pull requests. It matches paths across versions, so it cannot certify identical content. The count includes supporting notes and audit files. It excludes unopened bundles, unrelated branches and private material. No scientific classification changes because a document was indexed.

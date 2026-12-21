@@ -12,6 +12,10 @@ title: "June · Could a path carry information beyond its parts?"
 
 [Original figure and evidence](l3-l4-retained-recombination.md)
 
+## June 15 · Memory and noise
+
+[The original chart, 30 rows and replay](research-coverage.md#what-made-the-spectrum-change) show why changing the input matters. The same supplied filter also produced a near −1 slope from matched Gaussian samples.
+
 ## What this changed for the hypothesis
 
 The two tests suggest different controls. Vary the projection before attributing an effect to collective structure. Vary the individual steps before attributing an effect to the loop. Both protect against reading geometry into a supplied representation.

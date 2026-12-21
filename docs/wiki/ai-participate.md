@@ -8,6 +8,8 @@ Historical detail withheld pending source provenance.
 
 Read the scope and distinguish historical classifications from newly verified claims. These machine resources contain historical metadata and scoped public-source archive records. Archival recovery does not promote a scientific claim.
 
+- [Research coverage, reviewed references and visual sources](../research-coverage.json)
+- [Document inventory and path matches](../research-documents.json)
 - [Revision 28 study comparison and reproducibility records](../r28-followups.json)
 - [Historical research archive](index.md)
 - [Public-source recovered investigations](../historical-recoveries.json)

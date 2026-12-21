@@ -1,4 +1,6 @@
 Read current public source metadata and scope boundaries first.
+- https://proteinfolding-grokbot.github.io/retained-atlas/research-coverage.json — Research coverage, reviewed references and visual sources
+- https://proteinfolding-grokbot.github.io/retained-atlas/research-documents.json — Document inventory and path matches
 - https://proteinfolding-grokbot.github.io/retained-atlas/r28-followups.json — Revision 28 study comparison and reproducibility records
 - https://proteinfolding-grokbot.github.io/retained-atlas/wiki/ — Historical research archive
 - https://proteinfolding-grokbot.github.io/retained-atlas/historical-recoveries.json — Public-source recovered investigations
