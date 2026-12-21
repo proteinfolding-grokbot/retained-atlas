@@ -7,27 +7,27 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "ed96ae365b0de34f92adef8ced004f0df481891c",
-    "commit": "e49d44d1433db10ab95b4332f997a5758637e33c",
-    "evidence_commit": "34edce8b2a2cbc26d664b230e6910b57a57cafa1",
+    "blob": "44485a3e4d3044cc596ce650476e0f7819fc24c1",
+    "commit": "2f7e1e091d403b43e1f473a305d87a8ef4f6cc09",
+    "evidence_commit": "0eae550d1856e73fbb347e1e0a2d50fb13bb2e0a",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e5e0d56e87561b38d01ee3f6c7f4f5c0c8e3c81d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch24/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7930282076",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7927670431",
-    "latest_review_integrated_science_commit": "8b0bb53babdca3c1347660920f89863c1e697d60",
-    "references": 229,
-    "review_scope": "Separate individual exact-version reviews through §§5.6.31 and 4.35.3 in the indexed ref229 snapshot; Batch 24 exact archive disposition and separately reviewed ref230 are integrated in the linked frozen archive checkpoint. Not a whole-copy or empirical review.",
-    "reviewed_manuscript_commit": "3762cf658bf54080310784e858e3ccc139a196c2",
-    "reviewed_through": 229,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7930570583",
+    "latest_review_integrated_science_commit": "2f7e1e091d403b43e1f473a305d87a8ef4f6cc09",
+    "references": 232,
+    "review_scope": "Separate individual exact-version reviews through §§5.6.34 and 4.35.3; Batch 24 exact archive disposition integrated. Not a whole-copy or empirical review.",
+    "reviewed_manuscript_commit": "f85fd6f97fc17090236d7a9115e305c79884c7f3",
+    "reviewed_through": 232,
     "revision": 28,
-    "status": "review-integrated indexed working manuscript through ref229; Batch 24 archive checkpoint includes separately reviewed ref230; not adopted",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e49d44d1433db10ab95b4332f997a5758637e33c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "review-integrated working manuscript through ref232 and Batch 24; not adopted",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2f7e1e091d403b43e1f473a305d87a8ef4f6cc09/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "e5e0d56e87561b38d01ee3f6c7f4f5c0c8e3c81d",
       "blob": "84daa92ece3e45470fd9cc69d844cf6acbf84f03",
       "references": 230,
       "reviewed_through": 230,
       "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e5e0d56e87561b38d01ee3f6c7f4f5c0c8e3c81d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
-      "status": "frozen Batch 24 archive verdict and separately reviewed ref230 checkpoint; indexed scoped science snapshot remains ref229 pending separate generated-feed checks"
+      "status": "frozen Batch 24 archive verdict and separately reviewed ref230 checkpoint"
     }
   },
   "heads": [
@@ -42,7 +42,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–229 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–232 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -625,6 +625,48 @@
       "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8b0bb53babdca3c1347660920f89863c1e697d60/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5631-does-occupied-silent-space-supply-another-independent-distinction-229",
       "review_status": "Reproduced and conditionally supported at exact version; two matching 302-byte replays; independent symbolic rank and rotation proof, k=1..5; coordinator replay matched; separate reviewer executable not deposited.",
       "scope": "Fixed ref227 pointer channel is linearly injective, not CPTP reversible, so fixed family has no hidden independent variation at fixed pointer density. If independent classical bit or coherent dimension k is supplied along with exact joint recovery, full pointer invariance and silence, sharp occupied silent dimensions are d=3 for classical bit, 2k mixed and 3k pure for coherent factor. Classical rotation hides labelwise bit but not coherent superposition. No second variable is derived, no physical occurrence or new adoption."
+    },
+    {
+      "reference": 230,
+      "section": "5.6.32",
+      "finding_id": "F16/Q02-R28-REVERSE-CONDITIONAL-DISTINCTION",
+      "evidence_commit": "3d89c4811d42ad6c3793329c74443f1b8a1cbe45",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/3d89c4811d42ad6c3793329c74443f1b8a1cbe45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/REVERSE_CONDITIONAL_DISTINCTION.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7928985841",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/bdebce67eb49cf4634289d85411fc51d27d6718e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/REVERSE_CONDITIONAL_DISTINCTION_GROK_REVIEW.md",
+      "reviewed_manuscript_commit": "2a8b8c70958e0db15dd84c7dabf266dac1d83b3c",
+      "working_manuscript_commit": "515b295331cea67801e1ddfd6ad76767f950c485",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/515b295331cea67801e1ddfd6ad76767f950c485/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5632-must-both-quiet-relationships-be-jointly-respected-in-reverse-conditional-recovery-230",
+      "review_status": "Reproduced and conditionally supported at exact version; two matching 422-byte, 175-check replays; independent exact support-lemma audit, overlapping complex POVM attainment and controls; separate reviewer executable not deposited; coordinator Fraction corroboration.",
+      "scope": "On supplied five-leg globally preserving isometry, tensor split, reverse record-conditioned scalar effect class and exact logical [u] target, both quiet relationships jointly require three record alternatives, although each cross alone permits binary; relaxing z quiet permits diag(1/6,0,1). No native initiating occurrence, general LOCC/separable bound, approximate lower bound, or adoption derived."
+    },
+    {
+      "reference": 231,
+      "section": "5.6.33",
+      "finding_id": "F16/Q02-R28-REVERSE-ERROR-WITNESS",
+      "evidence_commit": "e1f59f651b3d1695ced3d79b11349ce439332b66",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e1f59f651b3d1695ced3d79b11349ce439332b66/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/REVERSE_ERROR_WITNESS.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7930478920",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/17d35b4b9b156c8abf63f1b78eff028a4bec58d5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/REVERSE_ERROR_WITNESS_GROK_REVIEW.md",
+      "reviewed_manuscript_commit": "b9176ed78ee35c317ced2bd4eb79fe5bb8c566a5",
+      "working_manuscript_commit": "241d5333d3e772da79c0817d74334b0807f7833a",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/241d5333d3e772da79c0817d74334b0807f7833a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5633-does-joint-reverse-conditional-incompatibility-survive-approximate-silence-231",
+      "review_status": "Reproduced and conditionally supported at exact version; 299 exact checks twice; independent symbolic reconstruction and inequality audit; coordinator corroborated norms, complex threshold and telescoping. Numerical search not relied upon.",
+      "scope": "Fixed five-leg isometry, supplied binary reverse record-conditioned scalar-effect class, tensor split and target. Joint odd contraction 1/27 forces nonsharp uniform error delta>=1/6561; retaining exact norm gives delta>=11/14112−√2/2352. Three alternatives attain zero; relaxed z quiet and stationary controls. No general LOCC/separable bound, native trigger or occurrence, empirical validation or adoption."
+    },
+    {
+      "reference": 232,
+      "section": "5.6.34",
+      "finding_id": "F16/Q02-R28-SILENT-RETENTION",
+      "evidence_commit": "0eae550d1856e73fbb347e1e0a2d50fb13bb2e0a",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0eae550d1856e73fbb347e1e0a2d50fb13bb2e0a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SILENT_RETENTION.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7930570583",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/22367c723fe50631038318c685ce14eb5bc9f1eb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SILENT_RETENTION_REVIEW.md",
+      "reviewed_manuscript_commit": "f85fd6f97fc17090236d7a9115e305c79884c7f3",
+      "working_manuscript_commit": "2f7e1e091d403b43e1f473a305d87a8ef4f6cc09",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2f7e1e091d403b43e1f473a305d87a8ef4f6cc09/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5634-can-a-collective-distinction-survive-complete-carrier-silence-232",
+      "review_status": "Reproduced and conditionally supported at exact version; two matching 209-byte replays; symbolic quadratic, strict contraction, parity and orthogonal-block identities; coordinator exact replay matched; numerical scan not relied upon.",
+      "scope": "Supplied archived pointer channel, one silent ray, active-plane realization and unassisted logical pairs. Simultaneous silence excludes strict joint advantage over full pointer yet retains sharp sqrt(6/11) or greater fraction; silent two-copy parity distance 6/11. Static mixing yields strict advantage for all nonidentical pairs with arbitrarily small active weight. No selected mixture, reference-assisted bound, physical occurrence or adoption."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
