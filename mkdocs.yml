@@ -16,6 +16,7 @@ extra_css:
   - assets/extra.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
+  - assets/embedded-links.js
   - assets/coverage.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
