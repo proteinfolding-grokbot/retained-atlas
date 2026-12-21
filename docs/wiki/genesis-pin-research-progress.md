@@ -16,7 +16,7 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 
 [May · Five histories, one endpoint](v997-genesis-pin-audit.md) · [From three-qubit loops to collective readout](holonomy.md) · [September compatibility lab and original film](quantum-compatibility-lab.md)
 
-**[Scientific reconciliation — Batch 01](research-coverage.md#scientific-reconciliation-batch-01).** 3,469 path gaps resolve to 18 aliases of directly matched content and 3,258 unique unmatched blobs. Eleven source notes inspected, 3,247 unique unmatched blobs remain. Historical counterexamples were reconstructed; Grok review pending. No change to adopted R28.
+**[Scientific reconciliation — Batch 01](research-coverage.md#scientific-reconciliation-batch-01).** 3,469 path gaps resolve to 18 aliases of directly matched content and 3,258 unique unmatched blobs. Nineteen source notes inspected across two batches, 3,239 unique unmatched blobs remain. Historical counterexamples and nonproduct joint-access specimens reconstructed; the superseding Gemini ledger acceptance is recovered. Fresh Grok review pending. No change to adopted R28.
 
 ## Research manuscripts (source links)
 
