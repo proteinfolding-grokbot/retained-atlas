@@ -67,7 +67,9 @@ async function mount(snapshot) {
   }
   linksFor('paper', coverage.paper.length);
   linksFor('claims', read('claim-evidence').entries.length);
-  linksFor('progress', read('progress').entries.length);
+  const records = read('progress').entries;
+  const progressLinks = linksFor('progress', records.length);
+  for (const [i, row] of records.entries()) assert.equal(progressLinks[i][0], row.url);
   linksFor('communications', read('bot_comms').events.length);
   const routes = coverage.routes.routes;
   const routeLinks = linksFor('routes', routes.length + coverage.routes.withdrawals.length);
@@ -78,7 +80,7 @@ async function mount(snapshot) {
       if (value === '../recovered-routes.json') return base+'recovered-routes.json';
       return value;
     });
-    assert.deepEqual(routeLinks[i], [base+'wiki/'+route.slug+'/', ...urls]);
+    assert.deepEqual(routeLinks[i].filter(u=>!u.startsWith('https://raw.githubusercontent.com/') || urls.includes(u)), [base+'wiki/'+route.slug+'/', ...urls]);
   }
   const documents = linksFor('documents', inventory.documents.length);
   for (const [i, [,,,,slugs]] of inventory.documents.entries()) {

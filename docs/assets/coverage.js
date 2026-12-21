@@ -48,7 +48,7 @@
  rows.paper=d.paper.map(x=>[x.number+' · '+x.title,x.scope,
     [x.url,x.review,...(preprints[x.url]?['https://arxiv.org/abs/'+preprints[x.url]]:[])]])
  rows.claims=d.claims.map(x=>[x.id+' · '+x.title,x.recorded_status+' · '+x.evidence_state+' · '+x.summary+' '+x.limits,[x.source.url]])
- rows.progress=d.progress.map(x=>[x.id,x.date+' · '+x.status+' · historical pointers',x.sources])
+ rows.progress=d.progress.map(x=>[x.id,x.date+' · '+x.status+' · historical pointers',[x.url,...x.sources]])
  rows.communications=d.communications.map(x=>[x.id,x.date+(x.refs.length?' · coordination only':' · private source withheld'),x.refs])
  rows.routes=d.routes.routes.map(x=>[x.title,x.slug+' · '+x.group,[wiki(x.slug),...x.evidence.map(evidence)]]).concat(d.routes.withdrawals.map(x=>[x.slug,'Withdrawn '+x.date,[x.source]]))
  rows.visuals=d.visuals.map(x=>[x.path,x.collection+' · '+x.bytes+' bytes · '+x.blob,visualLinks(x.url)])
@@ -90,10 +90,15 @@
  const li=el('li','');li.append(el('strong',title),el('div',scope))
  links.forEach((u,i)=>{
   let label=i?'Link '+(i+1):'Open'
+  if(k==='progress')label=i?'Source '+i:'View record'
   if(k==='paper'&&i===1)label='Review'
   if(k==='paper'&&i===2)label='Open preprint'
   if((k==='visuals'||k==='unique')&&links.length===2)label=i?'GitHub source':'Open original'
   li.append(link(u,label+' ↗ '))
+  if(['progress','communications','claims','routes','paper'].includes(k)&&(/\/(?:THREAD\.md|RESULTS\.json)(?:#.*)?$/.test(u)||/\.(?:zip|mp4|npz|docx|pdf)$/i.test(u))){
+   const [raw,source]=visualLinks(u.split('#')[0])
+   if(source)li.append(link(raw,'Original file ↗ '))
+  }
  })
  output.append(li)
  }
