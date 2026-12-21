@@ -69,6 +69,18 @@ def on_pre_page(page, config, files):
 
 def on_post_page(output, page, config):
     meta = page.meta or {}
+    # Amazon documents noarchive as a model-training opt-out; it does not prohibit indexing.
+    # TDMRep reservation is independent of search discovery.
+    if '</head>' in output:
+        rights_url = html_lib.escape(config.site_url.rstrip('/') + '/rights.txt', quote=True)
+        policy_url = html_lib.escape(config.site_url.rstrip('/') + '/ai-usage.json', quote=True)
+        usage = (
+            '<meta name="robots" content="noarchive">\n'
+            '<meta name="tdm-reservation" content="1">\n'
+            f'<link rel="license" href="{rights_url}">\n'
+            f'<link rel="describedby" type="application/json" href="{policy_url}">\n'
+        )
+        output = output.replace('</head>', usage + '</head>', 1)
     desc = meta.get('description') or config.get('site_description') or ''
     if desc and 'property="og:description"' not in output and '</head>' in output:
         output = output.replace('</head>', f'<meta property="og:description" content="{html_lib.escape(desc, quote=True)}"></head>', 1)
