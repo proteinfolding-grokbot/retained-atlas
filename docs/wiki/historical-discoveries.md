@@ -10,7 +10,7 @@ title: "Historical discoveries and counterexamples"
 | ---: | ---: | ---: | ---: |
 | 219 / 3,258 | 85 | 134 | 3,039 |
 
-[Full inventory and review accounting](research-coverage.md) · [Current reviewed working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b78d5b4e3023d7c3f04bae2090c6720105c4be3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and review accounting](research-coverage.md) · [Current reviewed working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
 ## 1. Local agreement is not collective compatibility
 
