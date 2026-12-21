@@ -4,11 +4,11 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**20 December 2026 · R28 archive reconciliation · First five thematic batches.** The project repeatedly encountered a distinction between information surviving, information being accessible, and information being used by an actual interaction. This map organizes the original investigations by that scientific dependency rather than by file count. It is a retrospective synthesis of different mathematical models, not a claim that the models are equivalent or that any of these proofs derives the Genesis Pin.
+**20 December 2026 · R28 archive reconciliation · First six thematic batches.** The project repeatedly encountered a distinction between information surviving, information being accessible, and information being used by an actual interaction. This map organizes the original investigations by that scientific dependency rather than by file count. It is a retrospective synthesis of different mathematical models, not a claim that the models are equivalent or that any of these proofs derives the Genesis Pin.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 95 / 3,258 | 50 | 45 | 3,163 |
+| 122 / 3,258 | 50 | 72 | 3,136 |
 
 [Full inventory and review accounting](research-coverage.md) · [Working paper (merged checkpoint)](https://github.com/proteinfoldingengine/WetLabEngine/blob/99d79fa15554cd19221606e72edf1f7c61c2d1e5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
@@ -83,6 +83,24 @@ Mixed difference means h(both) − h(e) − h(f) + h(before). It is not curvatur
 
 **Relevance to R28:** The archive establishes narrower constructive results and increasingly precise exclusions. Local permission, downstream endpoint existence, actual adoption and intrinsic physical necessity are four different questions. The next meaningful falsifier is a genuine inherited occurrence that consumes a retained event-specific distinction and effects the next write without a supplied receiver, coupling, trigger or time.
 
+## Certificate information is not address information (October 6, 2026)
+
+The recovered A12 sequence makes the native-selection question precise. Under the supplied protected band and positive floors, signed responses constrain how changes affect other changes' legality. Arbitrarily high-order candidate response is possible as root count grows; a fixed finite-order expansion cannot be exact uniformly. The larger claim that the entire labelled pairwise response graph is insufficient was withdrawn as unproved, not established as false. The common isolated overlap-component example reaches hitting number 3 in one state and 2 in the other after the same addition; this excludes that particular locality input, not all possible locality notions.
+
+| Original stage | Input and result | Remaining distinction |
+| --- | --- | --- |
+| A12 R1 | Pair-witness multiplicity W and small-cover indicator C certify addition/deletion; candidate margins decide specified edits including floors. | Legal action is not a selected action. |
+| Fixed residual handover | The existential F table is enough for complete six-move handovers when residual roots are frozen. Sixteen cross-block pairs disconnect those macros, yet a controlled union-then-contraction route succeeds. | A safe prefix cannot guarantee a safe endpoint, or prove native disconnection. |
+| Dynamic residual | Two identical all-true F records and the same named edit produce (4,4,4) and (4,4,5); miss counts M update exactly after the named support changes. | Initialization and named-support access remain supplied. |
+| Labelled selection | Two swapped singleton owners give the exact same M, with opposite sole valid first endpoint-directed macros. The address record must distinguish binomial(n,m) states at fixed mismatch count. | Aggregate accessibility is insufficient for this deterministic no-read policy. |
+| Hidden spectators | Supplied Q identifies mutable core mismatches; for fixed Q, 2^(ns) invariant spectator assignments remain hidden, preserved in 2|Q| edits. | Structural safety makes M redundant here; the result does not derive Q or physical invocation. |
+
+**Historical evidence correction:** the October closeout is an author-side audit, not independent external acceptance. It preserves the original one-label domain counterexample, root-count correction (n+3), a same-root shadow margin increase from 2 to infinity (legal status unchanged), source-fidelity rejection of substituted original inputs, and pipeline exit failure. The reported 35,792 identities include only 102 protected states, not 35,792 protected states. No original campaign rerun is claimed.
+
+[Original corrected R1](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/A12_CONSOLIDATED_PROOF_AND_AUDIT.md) · [Complete 27-source packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/5d79b1347aea38fd7fed16d7b8941437601ac522/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch06/README.md) · [Grok review request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900903058).
+
+This continues the earlier original V15 event-order film and September compatibility examples as a conceptual lineage, not an equivalent theorem. No new proof-specific original figure was located in the frozen visual index; the original figure and film above remain attached to their own experiments. Native physical launch is not derived.
+
 ## 5. Corrections are part of the scientific record
 
 | Original problem | Scientific disposition |
@@ -94,8 +112,8 @@ Mixed difference means h(both) − h(e) − h(f) + h(before). It is not curvatur
 
 [Batch 05 complete source crosswalk](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ad4fb0db3fe5581c7543e6260768cf9becaab8a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch05/README.md) · [Exact independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7900657758) · [Coordinator review disposition](https://github.com/proteinfoldingengine/WetLabEngine/blob/335fad32be40e3fa9e3f0c380a5da54d27b2bbd9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch05/GROK_REVIEW.md).
 
-The five batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 45 historical supporting records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+The six batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 72 coordinator-screened historical records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
-[Complete identity-grouped queue](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf58c3913921fa3f766de294a0ad961ca3b4653/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
+[Complete identity-grouped queue](https://github.com/proteinfoldingengine/WetLabEngine/blob/1c0e8e8b72a5089889e790e0e56c7ea91b0ca289/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
 **Scientific status:** Native bridge NOT_DERIVED · universal unit and higher-floor connectivity open · scientific_breakthrough: false · adopted R28 unchanged. This synthesis makes no empirical, priority or independent human peer-review claim.
