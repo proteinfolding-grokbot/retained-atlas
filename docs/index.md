@@ -63,9 +63,11 @@ lower bound on maximum trace distance
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
 
-**[Research coverage](wiki/research-coverage.md)** · Explore 194 references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
+**[Research coverage](wiki/research-coverage.md)** · Explore 195 references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
+
+**[Can four records reveal what every smaller subset conceals?](https://github.com/proteinfoldingengine/WetLabEngine/blob/5641389bb114fabc3027f8c0649e9a4eed88639b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510-can-every-proper-subset-be-silent-while-a-collective-record-remains-distinguishable)** · A supplied higher-order phase relationship permits contrast even when all proper marginals agree. Independent phases remain silent; joint access and native invocation are not derived. [Proof and independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7898728751) · [Current reviewed working manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/5641389bb114fabc3027f8c0649e9a4eed88639b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md).
 
 **[When is a coherent record consequential?](https://github.com/proteinfoldingengine/WetLabEngine/blob/a34a94901944660b295a6214443c32db300692f6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#58-can-a-complete-coherent-record-supply-its-own-reference-free-comparison)** · A single invariant reading can remain silent, while a pair with supplied relative phase and joint access can reveal contrast. Independently rotated records remain silent. [Proof and independent AI review](wiki/genesis-pin-research-progress.md)
 
