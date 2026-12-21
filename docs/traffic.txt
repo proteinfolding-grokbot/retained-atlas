@@ -2,6 +2,14 @@ Retained Atlas traffic measurement
 
 Pages request a small image from https://atlas-traffic.inquisitivebench128.chatgpt.site. The collector classifies automated requests by their self-reported user agent. A label does not authenticate a visitor or establish why a page was fetched. Tools that skip images can go undetected.
 
-Browser visits record a page key and a broad referral category. The browser keeps the last visit day and a one-minute counter locally under atlas:visit:v1. They estimate daily browsers, returns on later days and bursts of 30 page loads in a minute. No visitor ID or cookie is assigned. Clearing site data resets these estimates. Counts on the two hosts are separate.
+Browser visits record a page key and a referral category, including the provider name for recognized AI links. The browser keeps the last visit day and a one-minute counter locally under atlas:visit:v1. They estimate daily browsers, returns on later days and bursts of 30 page loads in a minute. No visitor ID or cookie is assigned. Clearing site data resets these estimates. Counts on the two hosts are separate.
 
 The collector stores daily aggregate counts with the last event time. It does not store raw IP addresses, full referrers, raw user agents, search terms or query strings in the analytics database. Hosts process network requests under their own policies. Older days are removed on the next recorded event after a 30-day window. Global Privacy Control or Do Not Track suppresses counting when signaled in request headers and disables the browser script when exposed by the browser.
+
+Reading estimates
+
+The browser sends one count per page load for each time threshold reached (15, 30, 60, 120 and 300 seconds) and each article depth reached after interaction (25%, 50%, 75% and 90%). Timing pauses when the page is hidden, when the article is off screen, or after 45 seconds without input. Direct visits must also have focus. Embedded pages use visibility because focus can remain with the host.
+
+An engaged view means at least 30 seconds and 50% article depth after an interaction. These are estimates. Scrolling past a section does not prove it was read. No keystrokes, pointer locations, article text or full referring URLs are sent. Counts are grouped by UTC day, site, page, source and milestone. AI referral labels describe links, not who read the page. Crawler names are unverified.
+
+To exclude your browser, open the wiki directly with #atlas-ignore at the end of the address on a fresh page load. To resume, use #atlas-include. The preference is stored locally and is specific to this browser and storage partition. A separate embedded view may have its own storage.
