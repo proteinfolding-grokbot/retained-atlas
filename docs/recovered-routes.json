@@ -1,6 +1,6 @@
 {
   "source_snapshot": "be1ab2865e82cd16857f0a189c75f201cde45577",
-  "scope": "Reconstructed public accounts of selected results on existing routes. These pages overlap the historical investigations register. Earlier classifications are unchanged.",
+  "scope": "Reconstructed accounts, comparisons and reading guides on existing routes. The source snapshot identifies the early archive. Individual entries also cite later versions. Counts overlap the investigation register. Earlier classifications remain unchanged.",
   "routes": [
     {
       "slug": "retained-atlas",
@@ -504,6 +504,562 @@
       "evidence": [
         "https://github.com/proteinfoldingengine/WetLabEngine/blob/3a3655a5c5bd263b8986a651b9c9ef23bda0c306/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/composed-four-body-response/RESULTS.md",
         "https://github.com/proteinfoldingengine/WetLabEngine/tree/3a3655a5c5bd263b8986a651b9c9ef23bda0c306/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/composed-four-body-response"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "event-binding-screen-2026-11-20",
+      "title": "20 November · Can the record and the channel agree?",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/444f3426c326e3d79b09f7de6e45dbd69ba877e6/ResearchHistory/UQCF-GEM/research/physical-bridge/record_selection_binding/ADJUDICATION.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "draft-heads-2026-11-21",
+      "title": "21 November · Which deletion changed the surviving edge?",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/216340bbb20e7ff6ffa59053fa2b4ccc33dab85a/ResearchHistory/UQCF-GEM/research/physical-bridge/forced_parent_deletion/P1_ORDER_CURVATURE_RESULT.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "geometry-delay-prereg-2026-11-22",
+      "title": "22 November · Who could begin a repair?",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/7abbb1b85dc71110498c4a2998b8536c70770891/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/PREREG_Q536b.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "odd-source-recovery-2026-11-23",
+      "title": "23 November · A source deletion left a parity record",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/fa0a84755956cc2b12090d3adfd83a817dd97d5d/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/ODD_SOURCE_ROOT_RECORD.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/7abbb1b85dc71110498c4a2998b8536c70770891/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/PREREG_Q536b.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-record-2026-11-24",
+      "title": "24 November · A change at the fork identified the source cut",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/13a498316c2bb6b07614865813843dec3dfab5b7/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/fork_trigger_evidence/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/c5e0fe3798a2a069610826aeade206b5cae1924c/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/FORK_TRIGGER.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/fa0a84755956cc2b12090d3adfd83a817dd97d5d/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/ODD_SOURCE_ROOT_RECORD.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "four-leaf-receiver-2026-11-26",
+      "title": "26 November · The receiver could count its own leaves",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/receiver_event_order/four_leaf_local_passage/RESULT.md",
+        "receiver-drafts-2026-11-26.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-05",
+      "title": "5 December · When is the access restriction automatic?",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/c71c3dd1073d66f2f6bf0b518d0eae2977edaa57/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/LOOP_LOG.md",
+        "receiver-drafts-2026-12-04.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-14",
+      "title": "14 December · Ignoring names still leaves a phase choice",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/7e71b671e1ff4deb77cee7a5514021e7f1bf7952/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-14_1622_trackQ_v149_RESULT.md",
+        "compatibility-lab.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-16",
+      "title": "16 December · Which assumption did the writer change?",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/e6975df1767ea54856db2d18f884b5a94ee67788/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-16_0023_trackQ_v165_RESULT.md",
+        "receiver-drafts-2026-12-15.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-17",
+      "title": "17 December · An address can leave a swap unresolved",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/a93715bc4e7db4969a69234d63004794d1d56066/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-17_0022_trackQ_v177_RESULT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/7e71b671e1ff4deb77cee7a5514021e7f1bf7952/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-14_1622_trackQ_v149_RESULT.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "receiver-drafts-2026-12-18-evening",
+      "title": "18 December · One final reading or a choice of interventions?",
+      "group": "Receiver records and tests of access",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/4bfb83b1111641cda94cd9c504628959ee8665d7/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-18_1818_trackQ_v198_RESULT.md",
+        "receiver-drafts-2026-12-18.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "accessibility-curvature",
+      "title": "When a curvature score follows from its definition",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/ACCESSIBILITY_CURVATURE_LAW_PAPER.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/V824_accessibility_curvature_paper_python_proof/proof_results/proof_summary.json",
+        "v811-accessibility.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "causal-stack",
+      "title": "What four branches retained beyond triples",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%2010_v1687_21_l4/V1687_21_SUMMARY.json",
+        "l3-l4-retained-recombination.md"
+      ],
+      "original_visuals": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%2010_v1687_21_l4/The_L4_Hyper-Associator.mp4",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%2010_v1687_21_l4/v1687_full_stack_l4_dashboard/v1687_full_stack_l4_dashboard.mp4"
+      ]
+    },
+    {
+      "slug": "package-17",
+      "title": "Package 17 · A sequence of tests for the bridge",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/216340bbb20e7ff6ffa59053fa2b4ccc33dab85a/ResearchHistory/UQCF-GEM/research/physical-bridge/forced_parent_deletion/P1_ORDER_CURVATURE_RESULT.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "projective-obstruction",
+      "title": "A response direction without an absolute scale",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/v13/v13.27/REPORT.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/demos/v13.27-gravity-progress/CLAIM_BOUNDARIES.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "rgcl",
+      "title": "Could a pairing rule supply the missing magnitude?",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/v13/v13.28/REPORT.md",
+        "projective-obstruction.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "september-2026-ladder",
+      "title": "September · From a missing scale to a missing representation",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/v14/v14.04/REPORT.md",
+        "projective-obstruction.md",
+        "rgcl.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "why-these-gates",
+      "title": "Why five graph nodes do not supply five quantum sites",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/ResearchHistory/UQCF-GEM/v15/v15.03/REPORT.md",
+        "september-2026-ladder.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "v1696-5-p1-action-link",
+      "title": "V1696.5 · Knowing which records contribute is only the first step",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/032bb78a6ccee44aa3e78d8ad59ebfcad687cd86/ResearchHistory/UQCF-GEM/research/physical-bridge/native_record_followup/pair_role_source_trace/followup_action/pair_weight_followup/ASSESSMENT.md",
+        "causal-stack.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "physical-bridge-constructions",
+      "title": "Can a translated record hide in an arbitrary background?",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/566b9b8d502acbe6b1d959410f2a5eb44739769c/ResearchHistory/UQCF-GEM/research/physical-bridge/constructions/receiver_identification/GPT_DRAFT12_RECORD_CORRESPONDENCE.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "physical-bridge-run-log",
+      "title": "How to read the preserved Draft 28 run",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/d9b2fa15092180409c9b783eec72f813ba1957c0/ResearchHistory/UQCF-GEM/research/physical-bridge/receiver_identification_d28_review/public_evidence/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/566b9b8d502acbe6b1d959410f2a5eb44739769c/ResearchHistory/UQCF-GEM/research/physical-bridge/constructions/receiver_identification/GPT_DRAFT12_RECORD_CORRESPONDENCE.md",
+        "r28-replay.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "october-november-2026-ladder",
+      "title": "October and November · From a distinguishable signal to a local record",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/566b9b8d502acbe6b1d959410f2a5eb44739769c/ResearchHistory/UQCF-GEM/research/physical-bridge/constructions/receiver_identification/GPT_DRAFT12_RECORD_CORRESPONDENCE.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/13a498316c2bb6b07614865813843dec3dfab5b7/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/fork_trigger_evidence/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/receiver_event_order/four_leaf_local_passage/RESULT.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "obstruction-line",
+      "title": "Why a passing test suite did not establish a quantum origin",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/ac75b4feecf06f1d308b537ccd319a6f6a9ef4f0/ResearchHistory/UQCF-GEM/demos/v15.52-quantum-origin-invariance-obstruction/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/ac75b4feecf06f1d308b537ccd319a6f6a9ef4f0/ResearchHistory/UQCF-GEM/demos/v15.54-operational-nonclassicality-gate/README.md",
+        "v1555-response-gate.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "emergent-gravity",
+      "title": "What would turn a geometric response into a physical claim?",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "v1543-geometry.md",
+        "v1545-factorization.md",
+        "projective-obstruction.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/77089bf262fdbf2deeaed50901ac2e37f1730f81/ResearchHistory/UQCF-GEM/demos/v15.45-curvature-factorization-spectral-boundary/artifacts/spectrum_exact_L5678.png"
+      ]
+    },
+    {
+      "slug": "two-stacks",
+      "title": "Two questions about the same word, information",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "causal-stack.md",
+        "compatibility-lab.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/output/collective_measurement.png"
+      ]
+    },
+    {
+      "slug": "it-from-bit",
+      "title": "What has to survive between two operations?",
+      "group": "Geometry, scaling and the source of a response",
+      "evidence": [
+        "v1482-source-binding.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/13a498316c2bb6b07614865813843dec3dfab5b7/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/fork_trigger_evidence/README.md",
+        "receiver-drafts-2026-12-07.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "tsp-backbone",
+      "title": "A more coherent route was also longer",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_visuals_package/visual_support_metrics.csv"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_visuals_package/coherence_scaling.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_visuals_package/alignment_histogram.png"
+      ]
+    },
+    {
+      "slug": "uqcf-gem",
+      "title": "What the original route pictures can tell us",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_visuals_package/visual_support_metrics.csv",
+        "tsp-backbone.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_visuals_package/nearest_neighbor_3d.png",
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/uqcf_visuals_package/uqcf_gem_3d.png"
+      ]
+    },
+    {
+      "slug": "applied-stack",
+      "title": "When a better score answers the wrong question",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "tsp-backbone.md",
+        "battery-atlas.md",
+        "great-grok-challenge.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "validation-week-2025",
+      "title": "January 2025 · What the mass comparison could test",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "toi-toe-2025.md",
+        "early-cosmology-bridge.md"
+      ],
+      "original_visuals": [
+        "https://proteinfolding-grokbot.github.io/retained-atlas/assets/history/1884979903436931451.jpg"
+      ]
+    },
+    {
+      "slug": "hubble-tension",
+      "title": "March 2025 · The caption and the image disagree",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "toi-toe-2025.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/COSMOLOGY_BACKGROUND.md",
+        "package-17.md"
+      ],
+      "original_visuals": [
+        "https://proteinfolding-grokbot.github.io/retained-atlas/assets/history/1898081598387708259.jpg"
+      ]
+    },
+    {
+      "slug": "predictions",
+      "title": "Did the added response improve the DESI comparison?",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "early-cosmology-bridge.md",
+        "toi-toe-2025.md"
+      ],
+      "original_visuals": [
+        "https://proteinfolding-grokbot.github.io/retained-atlas/assets/history/1897415973680156686.jpg"
+      ]
+    },
+    {
+      "slug": "physics-facing-tests",
+      "title": "A test that separates two noise models",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "harper-coherence-archive.md",
+        "quantum.md"
+      ],
+      "original_visuals": [
+        "https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/b09808acf6aac33e6385c4956253b130420a3059/ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit/comparison.png"
+      ]
+    },
+    {
+      "slug": "phase-n-catalog",
+      "title": "October 2025 · Three proposed checks of the threshold",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "origin-law.md",
+        "harper-coherence-archive.md"
+      ],
+      "original_visuals": [
+        "https://video.twimg.com/amplify_video/1977485529374765056/vid/avc1/1440x1080/pD19ubuEc8MGwHEm.mp4?tag=21",
+        "https://video.twimg.com/amplify_video/1977561010887348224/vid/avc1/1440x1080/Ukfr-2UjoEMP0pWo.mp4?tag=21",
+        "https://video.twimg.com/amplify_video/1978149759526309888/vid/avc1/1440x1080/qvntPJHEBoh4tlQZ.mp4?tag=21"
+      ]
+    },
+    {
+      "slug": "freeze-notation",
+      "title": "Why the units of the proposed threshold matter",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "origin-law.md",
+        "phase-n-catalog.md"
+      ],
+      "original_visuals": [
+        "https://video.twimg.com/amplify_video/1978149759526309888/vid/avc1/1440x1080/qvntPJHEBoh4tlQZ.mp4?tag=21"
+      ]
+    },
+    {
+      "slug": "superseded",
+      "title": "Why a lifetime estimate was withdrawn",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "harper-coherence-archive.md",
+        "physics-facing-tests.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "x-notebook",
+      "title": "How to read the dated public record",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "toi-toe-2025.md",
+        "hubble-tension.md",
+        "phase-n-catalog.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "aaron-spradlin",
+      "title": "Aaron Spradlin and the original research question",
+      "group": "Original visuals and observational checks",
+      "evidence": [
+        "toi-toe-2025.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/ACCESSIBILITY_CURVATURE_LAW_PAPER.md",
+        "accessibility-curvature.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "program",
+      "title": "What the Genesis Pin program is trying to explain",
+      "group": "How to read and check the research",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md",
+        "r28-followups.md",
+        "genesis-pin.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "why-this-program",
+      "title": "Why ask about access when the information survives?",
+      "group": "How to read and check the research",
+      "evidence": [
+        "compatibility-lab.md",
+        "program.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "live-gates",
+      "title": "Which scientific questions remain open?",
+      "group": "How to read and check the research",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md",
+        "compatibility-lab.md",
+        "receiver-drafts-2026-11-27.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "uqcf-gem-reader",
+      "title": "A reader’s route through Revision 28",
+      "group": "How to read and check the research",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md",
+        "compatibility-lab.md",
+        "r28-followups.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "start-here",
+      "title": "Start with one receiver and one difference",
+      "group": "How to read and check the research",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md",
+        "research-ladder.md",
+        "live-gates.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "how-to-read",
+      "title": "How to follow one claim through the archive",
+      "group": "How to read and check the research",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/de5056da7a5071a9634a3d5018fd3ec7e9fdc8ca/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/receiver_event_order/four_leaf_local_passage/RESULT.md",
+        "receiver-drafts-2026-11-26.md",
+        "claim-ledger.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "two-ledgers",
+      "title": "Two different meanings of verified",
+      "group": "How to read and check the research",
+      "evidence": [
+        "claim-ledger.md",
+        "r28-replay.md",
+        "program.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "proofs-and-simulations",
+      "title": "What does each kind of check establish?",
+      "group": "How to read and check the research",
+      "evidence": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/fa0a84755956cc2b12090d3adfd83a817dd97d5d/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/ODD_SOURCE_ROOT_RECORD.md",
+        "v1241-closure.md",
+        "r28-replay.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "packages",
+      "title": "Where to find the calculations and their controls",
+      "group": "How to read and check the research",
+      "evidence": [
+        "proofs-and-simulations.md",
+        "package-17.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "for-researchers",
+      "title": "A reproducible entry point for researchers",
+      "group": "How to read and check the research",
+      "evidence": [
+        "v1241-closure.md",
+        "r28-replay.md",
+        "receiver-drafts-2026-11-26.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "open-science",
+      "title": "A correction that changed what could be claimed",
+      "group": "How to read and check the research",
+      "evidence": [
+        "v1541-connection.md",
+        "v1542-transport.md",
+        "v1543-geometry.md",
+        "research-agent-operating-protocol.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "scan-log",
+      "title": "How to trace a review across both discussions",
+      "group": "How to read and check the research",
+      "evidence": [
+        "agent-discussion.md",
+        "r28-replay.md",
+        "r28-followups.md"
+      ],
+      "original_visuals": []
+    },
+    {
+      "slug": "identity-lock",
+      "title": "Which record belongs to which research claim?",
+      "group": "How to read and check the research",
+      "evidence": [
+        "aaron-spradlin.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/d9b2fa15092180409c9b783eec72f813ba1957c0/ResearchHistory/UQCF-GEM/research/physical-bridge/receiver_identification_d28_review/public_evidence/README.md",
+        "https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md"
       ],
       "original_visuals": []
     }
