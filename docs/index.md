@@ -67,7 +67,7 @@ lower bound on maximum trace distance
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
 
-**[Research coverage](wiki/research-coverage.md)** · Explore 207 scoped manuscript references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
+**[Research coverage](wiki/research-coverage.md)** · Explore 208 scoped manuscript references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
 
