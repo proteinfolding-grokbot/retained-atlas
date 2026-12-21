@@ -23,7 +23,7 @@ function visit(query, host='proteinfolding-grokbot.github.io', privacy=false) {
   return {sent,storage,clean,bot:env.document.documentElement.dataset.atlasBot};
 }
 for(const host of ['proteinfolding-grokbot.github.io','aaronspradlin.grok.me']){
-  for(const bot of ['genesis','c3','followup','wiki-check']){
+  for(const bot of ['genesis','c3','followup','wiki-check','grok']){
     const r=visit('&atlas_bot='+bot,host);
     assert.deepEqual(r.sent,[]);
     assert.equal(r.bot,bot);
