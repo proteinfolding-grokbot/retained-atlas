@@ -62,7 +62,7 @@ lower bound on maximum trace distance
 
 ## Historical discoveries and counterexamples
 
-[Explore the recovered science](wiki/historical-discoveries.md){ .ra-button .ra-primary } · 171 distinct source texts screened; 66 freshly reviewed directly, 105 coordinator-screened historical records (seven grouped reviews complete; Batch 08 submitted, verdict pending). Pairwise feasibility is not collective feasibility; event attribution, permissible repair, address selection and physical necessity remain distinct. Read the original figures, films, proofs and corrections.
+[Explore the recovered science](wiki/historical-discoveries.md){ .ra-button .ra-primary } · 194 distinct source texts screened; 77 freshly reviewed directly, 117 coordinator-screened historical records (eight grouped reviews complete; Batch 09 submitted for grouped review). Pairwise feasibility is not collective feasibility; event attribution, permissible repair, address selection and physical necessity remain distinct. Recovered November output-orbit theorem: individually sufficient compact connected orbits approach a blind limit. Read the original figures, films, proofs and corrections.
 
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
