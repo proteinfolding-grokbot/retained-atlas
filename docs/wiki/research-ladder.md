@@ -76,6 +76,69 @@ The figure shows why the endpoint cannot certify the path. [Two of six orderings
 - [12-15 · What did the chart rules actually protect?](receiver-drafts-2026-12-15.md)
 - [12-18 · Equal global rank, different hiding costs](receiver-drafts-2026-12-18.md)
 
+## Receiver records and tests of access
+
+- [20 November · Can the record and the channel agree?](event-binding-screen-2026-11-20.md)
+- [21 November · Which deletion changed the surviving edge?](draft-heads-2026-11-21.md)
+- [22 November · Who could begin a repair?](geometry-delay-prereg-2026-11-22.md)
+- [23 November · A source deletion left a parity record](odd-source-recovery-2026-11-23.md)
+- [24 November · A change at the fork identified the source cut](receiver-record-2026-11-24.md)
+- [26 November · The receiver could count its own leaves](four-leaf-receiver-2026-11-26.md)
+- [5 December · When is the access restriction automatic?](receiver-drafts-2026-12-05.md)
+- [14 December · Ignoring names still leaves a phase choice](receiver-drafts-2026-12-14.md)
+- [16 December · Which assumption did the writer change?](receiver-drafts-2026-12-16.md)
+- [17 December · An address can leave a swap unresolved](receiver-drafts-2026-12-17.md)
+- [18 December · One final reading or a choice of interventions?](receiver-drafts-2026-12-18-evening.md)
+
+## Geometry, scaling and the source of a response
+
+- [When a curvature score follows from its definition](accessibility-curvature.md)
+- [What four branches retained beyond triples](causal-stack.md)
+- [Package 17 · A sequence of tests for the bridge](package-17.md)
+- [A response direction without an absolute scale](projective-obstruction.md)
+- [Could a pairing rule supply the missing magnitude?](rgcl.md)
+- [September · From a missing scale to a missing representation](september-2026-ladder.md)
+- [Why five graph nodes do not supply five quantum sites](why-these-gates.md)
+- [V1696.5 · Knowing which records contribute is only the first step](v1696-5-p1-action-link.md)
+- [Can a translated record hide in an arbitrary background?](physical-bridge-constructions.md)
+- [How to read the preserved Draft 28 run](physical-bridge-run-log.md)
+- [October and November · From a distinguishable signal to a local record](october-november-2026-ladder.md)
+- [Why a passing test suite did not establish a quantum origin](obstruction-line.md)
+- [What would turn a geometric response into a physical claim?](emergent-gravity.md)
+- [Two questions about the same word, information](two-stacks.md)
+- [What has to survive between two operations?](it-from-bit.md)
+
+## Original visuals and observational checks
+
+- [A more coherent route was also longer](tsp-backbone.md)
+- [What the original route pictures can tell us](uqcf-gem.md)
+- [When a better score answers the wrong question](applied-stack.md)
+- [January 2025 · What the mass comparison could test](validation-week-2025.md)
+- [March 2025 · The caption and the image disagree](hubble-tension.md)
+- [Did the added response improve the DESI comparison?](predictions.md)
+- [A test that separates two noise models](physics-facing-tests.md)
+- [October 2025 · Three proposed checks of the threshold](phase-n-catalog.md)
+- [Why the units of the proposed threshold matter](freeze-notation.md)
+- [Why a lifetime estimate was withdrawn](superseded.md)
+- [How to read the dated public record](x-notebook.md)
+- [Aaron Spradlin and the original research question](aaron-spradlin.md)
+
+## How to read and check the research
+
+- [What the Genesis Pin program is trying to explain](program.md)
+- [Why ask about access when the information survives?](why-this-program.md)
+- [Which scientific questions remain open?](live-gates.md)
+- [A reader’s route through Revision 28](uqcf-gem-reader.md)
+- [Start with one receiver and one difference](start-here.md)
+- [How to follow one claim through the archive](how-to-read.md)
+- [Two different meanings of verified](two-ledgers.md)
+- [What does each kind of check establish?](proofs-and-simulations.md)
+- [Where to find the calculations and their controls](packages.md)
+- [A reproducible entry point for researchers](for-researchers.md)
+- [A correction that changed what could be claimed](open-science.md)
+- [How to trace a review across both discussions](scan-log.md)
+- [Which record belongs to which research claim?](identity-lock.md)
+
 ## What this changed for the hypothesis
 
 The current hypothesis asks when a relationship becomes consequential for an actual receiver. The next test needs a process that uses a record produced within the same system. What selects that process and causes it to begin remains open.

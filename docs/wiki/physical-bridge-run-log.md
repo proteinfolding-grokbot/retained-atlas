@@ -1,12 +1,30 @@
 ---
-title: Historical record
+title: "How to read the preserved Draft 28 run"
 ---
 
-# Historical record
+# How to read the preserved Draft 28 run
+
+The October receiver-identification archive preserved three ZIP files, their extracted contents and three job logs from run 39346463757. Its manifest records sizes, hashes and Git blob identities. The review packet records nine reconstruction items and acceptance of the conditional argument.
+
+This is Draft 28 of the receiver investigation. The later December manuscript called Revision 28 has its own evidence register and adoption decision.
+
+## What this changed for the hypothesis
+
+An archived replay establishes which computation was checked. Neither the replay nor acceptance of a bounded argument establishes that a physical receiver must initiate the operation.
+
+## Evidence and scope
+
+- [Pinned study record](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9b2fa15092180409c9b783eec72f813ba1957c0/ResearchHistory/UQCF-GEM/research/physical-bridge/receiver_identification_d28_review/public_evidence/README.md)
+- [Source record](https://github.com/proteinfoldingengine/WetLabEngine/blob/566b9b8d502acbe6b1d959410f2a5eb44739769c/ResearchHistory/UQCF-GEM/research/physical-bridge/constructions/receiver_identification/GPT_DRAFT12_RECORD_CORRESPONDENCE.md)
+- [Eight historical checks reproduced](r28-replay.md)
+
+This is a retrospective reading of selected public evidence. [See the research guide](research-ladder.md) for the sequence and the limits of each result.
+
+---
 
 Historical detail withheld pending source provenance.
 
-This legacy route remains available. The public research index contains verified public repository metadata only.
+This notice covers the remaining legacy wording.
 
 <span id="2026-10-18-receiver_identification-draft-14-frozen-verified-and-gemini-accepted-evening-run"></span>
 <span id="2026-10-18-receiver_identification-draft-14-what-the-receiver-can-actually-read"></span>
