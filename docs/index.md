@@ -62,7 +62,7 @@ lower bound on maximum trace distance
 
 ## Historical discoveries and counterexamples
 
-[Explore the recovered science](wiki/historical-discoveries.md){ .ra-button .ra-primary } · 122 distinct source texts screened; 50 freshly reviewed directly, 72 coordinator-screened historical records (Batch 06 grouped review pending). Pairwise feasibility is not collective feasibility; event attribution, permissible repair, address selection and physical necessity remain distinct. Read the original figures, films, proofs and corrections.
+[Explore the recovered science](wiki/historical-discoveries.md){ .ra-button .ra-primary } · 122 distinct source texts screened; 57 freshly reviewed directly, 65 coordinator-screened historical records (six grouped reviews complete). Pairwise feasibility is not collective feasibility; event attribution, permissible repair, address selection and physical necessity remain distinct. Read the original figures, films, proofs and corrections.
 
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
