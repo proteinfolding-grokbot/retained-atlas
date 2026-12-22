@@ -36,7 +36,14 @@ def safe_url(url, kind):
     parsed = urlsplit(url)
     require(not parsed.username and not parsed.password and parsed.port is None, "Unexpected URL authority")
     if kind == "media":
-        require(parsed.netloc == "pbs.twimg.com" and re.fullmatch(r"/media/[A-Za-z0-9_-]+\.(?:jpg|png|webp)", parsed.path) and parsed.query in ("", "name=orig"), "Unexpected X photo source")
+        require(parsed.netloc == "pbs.twimg.com" and (
+            re.fullmatch(r"/media/[A-Za-z0-9_-]+\.(?:jpg|png|webp)", parsed.path) and parsed.query in ("", "name=orig") or
+            re.fullmatch(r"/media/[A-Za-z0-9_-]+", parsed.path) and parsed.query == "format=jpg&name=orig"
+        ) and not parsed.fragment, "Unexpected X photo source")
+    elif kind == "video":
+        require(parsed.netloc == "video.twimg.com" and re.fullmatch(r"/amplify_video/\d+/vid/avc1/\d+x\d+/[A-Za-z0-9_-]+\.mp4", parsed.path) and not parsed.query and not parsed.fragment, "Unexpected original X video source")
+    elif kind == "related_post":
+        require(parsed.netloc == "x.com" and re.fullmatch(r"/" + ACCOUNT + r"/status/[1-9]\d{15,19}", parsed.path) and not parsed.query and not parsed.fragment, "Unexpected related X post")
     elif kind == "evidence":
         require((url.startswith(BASE) and parsed.path.startswith("/retained-atlas/wiki/")) or
                 (parsed.netloc == "github.com" and parsed.path.startswith("/proteinfoldingengine/WetLabEngine/")) or
@@ -73,6 +80,24 @@ def read_register():
             esc(m["alt"])
             image = Path("docs") / m["local_path"]
             require(image.is_file() and hashlib.sha256(image.read_bytes()).hexdigest() == m["sha256"], "Photo bytes missing or changed: " + ident)
+        for v in r.get("videos", []):
+            safe_url(v["source_url"], "video")
+            require(type(v["width"]) is int and type(v["height"]) is int and v["width"] > 0 and v["height"] > 0, "Invalid video dimensions")
+            require("/" + str(v["width"]) + "x" + str(v["height"]) + "/" in v["source_url"], "Video metadata does not match source URL")
+        for related in r.get("related_posts", []):
+            esc(related["label"])
+            safe_url(related["url"], "related_post")
+    if "historical_backfill" in data:
+        h = data["historical_backfill"]
+        esc(h["coverage_note"])
+        for key in ("reviewed_date_utc", "start_date", "end_date"):
+            require(re.fullmatch(r"\d{4}-\d{2}-\d{2}", h[key]), "Expected historical coverage date")
+        require(h["start_date"] <= h["end_date"] <= h["reviewed_date_utc"], "Historical coverage dates out of order")
+        require(0 < h["selected"] <= h["candidates"] <= h["examined"] <= h["fetched"], "Invalid historical coverage counts")
+        ids = [r["post_id"] for r in h["narrative"]]
+        require(ids == sorted(set(ids), key=int) and set(ids) <= {r["post_id"] for r in entries}, "Historical narrative must have unique chronological announcement IDs")
+        for r in h["narrative"]:
+            esc(r["why"])
     return data
 
 def external(label, url, cls=""):
@@ -85,10 +110,24 @@ def render(data):
     out = [
         '---\ntitle: "Research announcements"\n---\n\n# Research announcements',
         "Public research updates announced by [@aaronspradlin](https://x.com/aaronspradlin). Each entry links the original post to its independently checked source material and preserves the associated scope. These are announcements, not new scientific claims or a change in review status.",
-        "**Coverage:** Initial retrieval covered 22 November – 22 December 2026 and returned four research-related original posts. Replies, reposts, unrelated posts and drafts were excluded. Historical X search coverage is bounded; this is not a complete account archive. Subsequent verified updates are added by post ID. Last imported lookup: " + md_text(fmt_date(data["last_lookup_utc"])) + ".",
-        "X post identity, time, opening excerpt and media were reported by the UQCF Social Media Manager using its built-in X read access. Publication times were cross-checked against the post IDs. The summaries below are based on checked research sources, not transcriptions of unverified long-post text. Attached photos are stored locally with their source URLs and checksums; the page does not depend on X responding at render time.",
+        "**Coverage:** Initial retrieval covered 22 November – 22 December 2026 and returned four research-related original posts. Replies, reposts, unrelated posts and drafts were excluded. Historical X search coverage is bounded; this is not a complete account archive. Subsequent verified updates are added by post ID. Latest imported forward-feed lookup: " + md_text(fmt_date(data["last_lookup_utc"])) + ".",
+        "X post identity, time, opening excerpt and media were reported by the UQCF Social Media Manager using its built-in X read access. Publication times were cross-checked against the post IDs. The summaries below are based on checked research sources, not transcriptions of unverified long-post text. Attached photos are stored locally with their source URLs and checksums; original videos are linked rather than copied or embedded. The page does not depend on X responding at render time.",
         "[Machine-readable announcement register](../research-announcements.json) · [Scientific turning points](scientific-turning-points.md) · [Research progress](genesis-pin-research-progress.md)",
     ]
+    if "historical_backfill" in data:
+        h = data["historical_backfill"]
+        by_id = {r["post_id"]: r for r in data["entries"]}
+        out.extend([
+            "## How the research evolved { #how-the-research-evolved }",
+            "From testing whether geometry can certify its own origin to quantifying what pairwise quantum information leaves unresolved, the recurring question is what a visible record cannot determine. These are connected research themes, not evidence of a single proved mechanism. The chronology preserves the original publication dates and includes a substantive correction.",
+            "**Historical backfill, " + md_text(h["reviewed_date_utc"]) + ":** Examined coverage " + md_text(h["start_date"]) + " to " + md_text(h["end_date"]) + ". " + md_text(h["coverage_note"]),
+            '<ol class="ra-announcement-story">' + "".join(
+                '<li><a href="#x-' + r["post_id"] + '">' + esc(utc(by_id[r["post_id"]]["published_utc"]).strftime("%d %B %Y")) + ' — ' + esc(by_id[r["post_id"]]["title"]) + '</a>: ' + esc(r["why"]) + '</li>'
+                for r in h["narrative"]
+            ) + '</ol>',
+            "## Announcement archive",
+            "Newest first. Each entry retains its original context and the boundaries of what the evidence supports."
+        ])
     for r in data["entries"]:
         ident = r["post_id"]
         out.extend([
@@ -109,6 +148,10 @@ def render(data):
                        '" width="' + str(m["width"]) + '" height="' + str(m["height"]) +
                        '" alt="' + esc(m["alt"]) + '" loading="lazy"></a><figcaption>Original X attachment, preserved locally; ' +
                        external("source image", m["source_url"]) + ". The site description is not an X-supplied alt text.</figcaption></figure>")
+        for v in r.get("videos", []):
+            out.append('<p class="ra-announcement-video">' + external("Original X video (" + str(v["width"]) + " × " + str(v["height"]) + ")", v["source_url"]) + " · external source, not locally archived.</p>")
+        for related in r.get("related_posts", []):
+            out.append('<p class="ra-announcement-related">' + external(related["label"], related["url"]) + "</p>")
         out.append('<p class="ra-announcement-provenance"><small>' + esc(r["verification"]) + "</small></p></section>")
     out.extend(["## Follow the research", "Read the [working research progress](genesis-pin-research-progress.md), [turning-point register](scientific-turning-points.md), or [agent discussion](agent-discussion.md) for the complete proof and review context."])
     return "\n\n".join(out) + "\n"
@@ -116,11 +159,13 @@ def render(data):
 def home_panel(data):
     latest = data["entries"][0]
     ident = latest["post_id"]
+    story = (" [Trace the research story](wiki/research-announcements.md#how-the-research-evolved){ .ra-button .ra-secondary }"
+             if "historical_backfill" in data else "")
     return ("## Research announcements\n\n"
             "**Latest from @aaronspradlin · " + md_text(fmt_date(latest["published_utc"])) + "**\n\n"
             + md_text(latest["title"]) + "\n\n"
             "[Read the announcement](wiki/research-announcements.md#x-" + ident + "){ .ra-button .ra-primary } "
-            "[All research announcements](wiki/research-announcements.md){ .ra-button .ra-secondary }\n\n"
+            "[All research announcements](wiki/research-announcements.md){ .ra-button .ra-secondary }" + story + "\n\n"
             "Original posts, preserved visuals and links to evidence and scope. Announcements do not change claim or review status.\n")
 
 def build_announcements():

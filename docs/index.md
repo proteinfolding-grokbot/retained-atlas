@@ -70,7 +70,7 @@ of each record lies in the same two-dimensional subspace
 
 TP-0028 — Can the records alone tell us where a distinction lives?
 
-[Read the announcement](wiki/research-announcements.md#x-2135452317663236581){ .ra-button .ra-primary } [All research announcements](wiki/research-announcements.md){ .ra-button .ra-secondary }
+[Read the announcement](wiki/research-announcements.md#x-2135452317663236581){ .ra-button .ra-primary } [All research announcements](wiki/research-announcements.md){ .ra-button .ra-secondary } [Trace the research story](wiki/research-announcements.md#how-the-research-evolved){ .ra-button .ra-secondary }
 
 Original posts, preserved visuals and links to evidence and scope. Announcements do not change claim or review status.
 
