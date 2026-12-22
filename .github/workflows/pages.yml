@@ -1,14 +1,20 @@
 name: Deploy wiki to GitHub Pages
 on:
   push: {branches: [main]}
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "17 * * * *"
 permissions: {contents: read}
-concurrency: {group: pages, cancel-in-progress: false}
+concurrency: {group: "${{ github.event_name == 'pull_request' && format('wiki-preflight-{0}', github.event.number) || 'pages' }}", cancel-in-progress: false}
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' ||
+      (github.event_name == 'pull_request' &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       startsWith(github.head_ref, 'bot/wiki-repair-'))
     timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
@@ -33,7 +39,8 @@ jobs:
           python scripts/test_verified_search.py
       - name: Check prior claims, dates and historical status
         env:
-          BEFORE: ${{ github.event.before }}
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          ATLAS_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           base="${BEFORE:-HEAD^}"
           git show "$base:claims/ledger.jsonl" > "$RUNNER_TEMP/base_ledger.jsonl"
@@ -49,10 +56,11 @@ jobs:
       - name: Render every page and check section targets and touch navigation
         run: python scripts/test_rendered_pages.py
       - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with: {path: site}
   deploy:
     needs: build
-    if: success() && needs.build.result == 'success' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && success() && needs.build.result == 'success' && github.ref == 'refs/heads/main'
     permissions: {contents: read, pages: write, id-token: write}
     runs-on: ubuntu-latest
     environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
