@@ -7,20 +7,20 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "1939e4ef6109c0468373cd35d64da8448436e117",
-    "commit": "390ed1d19cd4baed94ade33f378c070f0e295f15",
-    "evidence_commit": "cb1f21fa809b5c18435c42030cb759df22910ed6",
+    "blob": "aa7e1db1c85904854b8c9a087b9820ae35677e4f",
+    "commit": "9f7f0a2c82952e369e839be0dbe8dd3dbd3a1f12",
+    "evidence_commit": "35bb29478638f57a3425494f3f80b3818c258428",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7940041264",
-    "latest_review_integrated_science_commit": "390ed1d19cd4baed94ade33f378c070f0e295f15",
-    "references": 244,
-    "review_scope": "Separate reviews of individual working results through §5.6.46 and §4.35.3. Archive Batch 33 has its own review record, preserved in this manuscript. No whole-copy or empirical review.",
-    "reviewed_manuscript_commit": "edae8f98bd51447dd82614fdfb5fee72adf7e519",
-    "reviewed_through": 244,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7941801135",
+    "latest_review_integrated_science_commit": "9f7f0a2c82952e369e839be0dbe8dd3dbd3a1f12",
+    "references": 245,
+    "review_scope": "Separate reviews of individual working results through §5.6.47 and §4.35.3. Archive Batch 33 has its own review record, preserved in this manuscript. No whole-copy or empirical review.",
+    "reviewed_manuscript_commit": "64af28a9b8a542f802b7007c54ec6c20529a9429",
+    "reviewed_through": 245,
     "revision": 28,
-    "status": "Working manuscript through ref244 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/390ed1d19cd4baed94ade33f378c070f0e295f15/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript through ref245 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9f7f0a2c82952e369e839be0dbe8dd3dbd3a1f12/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "e0dcd96748c2fc9fb5032693cdb5cc793512e009",
       "blob": "783492b1e1894d686bede83ce9851f6271f2614a",
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–244 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–245 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -836,6 +836,20 @@
       "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/390ed1d19cd4baed94ade33f378c070f0e295f15/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5646-does-complete-old-marginal-knowledge-fix-the-missing-pointer-allocation-244",
       "review_status": "Grok reproduced and conditionally supported all five exact-version claim groups without corrections. Two independent reviewer replays and two coordinator replays matched the deposit (230 assertions); four separate complex allocation and cutoff-neighbor controls were corroborated. Reviewer-specific scripts were not deposited.",
       "scope": "Under a common hypothetical finite-QM isometry, exact old channel and the full fixed-population pointer marginal leave the paired weight underdetermined: sharp [0,17/2592], including a nonidentity globally recoverable silent member, versus the unread model 17/4032. One independently given pointer-z mass at a different normalized input population fixes the allocation; with exact other data, error strictly below 1/60 about 1/24 excludes silence. The inspected raw probes normalize to the same 9/14 population; the settled encoding differs. No third source-established reading, native trigger, empirical hit or adoption."
+    },
+    {
+      "reference": 245,
+      "section": "5.6.47",
+      "finding_id": "F16/Q02-R28-INHERITED-RAW-PROBE",
+      "evidence_commit": "35bb29478638f57a3425494f3f80b3818c258428",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/35bb29478638f57a3425494f3f80b3818c258428/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/INHERITED_RAW_PROBE.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7941801135",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1ff8dab5bf102081dacd53151447cf70449e5b4a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/INHERITED_RAW_PROBE_REVIEW.md",
+      "reviewed_manuscript_commit": "64af28a9b8a542f802b7007c54ec6c20529a9429",
+      "working_manuscript_commit": "9f7f0a2c82952e369e839be0dbe8dd3dbd3a1f12",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9f7f0a2c82952e369e839be0dbe8dd3dbd3a1f12/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5647-do-inherited-selected-branches-supply-a-new-raw-calibration-245",
+      "review_status": "Grok reproduced and conditionally supported all five exact-version claim groups. Two reviewer and two coordinator reruns matched 96 assertions. Reviewer reported separate 68+110 exact assertions and symbolic converse; scripts not deposited. Rank-one and projective-limit controls delimit the premises; imported modules were not audited by reviewer.",
+      "scope": "For the supplied full-rank raw plane and archived weak branch at eta=1/2, the exact support remains unchanged iff the ray is x,u,z up to phase. The x,u branch states have derived logical populations 36/41 and 9/29 (not printed by joint.py). With the hypothetical common map and [244] exact remaining calibration, third-reading-only silence thresholds are 9/328 and 9/232. Pre-unread pointer-z mass is zero, not the required calibration; the direct receiver caller applies the unread map to the original input. No native occurrence, physical receiver, empirical hit or adoption."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
