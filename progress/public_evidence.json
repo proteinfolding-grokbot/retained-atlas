@@ -7,20 +7,20 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "d403beb60159c7274370ace2bb9f9578fb431980",
-    "commit": "41b586b865aeadd5a4f0aa72af3b304ebd0a127a",
-    "evidence_commit": "3ee28b4e48eec6550e9ee9c0c5e6430a8fd56411",
+    "blob": "30846149c7f4c3a9d7c76bebe8815ae663766e1c",
+    "commit": "852fbc2f45e09d2cbed7f1042350136874fe01d7",
+    "evidence_commit": "11db75bd6552f3ed41ef31f33a0af659cb6a6a9c",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7943899713",
-    "latest_review_integrated_science_commit": "41b586b865aeadd5a4f0aa72af3b304ebd0a127a",
-    "references": 246,
-    "review_scope": "Separate reviews of individual working results through §5.6.48 and §4.35.3. Archive Batch 33 has its own review record, preserved in this manuscript. No whole-copy or empirical review.",
-    "reviewed_manuscript_commit": "a1469b861ba6c6957e39842ecaff18afa645eea6",
-    "reviewed_through": 246,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7945690579",
+    "latest_review_integrated_science_commit": "852fbc2f45e09d2cbed7f1042350136874fe01d7",
+    "references": 247,
+    "review_scope": "Separate reviews of individual working results through §5.6.49 and §4.35.3. Archive Batch 33 has its own review record, preserved in this manuscript. No whole-copy or empirical review.",
+    "reviewed_manuscript_commit": "d40ae2ba05b24d3adf9e9da0b83b946d2eb17a30",
+    "reviewed_through": 247,
     "revision": 28,
-    "status": "Working manuscript through ref246 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/41b586b865aeadd5a4f0aa72af3b304ebd0a127a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript through ref247 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/852fbc2f45e09d2cbed7f1042350136874fe01d7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "e0dcd96748c2fc9fb5032693cdb5cc793512e009",
       "blob": "783492b1e1894d686bede83ce9851f6271f2614a",
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–246 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–247 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -864,6 +864,20 @@
       "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/41b586b865aeadd5a4f0aa72af3b304ebd0a127a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5648-can-an-inherited-selected-record-constrain-the-unread-paired-consequence-246",
       "review_status": "Grok independently reproduced and conditionally supported the exact evidence; two deposited replays and two coordinator replays match 215 assertions. Reviewer reported 232 extra assertions across four scripts not deposited; coordinator independently checked the normalization, Gram residual and bound. The review confirms separate likelihoods and full posts differ for the sharp family, and a complex generic ray is missed. Source inspected, not archived simulation executed.",
       "scope": "With a supplied common globally recoverable isometry, paired effect and record geometry, exact quiet rays exclude their span S and constrain the unread weight J≥m/||(I−P_S)v||². Source focus product m=17/12096, x,z quiet residual²=2/3; J≥17/8064, half archived N=17/4032. Seven-flag isometry attains this only for the reduced named products and stated old/fixed-a pointer marginals, not separate likelihoods, full posts or every complex generic ray. No physical occurrence, derived receiver or adoption."
+    },
+    {
+      "reference": 247,
+      "section": "5.6.49",
+      "finding_id": "F16/Q02-R28-RECORD-QUADRATURE-TRACE",
+      "evidence_commit": "11db75bd6552f3ed41ef31f33a0af659cb6a6a9c",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/11db75bd6552f3ed41ef31f33a0af659cb6a6a9c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECORD_QUADRATURE_TRACE.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7945690579",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/22a39faf8c61f95d26099c4b3273f2104092325e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECORD_QUADRATURE_TRACE_REVIEW.md",
+      "reviewed_manuscript_commit": "d40ae2ba05b24d3adf9e9da0b83b946d2eb17a30",
+      "working_manuscript_commit": "852fbc2f45e09d2cbed7f1042350136874fe01d7",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/852fbc2f45e09d2cbed7f1042350136874fe01d7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5649-do-the-complex-record-directions-determine-the-unread-paired-weight-247",
+      "review_status": "Grok reproduced and conditionally supported the exact evidence, no correction. Two deposited 423-assertion replays matched; reviewer reports further 205+49 assertions and a third script (count unspecified; separate scripts not deposited). Coordinator corroborated the second hidden imaginary flag and trace arithmetic; archived source read, not executed.",
+      "scope": "For the same supplied common isometry, input, coherent record geometry and paired effect as ref246, the source-implied complex selected-product law on seven quiet and two orthogonal focus rays fixes the unread paired weight J=17/4032 (two contributions of 17/8064). The quiet span has dimension seven, leaving two x,z residual directions with norm squared 2/3. One focus permits half the weight; omitting a complex quiet ray permits hidden surplus. The complex products are analytic source implications, not individually named raw reads or empirical observations. No native trigger, physical receiver, complete map or adoption."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
