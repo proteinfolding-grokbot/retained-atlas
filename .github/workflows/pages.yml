@@ -1,37 +1,60 @@
 name: Deploy wiki to GitHub Pages
 on:
-  push: {branches: [main]}
+  push: {branches: [bot/verify-every-publication-20261221]}
   workflow_dispatch:
   schedule:
     - cron: "17 * * * *"
-permissions: {contents: read, pages: write, id-token: write}
-concurrency: {group: pages, cancel-in-progress: false}
+permissions: {contents: read}
+concurrency: {group: pages-negative-control, cancel-in-progress: false}
 jobs:
   build:
+    if: github.ref == 'refs/heads/bot/verify-every-publication-20261221'
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 0}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install "mkdocs-material" "mkdocs<2"
+      - run: pip install "mkdocs-material" "mkdocs<2" beautifulsoup4 lxml playwright
       - run: python scripts/build_machine_files.py
-      - run: mkdocs build
+      - run: mkdocs build --strict
       - name: Verify crawler and usage signals before publication
         run: |
           mkdir -p site/.well-known
           cp docs/tdmrep.json site/.well-known/tdmrep.json
           python scripts/check_usage_signals.py
+      - name: Check discussion, explorer, verified search and embedded navigation
+        run: |
+          python scripts/test_discussion_search.py
+          node scripts/test_discussion_excerpts.cjs
+          node scripts/test_archive_coverage.cjs
+          node scripts/test_embedded_links.cjs
+          python scripts/test_verified_search.py
+      - name: Check prior claims, dates and historical status
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="${BEFORE:-HEAD^}"
+          git show "$base:claims/ledger.jsonl" > "$RUNNER_TEMP/base_ledger.jsonl"
+          python scripts/claim_guard.py "$RUNNER_TEMP/base_ledger.jsonl"
+          python scripts/verify_release_retirements.py
       - name: Build complete public discussion search index
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/build_discussion_search.py --output site/data/agent-discussion-search.json
-      - uses: actions/upload-pages-artifact@v3
-        with: {path: site}
+        run: python scripts/build_discussion_search.py --require-fresh --output site/data/agent-discussion-search.json
+      # Check the final directory. Never rebuild or change it after verification.
+      - name: Verify internal destinations and resources
+        run: python scripts/check_links.py
+      - name: Simulate a blank article in the disposable build only
+        run: echo '<style>article {display:none !important}</style>' >> site/wiki/packages/index.html
+      - name: Render every page and check section targets and touch navigation
+        run: python scripts/test_rendered_pages.py
+      - name: Publication boundary (test only)
+        run: echo 'Unexpected success'
   deploy:
     needs: build
+    if: success() && needs.build.result == 'success'
     runs-on: ubuntu-latest
-    environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
     steps:
-      - id: d
-        uses: actions/deploy-pages@v4
+      - run: echo 'Dry run only'
