@@ -41,7 +41,7 @@ A nonzero comparison is derived without assuming an output signal; this is a dir
 
 *Conditional mathematics · independent scientific review pending.*
 
-[Explore all 19 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0015){ .ra-button .ra-secondary }
+[Explore all 27 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0015){ .ra-button .ra-secondary }
 
 </div>
 
@@ -55,7 +55,7 @@ lower bound on maximum trace distance
 
 </div>
 
-[Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
+[Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
 
 </div>
 <!-- scientific-turning-points:end -->

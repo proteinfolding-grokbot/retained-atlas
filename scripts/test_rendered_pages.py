@@ -130,4 +130,23 @@ with sync_playwright() as driver:
         assert explorer.locator('ol li').count() == 1
         assert filename in explorer.locator('ol li').inner_text()
     print('Participation controls and source review scopes passed')
+    # Check each card against its source, including the review boundary and evidence.
+    tp = json.loads(Path('progress/turning_points.json').read_text())
+    assert json.loads((SITE / 'scientific-turning-points.json').read_text()) == tp
+    frame.goto(BASE+'wiki/scientific-turning-points/')
+    frame.locator('.ra-tp-nav a[href="#tp-area-3"]').tap()
+    frame.wait_for_url('**/wiki/scientific-turning-points/#tp-area-3')
+    cards = frame.locator('article.ra-tp-card')
+    assert cards.count() == len(tp['entries'])
+    for row in tp['entries']:
+        card = frame.locator('article#'+row['id'].lower())
+        assert card.count() == 1 and card.is_visible(), row['id']
+        for selector, field in [('h3','title'), ('.ra-tp-result','result'), ('.ra-tp-review','independent_review')]:
+            part = card.locator(selector)
+            assert part.is_visible() and row[field] in part.text_content(), row['id']
+        urls = card.locator('.ra-tp-sources a').evaluate_all('(links) => links.map(a => a.href)')
+        assert all(s['url'] in urls for s in row['sources']), row['id']
+        assert all(url in urls for url in row.get('review_links',[])), row['id']
+    assert not problems, problems[:5]
+    print(f"Verified {cards.count()} visible turning points, evidence links and review labels")
     browser.close()
