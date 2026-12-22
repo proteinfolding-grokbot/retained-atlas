@@ -7,20 +7,20 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "818551e35e42d75f36373a66b77942f5c20533ad",
-    "commit": "9bfe1935b3d7621bf240796d0d3aec0404ad7ff4",
-    "evidence_commit": "46e0a008140988e9fc38fb70cdf5114631a6ab9c",
+    "blob": "050f1162d67136421e22a399dee98e5b51f3ea26",
+    "commit": "c4cc670416e8028ec230feed772461c9e44ce352",
+    "evidence_commit": "93b71374cb38f10094f44f30aa249cc55e926f88",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7938071478",
-    "latest_review_integrated_science_commit": "9bfe1935b3d7621bf240796d0d3aec0404ad7ff4",
-    "references": 242,
-    "review_scope": "Separate reviews of individual working results through §5.6.44 and §4.35.3. The archive has its own review record. No whole-copy or empirical review.",
-    "reviewed_manuscript_commit": "bec10dded21f8999d7e2e62245a31f5b563a24f8",
-    "reviewed_through": 242,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7938727882",
+    "latest_review_integrated_science_commit": "c4cc670416e8028ec230feed772461c9e44ce352",
+    "references": 243,
+    "review_scope": "Separate reviews of individual working results through §5.6.45 and §4.35.3. Archive Batch 33 has its own review record, preserved in this manuscript. No whole-copy or empirical review.",
+    "reviewed_manuscript_commit": "e6bf5dbc9ace2b08971beedf6765dd0194f13ee2",
+    "reviewed_through": 243,
     "revision": 28,
-    "status": "Working manuscript through ref242 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9bfe1935b3d7621bf240796d0d3aec0404ad7ff4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript through ref243 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c4cc670416e8028ec230feed772461c9e44ce352/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "e0dcd96748c2fc9fb5032693cdb5cc793512e009",
       "blob": "783492b1e1894d686bede83ce9851f6271f2614a",
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–242 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–243 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -808,6 +808,20 @@
       "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9bfe1935b3d7621bf240796d0d3aec0404ad7ff4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5644-can-internal-distinctions-exclude-proportional-participation-242",
       "review_status": "Grok reproduced and conditionally supported the result under the stated assumptions. Additional coordinator checks attained the two counts in separate examples and confirmed that rank two and a constant reading alone are insufficient.",
       "scope": "Every positive proportional copy of the certified effect in [238] keeps all normalized internal states and gives the same reading across inputs. For the original certified effect, each archived state has an unnormalized self-overlap more than 0.0459 above its overlap with any other. Each nonproportional positive part distinguishes at least three of six pairs in either four-state set. Counting that part and its complement separately reduces the summed trace distance for at least five pairs. The proof leaves open what would make any such part contribute physically."
+    },
+    {
+      "reference": 243,
+      "section": "5.6.45",
+      "finding_id": "F16/Q02-R28-RAW-MARGINAL-IDENTIFIABILITY",
+      "evidence_commit": "93b71374cb38f10094f44f30aa249cc55e926f88",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/93b71374cb38f10094f44f30aa249cc55e926f88/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RAW_MARGINAL_IDENTIFIABILITY.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7938727882",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/947ffaede0a8ea1cb87ace1f210f4398668d5ab6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RAW_MARGINAL_IDENTIFIABILITY_REVIEW.md",
+      "reviewed_manuscript_commit": "e6bf5dbc9ace2b08971beedf6765dd0194f13ee2",
+      "working_manuscript_commit": "c4cc670416e8028ec230feed772461c9e44ce352",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c4cc670416e8028ec230feed772461c9e44ce352/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5645-can-the-complete-raw-marginals-certify-the-joint-closure-243",
+      "review_status": "Grok reproduced and conditionally supported six claim groups at the exact frozen evidence and reviewed manuscript. Two coordinator replays matched the 86-assertion output, and 62 corroboration assertions check controls and the source-coordinate qualification. Reviewer-specific scripts were not deposited.",
+      "scope": "For the fixed raw encoding and common hypothetical global isometry, both complete local marginals can match the unread model for every fixed-population prior while the paired effect has zero weight instead of 17/4032. A third real mixed probe with different population, independently calibrating two old tag overlaps and pointer mass, forces pure old columns and J=dq(17/108). One old tag and three pointer masses give a nonsharp robust positive certificate under the specified six-scalar error bound. The existing two normalized raw priors both have d=9/14 even though their preselection inputs differ. No independent third calibration, native trigger, physical hit or adoption is established."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
