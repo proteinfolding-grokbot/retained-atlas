@@ -10,8 +10,8 @@
     "blob": "c209682ea534cb0ddc9588cf397395ed3689e077",
     "commit": "0f972efc7188a8b355bcae4744e6bb8e7f5cf724",
     "evidence_commit": "f603f1531e2877c80d7876a66830465ee9270823",
-    "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch28/GROK_REVIEW_RAW.md",
-    "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7933694254",
+    "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ae072bb1f8c094ebfa788fa824a21f8d9a7bbde6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch29/GROK_REVIEW_RAW.md",
+    "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934384450",
     "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934262932",
     "latest_review_integrated_science_commit": "0f972efc7188a8b355bcae4744e6bb8e7f5cf724",
     "references": 236,
@@ -22,22 +22,22 @@
     "status": "Working manuscript through ref236 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
     "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0f972efc7188a8b355bcae4744e6bb8e7f5cf724/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
-      "commit": "bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89",
-      "blob": "59d862db68d2d8a981b642e3ead61bb3ad0e8a67",
-      "references": 236,
-      "reviewed_through": 232,
-      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
-      "status": "Batch 28 exact archive disposition; Batch 29 screening and historical hypothesis trace; fresh challenge pending; separate scoped science index ref232"
+      "commit": "ae072bb1f8c094ebfa788fa824a21f8d9a7bbde6",
+      "blob": "8e7feec61c9b49609ab4d219ea94e306f2f6b715",
+      "references": 237,
+      "reviewed_through": 236,
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ae072bb1f8c094ebfa788fa824a21f8d9a7bbde6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+      "status": "Batch 29 conditional verdict and interpretive assessment integrated. Batch 30 awaits independent challenge. Scientific references have separate review status."
     },
-    "pending_archive_review_29": {
-      "batch": 29,
-      "packet": "https://github.com/proteinfoldingengine/WetLabEngine/pull/481",
-      "request": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7933937225",
-      "status": "Coordinator-screened; grouped independent challenge submitted",
-      "commit": "bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89",
-      "references": 236,
-      "reviewed_through": 232,
-      "pattern_trace": "https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/RECURRING_PATTERNS.md"
+    "pending_archive_review_30": {
+      "batch": 30,
+      "packet": "https://github.com/proteinfoldingengine/WetLabEngine/pull/482",
+      "request": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934579585",
+      "status": "Coordinator screened. Independent review pending.",
+      "commit": "ae072bb1f8c094ebfa788fa824a21f8d9a7bbde6",
+      "references": 237,
+      "reviewed_through": 236,
+      "pattern_trace": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ae072bb1f8c094ebfa788fa824a21f8d9a7bbde6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/RECURRING_PATTERNS.md"
     }
   },
   "heads": [
