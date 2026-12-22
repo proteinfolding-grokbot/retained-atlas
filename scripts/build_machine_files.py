@@ -16,6 +16,8 @@ e=json.loads(P('progress/public_evidence.json').read_text())
 # Preserve the original coverage inventory and earlier scoped review entries.
 working=e['current_working_manuscript']
 working_reference_count=working['references']
+working_paper_link=f"[Working paper · {working_reference_count} references]({working['url']})"
+working_thesis_url=working['url'].rsplit('/',1)[0]+'/README.md'
 coverage=json.loads(P('docs/research-coverage.json').read_text())
 for ext in sorted(e['reviewed_extensions'],key=lambda x:x['reference']):
  n=ext['reference']
@@ -194,7 +196,7 @@ if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f60
 
 **[§5.6.58 · What two complete records determine](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5658-can-two-complete-visible-records-recover-their-own-common-structure-256)** (working reference 256). The unique two-dimensional block has weight 1/24 in both model records. Normalization recovers both inputs up to one common change of basis. A different physical assignment preserves the abstract pair and individual marginals but permits zero paired probability. The assertion about every nonzero contribution requires positivity of both parts throughout the segment under the same mixing weights. [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f51aa2c93f765522b6cf2aafb657c7d55a50eee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TP-0028/README.md) · [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/0421b6c60ce03f6a3fffd2689a7543b67a360b1c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TP-0028/REVIEW.md).
 
-[Working paper · 256 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · Outside the adopted 189-entry edition. [§5.6.3 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Batch 08 grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901369652). Not a whole-copy review.
+'''+working_paper_link+''' · Outside the adopted 189-entry edition. [§5.6.3 exact review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Batch 08 grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901369652). Not a whole-copy review.
 
 [33 studies compared with Revision 28](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/r28-followups/) · [Frozen 33-study manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/3bced78061c4d951b430938ee9088643ba49b7cb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Grok’s independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896874252)
 
@@ -461,7 +463,7 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 </div>
 <!-- scientific-turning-points:end -->
 """
-working_thesis = '**[Working thesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)** · In this finite quantum model, the relationships between two complete records determine an internal division of their shared space and two tests that distinguish the records. The same relationships leave open which physical subsystem, if any, must respond.'
+working_thesis = f'**[Working thesis]({working_thesis_url})** · In this finite quantum model, the relationships between two complete records determine an internal division of their shared space and two tests that distinguish the records. The same relationships leave open which physical subsystem, if any, must respond.'
 working_links = f"[Working paper · {working_reference_count} references]({working['url']}) · [Thesis and scope]({working['url']}#1-thesis-scope-and-the-problem-of-initiation) · [Next tests]({working['url']}#6-next-decisive-tests-and-reproducibility). The adopted edition contains 189 references."
 home=f'''<div class="ra-home-hero" markdown="1">
 
@@ -1000,4 +1002,10 @@ for k in ['c01-clocks','c09-retrieve']:put('docs/llms/'+k+'.txt',common)
 pj('docs/tools.json',{'name':'retained-atlas','scientific_breakthrough':False,'scope':'Static public metadata and scoped public-source archives','freshness':line,'resources':[{'name':v,'url':BASE+k} for k,v in surfaces.items()]})
 pj('docs/cantos.json',{'scientific_breakthrough':False,'freshness':line,'cantos':[BASE+'llms/c01-clocks.txt',BASE+'llms/c09-retrieve.txt']})
 put('docs/data/llms-site.txt',common)
+# Regression guard: current navigation and machine entry points must use the one
+# source-checked working manuscript, without replacing historical review links.
+for nav in ('docs/index.md','docs/wiki/index.md','docs/wiki/genesis-pin-research-progress.md','docs/llms.txt','docs/llms-small.txt','docs/llms-full.txt','docs/data/llms-site.txt'):
+    assert working_paper_link in P(nav).read_text(encoding='utf-8'), 'current working manuscript navigation missing: '+nav
+for nav in ('docs/index.md','docs/wiki/genesis-pin-research-progress.md'):
+    assert working_thesis_url in P(nav).read_text(encoding='utf-8'), 'current working thesis navigation missing: '+nav
 print(f'Generated safe public metadata: {len(progress)} progress IDs; {len(events)} communication IDs; {len(ledger)} claims; {len(tp["entries"])} turning points.')
