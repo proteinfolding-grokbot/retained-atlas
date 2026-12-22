@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
+      - '.github/workflows/pages.yml'
       - 'scripts/test_rendered_pages.py'
       - 'scripts/source_views.py'
       - 'scripts/progress_anchors.py'
