@@ -18,7 +18,7 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
 
-[Research progress](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
+[Understand the discovery](wiki/tp-0028.md){ .ra-button .ra-primary } [Challenge the mathematics](wiki/scientific-turning-points.md#tp-0028){ .ra-button .ra-secondary } [Follow the research](wiki/genesis-pin-research-progress.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
 
 <div class="ra-boundary" markdown="1">
 
@@ -63,6 +63,17 @@ of each record lies in the same two-dimensional subspace
 
 </div>
 <!-- scientific-turning-points:end -->
+
+## Research announcements
+
+**Latest from @aaronspradlin · 22 December 2026 · 19:08 UTC**
+
+TP-0028 — Can the records alone tell us where a distinction lives?
+
+[Read the announcement](wiki/research-announcements.md#x-2135452317663236581){ .ra-button .ra-primary } [All research announcements](wiki/research-announcements.md){ .ra-button .ra-secondary }
+
+Original posts, preserved visuals and links to evidence and scope. Announcements do not change claim or review status.
+
 
 ## Historical discoveries and counterexamples
 

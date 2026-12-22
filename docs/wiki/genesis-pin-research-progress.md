@@ -14,6 +14,8 @@ scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Eve
 
 [Working paper · 256 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Thesis and scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#1-thesis-scope-and-the-problem-of-initiation) · [Next tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#6-next-decisive-tests-and-reproducibility). The adopted edition contains 189 references.
 
+[Research announcements](research-announcements.md) · Public X posts, original figures and their scientific sources. The announcement index does not alter review status.
+
 **[TP-0028 · What two records determine](scientific-turning-points.md#tp-0028)** · The same subspace holds 1/24 of each record. Normalizing within it recovers the two inputs. The proposed receiver can still be silent. [Explore the probabilities and the counterexample](tp-0028.md).
 
 [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552) reproduced and conditionally supported the mathematical result for this model. The next question is whether a relationship already present excludes every silent assignment without specifying the receiver.

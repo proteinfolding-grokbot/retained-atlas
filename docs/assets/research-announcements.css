@@ -1,0 +1,6 @@
+.md-typeset .ra-announcement { border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: 1.2rem; margin-bottom: 1.2rem; }
+.md-typeset .ra-announcement-date, .md-typeset .ra-announcement-provenance { color: var(--md-default-fg-color--light); }
+.md-typeset .ra-announcement-figure { margin: 1rem auto; max-width: 35rem; }
+.md-typeset .ra-announcement-figure img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 0.35rem; }
+.md-typeset .ra-announcement-figure figcaption { max-width: none; font-size: 0.75em; }
+.md-typeset .ra-announcement-actions a { white-space: normal; }
