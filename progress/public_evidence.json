@@ -7,19 +7,19 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "142606019e93d11f52899e19a789604cab44600a",
-    "commit": "9edf772f2afc7c15bfdfdc1f33f28096ce16ca37",
-    "evidence_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee",
+    "blob": "7917642296ce5ccb0f763712283cf2714c268564",
+    "commit": "5323f4e9f0f44cac4163646c56809e892d3d8c0b",
+    "evidence_commit": "b904b165659474b28e0858d14eead555f405b352",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962708738",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552",
-    "latest_review_integrated_science_commit": "6b3607564c0bc72ee63d58a1e957a3c33d7498ed",
-    "references": 256,
-    "review_scope": "Individual reviews through §5.6.58 and §4.35.3. The TP-0028 review covers the frozen mathematical packet. The later editorial text and the working paper as a whole have separate status. Archive reviews are tracked separately.",
-    "reviewed_through": 256,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7964963206",
+    "latest_review_integrated_science_commit": "0a912d2a167c7aa541a1585c43c40c85c7c3268c",
+    "references": 257,
+    "review_scope": "Individual reviews through §5.6.59 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
+    "reviewed_through": 257,
     "revision": 28,
-    "status": "Working manuscript with 256 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript with 257 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/5323f4e9f0f44cac4163646c56809e892d3d8c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "9edf772f2afc7c15bfdfdc1f33f28096ce16ca37",
       "blob": "142606019e93d11f52899e19a789604cab44600a",
@@ -29,7 +29,7 @@
       "status": "Batch 37 independent verdict integrated. The numbered science register is maintained separately."
     },
     "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/review-status.json",
-    "reviewed_packet_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee"
+    "reviewed_packet_commit": "b904b165659474b28e0858d14eead555f405b352"
   },
   "heads": [
     {
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–256 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–257 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -1004,6 +1004,20 @@
       "reviewed_packet_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee",
       "review_status": "Grok reproduced and conditionally supported the frozen evidence. Exact checks cover the split, input recovery and endpoint tests. The alternative factorization was checked exactly at the Gram-matrix level and numerically for the labeled subsystems.",
       "scope": "Two exact visible states in one coordinate space recover both inputs from a common block of weight 1/24. The result for every nonzero contribution requires positivity of both parts over the full segment with shared weights. A change of physical factorization preserves the abstract pair and separate marginals but permits zero paired probability. No receiver, interaction or experimental observation follows."
+    },
+    {
+      "reference": 257,
+      "section": "5.6.59",
+      "evidence_commit": "b904b165659474b28e0858d14eead555f405b352",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/b904b165659474b28e0858d14eead555f405b352/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TWO_VISIBLE_NO_TAG.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7964963206",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/fe94571a738274a0a27e424a1bb27b7fe383f823/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TWO_VISIBLE_NO_TAG_REVIEW.md",
+      "working_manuscript_commit": "5323f4e9f0f44cac4163646c56809e892d3d8c0b",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/5323f4e9f0f44cac4163646c56809e892d3d8c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5659-can-two-fixed-visible-records-remove-the-named-old-tag-premise-257",
+      "finding_id": "F16/Q02-R28-TWO-VISIBLE-NO-TAG · What two fixed visible records require",
+      "reviewed_packet_commit": "b904b165659474b28e0858d14eead555f405b352",
+      "review_status": "Grok reproduced and conditionally supported the frozen packet and reviewed manuscript 7c56e48a; repeated 170-assertion replay and reported separate exact checks. Coordinator independently corroborated strictness in a 35-assertion reconstruction. Two provenance corrections are recorded in the working manuscript.",
+      "scope": "With the same full-rank source, fixed physical RO cut and diagnostic, common global isometry and both distinct faithful complete visible states supplied, the logical partial trace is preserved for the positive span and J=h B00/24+7S/4, forcing J≥17/4032 on the inherited segment. No named pure old-tag alignment is needed; a strict witness has no pure old marginal on any nonzero ray. Identity remains admissible. No native physical partition, receiver, or occurrence is derived."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
