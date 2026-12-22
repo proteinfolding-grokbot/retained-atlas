@@ -73,7 +73,13 @@
   {name:'archive-batch37',batch:37,base:'c8d4ea76b4797147b1bd637a1f875f38ade870ce',
    screen:[3283,3284,3285,3286,3287,3288,3289,3290,3291,3292,3293,3294,3295,3296,3297,3298,3299,3300,3301,3302,3303,3304,3305,3306,3307]},
   {name:'archive-batch37-review',batch:37,promote:[3286,3287,3294,3298,3299,3303],
-   review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962708738',screening:'248bfa0db122c17e8787551ddde27da9d348ae8e'}
+   review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962708738',screening:'248bfa0db122c17e8787551ddde27da9d348ae8e'},
+  {"name":"archive-batch38","batch":38,"screen":[3320,3321,3336,3337,3338,3339,3341,3342,3343,3344,3345,3346,3347,3348,3349,3362,3363,3364,3365,3366,3367,3368,3369,3370,3371,3372,3373,3374,3375,3376,3377,3378,3379,3380,3387,3388,3389,3396,3397,3398,3399,3424,3425,3426,3427,3428,3440,3441,3449,3450,3452,3453,3454,3455,3456,3457,3459,3460,3461,3462,3463,3464,3465,3466,3475,3476,3477,3478,3479],"base":"b1028b9db796321ebc8c286ced0f2392fa6a4a3d"},
+  {"name":"archive-batch38-review","batch":38,"promote":[3337,3375,3380,3399,3425,3449,3466],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970821212","screening":"009b21c4c78e5dee991028f6bae3599d8cdf2268"},
+  {"name":"archive-batch39","batch":39,"screen":[3308,3309,3311,3312,3314,3315,3316,3317,3318,3322,3323,3324,3325,3326,3327,3328,3329,3330,3331,3332,3333,3334,3350,3351,3352,3353,3354,3356,3357,3358,3359,3360,3381,3382,3383,3384,3385,3386,3390,3391,3392,3393,3394,3395,3400,3401,3402,3403,3404,3405,3406,3407,3408,3409,3410,3411,3413,3414,3415,3416,3417,3418,3419,3420,3421,3422,3423,3429,3430,3431,3432,3433,3434,3435,3436,3437,3438,3439,3442,3443,3444,3445,3446,3447,3448,3467,3468,3469,3470,3471,3472,3473,3474,3480,3481,3482],"base":"6068dac06a5b5a46932f65c56ed8cf7ae7595715"},
+  {"name":"archive-batch39-review","batch":39,"promote":[3317,3327,3331,3352,3356,3423],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970821212","screening":"d5303dd8cd85ffb47a76cf9cc27d80ef6d3a4840"},
+  {"name":"archive-batch40","batch":40,"screen":[3483,3484,3485,3486,3487,3488,3489,3490,3491,3492,3493,3494,3495,3505,3506,3507,3508,3509,3510,3511,3512,3513,3514,3515,3516,3517,3518,3519,3520,3521,3522,3523,3524,3525,3526,3527,3528,3529,3538,3539,3540,3541,3542,3543,3544,3545,3546,3547,3548,3549,3550,3551,3552,3553,3554,3555,3556,3557,3558,3559,3560,3561,3562,3563,3564,3565,3566,3568,3569,3571,3572,3573,3575,3576,3577,3578],"base":"6ceeac0b198045a85396c14576035402dd2b079c"},
+  {"name":"archive-batch40-review","batch":40,"promote":[3488,3550,3553,3557,3558,3559,3560,3561,3562,3563,3564,3565],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970980111","screening":"b2990e8857f510d8ffe12bab67710ee7f9b6e28d"}
  ]
  function applyStage(q,byBlob,stage,receipt){
   const screen=new Set(stage.screen),promote=new Set(stage.promote)
@@ -84,7 +90,8 @@
   for(const change of receipt.changes){
    if(!Array.isArray(change)||change.length!==4)throw Error('invalid source entry')
    const [row,blob,prior,current]=change,group=byBlob.get(blob)
-   if(!group||group[1].length!==1||group[1][0]!==row||group[3]!==prior)
+   const expectedRows=row===3491?[2852,2857,2861,2865,3491]:[row]
+   if(!group||JSON.stringify(group[1])!==JSON.stringify(expectedRows)||group[3]!==prior)
     throw Error('source mismatch')
    const screening=prior==='unread'&&current==='screened_historical'&&screen.delete(row)
    const reviewed=prior==='screened_historical'&&current==='review_supported'&&promote.delete(row)

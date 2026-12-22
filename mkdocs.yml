@@ -20,6 +20,8 @@ extra_css:
   - assets/triangle35.css
   - assets/copy36.css
   - assets/readings37.css
+  - assets/loop38.css
+  - assets/contributions40.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
   - assets/embedded-links.js
@@ -30,6 +32,8 @@ extra_javascript:
   - assets/triangle35.js
   - assets/copy36.js
   - assets/readings37.js
+  - assets/loop38.js
+  - assets/contributions40.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js

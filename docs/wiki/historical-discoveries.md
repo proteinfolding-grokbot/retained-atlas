@@ -4,13 +4,109 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 37 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 40 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 817 / 3,258 | 235 | 582 | 2,441 |
+| 1,058 / 3,258 | 260 | 798 | 2,200 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 37 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 40 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Which contribution survives the total?
+
+Imagine three children A, B and C under one parent. A view records a selection of those children. We want to know how many views together cover all three. If two covers need the same number of views, can we tell which backup each one relies on?
+
+<section id="contributions40" aria-label="Compare two retained covers" hidden>
+  <div class="c40-pick" role="group" aria-label="Choose an example">
+    <button type="button" data-case="split">Same count, different contributions</button>
+    <button type="button" data-case="hidden">A change both readings miss</button>
+  </div>
+  <p data-setup></p>
+  <div data-pair></div>
+  <p class="c40-out" aria-live="polite" data-conclusion></p>
+  <button class="c40-reset" type="button" data-reset>Reset example</button>
+</section>
+
+Remove A in one cover and B in the other. Both need two views. The separate contributions are **(1, 0)** and **(0, 1)**. In the second example an unchanged full view always does the job. Then even the separate contributions miss a change in the other view.
+
+The [v16.32 test](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/corrections.md) stored parent totals twice. Reconstructing the intended contributions separated [12 groups in 12 intervals](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/split40.json). Nine became fully distinguishable. The [three-vertex counterexample](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.32-retained-state-reconstruction/PROOFS.md) still works. In the wider study, 98 groups had more than one minimal cover. In 91 of them the alternatives survived even after allowing the stated tree symmetries.
+
+These results explain why the way we summarize a relationship matters. They leave open what would require a transformation to occur. [Read the 80-source register](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/README.md) · [Check the calculations](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/REPLAY.md)
+
+## What survives the third circuit?
+
+[Explore the two loops](../assets/third-circuit39.html){ .ra-button .ra-primary }
+
+At an [archived crossing](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/polar-boundary-obstruction/RESULTS.md) the quantum state stayed positive, but one pair lost a direction needed to define its full orientation. The original study located this crossing inside a specified interval. The recovery calculation proves uniqueness over the full range of nonnegative strengths for the archived convention and every mixture between the two specified trace-one reconstructions.
+
+On the surviving plane, [the archived loop](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/support-loop-composition/RESULTS.md) preserved two independent directions at full length on the first circuit, one on the second and none on the third. The third circuit still transmitted two independent directions at reduced lengths. A loss in length alone cannot establish information erasure.
+
+The [plane compatibility theorem](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/oriented-composition-compatibility/RESULTS.md) predicts the second circuit's length factors. The two illustrative loops keep the same planes but differ by a quarter turn within one plane. The longer radius on circuit three is 1 in the aligned example and 0.6 in the other. A directional observation could distinguish the maps earlier.
+
+A [separate qubit requirement](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/cptp-support-completion/RESULTS.md) sharpens the distinction. A physical qubit channel that acts isometrically as specified on a whole plane must preserve the third axis through its proper completion. A demand for [exact erasure](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/cptp-erasure-cost/RESULTS.md) instead requires a change of at least one half in operator norm for this target. Neither conditional result supplies the reason an operation occurs.
+
+## When does a loop miss a difference?
+
+Two three-qubit states agree on each site and pair and have the same overall spectrum. A three-site term has opposite signs. Apply the same quantum channel to both. Which reading can tell them apart?
+
+The first reading measures a pair. The second is the **loop trace**, a number that summarizes the net rotation after following the three pair orientations around a triangle. Opposite angles give the same trace. Try **No shared term**, then **Shared term**.
+
+<div id="loop38" hidden>
+  <header><span>THREE QUBITS</span><span>Strength u = ln 2</span></header>
+  <div class="l38input" role="group" aria-label="Choose the common pair terms">
+    <button type="button" data-plan="shared">Shared term</button>
+    <button type="button" data-plan="none">No shared term</button>
+    <button type="button" data-plan="fixed">Fixed measurement</button>
+  </div>
+  <p data-description></p>
+  <label>Cross coefficient λ <output data-lambda></output>
+    <input type="range" min="-100" max="100" step="1" value="100" aria-label="Cross coefficient lambda">
+  </label>
+  <div class="l38arms">
+    <button type="button" data-arm="-100">Reverse sign</button>
+    <button type="button" data-arm="0">No cross term</button>
+    <button type="button" data-arm="100">Positive sign</button>
+  </div>
+  <div class="l38legend"><b>Hidden input</b><span>● Plus</span><span>◆ Minus</span></div>
+  <div class="l38plot" data-pair><strong>Pair reading ⟨IYZ⟩</strong><div data-values></div>
+    <div class="l38line" aria-hidden="true"><i></i><i></i></div><small><span>−0.050</span><span>+0.075</span></small>
+  </div>
+  <div class="l38plot" data-trace><strong>Loop trace</strong><div data-values></div>
+    <div class="l38line" aria-hidden="true"><i></i><i></i></div><small><span data-lo></span><span data-hi></span></small>
+  </div>
+  <output data-result aria-live="polite"></output>
+</div>
+
+### What the two readings reveal
+
+- With **no shared term**, the pair gives opposite answers for nonzero cross coefficient. The loop rotations are opposite, so their traces agree.
+- With the **shared term**, the pair contribution common to both inputs shifts the angles. At the positive endpoint the loop traces are 2.6 and 3. Reversing the cross coefficient swaps those values. The individual component rates in the chosen basis stay fixed.
+- With **fixed measurement**, the first edge changes. All eight probabilities of a joint Z, Z, X measurement stay fixed across the slider, yet the loop traces at the positive endpoint are 0.8 and 1.
+
+The controls use a reconstruction based on the [archived channel](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source-component-interference/DERIVATION.md). No trials are discarded. The [historical test](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source-component-interference/RESULTS.md) used other inputs. One of its 240 finite settings lost the required orientation despite a positive quantum state. The [v15.82 follow-up](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/polar-boundary-obstruction/RESULTS.md) located a crossing near strength 0.7582174003 within a fixed interval. The recovery proof establishes uniqueness for all nonnegative strengths on the reconstructed path. The threshold for rejecting a nearly singular matrix is a separate issue. That failed test stands.
+
+<section id="crossing38" hidden>
+  <b>Where does the orientation fail?</b>
+  <p>Candidate 46 · Pair 0–1 · Fixed coefficient −1</p>
+  <label>Source strength <output data-strength></output>
+    <input type="range" min="4000" max="8000" step="1" value="8000" aria-label="Source strength for candidate 46">
+  </label>
+  <div class="cross-track" aria-hidden="true"><span></span></div>
+  <div class="cross-legend"><span>0.4 · Proper</span><span>0.8 · Improper</span></div>
+  <output data-determinant aria-live="polite"></output>
+  <div class="cross-buttons">
+    <button type="button" data-point="4000">Earlier sample</button>
+    <button type="button" data-point="root">At the crossing</button>
+    <button type="button" data-point="8000">Failed sample</button>
+  </div>
+  <small>Colors show the determinant sign. The original test also excluded nearly singular matrices. The quantum state remains positive across this whole interval.</small>
+</section>
+
+### Why the original rotation signal disappeared
+
+In a separate construction each pair matrix factors into a rotation and a positive stretch. The hidden contribution changes all three stretches. Throughout the tested range every rotation stays fixed. An [early calculation](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source-vector-field-null/RESULTS.md) seemed to show a turn. The first high-precision check [discarded imaginary components](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/highprecision-identity-audit/RESULTS.md). The [repaired check](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/complex-highprecision-repair/RESULTS.md) showed that subtracting nearly equal numbers and dividing by a small step had amplified roundoff.
+
+These examples use supplied operations. Neither explains why a transformation must begin. [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970821212) covered 7 of 69 new texts in full. The other 62 retain coordinator screening. [Evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch38/README.md).
 
 ## What can a local reading preserve?
 
@@ -579,7 +675,13 @@ The next historical sequence narrows the assumptions separating an informational
 
 **Batch 37 independent review.** [Grok](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962708738) read six primary texts in full and conditionally supported both deductions. It independently reproduced the 37,677 graph cases and tested the three-qubit calculation at additional strengths. The pair states match initially and can differ under the filter even while the computational-basis probabilities agree. The [annotation on row 3303](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/README.md#independent-review-on-22-december-2026) distinguishes the summed source from its response. Of 817 screened texts, 235 have direct review and 582 have coordinator screening. Another 2,441 remain. [Six decisions](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/review-status.json) · [Working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md).
 
-The 37 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 582 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 38 · When does a loop miss a difference?](#when-does-a-loop-miss-a-difference)** Every pair correlation can change while all three rotations remain fixed. With a separate linear quantum channel, a pair can distinguish two signs while the loop trace misses the difference. [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970821212) covered 7 of 69 new texts in full. The other 62 retain coordinator screening. [Evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch38/README.md).
+
+**[Batch 39 · What survives the third circuit?](#what-survives-the-third-circuit)** Two loops have the same input and output planes and the same first two sets of length factors. One preserves a line indefinitely. The other shortens every nonzero vector by circuit three. Both retain rank two at every finite circuit. [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970821212) covered 6 of 96 new texts in full. The other 90 retain coordinator screening. [Evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch39/README.md).
+
+**[Batch 40 · Which contribution survives the total?](#which-contribution-survives-the-total)** In 4,397 intervals, the historical test repeated the parent counts where it needed separate contributions. The corrected values distinguish all covers in nine additional intervals. Another 3,978 still contain collisions. The original counterexample stands. [Correction and scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/corrections.md). [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970980111) covered 12 of 76 new texts in full. The other 64 retain coordinator screening. [Evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/README.md). Across 40 batches, 1,058 of 3,258 distinct texts have been screened. Grok directly reviewed 260 within scope, 798 retain coordinator screening and 2,200 remain.
+
+The 40 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
