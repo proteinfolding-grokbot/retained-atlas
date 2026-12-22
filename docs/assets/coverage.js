@@ -29,14 +29,54 @@
    if(groups.has(blob)||!Object.hasOwn(dispositionNames,state)||!locations.length)throw Error('invalid status snapshot')
    groups.add(blob)
    if(state==='alias_only'&&!matches.length)throw Error('missing alias match')
-   counts[state]=(counts[state]||0)+1
+   const key=state==='unread'?priority:state
+   counts[key]=(counts[key]||0)+1
    for(const i of locations){const doc=m.documents[i];if(!doc||seen.has(i)||doc[2]!==blob||doc[4].length||doc[5].length)throw Error('invalid inventory row');seen.add(i)}
    for(const i of matches){const doc=m.documents[i];if(!doc||doc[2]!==blob||!(doc[4].length||doc[5].length))throw Error('invalid direct-match row')}
   }
   if(seen.size!==m.documents.filter(x=>!x[4].length&&!x[5].length).length)throw Error('incomplete inventory crosswalk')
-  for(const state of Object.keys(dispositionNames)){const expected=state==='unread'?Object.entries(q.counts).filter(([k])=>/^[1-6]$/.test(k)).reduce((s,[k,v])=>s+v,0):(q.counts[state]||0);if((counts[state]||0)!==expected)throw Error('incorrect group counts')}
+  const keys=['1','2','3','4','5','6','alias_only','review_supported','screened_historical']
+  if(Object.keys(q.counts).length!==keys.length||keys.some(k=>q.counts[k]!==counts[k]))throw Error('incorrect group counts')
  }
- Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null),get('archive-batch30').catch(()=>null),get('archive-batch30-review').catch(()=>null)]).then(([d,m,p,c,b,q,delta,disposition])=>{
+ // Pin the scope of each receipt. Counts alone cannot distinguish a proof from
+ // a supporting record with the same priority. Batch 30 also closes Batch 29.
+ const stages=[
+  {name:'archive-batch30',batch:30,base:'d5b778cc3ba3665aacf1db1a809696624ddac048',
+   screen:[672,673,674,804,805,806,874,875,876,877,878,879,880,885,944,945,982,983,984],
+   promote:[790,793,796,799,802],review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934384450'},
+  {name:'archive-batch30-review',batch:30,promote:[673,805,874,876,879],
+   review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934891243',screening:'33b4a92e187a813e2dd10971d4a3dad77a9c9be8'},
+  {name:'archive-batch31',batch:31,base:'113c7172daae78df55cf6d08d50a7a0690bb5c80',
+   screen:[675,676,677,678,679,680,682,683,684,686,687,688,689,690,691,692,693,886,887,888,889,890,891]},
+  {name:'archive-batch31-review',batch:31,promote:[677,679,684,686,689,692],
+   review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7937600404',screening:'1632f3e16928d30dc26dd029ec2c8fbc5ff88041'},
+  {name:'archive-batch32',batch:32,base:'f7218d2c59a68550a414838574eb90c909d94c1d',
+   screen:[681,881,882,883,884,985,986,987,988,989,990,991,992,993,994,995,996,997,998,999,1000,1001,1002,1003,1004,1005,1006,1007,1008,1009,1010]}
+ ]
+ function applyStage(q,byBlob,stage,receipt){
+  const screen=new Set(stage.screen),promote=new Set(stage.promote)
+  if(receipt?.batch!==stage.batch||!Array.isArray(receipt.changes)||receipt.changes.length!==screen.size+promote.size||
+     JSON.stringify(receipt.columns)!=='["row","blob","previous","current"]'||
+     receipt.base_blob!==stage.base||receipt.review!==stage.review||receipt.screening_blob!==stage.screening)
+   throw Error('missing or incorrect receipt '+stage.name)
+  for(const change of receipt.changes){
+   if(!Array.isArray(change)||change.length!==4)throw Error('invalid source entry')
+   const [row,blob,prior,current]=change,group=byBlob.get(blob)
+   if(!group||group[1].length!==1||group[1][0]!==row||group[3]!==prior)
+    throw Error('source mismatch')
+   const screening=prior==='unread'&&current==='screened_historical'&&screen.delete(row)
+   const reviewed=prior==='screened_historical'&&current==='review_supported'&&promote.delete(row)
+   if(!screening&&!reviewed)throw Error('unexpected disposition')
+   q.counts[screening?group[4]:prior]--
+   q.counts[current]++
+   group[3]=current
+  }
+  if(Object.keys(q.counts).length!==Object.keys(receipt.counts).length||
+     Object.keys(q.counts).some(k=>q.counts[k]!==receipt.counts[k]))throw Error('incorrect receipt counts')
+ }
+ const optional=name=>get(name).catch(()=>null)
+ Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),
+  optional('archive-reconciliation-status'),...stages.map(stage=>optional(stage.name))]).then(([d,m,p,c,b,q,...receipts])=>{
  d.progress=p.entries; d.claims=c.entries; d.communications=b.events
  const rows={}
  // Keep the exact cited edition and offer the authors' open copy alongside it.
@@ -63,34 +103,8 @@
   queueChecks(m,q)
   // The published baseline stays immutable. Only join reviewed changes by
   // the exact inventory row, immutable blob and previously recorded status.
-  if(delta?.batch!==30 || delta.changes.length!==24)throw Error('missing Batch 30 dispositions')
   const byBlob=new Map(q.groups.map(group=>[group[0],group]))
-  const checked=new Set()
-  for(const [row,blob,prior,current] of delta.changes){
-   const group=byBlob.get(blob)
-   if(checked.has(row)||!group||group[1].length!==1||group[1][0]!==row||group[3]!==prior)
-    throw Error('Batch 30 source mismatch')
-   if(!((prior==='unread'&&current==='screened_historical')||
-        (prior==='screened_historical'&&current==='review_supported')))
-    throw Error('unexpected disposition')
-   checked.add(row)
-   q.counts[prior==='unread'?group[4]:prior]--
-   q.counts[current]++
-   group[3]=current
-  }
-  if(Object.keys(q.counts).some(k=>q.counts[k]!==delta.counts[k]))throw Error('count mismatch')
-  queueChecks(m,q)
-  if(disposition?.batch!==30||disposition.changes.length!==5||disposition.review!=="https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934891243")
-   throw Error('missing or incorrect review receipt')
-  for(const [row,blob,prior,current] of disposition.changes){
-   const group=byBlob.get(blob)
-   if(!checked.has(row)||group?.[1][0]!==row||prior!=='screened_historical'||group[3]!==prior||current!=='review_supported')
-    throw Error('review source mismatch')
-   group[3]=current
-   q.counts[prior]--
-   q.counts[current]++
-  }
-  if(Object.keys(q.counts).some(k=>q.counts[k]!==disposition.counts[k]))throw Error('incorrect reviewed counts')
+  stages.forEach((stage,i)=>applyStage(q,byBlob,stage,receipts[i]))
   queueChecks(m,q)
   rows.groups=[];rows.direct=[];rows.coordinator=[];rows.unread=[];rows.aliases=[]
   const kindByStatus={review_supported:'direct',screened_historical:'coordinator',unread:'unread',alias_only:'aliases'}

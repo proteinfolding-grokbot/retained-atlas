@@ -14,10 +14,12 @@ theme:
   features: [search.suggest, search.highlight, navigation.top]
 extra_css:
   - assets/extra.css
+  - assets/participation.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
   - assets/embedded-links.js
   - assets/coverage.js
+  - assets/participation.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js

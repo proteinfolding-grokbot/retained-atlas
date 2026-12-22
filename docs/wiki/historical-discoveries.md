@@ -4,13 +4,70 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**21 December 2026 · R28 archive reconciliation** · Thirty thematic batches. Grok has reviewed all 30 batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**21 December 2026 · R28 archive reconciliation** · Grok has reviewed the first 31 batches within their stated scopes. Batch 32 awaits independent review. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 631 / 3,258 | 198 | 433 | 2,627 |
+| 685 / 3,258 | 204 | 481 | 2,573 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 30 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/d7e2e16629739c774661914beebfcb29b9c7923f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 32 evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## How many roots must be unfinished at once?
+
+**Changing one membership at a time can still require many unfinished roots.** Start with the six rows of a square grid and a second copy of row 1. Each of the seven slots must end on the corresponding column. Each slot always contains at least six cells.
+
+A slot is *unfinished* when it holds neither its original row nor its final column. A cover is a set of cells meeting every slot. The smallest cover needs five or six cells throughout all three routes.
+
+| Route through the same endpoints | Edits | Most slots unfinished at once |
+| --- | ---: | ---: |
+| Temporary changes allowed | 118 | 3, the minimum with that freedom |
+| Each edit goes toward its destination | 70 | 4, the minimum under this rule |
+| Original pair exchanges | 70 | 7, all slots |
+
+### Replay the six-row example
+
+Each grid shows the cells in one slot. The second copy of row 1 is marked 1′. Gold grids are between endpoints. The white outline marks the single cell that changed. Choose a route, then drag the slider or step through its edits.
+
+<div id="participation-replay" hidden role="group" aria-label="Seven-slot participation replay">
+<select aria-label="Compare repair routes">
+<option value="temporary">Temporary edits · peak 3</option>
+<option value="directed">Destination edits · peak 4</option>
+<option value="transpose">Original transpositions · peak 7</option>
+</select>
+<output aria-live="polite"></output>
+<div data-slots></div>
+<div data-edit></div>
+<input type="range" min="0" max="118" value="41" aria-label="Edit number">
+<div class="pr-controls"><button type="button" data-prev>Previous</button><button type="button" data-next>Next</button><button type="button" data-peak>First peak</button></div>
+</div>
+
+This new visualization follows the recorded edit sequences in the [two constructions](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/spokes32.py) and the [original transposition replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/roles32.py). The replay computes the smallest cover again at every step. The table gives the same comparison without scripting.
+
+**Why it matters.** The two 70-edit routes each use the fewest possible changes. One needs all seven slots unfinished at its peak, while the other needs four. Allowing temporary edits lowers the minimum to three. The 118-edit example attains that peak. Its length has no claim of optimality.
+
+For an array with m rows and one duplicate, m ≥ 6, the archived A5 argument proves that at least m−3 slots must be unfinished in some state. Our construction attains that bound. When changes must go directly toward the destination, we prove that the precise minimum rises to m−2. The size of a single edit and the number of relationships in transition are separate quantities. The order is still supplied.
+
+[Read the proof and its assumptions](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/PARTICIPATION.md) · [Explore all 31 original sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/README.md) · [See the numerical checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/spokes32.json) · [Review request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7937744429)
+
+## When safe changes run out
+
+**A mistake can pass every local check.** In this example, each root is a list of labels. A cover is a set of labels that touches every list. We want the smallest cover to stay between three and four labels as we change the lists, one entry at a time.
+
+The start and finish each need four labels. The difference between them is exactly 93,604 edits. With those endpoints fixed, we tried three orders.
+
+| Order of changes | Result |
+| --- | --- |
+| Finish the first two lists immediately | After 12,010 legal additions, none of the 81,594 remaining edits can go next. Escaping requires reopening a finished list. |
+| Leave those two lists until the end | All 93,604 edits finish, but at one point even four labels cannot cover the lists. Five are necessary. |
+| Move one addition from step 81,595 to step 5,743 | The other 93,603 edits keep their relative order. Every step stays within the three-to-four limit. |
+
+**Why one change matters.** Waiting too long forces the cover to spend two places on labels that do the same job elsewhere. Releasing one choice earlier lets a different label help cover the remaining lists. A third list is already ready to prevent a two-label cover.
+
+**Just before the trap**, withholding any one of the 12,010 additions leaves one to seven legal additions on other unfinished lists. After choosing one, a deletion is needed before a second addition. This describes the next move only.
+
+The archived proof supplies the trap and a complete route with a lower bound of three. The timing comparison and the count of available choices come from the new replay on one fixed assignment. The Genesis Pin question remains open. What within the relationships would initiate an edit or select an order?
+
+[Original sources and proofs](https://github.com/proteinfoldingengine/WetLabEngine/blob/583ac38659c3fac397e28032a47da7b2b009c96f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/README.md) · [Replay both orders](https://github.com/proteinfoldingengine/WetLabEngine/blob/583ac38659c3fac397e28032a47da7b2b009c96f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/prefix31.py) · [Inspect the counts](https://github.com/proteinfoldingengine/WetLabEngine/blob/583ac38659c3fac397e28032a47da7b2b009c96f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/branch31.json) · [Test the anchor conditions](https://github.com/proteinfoldingengine/WetLabEngine/blob/583ac38659c3fac397e28032a47da7b2b009c96f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/anchors31.py) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7937600404)
 
 ## When the cover changes
 
@@ -245,8 +302,16 @@ The next historical sequence narrows the assumptions separating an informational
 
 **What would disprove the threshold?** The proof and the review’s main argument agree. The reviewer’s final list of possible counterexamples misstated the converse. Below the threshold, one successful permutation is allowed. With p = 3 and n = 4, the identity allows 12 choices and swapping three pairs allows none. To disprove necessity, every permutation would have to work for some sizes below the threshold. The count concerns role membership alone. [Independent checks and clarification](https://github.com/proteinfoldingengine/WetLabEngine/blob/d7e2e16629739c774661914beebfcb29b9c7923f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch30/REVIEW_NOTES.md). [Working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/d7e2e16629739c774661914beebfcb29b9c7923f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Integration PR](https://github.com/proteinfoldingengine/WetLabEngine/pull/483).
 
-The thirty batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 433 coordinator-screened historical records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**Batch 31 · When safe changes run out.** In the A11 example, 12,010 safe additions strand all 81,594 remaining edits toward the destination. A different order finishes all 93,604. Moving one addition earlier in that successful order lowers the peak minimum cover from five to four. The other 93,603 changes stay in the same relative order. This separates the legality of the next step from the existence of a complete route and the reason a change would occur. [Proofs and new replays](https://github.com/proteinfoldingengine/WetLabEngine/blob/583ac38659c3fac397e28032a47da7b2b009c96f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/README.md) · [23 screened sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/583ac38659c3fac397e28032a47da7b2b009c96f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/status.json).
 
-[Current cumulative identity-grouped queue](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
+**Batch 31 independent review.** [Grok’s verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7937600404) reproduced and conditionally supported the six proofs and the new checks, including the one-edit comparison. All six runs on Python 3.13.5 matched the Python 3.12 outputs. The 17 supporting records received identity and status checks only. The hypothesis link remains interpretive. Coverage now stands at 654 of 3,258 distinct texts. 204 have direct review, 450 have coordinator screening and 2,604 remain unread. [Verbatim review](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/GROK_REVIEW_RAW.md) · [Working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Source status](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch31/review-status.json).
+
+**Batch 32 · How many roots must be unfinished?** A5 required at least m−3 roots away from both endpoints in a row-to-column problem with one duplicate. For m ≥ 6 the new construction attains m−3 using temporary changes. Requiring every edit to go toward its destination raises the minimum to m−2. This counts unfinished roots in one state. Each operation still changes one membership. [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/PARTICIPATION.md) · [31 records and three replays](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/README.md).
+
+**Batch 32 review requested.** The [independent challenge](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7937744429) covers the six original proofs and the new argument separately. All 31 new records retain coordinator status pending review. The folder now has 336 screened records and three previous path matches. Of 3,258 distinct unmatched texts across the archive, 204 received direct review and 481 coordinator screening, with 2,573 left. [Working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/cf27404ac5a9c588bd101ff584f947dde156b999/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/status.json).
+
+The 32 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 481 coordinator-screened historical records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+
+[Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
 **Scientific status:** Native bridge NOT_DERIVED · universal unit and higher-floor connectivity open · scientific_breakthrough: false · adopted R28 unchanged. This synthesis makes no empirical, priority or independent human peer-review claim.
