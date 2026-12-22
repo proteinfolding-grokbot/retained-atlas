@@ -7,19 +7,19 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "7917642296ce5ccb0f763712283cf2714c268564",
-    "commit": "5323f4e9f0f44cac4163646c56809e892d3d8c0b",
-    "evidence_commit": "b904b165659474b28e0858d14eead555f405b352",
+    "blob": "1b1d76ee056216259b90f0188381bdf7a9b0880c",
+    "commit": "7de02440b4a2f6937539f5f1cc949308703330d1",
+    "evidence_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962708738",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7964963206",
-    "latest_review_integrated_science_commit": "0a912d2a167c7aa541a1585c43c40c85c7c3268c",
-    "references": 257,
-    "review_scope": "Individual reviews through §5.6.59 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
-    "reviewed_through": 257,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7968461288",
+    "latest_review_integrated_science_commit": "452336e73eef9a7f82992c26896fc047a607359f",
+    "references": 258,
+    "review_scope": "Individual reviews through §5.6.60 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
+    "reviewed_through": 258,
     "revision": 28,
-    "status": "Working manuscript with 257 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/5323f4e9f0f44cac4163646c56809e892d3d8c0b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript with 258 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7de02440b4a2f6937539f5f1cc949308703330d1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "9edf772f2afc7c15bfdfdc1f33f28096ce16ca37",
       "blob": "142606019e93d11f52899e19a789604cab44600a",
@@ -29,7 +29,7 @@
       "status": "Batch 37 independent verdict integrated. The numbered science register is maintained separately."
     },
     "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9edf772f2afc7c15bfdfdc1f33f28096ce16ca37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/review-status.json",
-    "reviewed_packet_commit": "b904b165659474b28e0858d14eead555f405b352"
+    "reviewed_packet_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059"
   },
   "heads": [
     {
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–257 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–258 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -1018,6 +1018,20 @@
       "reviewed_packet_commit": "b904b165659474b28e0858d14eead555f405b352",
       "review_status": "Grok reproduced and conditionally supported the frozen packet and reviewed manuscript 7c56e48a; repeated 170-assertion replay and reported separate exact checks. Coordinator independently corroborated strictness in a 35-assertion reconstruction. Two provenance corrections are recorded in the working manuscript.",
       "scope": "With the same full-rank source, fixed physical RO cut and diagnostic, common global isometry and both distinct faithful complete visible states supplied, the logical partial trace is preserved for the positive span and J=h B00/24+7S/4, forcing J≥17/4032 on the inherited segment. No named pure old-tag alignment is needed; a strict witness has no pure old marginal on any nonzero ray. Identity remains admissible. No native physical partition, receiver, or occurrence is derived."
+    },
+    {
+      "reference": 258,
+      "section": "5.6.60",
+      "evidence_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2e7a0cfabc82bf4908abb6e4def46ec46ba2e059/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/EACH_VISIBLE_SILENT.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7968461288",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1f74869b80804dc44ec5059f45ceb6434cdc8b46/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/EACH_VISIBLE_SILENT_REVIEW.md",
+      "working_manuscript_commit": "7de02440b4a2f6937539f5f1cc949308703330d1",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7de02440b4a2f6937539f5f1cc949308703330d1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5660-can-either-actual-visible-record-alone-permit-complete-silence-258",
+      "finding_id": "F16/Q02-R28-EACH-VISIBLE-SILENT · Each complete record separately permits silence",
+      "reviewed_packet_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059",
+      "review_status": "Grok reproduced and conditionally supported the frozen packet and reviewed manuscript dc8078ae; two 39-assertion replays, independent exact spectral checks and separate numerical physical maps; 26 coordinator exact corroborations.",
+      "scope": "On the supplied same finite-QM source, fixed physical RO cut and diagnostic, each actual faithful prior individually permits a globally isometric silent alternative; together they force J≥17/4032 by [257]. The analytic spectral criterion establishes existence; reviewer numerical matrices are double precision only. No native partition, receiver, initiation or empirical occurrence."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
