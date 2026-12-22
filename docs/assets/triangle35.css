@@ -1,0 +1,12 @@
+#triangle35{max-width:29rem;margin:1.4rem auto;border:1px solid #8299ad77;border-radius:.65rem;padding:.75rem;font-size:.78rem;line-height:1.4}
+#triangle35 svg{display:block;background:#0e2139;border-radius:.45rem;width:100%;max-width:23rem;margin:.5rem auto;font-family:system-ui,sans-serif}
+#triangle35 label,#triangle35 .tr35-row{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem}
+#triangle35 select,#triangle35 button{font:inherit;cursor:pointer;color:inherit;background:var(--md-default-bg-color);padding:.3rem .5rem;min-height:2.2rem;max-width:100%;border:1px solid #8299ad99;border-radius:.38rem}
+#triangle35 select{flex:auto}
+#triangle35 button:disabled{opacity:.48;cursor:default}
+#triangle35 button[data-next]:enabled{background:#175483;color:white}
+#triangle35 [data-hint]{margin:.55rem 0}
+#triangle35 input{width:1rem;height:1rem;margin:0;accent-color:#246b99}
+#triangle35 output{display:block;border-top:1px solid #8299ad66;margin-top:.55rem;padding-top:.55rem;font-variant-numeric:tabular-nums}
+#triangle35 .tr35-row{gap:.3rem;margin:.5rem 0}
+#triangle35 [data-step]{font-weight:650;font-variant-numeric:tabular-nums;margin-right:auto}
