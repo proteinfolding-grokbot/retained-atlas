@@ -12,6 +12,10 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 **[Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · Adopted 20 December 2026.** A distinction can survive globally while a particular receiver loses access to it. [Read the decision](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md).
 
+**[Working thesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)** · In this finite quantum model, the relationships between two complete records determine an internal division of their shared space and two tests that distinguish the records. The same relationships leave open which physical subsystem, if any, must respond.
+
+[Working paper · 256 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Thesis and scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#1-thesis-scope-and-the-problem-of-initiation) · [Next tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#6-next-decisive-tests-and-reproducibility). The adopted edition contains 189 references.
+
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
 
 [Research progress](wiki/genesis-pin-research-progress.md){ .ra-button .ra-primary } [Scientific turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
@@ -39,7 +43,7 @@ Historical detail withheld pending source provenance.
 
 Two complete records in this model reveal both original inputs, even after the receiver labels are removed. A different way of dividing the same information into physical parts can still make the proposed receiver silent.
 
-*Conditional mathematical result · Independent review requested from Grok. Verdict pending.*
+*Conditional mathematical result · Grok reproduced and conditionally supported the result on 22 December 2026.*
 
 [Explore all 28 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0028){ .ra-button .ra-secondary }
 
@@ -67,11 +71,11 @@ of each record lies in the same two-dimensional subspace
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
 
-**[Research coverage](wiki/research-coverage.md)** · Explore 242 scoped manuscript references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
+**[Research coverage](wiki/research-coverage.md)** · Explore 256 scoped manuscript references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
 
-**[Do the archived quantum readings determine closure?](https://github.com/proteinfoldingengine/WetLabEngine/blob/7a339dce1ce376bcd72d12a5865b8a38664ad215/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#563-do-the-actual-archived-raw-carrier-readings-determine-the-inherited-closure)** · The original software readout distinguishes cross coherence before transport, but its stopped branch outputs are silent. Identical readings can yield different closure probabilities. [Independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Review-integrated working manuscript (232 entries; scoped reviews through ref232)](https://github.com/proteinfoldingengine/WetLabEngine/blob/39ce4389d51dda34eac2b536c96da0fda04a3a2f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md).
+**[Do the archived quantum readings determine closure?](https://github.com/proteinfoldingengine/WetLabEngine/blob/7a339dce1ce376bcd72d12a5865b8a38664ad215/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#563-do-the-actual-archived-raw-carrier-readings-determine-the-inherited-closure)** · The original software readout distinguishes cross coherence before transport, but its stopped branch outputs are silent. Identical readings can yield different closure probabilities. [Independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7901701449) · [Working paper · 256 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md).
 
 **[A sufficient local record need not determine a paired consequence](https://github.com/proteinfoldingengine/WetLabEngine/blob/37d8af7e9ad4ccd7e26f6a20aa380d9f6ab19358/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#564-does-the-actual-source-support-suffice-for-closure-and-can-its-old-record-identify-the-paired-consequence)** · In the inherited source model, one existing scalar determines all five resolved local outcomes; identical local records can accompany zero or positive paired closure. [Exact-version independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7902823562) reproduced and conditionally supported. Actual availability and use of the missing likelihood statistic remains open.
 

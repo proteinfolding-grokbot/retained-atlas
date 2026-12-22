@@ -202,6 +202,15 @@ with sync_playwright() as driver:
         assert filename in explorer.locator('ol li').inner_text()
     print('Participation controls and source review scopes passed')
     # Check each card against its source, including the review boundary and evidence.
+    working = json.loads(Path('progress/public_evidence.json').read_text())['current_working_manuscript']
+    for route in ('', 'wiki/genesis-pin-research-progress/'):
+        frame.goto(BASE+route)
+        article = frame.locator('article.md-content__inner')
+        link = article.locator('a').filter(has_text='Thesis and scope')
+        assert link.count() == 1 and link.is_visible(), route
+        assert link.get_attribute('href') == working['url']+'#1-thesis-scope-and-the-problem-of-initiation', route
+        assert f"Working paper · {working['references']} references" in article.inner_text(), route
+    print('Verified the current working thesis and paper on the homepage and Research Progress')
     tp = json.loads(Path('progress/turning_points.json').read_text())
     assert json.loads((SITE / 'scientific-turning-points.json').read_text()) == tp
     frame.goto(BASE+'wiki/scientific-turning-points/')
@@ -223,6 +232,10 @@ with sync_playwright() as driver:
     frame.locator('article#tp-0028 a[href="../tp-0028/"]').tap()
     frame.wait_for_url('**/wiki/tp-0028/')
     frame.locator('#tp28-lab').wait_for()
+    tp28 = next(row for row in tp['entries'] if row['id'] == 'TP-0028')
+    assert tp28['independent_review'] in frame.locator('#tp28').inner_text()
+    assert all(url in frame.locator('article a').evaluate_all('(links) => links.map(a => a.href)')
+               for url in tp28['review_links'])
     for key, a, b in [('aa','19.1754%','0.0000%'), ('r0','4.6366%','14.5388%'),
                       ('r1','1.0122%','18.1632%'), ('bb','0.0000%','19.1754%')]:
         frame.locator('#tp28-'+key).tap()
