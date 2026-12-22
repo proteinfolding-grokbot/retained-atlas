@@ -104,6 +104,23 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    demo34 = frame.locator('#fixed-leaf-demo')
+    demo34.wait_for(state='visible')
+    choice = demo34.locator('select')
+    choice.select_option('center')
+    assert 'Only one first edit stays fixed.' in demo34.locator('output').inner_text()
+    demo34.locator('[data-next]').tap()
+    assert choice.input_value() == 'start'
+    for edit, partner in [('side-b', 'side-c'), ('lower-b', 'lower-c')]:
+        choice.select_option(edit)
+        demo34.locator('[data-flip]').tap()
+        assert choice.input_value() == partner
+    demo34.locator('[data-pair]').tap()
+    assert choice.input_value() == 'paired'
+    demo34.locator('[data-finish]').tap()
+    assert choice.input_value() == 'finish'
+    assert 'exchanged labels' in demo34.locator('output').inner_text()
+    print('Five opening edits, symmetry, undo and paired exchange passed')
     swap = frame.locator('#location-replay')
     swap.wait_for(state='visible')
     for mode, first, peak, total in [('moving', 2, 1, 8), ('fixed', 10, 3, 22)]:

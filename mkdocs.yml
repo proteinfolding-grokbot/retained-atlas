@@ -21,6 +21,7 @@ extra_javascript:
   - assets/coverage.js
   - assets/participation.js
   - assets/location33.js
+  - assets/fixed34.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js

@@ -4,13 +4,70 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**21 December 2026 · R28 archive reconciliation** · Grok has reviewed all 33 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 34 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 712 / 3,258 | 216 | 496 | 2,546 |
+| 742 / 3,258 | 221 | 521 | 2,516 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 33 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 34 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/17e42c0bb77fb1e195f0445e886bdefe6384b209/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## When the only opening leads back
+
+Suppose a repair has five possible first steps. Every step can lead to any of five other finished arrangements. Could a rule choose its way through using only the relationships it starts with?
+
+Here the rule makes one edit at a time and can remember every step. It receives no target, preferred ordering or random seed. If we exchange two equivalent parts of the starting tree, its choice must transform the same way. When the exchange leaves the start unchanged, it must also leave the chosen edit unchanged.
+
+### Which of five first edits survives the symmetry?
+
+The root holds **a, b, c**. Its side leaf holds **a**. The center holds **b, c**, one label for each lower leaf. A single edit adds or removes one label at one vertex. A child must keep at least one label, and its parent must carry every label it holds.
+
+Choose an edit, then apply the symmetry. This exchanges **b** with **c** everywhere and swaps the two lower leaves. The outline marks the edited vertex. Each **q** counts the fewest labels that together reach both children.
+
+<div id="fixed-leaf-demo" role="group" aria-label="Five first edits on a three-leaf tree" hidden>
+<label>First edit
+<select aria-label="First edit">
+<option value="start">Starting tree</option>
+<option value="center">Add a at the center</option>
+<option value="side-b">Add b at the side leaf</option>
+<option value="side-c">Add c at the side leaf</option>
+<option value="lower-b">Add c at the b leaf</option>
+<option value="lower-c">Add b at the c leaf</option>
+<option value="paired" disabled hidden>Paired additions</option>
+<option value="finish" disabled hidden>Exchange complete</option>
+</select>
+</label>
+<div data-tree></div>
+<output aria-live="polite" aria-atomic="true"></output>
+<div data-controls>
+<button type="button" data-flip>Apply symmetry</button>
+<button type="button" data-next>Undo the center edit</button>
+</div>
+<div data-alt>
+<strong>Change the rule</strong>
+<div>Start again and edit the two lower leaves together. Keep a record of their original labels.</div>
+<div data-controls>
+<button type="button" data-pair>Try paired edits</button>
+<button type="button" data-finish>Finish from memory</button>
+</div>
+</div>
+</div>
+
+Only **adding a at the center** survives the symmetry. Afterward, the only single edit that still respects it removes **a** from the center. The tree returns to its starting state.
+
+**With a different rule**, both lower leaves can gain the missing label together. Each now holds **b, c**. A record of which label each leaf originally held lets both drop their old labels together, completing the exchange. This route supplies simultaneous edits and a record of the start. It illustrates a way around the obstruction without explaining what would initiate the change.
+
+### What the example tells us
+
+A finished or **packed** arrangement has disjoint child sets at every split. In this example each leaf then carries a different label. We allow at most one split to have overlapping sets at a time. [All 25 combinations of opening and different destination](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/symmetry34.json) succeed when a route can be chosen freely, even without returning through the start. The challenge is choosing each step from the available information.
+
+On any full binary tree with as many labels as leaves, count the leaves that stay in place under every symmetry of the tree. Call this number **f**. Under the rule above, the reachable packed arrangements across all such rules are exactly the **f!** permutations of those leaves’ labels, counting the starting arrangement. For example, three fixed leaves allow six arrangements. A unique opening implies just one fixed leaf. Even eliminating the limit on overlap cannot get that rule to a different packed arrangement.
+
+**Immediate reversal depends on the shape.** A seven-leaf tree allows two forward choices after its unique opening and still cannot reach a different packed arrangement. Nothing here requires an edit to occur. The open question is whether existing relationships could require a collective edit without someone supplying it.
+
+The [ternary width bound](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/INTERFACE_LEMMA.md) and [movement of omissions through spare capacity](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/FOUR_CHILD_INTERFACE.md#5-cover-reconfiguration-lemma) already appear in the archive. The two-label case also needs a pair that continues to reach every branch during a transfer.
+
+[Proof and seven-leaf example](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/SYMMETRY.md) · [Which locations can a binary repair use?](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/CONNECTIVITY.md) · [The missing case for three stars](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/OMISSIONS.md) · [Five archived arguments and reproducible checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/README.md)
 
 ## Can the required branch choose the first edit?
 
@@ -379,7 +436,11 @@ The next historical sequence narrows the assumptions separating an informational
 
 **Batch 33 independent review.** [Grok’s verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973) reproduced and conditionally supported the six archived proofs, the new bounds, the classification at the two extreme root values and the symmetry argument. Its independent enumeration agreed across 944,904 states. Both checkers matched the deposited outputs twice. The two-label example has two viable first edits when only the required branch may deviate and four when all locations are allowed. The connection to the hypothesis remains interpretive. Of 3,258 distinct unmatched texts, 216 have received direct independent review and 496 coordinator screening, leaving 2,546. [Verbatim review](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/GROK_REVIEW_RAW.md) · [Working manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/review-status.json).
 
-The 33 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 496 coordinator-screened historical records and original campaigns are not individually recertified. The Batch 32 and 33 replays illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 34 · When the only opening leads back](#when-the-only-opening-leads-back)** · Five [archived arguments](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/README.md) construct repairs using an ordered set of labels. In a three-leaf example, all five openings can reach all five other packed arrangements when later choices are free. A deterministic rule with no target or preferred order that respects the starting symmetries has only one opening if it acts. Its next edit must reverse the first. [Counting fixed leaves](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/SYMMETRY.md) explains why memory alone cannot help. Separate proofs classify [permitted repair locations in binary trees](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/CONNECTIVITY.md) and [root cover size two for collections of stars](https://github.com/proteinfoldingengine/WetLabEngine/blob/39a9946563179dd69f6849950108af5228a141e2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/OMISSIONS.md). The latter completes the three-star case from Batch 33.
+
+**Batch 34 independent review.** [Grok’s verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7954022745) reproduced and conditionally supported all five original arguments and the three mathematical results. All six reruns matched the saved outputs. Giving one lower leaf priority permits the exchange in four edits. The physical interpretation remains open. One clarification to the review matters for the omission count. Lowering a center’s minimum by one increases C by one. Letting the root minimum fall to one keeps C unchanged. Of 3,258 distinct unmatched texts, 221 have received direct independent review and 521 coordinator screening, leaving 2,516. [Verbatim review](https://github.com/proteinfoldingengine/WetLabEngine/blob/17e42c0bb77fb1e195f0445e886bdefe6384b209/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/GROK_REVIEW_RAW.md) · [Working manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/17e42c0bb77fb1e195f0445e886bdefe6384b209/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Source status](https://github.com/proteinfoldingengine/WetLabEngine/blob/17e42c0bb77fb1e195f0445e886bdefe6384b209/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch34/review-status.json).
+
+The 34 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 521 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–34 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
