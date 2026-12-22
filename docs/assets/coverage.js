@@ -69,7 +69,9 @@
   {name:'archive-batch36',batch:36,base:'2b6139f4920f9fa6bd54618377b5368f17b2588c',
    screen:[3682,3683,3685,3687,3688,3689,3690,3691,3692,3694,3695,3698,3699,3700,3701,3703,3705,3706,3707,3708,3711,3712,3713,3716,3717,3718,3719,3720,3722,3723]},
   {name:'archive-batch36-review',batch:36,promote:[3685,3689,3691,3692,3717],
-   review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7958968263',screening:'72aab161aef419f3787d0bf3954474e08db1c7f4'}
+   review:'https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7958968263',screening:'72aab161aef419f3787d0bf3954474e08db1c7f4'},
+  {name:'archive-batch37',batch:37,base:'c8d4ea76b4797147b1bd637a1f875f38ade870ce',
+   screen:[3283,3284,3285,3286,3287,3288,3289,3290,3291,3292,3293,3294,3295,3296,3297,3298,3299,3300,3301,3302,3303,3304,3305,3306,3307]}
  ]
  function applyStage(q,byBlob,stage,receipt){
   const screen=new Set(stage.screen),promote=new Set(stage.promote)

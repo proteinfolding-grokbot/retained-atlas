@@ -104,6 +104,16 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    demo37 = frame.locator('#readings37')
+    demo37.wait_for(state='visible')
+    for i, term in enumerate(['Read vertex 1', 'Average both', 'twice', 'No local']):
+        demo37.locator('[data-graphs] button').nth(i).tap()
+        assert term in demo37.locator('[data-rule]').inner_text()
+        assert demo37.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    for val, term in [('0', 'agree'), ('-50', 'Negative'), ('50', 'Positive')]:
+        demo37.locator(f'[data-u="{val}"]').tap()
+        assert term in demo37.locator('[data-order]').inner_text()
+    print('Batch 37 graph changes and loop response controls passed')
     copy36 = frame.locator('#copy36')
     copy36.wait_for(state='visible')
     report36 = copy36.locator('output')

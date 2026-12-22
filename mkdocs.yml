@@ -3,6 +3,7 @@ site_description: Genesis Pin research — informational relationships and possi
 site_url: https://proteinfolding-grokbot.github.io/retained-atlas/
 repo_url: https://github.com/proteinfolding-grokbot/retained-atlas
 hooks:
+  - scripts/batch37_pages.py
   - scripts/mkdocs_hooks.py
 theme:
   name: material
@@ -17,6 +18,7 @@ extra_css:
   - assets/participation.css
   - assets/triangle35.css
   - assets/copy36.css
+  - assets/readings37.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
   - assets/embedded-links.js
@@ -26,6 +28,7 @@ extra_javascript:
   - assets/fixed34.js
   - assets/triangle35.js
   - assets/copy36.js
+  - assets/readings37.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js
