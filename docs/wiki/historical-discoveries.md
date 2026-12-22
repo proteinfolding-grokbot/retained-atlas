@@ -4,13 +4,78 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**21 December 2026 · R28 archive reconciliation** · Grok has reviewed all 32 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**21 December 2026 · R28 archive reconciliation** · Grok has reviewed all 33 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 685 / 3,258 | 210 | 475 | 2,573 |
+| 712 / 3,258 | 216 | 496 | 2,546 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 32 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/84918a6b10759d31d0201e7f09d0e90b4644d63b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 33 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can the required branch choose the first edit?
+
+**A branch can be forced to change without either of its two opening moves being preferred.** Take two branches with two leaves each. Each branch starts with one leaf carrying **a** and the other **b**. The goal is to exchange the labels in the first branch while leaving the second as it was.
+
+In the first branch, two labels are needed to reach both leaves at the start and at the end. Any successful route must briefly let one label reach both. Even if that is the only place the minimum may change, there are two ways to begin.
+
+| First branch | Start | First edit | Second edit | Third edit | Finish |
+| --- | --- | --- | --- | --- | --- |
+| Add b first | a · b | **ab** · b | ab · ab | b · ab | b · a |
+| Add a first | a · b | a · **ab** | ab · ab | ab · a | b · a |
+| Fewest labels reaching both leaves | 2 | 1 | 1 | 1 | 2 |
+
+A dot separates the leaves. A leaf marked **ab** carries both labels. Interchange a and b everywhere and exchange the two leaves within each branch. The start and finish look exactly as before. The two routes trade places. A rule that respects this symmetry cannot pick just one of those first edits. An imposed order could break the tie. If the minimum may also change on the other branch, four first edits can succeed. Two begin by changing that other branch and later undoing the extra exchange.
+
+This is a limit on what these relationships determine, even when the destination is provided. The argument leaves open what would make any edit happen.
+
+### The cost of keeping the loss in one place
+
+Now change the tree. Put one row of k leaves directly at the root and attach an inner row of k leaves through one more child. Each row starts with all k distinct labels, and both rows must change their order. One edit adds or removes one label at one vertex. Every set must stay nonempty and contained in its parent.
+
+| Labels per row | Lowest peak loss if it can move | Lowest peak loss if confined to one vertex |
+| ---: | ---: | ---: |
+| 2 | 1 | 1 |
+| 3 | 1 | 2 |
+| 4 | 1 | 3 |
+| k ≥ 2 | 1 | k−1 |
+
+**Why the gap grows.** The inner leaves cannot exchange labels while all k remain individually necessary there. If only one vertex may show a loss, it must be the inner center. When an outer leaf first gains a second label, its old label must still be needed at the root. Only the inner center can carry that label alone. Every leaf below it must then carry the same label. The inner minimum falls all the way from k to one.
+
+### Replay the same swap with four labels
+
+The root has four side leaves and one more child, the center **V**. V has four inner leaves. Each leaf starts with one label. The goal is to exchange **a** and **b** on both rows and restore V to its original set.
+
+At each vertex, **q** counts the fewest labels needed to touch every child. The root counts V as one child. The starting values are both 4. The **loss** is the sum of the two drops from 4.
+
+<div id="location-replay" role="group" aria-label="Two ways to exchange a and b" hidden>
+<select aria-label="Swap route">
+<option value="moving">Let the loss move · peak 1</option>
+<option value="fixed">Hold the root at 4 · peak 3</option>
+</select>
+<output aria-live="polite" aria-atomic="true"></output>
+<div data-board></div>
+<div data-action></div>
+<div data-trace aria-hidden="true"></div>
+<input type="range" min="0" max="8" value="1" aria-label="Swap edit number">
+<div data-controls><button type="button" data-prev>Step back</button><button type="button" data-next>Step forward</button><button type="button" data-peak>Compare peaks</button></div>
+</div>
+
+The outline marks the most recent edit. The bars show the loss over the entire route. Compare the first change to side leaf 1 in each route.
+
+- **Let the loss move.** First the root drops to 3. It recovers before V drops to 3. The loss never exceeds 1.
+- **Hold the root at 4.** All four inner leaves first gather on **a**. V can then shrink to **a** alone, keeping that label necessary at the root while the side leaves exchange labels. At that point a single label reaches every inner leaf, so V drops to 1. The loss reaches 3.
+
+Both routes reach the same destination one label at a time. This comparison concerns the largest loss along the way, with no claim about the shortest route.
+
+### Which earlier results led here?
+
+The archived v16.40 example already required the loss to move between independent branches. In that family a fixed location could make a route impossible. Versions 16.41–43 showed how to exchange labels under specific constraints. Versions 16.44–45 used these constructions to keep the loss at most one on trees with exactly two internal vertices and on binary forks.
+
+The new analysis also determines which states can be joined with no loss when the root has several stars as children and either a common label or completely disjoint child sets. With disjoint sets, a branch that can release a spare label can sometimes protect the root throughout an exchange. The intermediate cases with partial overlap remain open here.
+
+[Six original proofs and historical qualifications](https://github.com/proteinfoldingengine/WetLabEngine/blob/3ac2309c85a8fe21ec5049a836bed2f528960108/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/README.md) · [New proofs](https://github.com/proteinfoldingengine/WetLabEngine/blob/3ac2309c85a8fe21ec5049a836bed2f528960108/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/LOCATION.md) · [Construction and symmetry check](https://github.com/proteinfoldingengine/WetLabEngine/blob/3ac2309c85a8fe21ec5049a836bed2f528960108/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/location33.py) · [Graph check](https://github.com/proteinfoldingengine/WetLabEngine/blob/3ac2309c85a8fe21ec5049a836bed2f528960108/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/fork33.py). The stepper illustrates the new construction. It uses the same 32 states as the four-label Python replay.
+
+[Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973) · [Working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md).
 
 ## How many roots must be unfinished at once?
 
@@ -310,7 +375,11 @@ The next historical sequence narrows the assumptions separating an informational
 
 **Batch 32 independent review.** [Grok’s verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7938317418) reproduced and conditionally supported all six original proofs, the two sharp minima and the changing-buffer test. The reviewer checked both constructions through m = 12 and matched all three replay outputs twice. The other 25 records received identity and status checks. The interpretation remains conditional. One attribution was corrected. The completed v16.55 report lists the family totals. The folder now has 336 screened records and three previous path matches. Of 3,258 distinct unmatched texts across the archive, 210 received direct review and 475 coordinator screening, with 2,573 left. [Verbatim verdict](https://github.com/proteinfoldingengine/WetLabEngine/blob/84918a6b10759d31d0201e7f09d0e90b4644d63b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/GROK_REVIEW_RAW.md) · [Working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/84918a6b10759d31d0201e7f09d0e90b4644d63b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/84918a6b10759d31d0201e7f09d0e90b4644d63b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch32/review-status.json).
 
-The 32 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 475 coordinator-screened historical records and original campaigns are not individually recertified. The visual material displayed here is original archived evidence from *related* earlier investigations, not newly invented artwork or a visual proof of the later finite theorems. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**Batch 33 · Can the required branch choose the first edit?** A two-label fork requires a particular branch to change its cover size, yet two symmetry-related first edits can both succeed. In a separate two-level family the smallest peak loss rises from one to k−1 if all loss must occur at the same vertex. [Six earlier proofs](https://github.com/proteinfoldingengine/WetLabEngine/blob/3ac2309c85a8fe21ec5049a836bed2f528960108/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/README.md) · [New derivations](https://github.com/proteinfoldingengine/WetLabEngine/blob/3ac2309c85a8fe21ec5049a836bed2f528960108/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/LOCATION.md) · [Grouped request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939045959).
+
+**Batch 33 independent review.** [Grok’s verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973) reproduced and conditionally supported the six archived proofs, the new bounds, the classification at the two extreme root values and the symmetry argument. Its independent enumeration agreed across 944,904 states. Both checkers matched the deposited outputs twice. The two-label example has two viable first edits when only the required branch may deviate and four when all locations are allowed. The connection to the hypothesis remains interpretive. Of 3,258 distinct unmatched texts, 216 have received direct independent review and 496 coordinator screening, leaving 2,546. [Verbatim review](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/GROK_REVIEW_RAW.md) · [Working manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/e0dcd96748c2fc9fb5032693cdb5cc793512e009/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch33/review-status.json).
+
+The 33 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 496 coordinator-screened historical records and original campaigns are not individually recertified. The Batch 32 and 33 replays illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
