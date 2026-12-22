@@ -1,0 +1,129 @@
+{
+  "schema": "retained-atlas.research-announcements/v1",
+  "account": "aaronspradlin",
+  "last_lookup_utc": "2026-12-22T20:07:00Z",
+  "initial_coverage": {
+    "start_utc": "2026-11-22T20:06:00Z",
+    "end_utc": "2026-12-22T20:07:00Z",
+    "original_posts_returned": 5,
+    "research_posts_included": 4,
+    "source": "UQCF Social Media Manager using built-in X read/search; two pages, second empty",
+    "limits": "Bounded search index coverage, excluding replies, reposts, unrelated posts and drafts. Does not establish completeness before this window or outside the search index."
+  },
+  "entries": [
+    {
+      "post_id": "2135452317663236581",
+      "published_utc": "2026-12-22T19:08:01Z",
+      "permalink": "https://x.com/aaronspradlin/status/2135452317663236581",
+      "title": "TP-0028 — Can the records alone tell us where a distinction lives?",
+      "opening": "Can the records alone tell us where a distinction lives? 🤔",
+      "summary": "Two exact joint visible matrices in common coordinates determine a unique 2+4 split of their six occupied dimensions. The two-dimensional block holds 1/24 of each record; normalization recovers the inputs up to a common change of basis. An alternative physical division retains the abstract visible pair and both separate marginals but sends the original named receiver probability from 17/4032 to zero.",
+      "scope": "Conditional finite-model mathematics; Grok reproduced and conditionally supported the frozen packet. No native physical interaction, required receiver, experimental occurrence, or adoption follows.",
+      "evidence": [
+        {
+          "label": "Interactive discovery and counterexample",
+          "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/tp-0028/"
+        },
+        {
+          "label": "Turning point and review status",
+          "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0028"
+        },
+        {
+          "label": "Proof and replay · PR #494",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/494"
+        },
+        {
+          "label": "Exact-version Grok review",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552"
+        }
+      ],
+      "media": [
+        {
+          "source_url": "https://pbs.twimg.com/media/HaKmkGZagAEqC1I.jpg?name=orig",
+          "local_path": "assets/announcements/x-2135452317663236581.jpg",
+          "sha256": "09b05768e6f970750f8199c046b1a00d1a6707aa41a130e343ecf0801c17a9c8",
+          "width": 1080,
+          "height": 1896,
+          "alt": "Original graphic showing the unique 2+4 split, the weight 1/24, recovery of two inputs, and original named probability 17/4032 versus zero under a different physical division."
+        }
+      ],
+      "verification": "Grok manager reported the X-read-confirmed post ID, UTC time, public opening and photo; the long post's full text was not verified directly and is not quoted. Source links separately checked against the scientific record."
+    },
+    {
+      "post_id": "2135114628988625089",
+      "published_utc": "2026-12-21T20:46:10Z",
+      "permalink": "https://x.com/aaronspradlin/status/2135114628988625089",
+      "title": "Can information itself shape geometry?",
+      "opening": "Can information itself shape geometry? 🤔",
+      "summary": "One admissible local loss in a prepared 24-site tree changes the shared labels of two untouched receiver branches from one to zero when the same archived normalizer is applied. The source comparison, minimum-width formula and matched no-loss control are in PR #187.",
+      "scope": "Exploratory finite model, open research PR. The tree, holdings and normalizer are supplied; both operation orders are admissible, and selection of the first operation remains open. Not evidence of physical action at a distance.",
+      "evidence": [
+        {
+          "label": "Proof, controls and replay · PR #187",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/187"
+        },
+        {
+          "label": "Frozen proof and matched controls",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/830754cefa03a2a3d847f8a619aa3bafb9d69b62/ResearchHistory/UQCF-GEM/research/physical-bridge/one_loss_remote_receiver_geometry/RESULT.md"
+        }
+      ],
+      "media": [
+        {
+          "source_url": "https://pbs.twimg.com/media/HaFzcIdaUAAS6vx.jpg",
+          "local_path": "assets/announcements/x-2135114628988625089.jpg",
+          "sha256": "7200a9c6340d38de28410018e230d0bb656b121bb8c0161adf173b82f6dba6a2",
+          "width": 1085,
+          "height": 977,
+          "alt": "Original chart comparing shared labels with loss withheld and allowed, and minimum active labels for the scaled family m = 3."
+        }
+      ],
+      "verification": "Grok manager reported the X-read-confirmed post ID, UTC time, public opening and photo; only the verified opening is quoted. Source links separately checked."
+    },
+    {
+      "post_id": "2126795618559332785",
+      "published_utc": "2026-11-28T21:49:24Z",
+      "permalink": "https://x.com/aaronspradlin/status/2126795618559332785",
+      "title": "What a spectrum leaves undecided",
+      "opening": "Two noise models agree on a 100 µs coherence lifetime at zero magnetic flux. Change the flux, and one predicts 100 µs while the other predicts 50.2 µs.",
+      "summary": "The reconstructed Hofstadter calculation holds the Hamiltonian and reference lifetime fixed. Two supplied noise operators predict different lifetimes at the held-out flux (100 and 50.1957 µs), showing that the spectrum alone does not supply the physical dephasing rate.",
+      "scope": "Retrospective, conditional mathematical comparison; no hardware measurements or physical noise-law determination.",
+      "evidence": [
+        {
+          "label": "Quantum audit and original figures",
+          "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/quantum/"
+        },
+        {
+          "label": "Audit, protocol and replay · PR #182",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/182"
+        }
+      ],
+      "media": [],
+      "verification": "Grok manager reported the X-read-confirmed post ID, UTC time and public opening, with no attached media. Source links separately checked."
+    },
+    {
+      "post_id": "2126070740361560266",
+      "published_utc": "2026-11-26T21:48:59Z",
+      "permalink": "https://x.com/aaronspradlin/status/2126070740361560266",
+      "title": "Can different local records have exactly the same geometry?",
+      "opening": "Can two states have exactly the same geometry even when every local record is different?",
+      "summary": "In the archived 121-chart orbit construction, flipping the membership of one leaf at every chart preserves the complete pair-work matrix while each chart's own retained record changes. The post discusses this project result alongside a separate external quantum-gravity preprint.",
+      "scope": "Finite one-variable-leaf construction with inherited fixed carrier and operation assumptions; the external preprint is context, not confirmation of the project's result. No physical gravitational mechanism is derived.",
+      "evidence": [
+        {
+          "label": "Pinned 121-chart orbit proof",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c6b36a601e100cbd0f1952fe9bedc278b388c001/ResearchHistory/UQCF-GEM/research/physical-bridge/geometry_recovery_paths/receiver_event_order/orbit_exchange/RESULT.md"
+        },
+        {
+          "label": "Geometric research scope",
+          "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/emergent-gravity/"
+        },
+        {
+          "label": "Related external preprint · arXiv:2611.34924",
+          "url": "https://arxiv.org/abs/2611.34924v1"
+        }
+      ],
+      "media": [],
+      "verification": "Grok manager reported the X-read-confirmed post ID, UTC time and public opening, with no attached media. The project's pinned result and external preprint were separately checked; the external paper's original version is linked as historical context."
+    }
+  ]
+}

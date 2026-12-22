@@ -254,4 +254,36 @@ with sync_playwright() as driver:
     assert '17/4032' in frame.locator('#tp28').inner_text()
     assert not problems, problems[:5]
     print('Verified TP-0028 interactive probabilities and counterexample')
+    # Announcement metadata and original images must render offline before any publication.
+    announcements = json.loads(Path('progress/research_announcements.json').read_text())
+    assert json.loads((SITE / 'research-announcements.json').read_text()) == announcements
+    frame.goto(BASE)
+    latest = announcements['entries'][0]
+    frame.get_by_role('link', name='Read the announcement', exact=True).tap()
+    frame.wait_for_url('**/wiki/research-announcements/#x-'+latest['post_id'])
+    assert frame.locator('#x-'+latest['post_id']).is_visible()
+    assert frame.locator('section.ra-announcement').count() == len(announcements['entries'])
+    for record in announcements['entries']:
+        ident = record['post_id']
+        heading = frame.locator('#x-'+ident)
+        block = frame.locator('section.ra-announcement[data-post-id="'+ident+'"]')
+        assert heading.is_visible() and record['title'] in heading.inner_text(), ident
+        assert block.count() == 1 and block.is_visible(), ident
+        assert block.locator('time').get_attribute('datetime') == record['published_utc'], ident
+        assert record['opening'] in block.inner_text() and record['scope'] in block.inner_text(), ident
+        links = block.locator('a').evaluate_all('(links) => links.map(a => a.href)')
+        assert record['permalink'] in links and all(x['url'] in links for x in record['evidence']), ident
+        assert block.locator('figure img').count() == len(record['media']), ident
+        for index, media in enumerate(record['media']):
+            photo = block.locator('figure img').nth(index)
+            photo.scroll_into_view_if_needed()
+            assert photo.evaluate('(img) => img.decode().then(() => [img.naturalWidth,img.naturalHeight])') == [media['width'],media['height']], ident
+            assert photo.get_attribute('alt') == media['alt'], ident
+            assert photo.evaluate('(img) => img.currentSrc') == BASE+media['local_path'], ident
+    frame.goto(BASE+'wiki/genesis-pin-research-progress/')
+    frame.locator('article.md-content__inner').get_by_role('link',name='Research announcements',exact=True).tap()
+    frame.wait_for_url('**/wiki/research-announcements/')
+    assert frame.locator('section.ra-announcement').count() == len(announcements['entries'])
+    assert not problems, problems[:5]
+    print(f"Verified {len(announcements['entries'])} research announcements, UTC timestamps, original links, evidence and locally archived photos")
     browser.close()

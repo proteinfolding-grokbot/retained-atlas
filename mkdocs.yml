@@ -15,6 +15,7 @@ theme:
   features: [search.suggest, search.highlight, navigation.top]
 extra_css:
   - assets/extra.css
+  - assets/research-announcements.css
   - assets/participation.css
   - assets/triangle35.css
   - assets/copy36.css
@@ -36,6 +37,7 @@ plugins: [search]
 markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
 nav:
   - Home: index.md
+  - Research announcements: wiki/research-announcements.md
   - Research progress: wiki/genesis-pin-research-progress.md
   - Research coverage: wiki/research-coverage.md
   - Scientific turning points: wiki/scientific-turning-points.md
