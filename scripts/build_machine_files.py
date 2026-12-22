@@ -373,9 +373,14 @@ hyp='**Research question:** Can informational relationships establish the capaci
 def esc(v): return html.escape(str(v), quote=True)
 featured=next(x for x in tp['entries'] if x['id']==tp['featured_id'])
 def source_links(x):
- return ' · '.join('<a href="'+esc(v['url'])+'">Primary source '+str(i+1)+'</a>' for i,v in enumerate(x['sources']))
+ links=['<a href="'+esc(v['url'])+'">Primary source '+str(i+1)+'</a>' for i,v in enumerate(x['sources'])]
+ links.extend('<a href="'+esc(url)+'">Review '+str(i+1)+'</a>' for i,url in enumerate(x.get('review_links',[])))
+ return ' · '.join(links)
 def tp_visual(x):
  ident=x['id']
+ if 'comparison' in x:
+  left,relation,right=x['comparison']
+  return f'<div class="ra-tp-classes"><span>{esc(left)}</span><b>{esc(relation)}</b><span>{esc(right)}</span></div>'
  if ident in {'TP-0006','TP-0007'}:
   left,right=('20.01','20.90') if ident=='TP-0006' else ('0.53','0.95')
   return '<div class="ra-tp-gap" role="img" aria-label="Schematic of the certified excluded interval, not to scale"><span>Feasible side</span><span class="ra-tp-excluded">'+left+' – '+right+'<small>excluded</small></span><span>Feasible side</span></div>'
@@ -425,7 +430,7 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 
 </div>
 
-[Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
+[Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
 
 </div>
 <!-- scientific-turning-points:end -->
@@ -634,15 +639,19 @@ body+='<div class="ra-cr-nav">'+''.join('<a href="#claim-category-'+str(i)+'">'+
 for i,a in enumerate(categories):
  body+='<h2 id="claim-category-'+str(i)+'">'+esc(a)+'</h2>\n<div class="ra-cr-grid">'+''.join(cr_card(x) for x in ce if x['recorded_status']=='restricted' and x['category']==a)+'</div>\n\n'
 put('docs/wiki/claim-ledger.md',front('Historical Claim Register')+'# Historical Claim Register\n\n'+body)
-areas=['Geometry','Recoverability','Consequential access']
+areas=['Geometry','Recoverability','Consequential access','Recovered findings']
+assert all(x['area'] in areas for x in tp['entries'])
+assert len({x['id'].lower() for x in tp['entries']})==len(tp['entries'])
 intro=('<div class="ra-tp-hero"><div><p class="ra-tp-eyebrow">Genesis Pin · evidence register</p><h2>What has the mathematics made necessary?</h2>'
- '<p>Explore source-backed conditional findings, rejecting controls, and the experiments or derivations that would move them forward. The original ten identifiers are preserved; additional curated findings are included as their public sources are inspected.</p>'
+ '<p>Explore source-backed conditional findings, rejecting controls, and the experiments or derivations that would move them forward. The dates on recovered findings mark their addition to this register. Each links back to its original evidence.</p>'
  '<div class="ra-tp-nav">'+''.join('<a href="#tp-area-'+str(i)+'">'+esc(a)+' <strong>'+str(sum(x['area']==a for x in tp['entries']))+'</strong></a>' for i,a in enumerate(areas))+'</div></div>'
  '<div class="ra-tp-feature-metric"><strong>'+esc(featured['metric'])+'</strong><span>'+esc(featured['metric_label'])+'</span><a href="#'+esc(featured['id'].lower())+'">Featured: '+esc(featured['id'])+'</a></div></div>')
 overview=('<div class="ra-tp-overview"><div><strong>'+str(len(tp['entries']))+'</strong><span>source-backed turning points</span></div><div><strong>R28</strong><span>adopted working hypothesis</span></div><div><strong>189</strong><span>manuscript entries</span></div><div><strong>Open</strong><span>native physical initiation</span></div></div>')
 body=intro+'\n\n'+overview+'\n\n'+'**Evidence boundary.** These are scoped mathematics, source-reported calculations and counterexamples, not experimental findings or independent scientific acceptance. All claim classifications remain unchanged. Unsupported historical detail remains withheld; these newly written summaries cite inspected public research. [Adopted Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Machine-readable register](../scientific-turning-points.json).'+'\n\n'
-body+="## Recovered historical turning points\n\n**[Historical discoveries and counterexamples](historical-discoveries.md)** · Three-view pairwise feasibility fails collectively; positive and negative event-attribution diamonds coexist with zero loop total; isolated exact states need not imply a nonunit barrier; aggregate certificates do not specify the labelled component to change under the declared no-read policy. Follow the source proofs, visual evidence, original corrections and sixteen thematic packets (independently reviewed within their stated scopes). Reference-reset effects and equal-fiber correction expose a distinct reference-typing gap; Q168’s inferred full-cone requirement was withdrawn. Nonlinear natural countermodels and pointwise versus uniform versus fixed-effect delivery distinguish further premises. The separate historically accepted output-orbit proof now resolves the Q185 open order question, even for connected groups, by a blind accumulation point. Batch 12 recovers reciprocal coverage constraints, a shape-only partial decoder and counterexamples to treating record shrinkage as state change. Batch 13 recovers exact event-increment inversion, a protocol-qualified record conversion and two distinct kinds of repair deadlock. The October receiver progression removes the exact-terminal target from first pruning, but phase, actor and actual accessibility are unearned. The changing-source lifetime decoder must admit UNKNOWN before restoration; an existing software caller derives a source-specific target but retains ordered execution memory, not a native physical trigger. These scoped historical results do not change the numbered turning-point register.\n\n"
-for i,area in enumerate(areas):
+body+="## Recovered historical turning points\n\n[Eight recovered findings](#tp-area-3) explore how protection survives a change of labels, how a vanished mark redirects a write and why a legal step can leave no direct route to the goal. [Follow the evidence](historical-discoveries.md) · [Check review status](research-coverage.md#review-status-by-source-identity).\n\n**More from the archive.** Three-view pairwise feasibility fails collectively; positive and negative event-attribution diamonds coexist with zero loop total; isolated exact states need not imply a nonunit barrier; aggregate certificates do not specify the labelled component to change under the declared no-read policy. Reference-reset effects and equal-fiber correction expose a distinct reference-typing gap; Q168’s inferred full-cone requirement was withdrawn. Nonlinear natural countermodels and pointwise versus uniform versus fixed-effect delivery distinguish further premises. The separate historically accepted output-orbit proof now resolves the Q185 open order question, even for connected groups, by a blind accumulation point. Batch 12 recovers reciprocal coverage constraints, a shape-only partial decoder and counterexamples to treating record shrinkage as state change. Batch 13 recovers exact event-increment inversion, a protocol-qualified record conversion and two distinct kinds of repair deadlock. The October receiver progression removes the exact-terminal target from first pruning, but phase, actor and actual accessibility are unearned. The changing-source lifetime decoder must admit UNKNOWN before restoration; an existing software caller derives a source-specific target but retains ordered execution memory, not a native physical trigger.\n\n"
+# Lead with the recovery while preserving the existing area fragment IDs.
+for i in [3,0,1,2]:
+ area=areas[i]
  body+='<h2 id="tp-area-'+str(i)+'">'+esc(area)+'</h2>\n<div class="ra-tp-grid">' + ''.join(tp_card(x) for x in tp['entries'] if x['area']==area)+'</div>\n\n'
 put('docs/wiki/scientific-turning-points.md',front('Scientific Turning Points')+'# Scientific Turning Points\n\n'+body)
 def stamp(c):
