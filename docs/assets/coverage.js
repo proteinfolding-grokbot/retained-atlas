@@ -36,7 +36,7 @@
   if(seen.size!==m.documents.filter(x=>!x[4].length&&!x[5].length).length)throw Error('incomplete inventory crosswalk')
   for(const state of Object.keys(dispositionNames)){const expected=state==='unread'?Object.entries(q.counts).filter(([k])=>/^[1-6]$/.test(k)).reduce((s,[k,v])=>s+v,0):(q.counts[state]||0);if((counts[state]||0)!==expected)throw Error('incorrect group counts')}
  }
- Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null)]).then(([d,m,p,c,b,q])=>{
+ Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null),get('archive-batch30').catch(()=>null)]).then(([d,m,p,c,b,q,delta])=>{
  d.progress=p.entries; d.claims=c.entries; d.communications=b.events
  const rows={}
  // Keep the exact cited edition and offer the authors' open copy alongside it.
@@ -60,6 +60,25 @@
  const queueKinds=['groups','direct','coordinator','unread','aliases']
  try {
   if(!q)throw Error('missing status snapshot')
+  queueChecks(m,q)
+  // The published baseline stays immutable. Only join reviewed changes by
+  // the exact inventory row, immutable blob and previously recorded status.
+  if(delta?.batch!==30 || delta.changes.length!==24)throw Error('missing Batch 30 dispositions')
+  const byBlob=new Map(q.groups.map(group=>[group[0],group]))
+  const checked=new Set()
+  for(const [row,blob,prior,current] of delta.changes){
+   const group=byBlob.get(blob)
+   if(checked.has(row)||!group||group[1].length!==1||group[1][0]!==row||group[3]!==prior)
+    throw Error('Batch 30 source mismatch')
+   if(!((prior==='unread'&&current==='screened_historical')||
+        (prior==='screened_historical'&&current==='review_supported')))
+    throw Error('unexpected disposition')
+   checked.add(row)
+   q.counts[prior==='unread'?group[4]:prior]--
+   q.counts[current]++
+   group[3]=current
+  }
+  if(Object.keys(q.counts).some(k=>q.counts[k]!==delta.counts[k]))throw Error('count mismatch')
   queueChecks(m,q)
   rows.groups=[];rows.direct=[];rows.coordinator=[];rows.unread=[];rows.aliases=[]
   const kindByStatus={review_supported:'direct',screened_historical:'coordinator',unread:'unread',alias_only:'aliases'}
