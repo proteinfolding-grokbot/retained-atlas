@@ -1,7 +1,7 @@
 {
-  "current_working_manuscript": "7c3c97318d09b4ce4a1bc4e029ac6cbcc42b35d3",
-  "current_working_reference_count": 254,
-  "current_working_status": "Working manuscript has 255 entries, scoped review coverage through ref254; ref255 pending and not claimed here. Adopted edition ends at 189. Archive status separately tracked.",
+  "current_working_manuscript": "6b3607564c0bc72ee63d58a1e957a3c33d7498ed",
+  "current_working_reference_count": 256,
+  "current_working_status": "Working manuscript has 256 entries, separate scoped review dispositions through ref256; adopted edition ends at 189. Archive status tracked separately.",
   "cutoff": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
   "feeds": [
     "claim-evidence.json",
@@ -1786,10 +1786,24 @@
       "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2b8174c645da650ac63ab5c69ab766d373e37ac9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SINGLE_MIXED_SOURCE_RETENTION.md",
       "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7959497848",
       "scope": "working only; Grok reproduced and conditionally supported the exact version; no mathematical correction. Two matching 66-assertion author replays and reviewer-reported 41 separate checks, script not deposited. Coordinator exact author replay and 29 separate corroborating assertions; swap unnormalized selected mass 17/432, conditional 17/378. For known pure input and equal pointer dimension, one equal R+O state implies the [253] pointwise floor. For faithful mixed B=I/2 the six-component reassignment is isometric, globally recoverable, preserves complete RO state and quiet likelihood 7/8 with zero selected mass, but J=17/5184 versus zero. Full channel and separately labeled old tags differ; original_raw and unequal diagonal prior reject this alternate. No claim of silence on actual raw prior, no empirical occurrence, native trigger or adoption."
+    },
+    {
+      "number": 255,
+      "title": "F16/Q02-R28-ONE-TAG-MIXED-RECORD",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/df3ed3919f61132b3285de54cb9703d4d7025179/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ONE_TAG_MIXED_RECORD.md",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961166268",
+      "scope": "working only; Grok reproduced and conditionally supported the exact version, no correction. Two author 208-check replays and two reviewer-reported 54-check runs; reviewer script not deposited. Coordinator matched both author replays and independently corroborated 36 first-tag permutations per prior and named controls. Supplied faithful B, source RO components, equal full RO state at B, first pure old tag, fixed paired and quiet diagnostics. J≥ah/24 and J=ah/24+(7/4)S without retaining second tag or full channel. Coherent original_raw isometric witness J=17/4032, S=0 differs in full channel; drop first tag and silence is possible at I/2. Identity remains viable, intrinsic tag not derived; no actual occurrence or adoption."
+    },
+    {
+      "number": 256,
+      "title": "TP-0028",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0f51aa2c93f765522b6cf2aafb657c7d55a50eee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TP-0028/README.md",
+      "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552",
+      "scope": "working only; Grok reproduced and conditionally supported the exact packet, no mathematical objection. Two reviewer runs pass, with four last-digit differences from the recorded replay in different NumPy environment. Coordinator byte-matched the recorded 1,545-byte replay in recorded environment and separately checked exact Gram spectrum, weights, ranks, interior common summand, signed determinant and purity. Reviewer refactorization exact Gram plus labeled numerical; reviewer scripts not deposited. Two complete model visible matrices in common coordinates recover an irreducible 2+4 direct sum with weight 1/24 and both inputs up to common unitary. Endpoint ranges rank three and disjoint; nonzero contributions and remainders positive across the full affine segment with same weights cannot remain unchanged in both tests. Interior common summand permitted without endpoint positivity. A shared whole-state support/purity criterion requires additional supplied hidden dimension and scalar premises. A different physical factorization preserves abstract visible pair and both pointer/old marginals on line, yet named weight 17/4032→0. Graph recovery is separate; no actual physical partition, occurrence or adoption."
     }
   ],
-  "paper_cutoff": "7c3c97318d09b4ce4a1bc4e029ac6cbcc42b35d3",
-  "reviewed_reference_cutoff": 254,
+  "paper_cutoff": "6b3607564c0bc72ee63d58a1e957a3c33d7498ed",
+  "reviewed_reference_cutoff": 256,
   "routes": {
     "routes": [
       {
