@@ -36,7 +36,7 @@
   if(seen.size!==m.documents.filter(x=>!x[4].length&&!x[5].length).length)throw Error('incomplete inventory crosswalk')
   for(const state of Object.keys(dispositionNames)){const expected=state==='unread'?Object.entries(q.counts).filter(([k])=>/^[1-6]$/.test(k)).reduce((s,[k,v])=>s+v,0):(q.counts[state]||0);if((counts[state]||0)!==expected)throw Error('incorrect group counts')}
  }
- Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null),get('archive-batch30').catch(()=>null)]).then(([d,m,p,c,b,q,delta])=>{
+ Promise.all([get('research-coverage'),get('research-documents'),get('progress'),get('claim-evidence'),get('bot_comms'),get('archive-reconciliation-status').catch(()=>null),get('archive-batch30').catch(()=>null),get('archive-batch30-review').catch(()=>null)]).then(([d,m,p,c,b,q,delta,disposition])=>{
  d.progress=p.entries; d.claims=c.entries; d.communications=b.events
  const rows={}
  // Keep the exact cited edition and offer the authors' open copy alongside it.
@@ -79,6 +79,18 @@
    group[3]=current
   }
   if(Object.keys(q.counts).some(k=>q.counts[k]!==delta.counts[k]))throw Error('count mismatch')
+  queueChecks(m,q)
+  if(disposition?.batch!==30||disposition.changes.length!==5||disposition.review!=="https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7934891243")
+   throw Error('missing or incorrect review receipt')
+  for(const [row,blob,prior,current] of disposition.changes){
+   const group=byBlob.get(blob)
+   if(!checked.has(row)||group?.[1][0]!==row||prior!=='screened_historical'||group[3]!==prior||current!=='review_supported')
+    throw Error('review source mismatch')
+   group[3]=current
+   q.counts[prior]--
+   q.counts[current]++
+  }
+  if(Object.keys(q.counts).some(k=>q.counts[k]!==disposition.counts[k]))throw Error('incorrect reviewed counts')
   queueChecks(m,q)
   rows.groups=[];rows.direct=[];rows.coordinator=[];rows.unread=[];rows.aliases=[]
   const kindByStatus={review_supported:'direct',screened_historical:'coordinator',unread:'unread',alias_only:'aliases'}
