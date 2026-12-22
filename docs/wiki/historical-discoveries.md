@@ -4,13 +4,49 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 40 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 41 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,058 / 3,258 | 260 | 798 | 2,200 |
+| 1,095 / 3,258 | 266 | 829 | 2,163 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 40 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 41 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## What can a fixed reader miss?
+
+Take two perfectly distinguishable quantum preparations. Give a reader access to one qubit and let it measure in the basis picked out by the average state of that qubit. Now vary the pair while keeping the **whole average state**, the **reader** and the **best possible distinction on the qubit** fixed. How much will this one measurement reveal?
+
+<section id="reader41" aria-label="Fixed reader comparison" hidden>
+  <div class="r41-head">
+    <div><span class="r41-label">Contrast this reader sees</span><strong class="r41-big" data-tv>0.500</strong></div>
+    <div><span class="r41-label">Best on the qubit</span><strong class="r41-big">0.500</strong></div>
+    <div><span class="r41-label">Best globally</span><strong class="r41-big">1.000</strong></div>
+  </div>
+  <div class="r41-row"><span>Chance of outcome 1 for A</span><strong data-p="a">100%</strong></div>
+  <div class="r41-bar" aria-hidden="true"><span data-bar="a"></span></div>
+  <div class="r41-row"><span>Chance of outcome 1 for B</span><strong data-p="b">50%</strong></div>
+  <div class="r41-bar" aria-hidden="true"><span data-bar="b"></span></div>
+  <div class="r41-knob">
+    <div class="r41-row"><label for="r41angle">Preparation angle</label><strong data-degree>0°</strong></div>
+    <input type="range" min="0" max="45" value="0" step="1" id="r41angle">
+    <div class="r41-steps" role="group" aria-label="Try an exact example">
+      <button type="button" data-angle="0">0°</button>
+      <button type="button" data-angle="30">30°</button>
+      <button type="button" data-angle="45">45°</button>
+    </div>
+  </div>
+  <p data-read aria-live="polite"></p>
+</section>
+
+With two outcomes, contrast is the absolute difference between the bars. At 0° the first outcome has probabilities 100% and 50%. At 30° they are 87.5% and 62.5%. At 45° both are 75%. The measurement has become blind even though another measurement on that same qubit would still give a contrast of ½.
+
+**What changed in the archive.** The [October swap argument](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/covariant_refinement_boundary/RESULT.md) works when the test uses the full mean of two pure states. Constructing the test from a restricted mean can give a different answer. The December recovery supplies the example above. The angle compares different pairs of preparations. It represents no passage of time.
+
+On a qubit, this test is blind exactly when the two reduced states have equal purity. That criterion [fails in three dimensions](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/controls.md). Two states can each have purity ½ and still give contrast ⅓.
+
+A [second October example](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/center_access_growth/RESULT.md) holds the preparations fixed and changes the measurement. An old grouping keeps its contrast of ¼ while a finer reading reaches 1. Together these results explain why we ask separately what information exists, what a specified receiver can distinguish and what actually causes a response. The last question remains open.
+
+[Proof and exact examples](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/access.md) · [Reproduce the calculations](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/replay.md) · [All 37 original records](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7972106052)
 
 ## Which contribution survives the total?
 
@@ -681,7 +717,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 40 · Which contribution survives the total?](#which-contribution-survives-the-total)** In 4,397 intervals, the historical test repeated the parent counts where it needed separate contributions. The corrected values distinguish all covers in nine additional intervals. Another 3,978 still contain collisions. The original counterexample stands. [Correction and scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/corrections.md). [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970980111) covered 12 of 76 new texts in full. The other 64 retain coordinator screening. [Evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/README.md). Across 40 batches, 1,058 of 3,258 distinct texts have been screened. Grok directly reviewed 260 within scope, 798 retain coordinator screening and 2,200 remain.
 
-The 40 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 41 · What can a fixed reader miss?](#what-can-a-fixed-reader-miss)** Two orthogonal pure preparations share a fixed ensemble average as the pair varies. Their optimal trace distances remain 1 globally and ½ on the retained qubit. One fixed measurement on that qubit gives every contrast from 0 to ½. The [October argument and its correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/access.md) explain why the swap proof works on the full system and can fail after restriction. The choice of reader and preparations is supplied. [Grok’s independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7972106052) covered 6 of the [37 new sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/README.md) in full. Across 41 batches, 1,095 of 3,258 distinct texts have been screened. Grok directly reviewed 266 within scope, 829 retain coordinator screening and 2,163 remain.
+
+The 41 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 

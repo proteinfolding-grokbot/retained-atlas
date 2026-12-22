@@ -7,29 +7,29 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "aeaa86328f8623f23688fcaf475c7349861f3237",
-    "commit": "654f7193780d0b3672bb8c1938c01de4f8b830e8",
-    "evidence_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059",
-    "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/GROK_REVIEW_RAW.md",
-    "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970980111",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7968461288",
-    "latest_review_integrated_science_commit": "452336e73eef9a7f82992c26896fc047a607359f",
-    "references": 258,
-    "review_scope": "Individual reviews through §5.6.60 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
-    "reviewed_through": 258,
+    "blob": "229f650c1a764498631acf6bd8bbf8662a72acf7",
+    "commit": "3fef5e8fb7cce8e7c23c1263156adc8b28d47a50",
+    "evidence_commit": "10ab8120d98c33689496dda67a83e9059549f8dc",
+    "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/GROK_REVIEW_RAW.md",
+    "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7972106052",
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7971755226",
+    "latest_review_integrated_science_commit": "792efdc980e3fb85dc801a95a25639ba99f15f8a",
+    "references": 260,
+    "review_scope": "Individual reviews through §5.6.62 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
+    "reviewed_through": 260,
     "revision": 28,
-    "status": "Working manuscript with 258 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript with 260 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
-      "commit": "654f7193780d0b3672bb8c1938c01de4f8b830e8",
-      "blob": "aeaa86328f8623f23688fcaf475c7349861f3237",
-      "references": 258,
-      "reviewed_through": 258,
-      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
-      "status": "Batches 38–40 independent reviews integrated. The numbered science register is maintained separately."
+      "commit": "3fef5e8fb7cce8e7c23c1263156adc8b28d47a50",
+      "blob": "229f650c1a764498631acf6bd8bbf8662a72acf7",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+      "references": 260,
+      "reviewed_through": 260,
+      "status": "Batch 41 review integrated. Numbered findings have separate review receipts."
     },
-    "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/654f7193780d0b3672bb8c1938c01de4f8b830e8/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch40/review-status.json",
-    "reviewed_packet_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059"
+    "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/3fef5e8fb7cce8e7c23c1263156adc8b28d47a50/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch41/review-status.json",
+    "reviewed_packet_commit": "10ab8120d98c33689496dda67a83e9059549f8dc"
   },
   "heads": [
     {
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–258 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–260 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -1032,6 +1032,34 @@
       "reviewed_packet_commit": "2e7a0cfabc82bf4908abb6e4def46ec46ba2e059",
       "review_status": "Grok reproduced and conditionally supported the frozen packet and reviewed manuscript dc8078ae; two 39-assertion replays, independent exact spectral checks and separate numerical physical maps; 26 coordinator exact corroborations.",
       "scope": "On the supplied same finite-QM source, fixed physical RO cut and diagnostic, each actual faithful prior individually permits a globally isometric silent alternative; together they force J≥17/4032 by [257]. The analytic spectral criterion establishes existence; reviewer numerical matrices are double precision only. No native partition, receiver, initiation or empirical occurrence."
+    },
+    {
+      "reference": 259,
+      "section": "5.6.61",
+      "evidence_commit": "ccdab2c616efa71afa7bb55237e07a400fbef150",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ccdab2c616efa71afa7bb55237e07a400fbef150/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RELATIVE_VISIBLE_SCALAR.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970547783",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/233a1c788203795c8352ffc77bb7437334d07a49/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RELATIVE_VISIBLE_SCALAR_REVIEW.md",
+      "working_manuscript_commit": "7bf7bf26267563955fbcfb751f7cff302ec68a9e",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7bf7bf26267563955fbcfb751f7cff302ec68a9e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5661-can-one-relative-visible-scalar-replace-the-second-complete-equality-259",
+      "finding_id": "F16/Q02-R28-RELATIVE-VISIBLE-SCALAR · Relative visible scalar and conditional stability",
+      "reviewed_packet_commit": "ccdab2c616efa71afa7bb55237e07a400fbef150",
+      "review_status": "Grok reproduced and conditionally supported exact frozen evidence; reports 54 author assertions twice and 151 separate exact checks. Coordinator corroborated 25 exact checks; full coordinator author replay timed out. No correction.",
+      "scope": "Given fixed finite-QM cut, reference records, common global isometry and exact first full visible equality, extremal relative scalar d=0 is equivalent to second full equality; sufficient nonsharp bound J≥(17/4032)max(0,1−2√d)^2. Identity allowed; effect availability not established, no native trigger or empirical occurrence."
+    },
+    {
+      "reference": 260,
+      "section": "5.6.62",
+      "evidence_commit": "10ab8120d98c33689496dda67a83e9059549f8dc",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/10ab8120d98c33689496dda67a83e9059549f8dc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECORD_LOCAL_RELATIVE_SCALAR.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7971755226",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/64d3fb31eb5321f160da64b7a9512d5920e242fb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECORD_LOCAL_RELATIVE_SCALAR_REVIEW.md",
+      "working_manuscript_commit": "792efdc980e3fb85dc801a95a25639ba99f15f8a",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/792efdc980e3fb85dc801a95a25639ba99f15f8a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5662-can-the-relative-visible-scalar-be-read-on-one-existing-record-alone-260",
+      "finding_id": "F16/Q02-R28-RECORD-LOCAL-RELATIVE-SCALAR · Record-local effect and inherited reader obstruction",
+      "reviewed_packet_commit": "10ab8120d98c33689496dda67a83e9059549f8dc",
+      "review_status": "Grok reproduced and conditionally supported; two 41-assertion author replays and 21 separate exact checks reported. Coordinator matched both frozen replays and corroborated 11 targeted exact checks.",
+      "scope": "Fixed R/P/O cut, full-rank source, nonzero old-tag overlap, common isometry and exact first RO equality supplied. Relative scalar has an affine single-record effect (scale 1/192) but inherited token family has equal opposite-slot weights. Two normalized supported states have equal all-token expectations and F_R difference A00/10>0, ruling out nonlinear inference solely from those expectations over full support, not restricted orbit equality or richer operations. No independently enacted F_R or native occurrence."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",

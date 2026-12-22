@@ -28,12 +28,15 @@ function blob(name) {
   const body=fs.readFileSync(`docs/${name}.json`);
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
-const stages=['archive-batch30','archive-batch30-review','archive-batch31','archive-batch31-review','archive-batch32','archive-batch32-review','archive-batch33','archive-batch33-review','archive-batch34','archive-batch34-review','archive-batch35','archive-batch35-review','archive-batch36','archive-batch36-review','archive-batch37','archive-batch37-review','archive-batch38', 'archive-batch38-review', 'archive-batch39', 'archive-batch39-review', 'archive-batch40', 'archive-batch40-review'];
+const stages=[];
+for(let batch=30;batch<=41;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
 for(const name of stages){
   const delta=patches[name];
+  assert(page.includes(`(../${name}.json)`), 'missing public receipt link '+name);
+  assert.equal(delta.batch, Number(name.match(/batch(\d+)/)[1]));
   assert.equal(name.endsWith('-review') ? delta.screening_blob : delta.base_blob,blob(previous),name+' linked to wrong version');
   previous=name;
   if(name.endsWith('-review'))assert.match(delta.review,/^https:\/\/github\.com\/proteinfoldingengine\/WetLabEngine\/pull\/284#issuecomment-[0-9]+$/);
@@ -52,6 +55,18 @@ for(const name of stages){
   }
   assert.equal(delta.counts.review_supported,counts.review_supported.groups);
   assert.equal(delta.counts.screened_historical,counts.screened_historical.groups);
+  assert.equal(delta.counts.alias_only,counts.alias_only.groups);
+  const unreadByPriority=[0,0,0,0,0,0];
+  for(const [,rows,,,priority] of queue.groups){
+    if(stateByRow.get(rows[0])==='unread')unreadByPriority[priority-1]++;
+  }
+  assert.deepEqual(unreadByPriority.map((_,i)=>delta.counts[i+1]),unreadByPriority,name+' priority totals');
+  if(name==='archive-batch40-review')assert.deepEqual(counts,{
+    review_supported:{groups:260,locations:262},
+    screened_historical:{groups:798,locations:805},
+    unread:{groups:2200,locations:2384},
+    alias_only:{groups:16,locations:18}
+  });
 }
 const folder=inventory.documents.flatMap((d,row)=>d[1].startsWith('overlapping-guard-exchange/')?[row]:[]);
 assert.equal(folder.length,339);
@@ -62,20 +77,47 @@ assert.deepEqual(series,Array.from({length:199},(_,i)=>3284+i));
 assert.deepEqual(series.filter(i=>!stateByRow.has(i)),[3310,3313,3319,3335,3340,3355,3361,3412,3451,3458]);
 assert(!series.some(i=>stateByRow.get(i)==='unread'));
 assert.equal(series.filter(i=>stateByRow.get(i)==='review_supported').length,19);
-const latest=patches['archive-batch40'];
+const covers=patches['archive-batch40'];
 const reviewed=patches['archive-batch37-review'];
 assert.deepEqual(reviewed.changes.map(r=>r[0]),[3286,3287,3294,3298,3299,3303]);
-assert.equal(latest.changes.length,76);
+assert.equal(covers.changes.length,76);
 const phase=inventory.documents.flatMap((d,i)=>i>=3483&&i<=3587?[i]:[]);
 assert.deepEqual(phase.filter(i=>!stateByRow.has(i)),[3567,3570,3574,3579]);
 assert(!phase.some(i=>stateByRow.get(i)==='unread'));
 for(const r of [2852,2857,2861,2865])assert.equal(stateByRow.get(r),stateByRow.get(3491));
-assert.deepEqual(counts, {
-  review_supported:{groups:260,locations:262},
-  screened_historical:{groups:798,locations:805},
-  unread:{groups:2200,locations:2384},
-  alias_only:{groups:16,locations:18}
-});
+// The five historical folders enter together. Earlier audit receipts alone
+// do not turn a coordinator reading into a direct review.
+const bridge=patches['archive-batch41'];
+const verdict=patches['archive-batch41-review'];
+const bridgeRows=inventory.documents.flatMap(([collection,path],i)=>
+  collection==='research' && /^physical-bridge\/(analytical_repair|center_access_growth|center_growth_law_screen|covariant_outcome_register|covariant_refinement_boundary)\//.test(path)?[i]:[]);
+assert.equal(bridgeRows.length,37);
+assert.deepEqual(bridge.changes.map(([row])=>row).sort((a,b)=>a-b),bridgeRows);
+const promoted=new Set(verdict.changes.map(([row])=>row));
+assert(promoted.size>0 && promoted.size<bridgeRows.length);
+for(const row of promoted)assert(bridgeRows.includes(row));
+for(const row of bridgeRows){
+  assert.equal(stateByRow.get(row),promoted.has(row)?'review_supported':'screened_historical');
+}
+const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
+assert.equal(direct,260+promoted.size);
+assert.equal(coordinator,798+bridgeRows.length-promoted.size);
+assert.deepEqual(counts.unread,{groups:2163,locations:2347});
+
+// Reconcile both columns against the replay, including duplicated filenames.
+const publicLines=page.split('\n');
+function checkNumbers(label,expected){
+  const lines=publicLines.filter(line=>line.startsWith('| '+label));
+  assert.equal(lines.length,1,'missing or duplicate coverage row '+label);
+  assert.deepEqual(lines[0].match(/\d[\d,]*/g).map(s=>Number(s.replaceAll(',',''))),expected,label);
+}
+checkNumbers('Scientific source screening',[direct+coordinator,direct+coordinator+counts.unread.groups,direct,coordinator,counts.unread.groups]);
+for(const [label,state] of [
+  ['Fresh direct independent review','review_supported'],
+  ['Coordinator historical screening','screened_historical'],
+  ['Awaiting scientific screening','unread'],
+  ['Alias of already path-matched content','alias_only']
+])checkNumbers(label,[counts[state].groups,counts[state].locations]);
 
 class Element {
   constructor() { this.children=[]; this.hidden=false; this.disabled=false; this.value=''; this._text=''; }
@@ -168,7 +210,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...latest.changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[row===3491?2852:row][1]);
@@ -208,10 +250,19 @@ async function mount(snapshot, overrides={}) {
   const supporting=patches['archive-batch37'].changes.find(([row])=>stateByRow.get(row)==='screened_historical');
   swapped.changes[0].splice(0,2,...supporting.slice(0,2));
   await failsClosed(queue,{'archive-batch37-review':swapped});
-  const wrongRow=structuredClone(latest);
+  const wrongRow=structuredClone(covers);
   const other=queue.groups.find(([,rows,,state,p])=>rows.length===1&&state==='unread'&&p===6&&stateByRow.get(rows[0])==='unread');
   wrongRow.changes.find(([row])=>row===3483).splice(0,2,other[1][0],other[0]);
   await failsClosed(queue,{'archive-batch40':wrongRow});
+  const falseCredit=structuredClone(verdict);
+  const supportingRow=bridge.changes.find(([row])=>!promoted.has(row));
+  falseCredit.changes[0].splice(0,2,...supportingRow.slice(0,2));
+  await failsClosed(queue,{'archive-batch41-review':falseCredit});
+  // Even a valid alternate source of the same triage priority cannot
+  // substitute for one of the selected primary or supporting texts.
+  const wrongBridge=structuredClone(bridge);
+  wrongBridge.changes.find(([row])=>row===1542).splice(0,2,other[1][0],other[0]);
+  await failsClosed(queue,{'archive-batch41':wrongBridge});
   console.log('Archive coverage PASS: exact committed inventory; all review categories; alternate paths; pagination; manuscript count; missing/corrupt snapshot fallback.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
 
@@ -236,3 +287,5 @@ require('./test_readings37.cjs');
 require('./test_loop38.cjs');
 
 require('./test_contributions40.cjs');
+
+require('./test_reader41.cjs');
