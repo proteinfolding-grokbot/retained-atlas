@@ -263,6 +263,21 @@ with sync_playwright() as driver:
     frame.wait_for_url('**/wiki/research-announcements/#x-'+latest['post_id'])
     assert frame.locator('#x-'+latest['post_id']).is_visible()
     assert frame.locator('section.ra-announcement').count() == len(announcements['entries'])
+    if 'historical_backfill' in announcements:
+        frame.goto(BASE)
+        frame.get_by_role('link', name='Trace the research story', exact=True).tap()
+        frame.wait_for_url('**/wiki/research-announcements/#how-the-research-evolved')
+        assert frame.locator('#how-the-research-evolved').is_visible()
+        story = announcements['historical_backfill']['narrative']
+        chapters = frame.locator('ol.ra-announcement-story li')
+        assert chapters.count() == len(story)
+        for index, chapter in enumerate(story):
+            link = chapters.nth(index).locator('a')
+            assert link.is_visible() and link.get_attribute('href') == '#x-'+chapter['post_id']
+            assert chapter['why'] in chapters.nth(index).inner_text()
+            link.tap()
+            frame.wait_for_url('**/wiki/research-announcements/#x-'+chapter['post_id'])
+            assert frame.locator('#x-'+chapter['post_id']).is_visible()
     for record in announcements['entries']:
         ident = record['post_id']
         heading = frame.locator('#x-'+ident)
@@ -273,6 +288,9 @@ with sync_playwright() as driver:
         assert record['opening'] in block.inner_text() and record['scope'] in block.inner_text(), ident
         links = block.locator('a').evaluate_all('(links) => links.map(a => a.href)')
         assert record['permalink'] in links and all(x['url'] in links for x in record['evidence']), ident
+        assert block.locator('p.ra-announcement-video a').count() == len(record.get('videos', [])), ident
+        assert all(x['source_url'] in links for x in record.get('videos', [])), ident
+        assert all(x['url'] in links for x in record.get('related_posts', [])), ident
         assert block.locator('figure img').count() == len(record['media']), ident
         for index, media in enumerate(record['media']):
             photo = block.locator('figure img').nth(index)

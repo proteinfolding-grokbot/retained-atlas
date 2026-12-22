@@ -124,6 +124,203 @@
       ],
       "media": [],
       "verification": "Grok manager reported the X-read-confirmed post ID, UTC time and public opening, with no attached media. The project's pinned result and external preprint were separately checked; the external paper's original version is linked as historical context."
+    },
+    {
+      "post_id": "2096691247041892601",
+      "published_utc": "2026-09-06T20:05:22Z",
+      "permalink": "https://x.com/aaronspradlin/status/2096691247041892601",
+      "title": "Quantum Compatibility Lab — What pairwise information can conceal",
+      "opening": "What can a quantum system hide when its pair information stays the same? 🤔",
+      "summary": "Across the 171 distinct target parameters in the reported scan, two arrangements have matched scalar pairwise compatibility distances (maximum difference about 1.11 × 10^-16) but affine completion nullities of 315 and 311. Within an arrangement the specified pair marginals remain fixed while global states differ; a collective diagnostic gave trace distance 0.01473627 with pair distances below 4 × 10^-18.",
+      "scope": "Finite, supplied quantum-state model, diagnostic and static path. Matching scalar distances across arrangements is not identity of all pairwise states across them. No derivation of native dynamics, physical interaction or a new physical law.",
+      "evidence": [
+        {
+          "label": "Original research report (pinned source)",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/Tmp/TOE/UQCF_Quantum_Compatibility_Lab/SIMULATION_REPORT.md"
+        }
+      ],
+      "media": [],
+      "verification": "Public X identity, timestamp, opening and media metadata were reported by the UQCF Social Media Manager using X read access; the cited research report was separately checked. Historical summary, not a new independent scientific review.",
+      "videos": [
+        {
+          "source_url": "https://video.twimg.com/amplify_video/2096691232538001408/vid/avc1/1100x770/E589kEiJboPT3Ssr.mp4",
+          "width": 1100,
+          "height": 770
+        }
+      ]
+    },
+    {
+      "post_id": "2064805402760667397",
+      "published_utc": "2026-06-10T20:22:24Z",
+      "permalink": "https://x.com/aaronspradlin/status/2064805402760667397",
+      "title": "V1688 — A correction: directed transport, not established holonomy",
+      "opening": "Subsequent audits indicate that the V1688 observable previously labeled “directed native holonomy” is more accurately interpreted as non-reciprocal directed transport.",
+      "summary": "Across 200 seeds the native-to-shuffled asymmetry ratio was 1.008; reciprocal controls were near 10^-18. Length-matched loop differences averaged 9.132 × 10^-16, with maximum 2.578 × 10^-15. The result supports directed transport asymmetry in the model, not genuine loop holonomy.",
+      "scope": "The June 7 holonomy interpretation is superseded by this June 10 correction. Non-reciprocity is built into the edge transport; the control does not demonstrate emergent curvature or a physical gauge effect.",
+      "evidence": [
+        {
+          "label": "Original research report (pinned source)",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/Tmp/TOE/v1688_holonomy_review/V1688_HOLONOMY_REVIEW.md"
+        }
+      ],
+      "media": [],
+      "verification": "Public X identity, timestamp, opening and media metadata were reported by the UQCF Social Media Manager using X read access; the cited research report was separately checked. Historical summary, not a new independent scientific review.",
+      "related_posts": [
+        {
+          "label": "June 7 original announcement (interpretation superseded)",
+          "url": "https://x.com/aaronspradlin/status/2063756383217156436"
+        }
+      ]
+    },
+    {
+      "post_id": "2062942334049018048",
+      "published_utc": "2026-06-05T16:59:14Z",
+      "permalink": "https://x.com/aaronspradlin/status/2062942334049018048",
+      "title": "V1686 — Geometry plus information",
+      "opening": "I think we may have found something deeper than “information makes geometry.”",
+      "summary": "In the supplied full-gated recombination model, the three-branch associator O123 compared two parenthesizations. The synthetic draft reported rank lift 1 and relative span residual 0.9983, exposing a collective contribution outside the original branch span.",
+      "scope": "Exploratory synthetic model and draft, with supplied operator-faithful admissibility and recombination. Not a universal associator theorem, a derived physical geometry or an intrinsic temporal operation.",
+      "evidence": [
+        {
+          "label": "Original research report (pinned source)",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/Tmp/TOE/Einstein%209_v1686_l3_geometry_plus_information/L3_as_Geometry_Plus_Information_V1686.md"
+        }
+      ],
+      "media": [],
+      "verification": "Public X identity, timestamp, opening and media metadata were reported by the UQCF Social Media Manager using X read access; the cited research report was separately checked. Historical summary, not a new independent scientific review.",
+      "videos": [
+        {
+          "source_url": "https://video.twimg.com/amplify_video/2062940813815132160/vid/avc1/1920x1080/8Iw0FRjYUhlIVO-K.mp4",
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "post_id": "2061513314208010251",
+      "published_utc": "2026-06-01T18:20:49Z",
+      "permalink": "https://x.com/aaronspradlin/status/2061513314208010251",
+      "title": "V1472 — Geometry cannot validate itself",
+      "opening": "The evidence and simulations have been showing repeated and stronger clarity that “ Geometry cannot validate itself”.",
+      "summary": "The BPI2014 incident activity-log study reported mean M_total = 0.8751; eight adversarial nulls failed under the repaired entropy-and-phase ordering rule. The UCI498 holdout pass fraction was 0.6763, below the required 0.70; its mean was 0.7302. The mixed result matters.",
+      "scope": "Historical empirical support candidate using nonphysical process logs and a supplied validation law. The UCI holdout failed certification. Not a test of general relativity or a proof that all geometry arises from informational histories.",
+      "evidence": [
+        {
+          "label": "Original research report (pinned source)",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/Tmp/TOE/Einstein%207/v1472_retained_bridge_support_package/V1472_RETAINED_BRIDGE_EMPIRICAL_SUPPORT_PACKAGE.md"
+        }
+      ],
+      "media": [
+        {
+          "source_url": "https://pbs.twimg.com/media/HJv3AjXa4AAp0iT?format=jpg&name=orig",
+          "local_path": "assets/announcements/x-2061513314208010251.jpg",
+          "sha256": "4166a7ada524a68e3bb4258e123e29a8a3d79977dd14efc861105ec5b75a80f7",
+          "width": 2033,
+          "height": 593,
+          "alt": "Original V1472 conceptual diagram proposing a progression from source identity through admissible history, retained structure and geometry-like closure to curvature and flow. This is a historical conceptual illustration, not empirical proof."
+        }
+      ],
+      "verification": "Public X identity, timestamp, opening and media metadata were reported by the UQCF Social Media Manager using X read access; the cited research report was separately checked. Historical summary, not a new independent scientific review."
+    },
+    {
+      "post_id": "2058291743167316149",
+      "published_utc": "2026-05-23T20:59:27Z",
+      "permalink": "https://x.com/aaronspradlin/status/2058291743167316149",
+      "title": "V997 — Five convergent histories, one accepted history",
+      "opening": "I think this is one of the cleaner results from the recoverability work so far.",
+      "summary": "Five constructed histories converge on the same visible final state; all five pass a final-state-only filter. The supplied Genesis Pin, witness and continuity constraints accept just one, rejecting the forked, self-defined, quorum-failed and tampered alternatives.",
+      "scope": "A constructed five-history validation test. The pin and witness rules are supplied, not intrinsically derived; this does not establish physical time, spacetime or uniqueness in general.",
+      "evidence": [
+        {
+          "label": "Original research report (pinned source)",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/Tmp/TOE/Einstein%204/V997_FULL_STACK_GENESIS_PIN_BRIDGE_REPORT.md"
+        }
+      ],
+      "media": [],
+      "verification": "Public X identity, timestamp, opening and media metadata were reported by the UQCF Social Media Manager using X read access; the cited research report was separately checked. Historical summary, not a new independent scientific review.",
+      "videos": [
+        {
+          "source_url": "https://video.twimg.com/amplify_video/2058291281424719872/vid/avc1/2174x1394/5x-DueRdQe44qyO7.mp4",
+          "width": 2174,
+          "height": 1394
+        }
+      ]
+    },
+    {
+      "post_id": "2055659455505924399",
+      "published_utc": "2026-05-16T14:39:41Z",
+      "permalink": "https://x.com/aaronspradlin/status/2055659455505924399",
+      "title": "V555 — A beautiful result is not a validation",
+      "opening": "Great progress. V549 → V555 was the turning point.",
+      "summary": "The full-stack adversarial harness tested invariance under admissible changes and selective fragility under violations. In the provided benchmark, the defect-localization AUC was 1. Separate fake-liquidity and hidden-repair-burden scenarios retained geometric consistency of 1 despite failing the wider audit.",
+      "scope": "A bounded synthetic recoverability benchmark, with supplied controls and rules. Neither a universal theorem nor a physical experiment.",
+      "evidence": [
+        {
+          "label": "Original research report (pinned source)",
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/Tmp/TOE/V555/RESULTS.md"
+        }
+      ],
+      "media": [],
+      "verification": "Public X identity, timestamp, opening and media metadata were reported by the UQCF Social Media Manager using X read access; the cited research report was separately checked. Historical summary, not a new independent scientific review.",
+      "videos": [
+        {
+          "source_url": "https://video.twimg.com/amplify_video/2055657041973374976/vid/avc1/1280x720/jlUHIPFsIIqSXde0.mp4",
+          "width": 1280,
+          "height": 720
+        }
+      ]
     }
-  ]
+  ],
+  "historical_backfill": {
+    "reviewed_date_utc": "2026-12-22",
+    "start_date": "2026-05-02",
+    "end_date": "2026-11-12",
+    "examined": 100,
+    "fetched": 124,
+    "candidates": 20,
+    "selected": 6,
+    "coverage_note": "Five pages of the public feed were fetched; the historical search examined 100 posts, returned 20 candidates and selected six after checking primary reports. Earlier dates and additional fetched or unselected posts were not exhaustively reviewed. Reply threads and reposts were outside the search scope; the author’s June 10 correction of his own post was included.",
+    "narrative": [
+      {
+        "post_id": "2055659455505924399",
+        "why": "Start with a demanding test: visible agreement alone does not certify a structure. Adversarial failures became evidence, not just noise."
+      },
+      {
+        "post_id": "2058291743167316149",
+        "why": "The next question was provenance: distinguish histories that look alike at their endpoint. The Genesis Pin became a candidate way of constraining admissibility."
+      },
+      {
+        "post_id": "2061513314208010251",
+        "why": "Move beyond constructed histories into real process logs while retaining failed tests. The working distinction became geometry versus evidence that establishes it."
+      },
+      {
+        "post_id": "2062942334049018048",
+        "why": "The emphasis shifted from validating a visible result to asking what collective relationships carry that is absent from their component descriptions."
+      },
+      {
+        "post_id": "2064805402760667397",
+        "why": "The audit narrowed an attractive interpretation. Preserving this correction shows why the later research insists on controls that distinguish a proposed mechanism from one already supplied."
+      },
+      {
+        "post_id": "2096691247041892601",
+        "why": "The distinction became quantitative in a quantum model: equal pairwise descriptors can leave different collective freedom. This anticipates the theme of later work on collective distinguishability, without identifying the earlier and later examples."
+      },
+      {
+        "post_id": "2126070740361560266",
+        "why": "The later research returned to the same theme: geometric agreement need not decide informational identity."
+      },
+      {
+        "post_id": "2126795618559332785",
+        "why": "A quantum audit made the underdetermination practical: a fixed spectrum and calibration do not determine a noise law."
+      },
+      {
+        "post_id": "2135114628988625089",
+        "why": "A prepared relational model tested how a local information change can alter the relationship between otherwise untouched branches. Selection of the first operation remains open."
+      },
+      {
+        "post_id": "2135452317663236581",
+        "why": "The newest example asks when common records identify a split and what they still cannot fix about a named physical receiver. It advances the precision of the question, not a proof of physical interaction."
+      }
+    ]
+  }
 }
