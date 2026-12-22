@@ -12,6 +12,57 @@ title: "Historical discoveries and counterexamples"
 
 [Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 34 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/17e42c0bb77fb1e195f0445e886bdefe6384b209/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
+## When symmetry requires a collective step
+
+**Working candidate · independent review pending.** [Request on the bot thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7955322763). The coverage totals above reflect completed reviews through Batch 34.
+
+The [original triangle](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.51-ternary-interface/PREREGISTRATION.md) has three branches. One carries **a and b**, one **b and c**, and one **a and c**. Each branch splits into two leaves. Imagine exchanging the labels on every pair of leaves. Adding or removing a label at one leaf counts as one membership change.
+
+A route can handle one leaf at a time if someone chooses an order. What if the rule has no preferred branch, label or destination and must treat equivalent positions alike?
+
+### Try three ways to reverse the triangle
+
+Choose a route and advance it. A gold outline marks a changed leaf. A fork overlaps when its two leaves share a label. Turn off the starting labels and compare the final arrangement with the initial one, allowing the left and right leaves of each fork to trade places.
+
+<div id="triangle35" role="group" aria-label="Triangle exchange" hidden>
+<label>Route
+<select aria-label="Triangle route">
+<option value="together">Preserve symmetry · one step</option>
+<option value="relaxed">Allow all three overlaps · two steps</option>
+<option value="ordered">Supply an order · twelve steps</option>
+</select>
+</label>
+<div data-hint></div>
+<svg role="img" viewBox="0 0 360 211" aria-label="Three branches and six leaves"></svg>
+<label><input type="checkbox" checked>Show starting labels</label>
+<div class="tr35-row">
+<span data-step></span>
+<button type="button" data-reset>Reset</button>
+<button type="button" data-back>Back</button>
+<button type="button" data-next>Next</button>
+<button type="button" data-end>Finish</button>
+</div>
+<output aria-live="polite" aria-atomic="true"></output>
+</div>
+
+| Rule | Largest step | Most forks overlapping at once |
+| --- | ---: | ---: |
+| Treat equivalent positions alike and permit at most one overlap | 12 changes | 0 |
+| Keep symmetry and allow three overlaps | 6 changes | 3 |
+| Supply an order and work one leaf at a time | 1 change | 1 |
+
+**Why twelve?** The three forks are equivalent under a combined exchange of labels and positions. A deterministic rule that respects that symmetry cannot make just one fork overlap. If one overlaps, all three must. With at most one allowed, each pair must stay disjoint. The only different exact assignment preserving the symmetry reverses every pair at once. All six leaves must each lose one label and gain another.
+
+**What can reveal the exchange?** With positions tracked from the start, all six matches disappear. Viewed alone, the final tree is identical to the initial one up to swapping equivalent leaves. The visual uses a record of the starting positions for comparison. It leaves open what would create such a record or initiate the exchange.
+
+### How large can a necessary step become?
+
+Inserting a level of three identical copies in each branch triples the number of forks. The same argument works at every depth. With N forks and a total deviation bound below N, a change of exact assignment under the same symmetry rule requires **4N changes at once**. Allowing deviation N reduces the largest required step to **2N**. In the checks with 3, 9, 27 and 81 forks, the first bound gave 12, 36, 108 and 324 changes.
+
+The condition on a different endpoint matters. The rule can still stop. Other trees give different answers. For disjoint splits with as many labels as leaves, even allowing arbitrarily large groups of additions or groups of removals reaches only the packed assignments attainable with singles and pairs under the unit bound.
+
+[Triangle proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc258184ce50804ec48864e8a5ad0346a2cfc671/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch35/triangle35.md) · [Nested repair classes](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc258184ce50804ec48864e8a5ad0346a2cfc671/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch35/ternary35.md) · [Packed trees and paired steps](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc258184ce50804ec48864e8a5ad0346a2cfc671/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch35/simultaneous35.md) · [Original evidence, testing corrections and reproducible checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc258184ce50804ec48864e8a5ad0346a2cfc671/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch35/README.md)
+
 ## When the only opening leads back
 
 Suppose a repair has five possible first steps. Every step can lead to any of five other finished arrangements. Could a rule choose its way through using only the relationships it starts with?

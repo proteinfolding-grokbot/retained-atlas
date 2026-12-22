@@ -213,3 +213,5 @@ console.log('Seven-slot replay PASS across 258 edits and three initial states.')
 require('./test_location33.cjs');
 
 require('./test_fixed34.cjs');
+
+require('./test_triangle35.cjs');
