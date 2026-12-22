@@ -7,20 +7,19 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "94e670a0a2d937062928854a0d2e2b5c431c6780",
-    "commit": "9f6d81408a49ce2b23b22b3e80ea527ee1f06e92",
-    "evidence_commit": "05471829b58bfe1c4794b1965e9b5f8524c1c23a",
+    "blob": "ca52cf0f9c777207ed944f13e836679ad8b8a95f",
+    "commit": "cb3ed08977ce1361207b64d69fca7735d71a8a34",
+    "evidence_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/327c27c308fc65d6480c8185ab184a61207f4cbb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch36/GROK_REVIEW_RAW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7958968263",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7955031255",
-    "latest_review_integrated_science_commit": "9f6d81408a49ce2b23b22b3e80ea527ee1f06e92",
-    "references": 252,
-    "review_scope": "Separate exact-version reviews of individual working results through §5.6.54 and §4.35.3. Archive Batch 35 has its own separate review record. No whole-copy or empirical review.",
-    "reviewed_manuscript_commit": "694dc09e98315a448d9fe42f6a9b49d2305192ec",
-    "reviewed_through": 252,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552",
+    "latest_review_integrated_science_commit": "6b3607564c0bc72ee63d58a1e957a3c33d7498ed",
+    "references": 256,
+    "review_scope": "Individual reviews through §5.6.58 and §4.35.3. The TP-0028 review covers the frozen mathematical packet. The later editorial text and the working paper as a whole have separate status. Archive reviews are tracked separately.",
+    "reviewed_through": 256,
     "revision": 28,
-    "status": "Working manuscript through ref252 with individual scoped reviews. The adopted edition ends at 189. Archive review status is tracked separately.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9f6d81408a49ce2b23b22b3e80ea527ee1f06e92/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript with 256 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "327c27c308fc65d6480c8185ab184a61207f4cbb",
       "blob": "bec319a2c0473106fc30a79c6085c7221ba4ace9",
@@ -29,7 +28,8 @@
       "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/327c27c308fc65d6480c8185ab184a61207f4cbb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
       "status": "Batch 36 independent verdict integrated. The numbered science register is maintained separately."
     },
-    "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/327c27c308fc65d6480c8185ab184a61207f4cbb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch36/review-status.json"
+    "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/327c27c308fc65d6480c8185ab184a61207f4cbb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch36/review-status.json",
+    "reviewed_packet_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee"
   },
   "heads": [
     {
@@ -43,7 +43,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–252 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–256 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -948,6 +948,62 @@
       "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9f6d81408a49ce2b23b22b3e80ea527ee1f06e92/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5654-can-one-existing-extremal-pointer-label-resolve-the-hidden-freedom-252",
       "review_status": "Grok reproduced and conditionally supported the exact version, no correction. Two frozen 54-assertion author replays matched; reviewer reports additional independent 59- and 9-assertion checks, scripts not deposited. Coordinator separately corroborated 17 exact assertions.",
       "scope": "Within supplied finite QM, equal pointer dimension and complete reduced record+old channel equality, Choi factorization identifies a common hidden pointer unitary. One exact scalar at a simple extremal eigenline of the normalized selected pointer marginal locks the entire paired trace profile for every logical input: epsilon >= delta(1-|<z|U†z>|²). Approximate retention bounds the trace difference by ||F|| min(1,sqrt(epsilon/delta)). Positive extremes permitted; equal degenerate or interior scalar can fail. Source-model z reading and complete channel equality are not independently calibrated in an actual occurrence; no native interaction, physical result or adoption. Next: establish inherited common channel and extremal retention independently. Adopted 189 unchanged."
+    },
+    {
+      "reference": 253,
+      "section": "5.6.55",
+      "finding_id": "F16/Q02-R28-SOURCE-ORBIT-QUIET-CERTIFICATE",
+      "evidence_commit": "0f0828337259e79e0f2366a00d998288ec01da0a",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0828337259e79e0f2366a00d998288ec01da0a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SOURCE_ORBIT_QUIET_CERTIFICATE.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7958665809",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ef95ea48ffa9e345309f23f3659ed18969bbc183/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SOURCE_ORBIT_QUIET_CERTIFICATE_REVIEW.md",
+      "reviewed_manuscript_commit": "5a846a985555169d3715d2cdbd01f25fdc5e5e11",
+      "working_manuscript_commit": "794d5ce1a81ced2721531c96a8912ba6612fc7f0",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/794d5ce1a81ced2721531c96a8912ba6612fc7f0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5655-can-an-existing-quiet-joint-reading-identify-the-unread-source-channel-response-253",
+      "review_status": "Grok reproduced and conditionally supported the exact version, no correction. Two matching 164-assertion author replays; reviewer reported 106 separate checks, script not deposited. Coordinator independently corroborated 54 exact matrix checks including omitted altered prior.",
+      "scope": "In the supplied complete source-specific R+O channel equality and equal pointer dimension model, all alternatives have J=ah(1/24+7t/8)≥ah/24; a=B00, h=17/108. Existing quiet density d=1/2+3(1−a)/4 gives J=ah/24+(7/4)d p_g. One exact quiet calibration at known a>0 fixes the profile without a separate extremal pointer reading. Dimension-four embedding and removal of source-channel equality permit silence; no actual calibration, physical occurrence, or adoption."
+    },
+    {
+      "reference": 254,
+      "section": "5.6.56",
+      "finding_id": "F16/Q02-R28-SINGLE-MIXED-SOURCE-RETENTION",
+      "evidence_commit": "2b8174c645da650ac63ab5c69ab766d373e37ac9",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2b8174c645da650ac63ab5c69ab766d373e37ac9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SINGLE_MIXED_SOURCE_RETENTION.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7959497848",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/544a26cce6d88ec4eb8ddf97b447a256dbcbcf29/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SINGLE_MIXED_SOURCE_RETENTION_REVIEW.md",
+      "reviewed_manuscript_commit": "4188faf4fbfb39f4c56236a855bba54d6204f3a4",
+      "working_manuscript_commit": "7c3c97318d09b4ce4a1bc4e029ac6cbcc42b35d3",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c3c97318d09b4ce4a1bc4e029ac6cbcc42b35d3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5656-can-one-full-source-state-retain-the-unread-paired-response-254",
+      "review_status": "Grok reproduced and conditionally supported the exact version; no mathematical correction. Two matching 66-assertion author replays and reviewer-reported 41 separate checks, script not deposited. Coordinator exact author replay and 29 separate corroborating assertions; swap unnormalized selected mass 17/432, conditional 17/378.",
+      "scope": "For known pure input and equal pointer dimension, one equal R+O state implies the [253] pointwise floor. For faithful mixed B=I/2 the six-component reassignment is isometric, globally recoverable, preserves complete RO state and quiet likelihood 7/8 with zero selected mass, but J=17/5184 versus zero. Full channel and separately labeled old tags differ; original_raw and unequal diagonal prior reject this alternate. No claim of silence on actual raw prior, no empirical occurrence, native trigger or adoption."
+    },
+    {
+      "reference": 255,
+      "section": "5.6.57",
+      "evidence_commit": "df3ed3919f61132b3285de54cb9703d4d7025179",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/df3ed3919f61132b3285de54cb9703d4d7025179/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ONE_TAG_MIXED_RECORD.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961166268",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ea93e1cba58d60fbfe1083b4e165851c82529476/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ONE_TAG_MIXED_RECORD_REVIEW.md",
+      "working_manuscript_commit": "cb3ed08977ce1361207b64d69fca7735d71a8a34",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5657-can-one-retained-old-tag-recover-the-single-state-unread-floor-255",
+      "finding_id": "F16/Q02-R28-ONE-TAG-MIXED-RECORD",
+      "reviewed_manuscript_commit": "7c3c97318d09b4ce4a1bc4e029ac6cbcc42b35d3",
+      "review_status": "Grok reproduced and conditionally supported the result, reporting 208 checks in the deposited verifier and 54 independent checks. The separate reviewer script was not deposited.",
+      "scope": "For a faithful mixed input with the full visible record fixed and the first pure old-carrier tag retained, the paired probability obeys J ≥ ah/24. One can change the full channel and the second tag. Removing the first-tag condition permits a silent example. The origin of that tag and the occurrence of an interaction remain open."
+    },
+    {
+      "reference": 256,
+      "section": "5.6.58",
+      "evidence_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0f51aa2c93f765522b6cf2aafb657c7d55a50eee/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TP-0028/README.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0421b6c60ce03f6a3fffd2689a7543b67a360b1c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/TP-0028/REVIEW.md",
+      "working_manuscript_commit": "cb3ed08977ce1361207b64d69fca7735d71a8a34",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/cb3ed08977ce1361207b64d69fca7735d71a8a34/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5658-can-two-complete-visible-records-recover-their-own-common-structure-256",
+      "finding_id": "TP-0028 · What two records determine",
+      "reviewed_packet_commit": "0f51aa2c93f765522b6cf2aafb657c7d55a50eee",
+      "review_status": "Grok reproduced and conditionally supported the frozen evidence. Exact checks cover the split, input recovery and endpoint tests. The alternative factorization was checked exactly at the Gram-matrix level and numerically for the labeled subsystems.",
+      "scope": "Two exact visible states in one coordinate space recover both inputs from a common block of weight 1/24. The result for every nonzero contribution requires positivity of both parts over the full segment with shared weights. A change of physical factorization preserves the abstract pair and separate marginals but permits zero paired probability. No receiver, interaction or experimental observation follows."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
