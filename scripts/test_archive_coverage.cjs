@@ -28,7 +28,7 @@ function blob(name) {
   const body=fs.readFileSync(`docs/${name}.json`);
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
-const stages=['archive-batch30','archive-batch30-review','archive-batch31','archive-batch31-review','archive-batch32','archive-batch32-review','archive-batch33','archive-batch33-review','archive-batch34','archive-batch34-review','archive-batch35','archive-batch35-review','archive-batch36','archive-batch36-review','archive-batch37'];
+const stages=['archive-batch30','archive-batch30-review','archive-batch31','archive-batch31-review','archive-batch32','archive-batch32-review','archive-batch33','archive-batch33-review','archive-batch34','archive-batch34-review','archive-batch35','archive-batch35-review','archive-batch36','archive-batch36-review','archive-batch37','archive-batch37-review'];
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -54,12 +54,13 @@ assert.equal(folder.length,339);
 assert.deepEqual(folder.filter(r=>!stateByRow.has(r)),[847,850,853]);
 assert(!folder.some(r=>stateByRow.get(r)==='unread'));
 const latest=patches['archive-batch37'];
-const reviewed=patches['archive-batch36-review'];
+const reviewed=patches['archive-batch37-review'];
+assert.deepEqual(reviewed.changes.map(r=>r[0]),[3286,3287,3294,3298,3299,3303]);
 assert.equal(latest.changes.length,25);
 const n=reviewed.changes.length;
 assert.deepEqual(counts, {
-  review_supported:{groups:224+n,locations:226+n},
-  screened_historical:{groups:593-n,locations:596-n},
+  review_supported:{groups:229+n,locations:231+n},
+  screened_historical:{groups:588-n,locations:591-n},
   unread:{groups:2441,locations:2629},
   alias_only:{groups:16,locations:18}
 });
@@ -192,9 +193,9 @@ async function mount(snapshot, overrides={}) {
   }
   // Internally consistent substitutions must fail, even with unchanged totals.
   const swapped=structuredClone(reviewed);
-  const supporting=patches['archive-batch36'].changes.find(([row])=>stateByRow.get(row)==='screened_historical');
+  const supporting=latest.changes.find(([row])=>stateByRow.get(row)==='screened_historical');
   swapped.changes[0].splice(0,2,...supporting.slice(0,2));
-  await failsClosed(queue,{'archive-batch36-review':swapped});
+  await failsClosed(queue,{'archive-batch37-review':swapped});
   const wrongRow=structuredClone(latest);
   const other=queue.groups.find(([,rows,,state,p])=>rows.length===1&&state==='unread'&&p===6&&stateByRow.get(rows[0])==='unread');
   wrongRow.changes.find(([row])=>row===3283).splice(0,2,other[1][0],other[0]);
