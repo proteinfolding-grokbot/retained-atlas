@@ -104,6 +104,18 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    reader = frame.locator('#reader41')
+    reader.wait_for(state='visible')
+    for angle, tv, a, b in [('45','0.000','75%','75%'),('30','0.250','87.5%','62.5%'),('0','0.500','100%','50%')]:
+        reader.locator('[data-angle="'+angle+'"]').tap()
+        assert reader.locator('[data-tv]').inner_text() == tv
+        assert reader.locator('[data-p="a"]').inner_text() == a
+        assert reader.locator('[data-p="b"]').inner_text() == b
+        assert reader.locator('[data-degree]').inner_text() == angle+'°'
+        assert reader.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    reader.locator('input').press('End')
+    assert "same two probabilities" in reader.locator('[data-read]').inner_text()
+    print('Batch 41 touch and keyboard controls passed')
     cover = frame.locator('#contributions40')
     cover.wait_for(state='visible')
     assert 'Same minimum' in cover.locator('[data-conclusion]').inner_text()
