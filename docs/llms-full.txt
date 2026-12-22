@@ -340,6 +340,15 @@ Genesis Pin manuscript Revision 28 [adopted working hypothesis] · https://githu
 Original agent discussion PR #111 [source-thread] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/agent-discussion/?part=111
 Original agent discussion PR #284 [source-thread] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/agent-discussion/?part=284
 Preserving logical information alone cannot guarantee a receiver response [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0019
+Protection can outlast the labels that provide it [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0020
+An erased mark can redirect a later write [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0021
+The same source operation can inform a receiver or leave it blind [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0022
+A restriction can first appear when every change is present [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0023
+Safe progress can require several unfinished changes [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0024
+A joint reader can do better even on a separable input [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0025
+A certificate can say a repair exists without saying where to act [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0026
+A long run of safe changes can block every direct next step [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0027
+Informational relationships recover their own underlying structure [not-claimed] · https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0028
 
 For complete original records, classifications and historical evidence, use the separately linked source registers above. The discovery projection does not replace those records or imply independent scientific validation.
 

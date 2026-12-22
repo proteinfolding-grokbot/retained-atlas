@@ -220,4 +220,15 @@ with sync_playwright() as driver:
         assert all(url in urls for url in row.get('review_links',[])), row['id']
     assert not problems, problems[:5]
     print(f"Verified {cards.count()} visible turning points, evidence links and review labels")
+    frame.locator('article#tp-0028 a[href="../tp-0028/"]').tap()
+    frame.wait_for_url('**/wiki/tp-0028/')
+    frame.locator('#tp28-lab').wait_for()
+    for key, a, b in [('aa','19.1754%','0.0000%'), ('r0','4.6366%','14.5388%'),
+                      ('r1','1.0122%','18.1632%'), ('bb','0.0000%','19.1754%')]:
+        frame.locator('#tp28-'+key).tap()
+        assert frame.locator('#tp28-valA').inner_text() == a, key
+        assert frame.locator('#tp28-valB').inner_text() == b, key
+    assert '17/4032' in frame.locator('#tp28').inner_text()
+    assert not problems, problems[:5]
+    print('Verified TP-0028 interactive probabilities and counterexample')
     browser.close()

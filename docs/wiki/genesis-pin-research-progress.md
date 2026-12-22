@@ -10,6 +10,8 @@ Historical detail withheld pending source provenance.
 
 scientific_breakthrough: false · Pillar 3 open · Not a completed Theory of Everything
 
+**[TP-0028 · What two records determine](scientific-turning-points.md#tp-0028)** · The same two-dimensional part recovers both inputs. [Explore the probabilities and the silent receiver](tp-0028.md).
+
 **[Historical discoveries and counterexamples](historical-discoveries.md)** · Organized mathematical findings, controls and original visuals. **[Research coverage](research-coverage.md)** · Explore 242 scoped manuscript references, 111 claims, original figures and [source-by-source review status](research-coverage.md#review-status-by-source-identity). [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
 [106 reconstructed pages and guides · From stored capacity to a consequential interaction](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Reading a fork](receiver-record-2026-11-24.md) · [Local leaf count](four-leaf-receiver-2026-11-26.md) · [A controlled order reversal](receiver-drafts-2026-11-26.md) · [Record film](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md)
