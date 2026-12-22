@@ -28,7 +28,7 @@ function blob(name) {
   const body=fs.readFileSync(`docs/${name}.json`);
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
-const stages=['archive-batch30','archive-batch30-review','archive-batch31','archive-batch31-review','archive-batch32','archive-batch32-review','archive-batch33','archive-batch33-review','archive-batch34','archive-batch34-review','archive-batch35'];
+const stages=['archive-batch30','archive-batch30-review','archive-batch31','archive-batch31-review','archive-batch32','archive-batch32-review','archive-batch33','archive-batch33-review','archive-batch34','archive-batch34-review','archive-batch35','archive-batch35-review'];
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -54,9 +54,9 @@ assert.equal(folder.length,339);
 assert.deepEqual(folder.filter(r=>!stateByRow.has(r)),[847,850,853]);
 assert(!folder.some(r=>stateByRow.get(r)==='unread'));
 const latest=patches['archive-batch35'];
-const reviewed=patches['archive-batch34-review'];
+const reviewed=patches['archive-batch35-review'];
 assert.equal(latest.changes.length,20);
-const n=0;
+const n=reviewed.changes.length;
 assert.deepEqual(counts, {
   review_supported:{groups:221+n,locations:223+n},
   screened_historical:{groups:541-n,locations:544-n},
@@ -194,7 +194,7 @@ async function mount(snapshot, overrides={}) {
   const swapped=structuredClone(reviewed);
   const supporting=latest.changes.find(([row])=>stateByRow.get(row)==='screened_historical');
   swapped.changes[0].splice(0,2,...supporting.slice(0,2));
-  await failsClosed(queue,{'archive-batch34-review':swapped});
+  await failsClosed(queue,{'archive-batch35-review':swapped});
   const wrongRow=structuredClone(latest);
   const other=queue.groups.find(([,rows,,state,p])=>rows.length===1&&state==='unread'&&p===6&&stateByRow.get(rows[0])==='unread');
   wrongRow.changes.find(([row])=>row===3653).splice(0,2,other[1][0],other[0]);
