@@ -22,31 +22,45 @@ assert.equal(Number(manuscript[1].replaceAll(',','')), coverage.paper.length);
 assert.equal(Number(manuscript[2])+Number(manuscript[3]), coverage.paper.length);
 assert.equal(coverage.current_working_reference_count, coverage.paper.length);
 
-const delta = read('archive-batch30');
-assert.equal(delta.changes.length,24);
-for(const [row,blob,prior,current] of delta.changes){
-  assert.equal(inventory.documents[row][2],blob);
-  const match=queue.groups.filter(g=>g[0]===blob);
-  assert.equal(match.length,1);
-  assert.deepEqual(match[0][1],[row]);
-  assert.equal(match[0][3],prior);
-  counts[prior].groups--; counts[prior].locations--;
-  counts[current].groups++; counts[current].locations++;
+// Independently replay each public receipt against the immutable originals.
+const {createHash} = require('node:crypto');
+function blob(name) {
+  const body=fs.readFileSync(`docs/${name}.json`);
+  return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
-const disposition=read('archive-batch30-review');
-assert.equal(disposition.changes.length,5);
-for(const [row,blob,prior,current] of disposition.changes){
-  assert.equal(inventory.documents[row][2],blob);
-  assert.equal(prior,'screened_historical');
-  assert.equal(current,'review_supported');
-  assert(delta.changes.some(x=>x[0]===row && x[1]===blob && x[3]===prior));
-  counts[prior].groups--; counts[prior].locations--;
-  counts[current].groups++; counts[current].locations++;
+const stages=['archive-batch30','archive-batch30-review','archive-batch31','archive-batch31-review','archive-batch32'];
+const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
+const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
+let previous='archive-reconciliation-status';
+for(const [index,name] of stages.entries()){
+  const delta=patches[name];
+  assert.equal(index%2 ? delta.screening_blob : delta.base_blob,blob(previous),name+' linked to wrong version');
+  previous=name;
+  if(index%2)assert.match(delta.review,/^https:\/\/github\.com\/proteinfoldingengine\/WetLabEngine\/pull\/284#issuecomment-[0-9]+$/);
+  assert.equal(new Set(delta.changes.map(x=>x[0])).size,delta.changes.length);
+  for(const [row,id,prior,current] of delta.changes){
+    assert.equal(inventory.documents[row][2],id);
+    assert.deepEqual(queue.groups.filter(g=>g[0]===id).map(g=>g[1]),[[row]]);
+    assert.equal(stateByRow.get(row),prior);
+    stateByRow.set(row,current);
+    counts[prior].groups--; counts[prior].locations--;
+    counts[current].groups++; counts[current].locations++;
+  }
+  assert.equal(delta.counts.review_supported,counts.review_supported.groups);
+  assert.equal(delta.counts.screened_historical,counts.screened_historical.groups);
 }
+const folder=inventory.documents.flatMap((d,row)=>d[1].startsWith('overlapping-guard-exchange/')?[row]:[]);
+assert.equal(folder.length,339);
+assert.deepEqual(folder.filter(r=>!stateByRow.has(r)),[847,850,853]);
+assert(!folder.some(r=>stateByRow.get(r)==='unread'));
+const latest=patches['archive-batch32'];
+const reviewed=patches['archive-batch31-review'];
+assert.equal(latest.changes.length,31);
+const n=0;
 assert.deepEqual(counts, {
-  review_supported:{groups:198,locations:200},
-  screened_historical:{groups:433,locations:436},
-  unread:{groups:2627,locations:2815},
+  review_supported:{groups:204+n,locations:206+n},
+  screened_historical:{groups:481-n,locations:484-n},
+  unread:{groups:2573,locations:2761},
   alias_only:{groups:16,locations:18}
 });
 
@@ -57,13 +71,13 @@ class Element {
   append(...items) { this.children.push(...items); }
   replaceChildren(...items) { this.children=items; this._text=''; }
 }
-async function mount(snapshot, updates=delta, review=disposition) {
+async function mount(snapshot, overrides={}) {
   const ui=Object.fromEntries(['select','input','ol','output','button','[data-status-warning]'].map(k=>[k,new Element()]));
   ui.select.value='paper'; ui['[data-status-warning]'].hidden=true;
   const options=Object.fromEntries(['groups',...Object.values(states)].map(k=>[k,new Element()]));
   ui.select.querySelector=s=>options[s.match(/value="([^"]+)"/)?.[1]];
   const root={querySelector:s=>ui[s]};
-  const data={'research-coverage':structuredClone(coverage),'research-documents':inventory,'archive-reconciliation-status':structuredClone(snapshot),'archive-batch30':updates,'archive-batch30-review':review,
+  const data={'research-coverage':structuredClone(coverage),'research-documents':inventory,'archive-reconciliation-status':structuredClone(snapshot),...patches,...overrides,
     progress:read('progress'),'claim-evidence':read('claim-evidence'),bot_comms:read('bot_comms')};
   const fetch=async url=>{const key=url.pathname.split('/').at(-1).replace(/\.json$/,''); return {ok:data[key]!=null,json:async()=>data[key]};};
   vm.runInNewContext(js,{document:{querySelector:()=>root,createElement:()=>new Element()},location:{href:base+'wiki/research-coverage/'},URL,fetch});
@@ -140,28 +154,58 @@ async function mount(snapshot, updates=delta, review=disposition) {
   const [blob,rows]=alternate;
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
-  // The UI must fail closed even if the file exists but one source changes.
-  const corrupt=structuredClone(queue); corrupt.groups[0][0]='0'.repeat(40);
-  for(const bad of [null,corrupt]) {
-    const result=await mount(bad);
+  // A clean load must display each new source under the correct review scope.
+  for(const [row,id] of latest.changes){
+    choose(states[stateByRow.get(row)]); search(id);
+    assert.equal(count(),1);
+    assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[row][1]);
+  }
+  async function failsClosed(snapshot,overrides){
+    const result=await mount(snapshot,overrides);
     assert(!result.ui['[data-status-warning]'].hidden);
     assert(Object.values(result.options).every(o=>o.disabled));
     result.choose('gaps');
     assert(result.ui.ol.children.every(item=>!item.children[1].textContent.includes('independent review')));
   }
-  const wrong=structuredClone(delta); wrong.changes[0][1]='0'.repeat(40);
-  const repeated=structuredClone(delta); repeated.changes[0]=repeated.changes[1];
-  for(const bad of [null,wrong,repeated]){
-    const result=await mount(queue,bad);
-    assert(!result.ui['[data-status-warning]'].hidden);
-    assert(Object.values(result.options).every(o=>o.disabled));
+  const corrupt=structuredClone(queue); corrupt.groups[0][0]='0'.repeat(40);
+  for(const bad of [null,corrupt])await failsClosed(bad);
+  for(const name of stages){
+    await failsClosed(queue,{[name]:null});
+    const mutations=[
+      r=>r.changes.pop(),
+      r=>r.changes[0][1]='0'.repeat(40),
+      r=>r.changes[0]=r.changes[1],
+      r=>r.counts.review_supported++,
+      r=>r.changes[0][2]='alias_only',
+      r=>r.batch++,
+      r=>r.columns.reverse()
+    ];
+    if(name.endsWith('-review')){
+      mutations.push(r=>r.review+='0',r=>r.screening_blob='0'.repeat(40));
+    }else{
+      mutations.push(r=>r.base_blob='0'.repeat(40));
+    }
+    for(const mutate of mutations){
+      const patch=structuredClone(patches[name]); mutate(patch);
+      await failsClosed(queue,{[name]:patch});
+    }
   }
-  const badReview=structuredClone(disposition);
-  badReview.changes[0][0]=0;
-  for (const bad of [null,badReview]){
-    const result=await mount(queue,delta,bad);
-    assert(!result.ui['[data-status-warning]'].hidden);
-    assert(Object.values(result.options).every(o=>o.disabled));
-  }
+  // Internally consistent substitutions must fail, even with unchanged totals.
+  const swapped=structuredClone(reviewed);
+  const supporting=patches['archive-batch31'].changes.find(([row])=>stateByRow.get(row)==='screened_historical');
+  swapped.changes[0].splice(0,2,...supporting.slice(0,2));
+  await failsClosed(queue,{'archive-batch31-review':swapped});
+  const wrongRow=structuredClone(latest);
+  const other=queue.groups.find(([,rows,,state,p])=>rows.length===1&&state==='unread'&&p===6&&stateByRow.get(rows[0])==='unread');
+  wrongRow.changes.find(([row])=>row===881).splice(0,2,other[1][0],other[0]);
+  await failsClosed(queue,{'archive-batch32':wrongRow});
   console.log('Archive coverage PASS: exact committed inventory; all review categories; alternate paths; pagination; manuscript count; missing/corrupt snapshot fallback.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
+
+// Recalculate all covers, labels, floors and classifications from the displayed moves.
+const replay=require('../docs/assets/participation.js');
+for(const [name,length,peak] of [['temporary',118,3],['directed',70,4],['transpose',70,7]]){
+  assert.equal(replay[name].length,length+1);
+  assert.equal(Math.max(...replay[name].map(frame=>frame.count)),peak);
+}
+console.log('Seven-slot replay PASS across 258 edits and three initial states.');

@@ -103,4 +103,31 @@ with sync_playwright() as driver:
     assert frame.url.startswith(BASE+'wiki/genesis-pin-research-progress/')
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
+    frame.goto(BASE+'wiki/historical-discoveries/')
+    demo = frame.locator('#participation-replay')
+    demo.wait_for(state='visible')
+    assert demo.locator('.pr-grid').count() == 7
+    for mode, first, peak, total in [('temporary', 41, 3, 118), ('directed', 20, 4, 70), ('transpose', 26, 7, 70)]:
+        demo.locator('select').select_option(mode)
+        assert f"Edit {first} of {total}" in demo.locator('output').inner_text()
+        assert demo.locator('[data-state="Between"]').count() == peak
+        assert demo.locator('.pr-edited').count() == 1
+        demo.locator('[data-next]').tap()
+        assert demo.locator('input').input_value() == str(first+1)
+        demo.locator('[data-prev]').tap()
+        assert demo.locator('input').input_value() == str(first)
+        demo.locator('input').fill(str(total))
+        assert demo.locator('[data-state="Column"]').count() == 7
+        demo.locator('[data-peak]').tap()
+        assert demo.locator('input').input_value() == str(first)
+    frame.goto(BASE+'wiki/research-coverage/')
+    explorer.locator('ol li a').first.wait_for()
+    assert not explorer.locator('[data-status-warning]').is_visible()
+    for scope, filename in [('direct', 'A11_SAFE_PREFIX_NONEXTENSION.md'),
+                            ('coordinator', 'A11_EXTENSION_SCOPE.md')]:
+        explorer.locator('select').select_option(scope)
+        explorer.locator('input').fill(filename)
+        assert explorer.locator('ol li').count() == 1
+        assert filename in explorer.locator('ol li').inner_text()
+    print('Participation controls and source review scopes passed')
     browser.close()
