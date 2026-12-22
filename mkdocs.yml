@@ -16,6 +16,7 @@ extra_css:
   - assets/extra.css
   - assets/participation.css
   - assets/triangle35.css
+  - assets/copy36.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
   - assets/embedded-links.js
@@ -24,6 +25,7 @@ extra_javascript:
   - assets/location33.js
   - assets/fixed34.js
   - assets/triangle35.js
+  - assets/copy36.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js
