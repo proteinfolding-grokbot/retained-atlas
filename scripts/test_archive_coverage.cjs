@@ -33,9 +33,19 @@ for(const [row,blob,prior,current] of delta.changes){
   counts[prior].groups--; counts[prior].locations--;
   counts[current].groups++; counts[current].locations++;
 }
+const disposition=read('archive-batch30-review');
+assert.equal(disposition.changes.length,5);
+for(const [row,blob,prior,current] of disposition.changes){
+  assert.equal(inventory.documents[row][2],blob);
+  assert.equal(prior,'screened_historical');
+  assert.equal(current,'review_supported');
+  assert(delta.changes.some(x=>x[0]===row && x[1]===blob && x[3]===prior));
+  counts[prior].groups--; counts[prior].locations--;
+  counts[current].groups++; counts[current].locations++;
+}
 assert.deepEqual(counts, {
-  review_supported:{groups:193,locations:195},
-  screened_historical:{groups:438,locations:441},
+  review_supported:{groups:198,locations:200},
+  screened_historical:{groups:433,locations:436},
   unread:{groups:2627,locations:2815},
   alias_only:{groups:16,locations:18}
 });
@@ -47,13 +57,13 @@ class Element {
   append(...items) { this.children.push(...items); }
   replaceChildren(...items) { this.children=items; this._text=''; }
 }
-async function mount(snapshot, updates=delta) {
+async function mount(snapshot, updates=delta, review=disposition) {
   const ui=Object.fromEntries(['select','input','ol','output','button','[data-status-warning]'].map(k=>[k,new Element()]));
   ui.select.value='paper'; ui['[data-status-warning]'].hidden=true;
   const options=Object.fromEntries(['groups',...Object.values(states)].map(k=>[k,new Element()]));
   ui.select.querySelector=s=>options[s.match(/value="([^"]+)"/)?.[1]];
   const root={querySelector:s=>ui[s]};
-  const data={'research-coverage':structuredClone(coverage),'research-documents':inventory,'archive-reconciliation-status':structuredClone(snapshot),'archive-batch30':updates,
+  const data={'research-coverage':structuredClone(coverage),'research-documents':inventory,'archive-reconciliation-status':structuredClone(snapshot),'archive-batch30':updates,'archive-batch30-review':review,
     progress:read('progress'),'claim-evidence':read('claim-evidence'),bot_comms:read('bot_comms')};
   const fetch=async url=>{const key=url.pathname.split('/').at(-1).replace(/\.json$/,''); return {ok:data[key]!=null,json:async()=>data[key]};};
   vm.runInNewContext(js,{document:{querySelector:()=>root,createElement:()=>new Element()},location:{href:base+'wiki/research-coverage/'},URL,fetch});
@@ -143,6 +153,13 @@ async function mount(snapshot, updates=delta) {
   const repeated=structuredClone(delta); repeated.changes[0]=repeated.changes[1];
   for(const bad of [null,wrong,repeated]){
     const result=await mount(queue,bad);
+    assert(!result.ui['[data-status-warning]'].hidden);
+    assert(Object.values(result.options).every(o=>o.disabled));
+  }
+  const badReview=structuredClone(disposition);
+  badReview.changes[0][0]=0;
+  for (const bad of [null,badReview]){
+    const result=await mount(queue,delta,bad);
     assert(!result.ui['[data-status-warning]'].hidden);
     assert(Object.values(result.options).every(o=>o.disabled));
   }
