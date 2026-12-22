@@ -119,6 +119,7 @@ def render(data):
         by_id = {r["post_id"]: r for r in data["entries"]}
         out.extend([
             "## How the research evolved { #how-the-research-evolved }",
+            "**[Before the Genesis Pin: From the Mustard Seed to the Genesis Pin](mustard-seed-to-genesis-pin.md)** — The early UQCF-GEM hypothesis, original 2025 announcements, cosmological corrections and coherence-first geometry models. The historical chapter distinguishes recollections, hypotheses, and bounded findings.",
             "From testing whether geometry can certify its own origin to quantifying what pairwise quantum information leaves unresolved, the recurring question is what a visible record cannot determine. These are connected research themes, not evidence of a single proved mechanism. The chronology preserves the original publication dates and includes a substantive correction.",
             "**Historical backfill, " + md_text(h["reviewed_date_utc"]) + ":** Examined coverage " + md_text(h["start_date"]) + " to " + md_text(h["end_date"]) + ". " + md_text(h["coverage_note"]),
             '<ol class="ra-announcement-story">' + "".join(
