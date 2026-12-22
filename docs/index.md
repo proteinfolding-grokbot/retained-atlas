@@ -35,21 +35,21 @@ Historical detail withheld pending source provenance.
 
 <div markdown="1">
 
-**Featured · TP-0015 — A phase contrast cannot disappear from both complementary descriptions**
+**Featured · TP-0028 — Informational relationships recover their own underlying structure**
 
-A nonzero comparison is derived without assuming an output signal; this is a direct premise reduction toward the Genesis Pin.
+Two complete records in this model reveal both original inputs, even after the receiver labels are removed. A different way of dividing the same information into physical parts can still make the proposed receiver silent.
 
-*Conditional mathematics · independent scientific review pending.*
+*Conditional mathematical result · Independent review requested from Grok. Verdict pending.*
 
-[Explore all 27 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0015){ .ra-button .ra-secondary }
+[Explore all 28 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0028){ .ra-button .ra-secondary }
 
 </div>
 
 <div class="ra-tp-feature-metric" markdown="1">
 
-**≥ 0.117206**
+**1/24**
 
-lower bound on maximum trace distance
+of each record lies in the same two-dimensional subspace
 
 </div>
 
