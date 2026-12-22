@@ -14,6 +14,8 @@ X post identity, time, opening excerpt and media were reported by the UQCF Socia
 
 ## How the research evolved { #how-the-research-evolved }
 
+**[Before the Genesis Pin: From the Mustard Seed to the Genesis Pin](mustard-seed-to-genesis-pin.md)** — The early UQCF-GEM hypothesis, original 2025 announcements, cosmological corrections and coherence-first geometry models. The historical chapter distinguishes recollections, hypotheses, and bounded findings.
+
 From testing whether geometry can certify its own origin to quantifying what pairwise quantum information leaves unresolved, the recurring question is what a visible record cannot determine. These are connected research themes, not evidence of a single proved mechanism. The chronology preserves the original publication dates and includes a substantive correction.
 
 **Historical backfill, 2026-12-22:** Examined coverage 2026-05-02 to 2026-11-12. Five pages of the public feed were fetched; the historical search examined 100 posts, returned 20 candidates and selected six after checking primary reports. Earlier dates and additional fetched or unselected posts were not exhaustively reviewed. Reply threads and reposts were outside the search scope; the author’s June 10 correction of his own post was included.
