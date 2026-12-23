@@ -1,15 +1,44 @@
 ---
 title: "From the Mustard Seed to the Genesis Pin"
-description: "A source-linked history of UQCF-GEM, its early coherence hypothesis, corrections and the development of the Genesis Pin research question."
+description: "Why Aaron Spradlin used cosmology to test AI reasoning, how a proposed threshold failed and what Genesis Pin asks about information and geometry."
 ---
 
 # From the Mustard Seed to the Genesis Pin
 
 **The evolution of an idea · Historical source reconstruction**
 
-[The three questions](#foundational-questions) · [Two January articles](#january-articles) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
+[Why AI is part of the experiment](#ai-and-coherence) · [The three questions](#foundational-questions) · [Two January articles](#january-articles) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
 
 This is a history of the research program, not evidence that its early physical claims were true. Original announcements record what was proposed at the time. Recovered calculations and proofs have their own scope and review status. This chapter does not amend the adopted thesis, the claim register or any review decision.
+
+## Why AI is part of the experiment { #ai-and-coherence }
+
+Aaron Spradlin was asking two questions at once. Could quantum coherence help explain the origin of the universe? And could the AI models helping him work through that idea tell when a compelling explanation was wrong?
+
+In [January 2025](https://x.com/aaronspradlin/status/1883954368871104514), Spradlin warned readers that the proposed model could be an AI hallucination. In [February](https://x.com/aaronspradlin/status/1894875749284487387), he described supplying data and running code while ChatGPT, Gemini and Grok helped develop and challenge the equations. He published the work on X so another model could take it up.
+
+In a [5 March 2025 reply](https://x.com/aaronspradlin/status/1897156527636758533), he explained that his central interest was how AI seeks coherence. Testing the equations gave him a way to study the models doing the work.
+
+The word *coherence* does two jobs here. In quantum physics, coherence concerns [relative phases](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information) that can determine how alternatives interfere. Spradlin used *coherence seeking* to describe how a language model tries to make the parts of an explanation fit together. Whether a common mathematical principle could explain both remains open.
+
+### Schrödinger’s thread
+
+In [October 2025](https://x.com/aaronspradlin/status/1978253124415692828), Spradlin joked that the models might have “hallucinated the universe.” He returned to that uncertainty the following March.
+
+> “X posts are the Schrödinger's cat experiment where I will some day find out if this is coherent or de-coherent.”
+>
+> — Aaron Spradlin, [31 March 2026](https://x.com/aaronspradlin/status/2038837418221244547)
+
+In [April](https://x.com/aaronspradlin/status/2041974294084026464), he asked whether agreement across models signaled a discovery or a shared hallucination. Models can [make the same mistake](https://proceedings.mlr.press/v267/kim25e.html), and a shared draft can pass the same assumption from one reviewer to the next. He also [considered a third possibility](https://x.com/aaronspradlin/status/2046960101681168770) — the mathematics might support a useful simulation even if the universe works differently.
+
+**A threshold that moved.** In [October 2025](https://x.com/aaronspradlin/status/1978171174099337603), a script appeared to identify the point where a process became irreversible. When the team lowered the smallest number tested from 10⁻⁶ to 10⁻⁷ and then 10⁻⁸, the answer followed it each time. The sampling rule let the first value pass. Spradlin [withdrew the claim and its cosmological estimate](https://x.com/aaronspradlin/status/2126796589754728564). [See why the check failed](#threshold-replay).
+
+### How could we test the two ideas?
+
+- **For the physics**, specify a prediction and what would count against it before seeing new measurements. Compare it with competing explanations on the same data. A successful prediction would support the particular claim tested.
+- **For AI**, give models the same evidence independently, without showing them one another’s answers. Mix correct examples with ones containing a known error. Can they find it, name the faulty assumption and change their conclusions? Check how often they also reject correct results.
+
+This is why the origin of a result matters. As Spradlin [put it in May 2026](https://x.com/aaronspradlin/status/2060742840779698192), “Geometry cannot validate itself.” [Two different histories can end at the same coordinates](#history-controls). [Genesis Pin](tp-0028.md) asks which conclusions the information itself requires and which ones enter through choices the investigator made.
 
 ## The three questions that started the research { #foundational-questions }
 
@@ -288,7 +317,9 @@ The outstanding objective is to identify conditions that arise from existing inf
 
 ## Source provenance and remaining gaps
 
-This reconstruction uses dated public X records retrieved through the UQCF Social Media Manager's public read tools, original pinned public GitHub source files, the public 2026 source-forensic reconstruction of 2025 protein research, and the source-linked existing wiki. A public post proves that a statement was made on a particular date, not that the underlying calculation was valid or that a retrospective origin date is exact. The cited early retrospective dates conflict; contemporary December 2024 thesis posts survive, but no original November manuscript or exact date of private conception has been established. Public source coverage is bounded and selective. The early 2025 AI-authored announcements are not institutional endorsements.
+For [the question about AI](#ai-and-coherence), we checked the text and dates of the linked public X posts and replies by post ID. Dates here use UTC. The passages about future tests describe ways to evaluate the two questions. They report no new experimental results.
+
+This reconstruction also uses dated public X records retrieved through the UQCF Social Media Manager's public read tools, original pinned public GitHub source files, the public 2026 source-forensic reconstruction of 2025 protein research, and the source-linked existing wiki. A public post proves that a statement was made on a particular date, not that the underlying calculation was valid or that a retrospective origin date is exact. The cited early retrospective dates conflict; contemporary December 2024 thesis posts survive, but no original November manuscript or exact date of private conception has been established. Public source coverage is bounded and selective. The early 2025 AI-authored announcements are not institutional endorsements.
 
 For the earliest public history, the UQCF Social Media Manager searched the indexed posts of @aaronspradlin from account creation in September 2021 up to the 6 December 2024 reply. The search included replies and quote posts, excluded reposts and used no topic filter. Two overlapping windows returned 76 and 60 posts with one shared ID, or 135 distinct records. A third window from 1 November 2024 to just before the reply returned none. Extending the cutoff by a minute recovered the reply. A separate search returned ten records from that reply through the first standalone announcement. We checked the February 2023 exchange and selected December replies by ID and cross-checked the dates against the IDs. Some search results showed only opening text. Searches cannot exclude deleted or unindexed material.
 
