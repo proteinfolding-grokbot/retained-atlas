@@ -14,9 +14,33 @@ def on_page_markdown(markdown, page, **kwargs):
         return markdown.replace(OLD_HOME, HOME, 1)
     if path == 'wiki/research-agent-operating-protocol.md':
         return markdown.replace('Carry all fifteen inputs forward.', POLICY, 1)
-    if path == 'wiki/genesis-pin-research-progress.md' and '**[Batch 37 ·' not in markdown:
-        before, found, tail = markdown.partition('**Batch 36 independent review.**')
-        paragraph, gap, rest = tail.partition('\n\n')
-        if found and gap:
-            return before + found + paragraph + gap + PROGRESS + rest
+    if path == 'wiki/genesis-pin-research-progress.md':
+        from pathlib import Path
+        if '**[Batch 37 ·' not in markdown:
+            before, found, tail = markdown.partition('**Batch 36 independent review.**')
+            paragraph, gap, rest = tail.partition('\n\n')
+            if found and gap:
+                markdown = before + found + paragraph + gap + PROGRESS + rest
+        # The generator may restore an older snapshot. Use the coverage page
+        # as the single source of the newer recovery paragraphs.
+        root = Path(__file__).resolve().parents[1] / 'docs'
+        coverage = (root / 'wiki/research-coverage.md').read_text(encoding='utf-8')
+        latest = max(int(p.stem.split('-')[1][5:]) for p in root.glob('archive-batch[0-9]*-review.json'))
+        paragraphs = coverage.split('\n\n')
+        missing = []
+        for n in range(52, latest + 1):
+            prefix = f'**[Batch {n} ·'
+            if prefix not in markdown:
+                missing.append(next(p for p in paragraphs if p.startswith(prefix)))
+        if f'Across {latest} batches,' not in markdown:
+            missing.append(next(p for p in paragraphs if p.startswith(f'Across {latest} batches,')))
+        if missing:
+            anchor = '**[Batch 51 ·'
+            before, found, tail = markdown.partition(anchor)
+            paragraph, gap, rest = tail.partition('\n\n')
+            if not found or not gap:
+                raise ValueError('Missing archive progress insertion point')
+            markdown = before + found + paragraph + gap + '\n\n'.join(missing) + gap + rest
+        if '**[§5.6.72 ·' not in markdown:
+            markdown = markdown.replace('**[§5.6.71 ·', "**[§5.6.72 · Three pointer directions](https://github.com/proteinfoldingengine/WetLabEngine/blob/bd9ec53f4b3bb6611fec811ad557b202a2b56776/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ANCHOR_DIRECTION_RANK.md)** (working reference 270). The supplied stock, Gram and two null phase constraints force three common pointer directions and at least two directions for tag 0. A silent solution under these reduced assumptions is still possible. The full oriented constraint remains a separate test. [Scoped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7994879433).\n\n" + '**[§5.6.71 ·', 1)
     return markdown
