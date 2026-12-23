@@ -105,6 +105,75 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    reach51 = frame.locator('#reach51')
+    reach51.locator('[data-panel]').wait_for(state='visible')
+    assert not reach51.locator('[data-fallback]').is_visible()
+    assert reach51.locator('[data-sdim]').inner_text() == '4'
+    assert reach51.locator('[data-pdim]').inner_text() == '3'
+    for r51 in (0,1,2,3,4,5,6,2):
+        choose51 = reach51.locator(f'button[data-r="{r51}"]')
+        if r51 % 2:
+            choose51.press('Space')
+        else:
+            choose51.tap()
+        assert choose51.get_attribute('aria-pressed') == 'true'
+        for view51 in ('walks','orbits'):
+            mode51 = reach51.locator(f'button[data-view="{view51}"]')
+            if view51 == 'walks':
+                mode51.tap()
+            else:
+                mode51.press('Enter')
+            assert mode51.get_attribute('aria-pressed') == 'true'
+            assert reach51.locator('button[aria-pressed="true"]').count() == 2
+            assert reach51.locator('[data-grid] span').count() == 49
+            assert reach51.locator('[data-grid] .r51-rim').count() == (1,4,8,12,12,8,4)[r51]
+            assert reach51.locator('[data-sdim]').inner_text() == str((1,2,4,6,8,9,10)[r51])
+            assert reach51.locator('[data-pdim]').inner_text() == str(r51+1)
+            if r51 == 2:
+                assert reach51.locator('[data-grid] span').nth(26).inner_text() == ('1' if view51=='walks' else '0,2')
+                assert reach51.locator('[data-grid] span').nth(32).inner_text() == ('2' if view51=='walks' else '1,1')
+            assert reach51.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 51 passed support and degree comparisons at all seven limits in both views by touch and keyboard')
+
+    spread51 = frame.locator('#spread51')
+    spread51.locator('[data-panel]').wait_for(state='visible')
+    assert not spread51.locator('[data-fallback]').is_visible()
+    assert spread51.locator('[data-weight]').inner_text() == '5/1024'
+    for rule51, side51, first51 in [('seven',7,'6'), ('nine',9,'8'), ('thirds',9,'Never')]:
+        spread51.locator(f'button[data-rule="{rule51}"]').tap()
+        for power51 in range(1,9):
+            select51 = spread51.locator(f'button[data-power="{power51}"]')
+            if power51 % 2:
+                select51.press('Space')
+            else:
+                select51.tap()
+            assert select51.get_attribute('aria-pressed') == 'true'
+            assert spread51.locator('button[aria-pressed="true"]').count() == 2
+            total51 = side51 * side51
+            active51 = 9 if rule51 == 'thirds' else min(total51, (power51+1)**2)
+            dist51 = 6 if rule51 == 'thirds' else min(power51,side51-1)
+            corner51 = {('seven',6):'5/1024',('seven',7):'35/8192',('seven',8):'315/32768',
+                        ('nine',8):'35/32768'}.get((rule51,power51),'0')
+            assert spread51.locator('[data-grid] span').count() == total51
+            assert spread51.locator('.s51-corner').count() == 4
+            assert spread51.locator('.s51-on').count() == active51
+            assert spread51.locator('.s51-on.s51-corner').count() == (4 if corner51!='0' else 0)
+            assert spread51.locator('[data-count]').inner_text() == f'{active51} of {total51}'
+            assert spread51.locator('[data-radius]').inner_text() == f'{dist51} / {side51-1}'
+            assert spread51.locator('[data-weight]').inner_text() == corner51
+            assert spread51.locator('[data-first]').inner_text() == first51
+            assert spread51.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    spread51.locator('button[data-rule="signed"]').tap()
+    for n51,neg51 in enumerate((24,20,20,20,20,16,16,12),1):
+        spread51.locator(f'button[data-power="{n51}"]').press('Space')
+        assert spread51.locator('.s51-negative').count()==neg51
+        assert spread51.locator('[data-weight]').inner_text()==('0' if n51<8 else '≈ 0.000006522')
+        assert spread51.locator('.s51-on.s51-corner').count()==(0 if n51<8 else 4)
+        assert spread51.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    spread51.locator('button[data-rule="seven"]').tap()
+    spread51.locator('button[data-power="6"]').tap()
+    print('Batch 51 passed the three averages and the signed example at powers one through eight by touch and keyboard')
+
     cuts50 = frame.locator('#cuts50')
     cuts50.locator('[data-controls]').wait_for(state='visible')
     assert not cuts50.locator('[data-fallback]').is_visible()
