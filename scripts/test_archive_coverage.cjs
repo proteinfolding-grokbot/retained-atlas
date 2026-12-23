@@ -29,7 +29,7 @@ function blob(name) {
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
 const stages=[];
-for(let batch=30;batch<=43;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
+for(let batch=30;batch<=44;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -61,6 +61,12 @@ for(const name of stages){
     if(stateByRow.get(rows[0])==='unread')unreadByPriority[priority-1]++;
   }
   assert.deepEqual(unreadByPriority.map((_,i)=>delta.counts[i+1]),unreadByPriority,name+' priority totals');
+  if(name==='archive-batch43-review')assert.deepEqual(counts,{
+    review_supported:{groups:275,locations:277},
+    screened_historical:{groups:851,locations:858},
+    unread:{groups:2132,locations:2316},
+    alias_only:{groups:16,locations:18}
+  });
   if(name==='archive-batch42-review')assert.deepEqual(counts,{
     review_supported:{groups:273,locations:275},
     screened_historical:{groups:843,locations:850},
@@ -143,10 +149,24 @@ const sectorDirect=new Set(sectorVerdict.changes.map(([i])=>i));
 assert(sectorDirect.size>0);
 for(const i of sectorDirect)assert(sectorRows.includes(i));
 for(const i of sectorRows)assert.equal(stateByRow.get(i),sectorDirect.has(i)?'review_supported':'screened_historical');
+assert.equal(sectorVerdict.counts.review_supported,273+sectorDirect.size);
+assert.equal(sectorVerdict.counts.screened_historical,843+sectorRows.length-sectorDirect.size);
+
+// V1172, October source traces and the two fixed-record studies.
+const writers=patches['archive-batch44'];
+const writerVerdict=patches['archive-batch44-review'];
+const writerRows=[86,87,1379,1898,1899,1900,2154,2639,3119,3120];
+assert.deepEqual(writers.changes.map(([i])=>i),writerRows);
+const writerDirect=new Set(writerVerdict.changes.map(([i])=>i));
+assert.deepEqual([...writerDirect],[1379, 1898, 1899, 1900, 2639, 3119]);
+for (const i of writerRows) {
+  assert.equal(inventory.documents[i][0],i<100?'archive':'research');
+  assert.equal(stateByRow.get(i),writerDirect.has(i)?'review_supported':'screened_historical');
+}
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,273+sectorDirect.size);
-assert.equal(coordinator,843+sectorRows.length-sectorDirect.size);
-assert.deepEqual(counts.unread,{groups:2132,locations:2316});
+assert.equal(direct,275+writerDirect.size);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size);
+assert.deepEqual(counts.unread,{groups:2122,locations:2306});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -263,6 +283,13 @@ async function mount(snapshot, overrides={}) {
       assert.equal(count(),expected,folder+' '+kind);
     }
   }
+  for(const row of writerRows){
+    const id=inventory.documents[row][2];
+    for(const kind of ['direct','coordinator','unread']){
+      choose(kind); search(id);
+      assert.equal(count(),Number(kind===states[stateByRow.get(row)]));
+    }
+  }
   // Search a second filename from a duplicate group, rather than its headline.
   const alternate=queue.groups.find(([,rows])=>rows.length>1&&inventory.documents[rows[0]][1]!==inventory.documents[rows[1]][1]);
   assert(alternate,'need duplicate-location control');
@@ -270,7 +297,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[row===3491?2852:row][1]);
@@ -343,6 +370,12 @@ async function mount(snapshot, overrides={}) {
   const wrongCredit=structuredClone(sectorVerdict);
   wrongCredit.changes[0].splice(0,2,...supportingRow.slice(0,2));
   await failsClosed(queue,{'archive-batch43-review':wrongCredit});
+  const wrongWriter=structuredClone(writers);
+  wrongWriter.changes[0].splice(0,2,other[1][0],other[0]);
+  await failsClosed(queue,{'archive-batch44':wrongWriter});
+  const wrongWriterReview=structuredClone(writerVerdict);
+  wrongWriterReview.changes[0].splice(0,2,...supportingRow.slice(0,2));
+  await failsClosed(queue,{'archive-batch44-review':wrongWriterReview});
   console.log('Archive coverage PASS: exact committed inventory; all review categories; alternate paths; pagination; manuscript count; missing/corrupt snapshot fallback.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
 
@@ -373,3 +406,5 @@ require('./test_reader41.cjs');
 require('./test_history42.cjs');
 
 require('./test_records43.cjs');
+
+require('./test_phase44.cjs');

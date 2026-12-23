@@ -104,6 +104,24 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    phase = frame.locator('#phase44')
+    phase.wait_for(state='visible')
+    def check_phase(turn, reader, expected):
+        assert phase.locator(f'[data-turn="{turn}"]').get_attribute('aria-pressed') == 'true'
+        assert phase.locator(f'[data-reader="{reader}"]').get_attribute('aria-pressed') == 'true'
+        assert phase.locator('button[aria-pressed="true"]').count() == 2
+        assert [phase.locator(f'[data-value="{j}"]').inner_text() for j in ('stop','1','2','3')] == expected
+        assert phase.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    check_phase('original','fixed',['0','1/√3','1/√3','0'])
+    for turn in ('quarter','original'):
+        phase.locator(f'[data-turn="{turn}"]').tap()
+        phase.locator('[data-reader="labels"]').tap()
+        check_phase(turn,'labels',['0']*4)
+        phase.locator('[data-reader="best"]').press('Space')
+        check_phase(turn,'best',['1/√2','1','1','1'])
+        phase.locator('[data-reader="fixed"]').press('Enter')
+        check_phase(turn,'fixed',['0','1/√3','1/√3','0' if turn=='original' else '1/√3'])
+    print('Batch 44 passed all six phase and reader combinations using touch and keyboard controls')
     records = frame.locator('#records43')
     records.wait_for(state='visible')
     def check_records(weight, reader, distance, contrast):
