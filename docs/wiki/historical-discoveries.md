@@ -4,13 +4,128 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 49 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 50 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,169 / 3,258 | 298 | 871 | 2,089 |
+| 1,177 / 3,258 | 305 | 872 | 2,081 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 49](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 50](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Does a local imbalance require a distant response?
+
+**Batch 50 · The one-edge counterexample.** Imagine adding one unit of flow along an edge. One end loses a unit, the other gains it. How much of the grid has to respond to restore balance?
+
+An early calculation produced a response across **85 of the 98 edges**. The researchers had chosen the solution with the smallest sum of squared currents. They then found an exact alternative. Sending one unit back along the changed edge balances both ends, with nothing happening anywhere else. This ruled out the claim that balance alone forces a distant response in this model.
+
+### Compare the possible responses
+
+Choose **One edge** and **Minimum norm** to see the two solutions. Then try **Zero at cut**. A cut is a line across the grid where we count the total horizontal flow. Move it from column 0 to another column. The imbalance stays fixed. The answer changes.
+
+<section id="cuts50" aria-label="One imbalance, different responses">
+  <p><strong>One imbalance, different responses.</strong> Add one unit along the edge from − to +. Every response below cancels the same imbalance at those two points. What determines how far the response spreads?</p>
+  <div data-controls hidden>
+    <div role="group" aria-label="Choose a response" class="c50-choices">
+      <button type="button" data-mode="local" aria-pressed="false">One edge</button>
+      <button type="button" data-mode="minimum" aria-pressed="true">Minimum norm</button>
+      <button type="button" data-mode="zero" aria-pressed="false">Zero at cut</button>
+      <button type="button" data-mode="mean" aria-pressed="false">Mean of cuts</button>
+    </div>
+    <div class="c50-layout">
+      <div class="c50-figure">
+        <div data-grid aria-hidden="true"></div>
+        <p class="c50-caption">Arrows show the response. Thicker arrows carry more flow. Opposite sides join. Matching stubs form one edge, so cut 3 appears on both sides.</p>
+      </div>
+      <div class="c50-readout">
+        <p class="c50-cut"><strong>Move the dashed cut.</strong> Add the seven horizontal flows crossing it, counting rightward as positive. Cut 0 crosses the changed edge.</p>
+        <div role="group" aria-label="Choose a counting cut" class="c50-cols">
+          <button type="button" data-cut="0" aria-pressed="true" aria-label="Cut 0 through changed edge">0</button>
+          <button type="button" data-cut="1" aria-pressed="false" aria-label="Cut 1">1</button>
+          <button type="button" data-cut="2" aria-pressed="false" aria-label="Cut 2">2</button>
+          <button type="button" data-cut="3" aria-pressed="false" aria-label="Cut 3">3</button>
+          <button type="button" data-cut="4" aria-pressed="false" aria-label="Cut 4">4</button>
+          <button type="button" data-cut="5" aria-pressed="false" aria-label="Cut 5">5</button>
+          <button type="button" data-cut="6" aria-pressed="false" aria-label="Cut 6">6</button>
+        </div>
+        <div role="status" aria-live="polite" aria-atomic="true">
+          <p class="c50-metric">Edges carrying flow <strong data-count>85 of 98</strong></p>
+          <p class="c50-metric"><span data-position>Flow across cut 0</span> <strong data-flow>−6/7</strong></p>
+          <p class="c50-metric">Distance from minimum <strong data-distance>0</strong></p>
+          <p class="c50-story" data-story></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p data-fallback>One response cancels the change on that edge alone. Minimizing the sum of squared currents uses 85 of the 98 edges. Requiring zero circulation around each square and zero net flow at the selected cuts gives a different result. A vertical cut through the changed edge puts the current 6/7 from the minimum. Each of the other six cuts puts it 1/7 away. Their seven currents average to the minimum.</p>
+  <p class="c50-note">The grid has 7 × 7 points. Distance is the Euclidean distance from the minimum-norm response over all 98 edges. The zero-at-cut rule also requires zero circulation around every square and zero net vertical flow across a row. Balance alone selects none of these rules.</p>
+</section>
+
+The original zero target turns out to depend on where we count. The two answers differ by exactly one unit in the ordinary Euclidean distance between the full lists of edge currents. Adjusting the target by the imbalance crossed by the moving line restores the original answer. Averaging equally over all cut positions gives the minimum-norm solution. [Exact calculation for both orientations](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/cuts.md) · [Seven grid sizes](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/cuts.json).
+
+### How far away is the missing information?
+
+Keep the same 7 × 7 grid. Suppose the response adds when sources are added, scales with their strength and respects every symmetry of the grid. Measure the signed amount flowing around each square. Start at the two squares touching the changed edge. A step reaches a square that shares a side with one already reached.
+
+<section id="faces50" aria-label="How close can the readings be?">
+  <p><strong>When do the two responses first disagree?</strong> Compare two rules that balance the same change on the gold edge. Each square shows the alternative’s counterclockwise circulation minus the baseline’s.</p>
+  <div data-panel hidden>
+    <p class="f50-hint">Choose how many steps to include. Start on either square touching the gold edge and move across shared sides. Opposite edges of the grid join.</p>
+    <div class="f50-buttons" role="group" aria-label="Maximum distance in steps between squares">
+      <button type="button" data-radius="0" aria-pressed="false">0</button>
+      <button type="button" data-radius="1" aria-pressed="false">1</button>
+      <button type="button" data-radius="2" aria-pressed="true">2</button>
+      <button type="button" data-radius="3" aria-pressed="false">3</button>
+      <button type="button" data-radius="6" aria-pressed="false">All</button>
+    </div>
+    <div class="f50-main">
+      <div>
+        <div data-grid aria-hidden="true"></div>
+        <p class="f50-hint">A zero means agreement. Blank squares are outside the selected distance.</p>
+      </div>
+      <div role="status" aria-live="polite" aria-atomic="true">
+        <p class="f50-heading" data-title></p>
+        <p class="f50-line">Squares examined <strong data-count></strong></p>
+        <p class="f50-line">Different readings <strong data-changes></strong></p>
+        <p class="f50-line">Independent constraints <strong data-rank></strong></p>
+        <p class="f50-key">Three test squares</p>
+        <p class="f50-line">A · (0, 1) · 1 step <strong data-a></strong></p>
+        <p class="f50-line">B · (0, 2) · 2 steps <strong data-b></strong></p>
+        <p class="f50-line">C · (1, 2) · 3 steps <strong data-c></strong></p>
+        <p data-story></p>
+      </div>
+    </div>
+    <details class="f50-coords">
+      <summary>Read the selected squares by coordinate</summary>
+      <p>Each entry gives the lower left corner (x, y) and the signed difference. The changed edge joins (0, 0) to (1, 0).</p>
+      <div data-list></div>
+    </details>
+  </div>
+  <p data-static>All 18 readings within two steps agree, including A at (0, 1) and B at (0, 2). At three steps, square C at (1, 2) shows a difference of −91.</p>
+  <p class="f50-note">Together A, B and C determine the rule among linear responses that respect the given square symmetries and balance every input. The distance limit concerns individual square readings on this grid for the same input.</p>
+</section>
+
+The two rules here agree on **all 18 readings** within two steps. The third step exposes a difference. In fact, three carefully chosen readings suffice to identify the entire rule under these assumptions. Measuring the currents on individual edges would be a different test. [Three readings and a counterexample](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/rings.md) · [Exact signed differences](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/rings.json).
+
+### How the result changed the hypothesis
+
+The earlier studies established how to reconstruct a unique response once consistent target values are given. They also showed why the original imbalance cannot reveal the response of every current compatible with it. A rule could still assign one response to each imbalance. What would require that particular rule?
+
+The symmetry calculation leaves three free ways to change a linear response to the imbalance. A different problem, responding to differences between microscopic descriptions that share the same imbalance, has ten. No physical source for those extra distinctions has been established. [Symmetry and source identity](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/symmetry.md).
+
+This was an attempt to understand whether a distant effect could arise before assuming a physical clock. The experiment starts with a periodic grid and specific tests. It supplies no derivation of gravity or physical interaction.
+
+### Four regenerated historical displays
+
+These copies came from the pinned programs and templates. All 116 local tests passed in three runs. The scope excludes original release bytes and videos. [Reproduction record](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/replay.md).
+
+| Open the display | How to read it |
+| --- | --- |
+| [Original gravity test](../assets/pretime_gravity_canary.html) | The picture always shows the minimum-norm example, even when the null control is selected. Use the next display for changing vectors. |
+| [Response rank](../assets/selector_rank.html) | Switch between the Hodge, microscopic and shifted targets to compare 85, 1 and 86 active edges. |
+| [Origin of the target](../assets/target_origin.html) | Vary the free coefficient. The program uses Bj = −q. One sentence in the original display uses the opposite sign convention. |
+| [Symmetry constraints](../assets/coupling_space.html) | Compare the three-dimensional baseline with proposed additional sources. A missing link in this inventory leaves future links open. |
+
+[Eight original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/sources.json) · [Independent review and its limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/GROK_REVIEW.md) · [Research discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7980257342)
 
 ## What survives while either event is possible?
 
@@ -1167,7 +1282,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 49 · What survives while either event is possible?](#what-survives-while-either-event-is-possible)** Each of two possible operations erases a sign. Keeping both available on every input can still require retaining that sign beforehand. At an allowed trace distance of 0.05 on each complete operation, an optimal reader can distinguish the equally likely signs with at least 81% accuracy before the choice. [New bound](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/bound.md) · [Recovered experiments](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/history49.md) · [Seven sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7979430026). Across 49 batches, 1,169 of 3,258 distinct texts have been screened. Grok directly reviewed 298 within scope, the coordinator screened 871 more and 2,089 remain.
 
-The 49 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 871 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 50 · Does a local imbalance require a distant response?](#does-a-local-imbalance-require-a-distant-response)** The same imbalance can be corrected on one edge or on 85 edges. Two linear rules that respect all grid symmetries can agree on 18 nearby circulations. Three carefully placed readings within three steps determine the rule in this model. The model leaves open what would require that rule. [Three readings](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/rings.md) · [Moving the cut](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/cuts.md) · [Eight sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7980257342). Across 50 batches, 1,177 of 3,258 distinct texts have been screened. Grok directly reviewed 305 within scope, the coordinator screened 872 more and 2,081 remain.
+
+The 50 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 

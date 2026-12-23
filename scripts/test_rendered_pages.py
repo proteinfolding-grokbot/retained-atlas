@@ -105,6 +105,58 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    cuts50 = frame.locator('#cuts50')
+    cuts50.locator('[data-controls]').wait_for(state='visible')
+    assert not cuts50.locator('[data-fallback]').is_visible()
+    assert cuts50.locator('[data-count]').inner_text() == '85 of 98'
+    assert cuts50.locator('[data-flow]').inner_text() == '−6/7'
+    for index50, (kind50, value50, count50, flow50, distance50) in enumerate([
+        ('mode','local','1 of 98','−1','5/7'),
+        ('mode','zero','85 of 98','0','6/7'),
+        ('cut','1','85 of 98','0','1/7'),
+        ('cut','3','85 of 98','0','1/7'),
+        ('mode','mean','85 of 98','1/7','0'),
+        ('cut','0','85 of 98','−6/7','0'),
+        ('mode','minimum','85 of 98','−6/7','0'),
+    ]):
+        button50 = cuts50.locator(f'button[data-{kind50}="{value50}"]')
+        if index50 % 2:
+            button50.press('Space')
+        else:
+            button50.tap()
+        assert button50.get_attribute('aria-pressed') == 'true'
+        assert cuts50.locator('button[aria-pressed="true"]').count() == 2
+        assert cuts50.locator('[data-grid] svg').is_visible()
+        assert cuts50.locator('svg g[data-units]').count() == 98
+        assert cuts50.locator('svg circle').count() == 49
+        assert cuts50.locator('[data-count]').inner_text() == count50
+        assert cuts50.locator('[data-flow]').inner_text() == flow50
+        assert cuts50.locator('[data-distance]').inner_text() == distance50
+        assert cuts50.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 50 passed local and distributed responses, moving cuts and averaging by touch and keyboard')
+
+    faces50 = frame.locator('#faces50')
+    faces50.locator('[data-panel]').wait_for(state='visible')
+    assert not faces50.locator('[data-static]').is_visible()
+    for n50, (radius50, size50, changed50, rank50) in enumerate([
+        (0,2,0,0), (1,8,0,1), (2,18,0,2), (3,31,8,3), (6,49,16,3), (2,18,0,2)
+    ]):
+        choice50 = faces50.locator(f'button[data-radius="{radius50}"]')
+        if n50 % 2:
+            choice50.press('Space')
+        else:
+            choice50.tap()
+        assert choice50.get_attribute('aria-pressed') == 'true'
+        assert faces50.locator('button[aria-pressed="true"]').count() == 1
+        assert faces50.locator('[data-square]').count() == 49
+        assert faces50.locator('[data-square][class]').count() == size50
+        assert faces50.locator('[data-count]').inner_text() == f'{size50} of 49'
+        assert faces50.locator('[data-changes]').inner_text() == str(changed50)
+        assert faces50.locator('[data-rank]').inner_text() == f'{rank50} of 3'
+        assert faces50.locator('[data-c]').inner_text() == ('−91' if radius50 >= 3 else 'Outside')
+        assert faces50.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 50 passed the signed face comparison at all five settings by touch and keyboard')
+
     retain49 = frame.locator('#retain49')
     retain49.locator('[data-chooser]').wait_for(state='visible')
     for index, (mode, edge, opposite) in enumerate([
@@ -316,6 +368,28 @@ with sync_playwright() as driver:
         assert frame.locator('#partition').input_value() == v49
     assert frame.locator('#matrix').evaluate('(c)=>c.width>0 && c.height>0')
     print('Batch 49 passed both regenerated inspectors and all seven preset buttons')
+    frame.goto(BASE+'assets/pretime_gravity_canary.html')
+    assert frame.locator('#orientation option').count() == 4
+    for mode50,phrase50 in [('source','coefficient'),('null','zero'),('freedomMode','cycle'),('remoteMode','Hodge')]:
+        frame.locator('#'+mode50).tap()
+        assert phrase50 in frame.locator('#status').inner_text()
+    frame.locator('#orientation').select_option('right')
+    assert frame.locator('#coverage').inner_text() == '86.7%'
+    frame.goto(BASE+'assets/selector_rank.html')
+    for key50,value50 in [('MICROSCOPIC_TARGET',0), ('HODGE_TARGET',0.002197802), ('CYCLE_SHIFT_TARGET',0.1998035)]:
+        frame.locator(f'button[data-k="{key50}"]').tap()
+        assert abs(float(frame.locator('#hol').inner_text())-value50)<1e-7
+    frame.goto(BASE+'assets/target_origin.html')
+    for alpha50 in (-1,0,1):
+        frame.locator(f'button[data-a="{alpha50}"]').tap()
+        assert float(frame.locator('#a').inner_text()) == alpha50
+    frame.goto(BASE+'assets/coupling_space.html')
+    assert frame.locator('#qdim').inner_text() == '3'
+    assert frame.locator('#candidate option').count() == 6
+    frame.locator('#candidate').select_option('genesis-ledger')
+    assert 'NO_CERTIFIED' in frame.locator('#status').inner_text()
+    print('Batch 50 passed the four regenerated inspectors and the local cancellation control')
+
     frame.goto(BASE+'assets/third-circuit39.html')
     frame.locator('[data-n="2"]').tap()
     assert frame.locator('#mb').inner_text() == frame.locator('#ma').inner_text()

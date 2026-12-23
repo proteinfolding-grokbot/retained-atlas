@@ -30,6 +30,8 @@ extra_css:
   - assets/drift47.css
   - assets/pairs48.css
   - assets/retain49.css
+  - assets/faces50.css
+  - assets/cuts50.css
   - assets/phase46.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
@@ -51,6 +53,8 @@ extra_javascript:
   - assets/drift47.js
   - assets/pairs48.js
   - assets/retain49.js
+  - assets/faces50.js
+  - assets/cuts50.js
   - assets/phase46.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js

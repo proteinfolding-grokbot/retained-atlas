@@ -1,0 +1,80 @@
+#faces50 {
+  container-type: inline-size;
+  background: #102535;
+  color: #f3f8fe;
+  padding: clamp(12px, 2.6vw, 22px);
+  border-radius: 14px;
+  border: 1px solid #40576b;
+  margin: 1rem 0;
+  font-size: .78rem;
+  line-height: 1.42;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+#faces50 [hidden] {display: none}
+#faces50 p {margin: 0}
+#faces50 strong {color: inherit}
+#faces50 .f50-hint, #faces50 .f50-note {font-size: .7rem; color: #c5d7e6; margin-top: .46rem}
+#faces50 .f50-note {border-top: 1px solid #456174; padding-top: .55rem; margin-top: .7rem}
+#faces50 [data-static] {margin-top: .5rem}
+#faces50 .f50-buttons {display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 6px; margin: .54rem 0 .72rem}
+#faces50 button {
+  background: #1d384e;
+  border: 1px solid #839db5;
+  border-radius: 7px;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  padding: .12rem;
+  min-width: 0;
+  min-height: 44px;
+}
+#faces50 button[aria-pressed=true] {color: #102535; background: #89e9d4; border-color: #89e9d4}
+#faces50 button:hover {border-color: white}
+#faces50 button:focus-visible {outline: 2px solid white; outline-offset: 2px}
+#faces50 .f50-main {display: grid; grid-template-columns: minmax(0,1.07fr) minmax(0,1fr); gap: .95rem; align-items: center}
+#faces50 [data-grid] {display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 3px; margin: 0 auto; max-width: 400px; position: relative}
+#faces50 [data-grid]::after {
+  content: "";
+  position: absolute;
+  top: calc(400% / 7);
+  left: calc(300% / 7);
+  width: calc(100% / 7);
+  height: 5px;
+  transform: translateY(-50%);
+  background: #ffcf82;
+  border-radius: 5px;
+  box-shadow: 0 0 0 1px #091c2a;
+}
+#faces50 [data-grid] span {
+  aspect-ratio: 1;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #172e41;
+  border: 1px solid #3e576a;
+  border-radius: 5px;
+  font-weight: 650;
+  line-height: 1;
+  font-size: clamp(10px,2.65cqi,16px);
+}
+#faces50 [data-grid] .equal {background: #285163; color: #e5f7ff}
+#faces50 [data-grid] .positive {color: #0b2b24; background: #89e9d4}
+#faces50 [data-grid] .negative {color: #34164a; background: #e5bcff}
+#faces50 [data-grid] b {font-size: .81em; margin-bottom: 1px}
+#faces50 [data-grid] .sample {border-color: white}
+#faces50 .f50-heading {font-weight: 650; color: #89e9d4; margin-bottom: .35rem}
+#faces50 .f50-key {font-size: .72rem; font-weight: 650; margin: .55rem 0 .2rem}
+#faces50 .f50-line {display: flex; justify-content: space-between; align-items: baseline; font-size: .7rem; padding: .16rem 0; gap: .3rem; border-top: 1px solid #40576b}
+#faces50 [data-story] {margin-top: .53rem; font-size: .73rem}
+@container (max-width: 555px) {
+  #faces50 .f50-main {grid-template-columns: minmax(0,1fr); gap: .68rem}
+  #faces50 [data-grid] span {font-size: clamp(10px,4.25cqi,16px)}
+}
+#faces50 .f50-coords {margin: .7rem 0 0; border: 1px solid #456174; color: inherit; background: #102535; box-shadow: none; padding: .15rem .55rem; font-size: .7rem}
+#faces50 .f50-coords summary {padding: .48rem 0; color: inherit; margin: 0; background: transparent; list-style: disclosure-closed; list-style-position: inside}
+#faces50 .f50-coords[open] summary {list-style-type: disclosure-open}
+#faces50 .f50-coords summary::before, #faces50 .f50-coords summary::after {display: none}
+#faces50 .f50-coords summary:focus-visible {outline: 2px solid white; outline-offset: 2px}
+#faces50 [data-list] {display: grid; grid-template-columns: repeat(auto-fill,minmax(5rem,1fr)); gap: .28rem; margin: .5rem 0}
