@@ -81,7 +81,9 @@
   {"name":"archive-batch40","batch":40,"screen":[3483,3484,3485,3486,3487,3488,3489,3490,3491,3492,3493,3494,3495,3505,3506,3507,3508,3509,3510,3511,3512,3513,3514,3515,3516,3517,3518,3519,3520,3521,3522,3523,3524,3525,3526,3527,3528,3529,3538,3539,3540,3541,3542,3543,3544,3545,3546,3547,3548,3549,3550,3551,3552,3553,3554,3555,3556,3557,3558,3559,3560,3561,3562,3563,3564,3565,3566,3568,3569,3571,3572,3573,3575,3576,3577,3578],"base":"6ceeac0b198045a85396c14576035402dd2b079c"},
   {"name":"archive-batch40-review","batch":40,"promote":[3488,3550,3553,3557,3558,3559,3560,3561,3562,3563,3564,3565],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970980111","screening":"b2990e8857f510d8ffe12bab67710ee7f9b6e28d"},
   {"name":"archive-batch41","batch":41,"screen":[1541,1542,1543,1544,1545,1546,1547,1548,1549,1550,1551,1552,1585,1586,1587,1588,1589,1590,1591,1592,1593,1594,1595,1596,1597,1722,1723,1724,1725,1726,1727,1728,1729,1730,1731,1732,1733],"base":"f1b770d62828bf811efcfe665b8f6a39814427a8"},
-  {"name":"archive-batch41-review","batch":41,"promote":[1543,1547,1591,1597,1726,1733],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7972106052","screening":"661bda0a0e019cd6698ee60bc602f4107189ce70"}
+  {"name":"archive-batch41-review","batch":41,"promote":[1543,1547,1591,1597,1726,1733],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7972106052","screening":"661bda0a0e019cd6698ee60bc602f4107189ce70"},
+  {"name":"archive-batch42","batch":42,"screen":[2131,2132,2133,2134,2135,2136,2137,2138,2139,2140,2141,2142,2143,2144,2145,2146,2147,2148,2149,2150,2151],"base":"e2cd21abadfcd9bf52bcbaf8a5882116db737f7b"},
+  {"name":"archive-batch42-review","batch":42,"promote":[2131,2132,2138,2141,2142,2146,2151],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973127952","screening":"265650ee0a1f1071ccdb79b2b6fc5c0399de11f2"}
  ]
  function applyStage(q,byBlob,stage,receipt){
   const screen=new Set(stage.screen),promote=new Set(stage.promote)

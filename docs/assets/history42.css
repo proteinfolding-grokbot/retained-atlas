@@ -1,0 +1,36 @@
+#history42 {
+  --prefix42: #78dcca;
+  --full42: #f1b973;
+  color: #f6f9fc;
+  background: #112131;
+  border: 1px solid #405469;
+  border-radius: 14px;
+  margin: 1.25rem 0 .85rem;
+  padding: clamp(14px,3vw,25px);
+  font-size: .79rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+#history42 * { box-sizing: border-box }
+#history42 .h42-choices { display: flex; flex-wrap: wrap; gap: 8px }
+#history42 button {
+  flex: 1 1 7rem;
+  min-height: 44px;
+  border-radius: 7px;
+  padding: .25rem;
+  font-size: .72rem;
+  cursor: pointer;
+  background: #1c3348;
+  border: 1px solid #8198ac;
+  color: #e4edf6;
+}
+#history42 button[aria-pressed="true"] { background: var(--prefix42); color: #092a26; font-weight: 700 }
+#history42 button:focus-visible, #history42 input:focus-visible { outline: 2px solid white; outline-offset: 2px }
+#history42 .h42-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: .65rem 0 .2rem }
+#history42 .h42-row strong { font-size: 1rem; color: #fff }
+#history42 input { display: block; margin: 0; width: 100%; height: 36px; accent-color: var(--prefix42); cursor: pointer }
+#history42 .h42-bar { height: 17px; border-radius: 4px; background: #34465b; overflow: hidden }
+#history42 .h42-bar span { display: block; height: 100%; background: var(--prefix42) }
+#history42 .h42-bar [data-bar="full"] { background: var(--full42) }
+#history42 [data-read] { color: #dae6f4; margin: .85rem 0 .4rem }
+#history42 [data-symmetry] { font-size: .72rem; color: #f6f9fc }
