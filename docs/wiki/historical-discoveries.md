@@ -4,13 +4,58 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 57 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 59 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,213 / 3,258 | 325 | 888 | 2,045 |
+| 1,225 / 3,258 | 334 | 891 | 2,033 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9b33be0541917d8bf2525be4532ed59ae330d45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/2c772d41ae465282c6d672415b1ea078636fff70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Did the galaxy rotation curves predict unseen velocities?
+
+The Challenge 14 memo described a strong external pass on the SPARC galaxy sample. The archived scores are reproducible. The corrected curve beat the baseline in 161 of 171 galaxy summaries, with ten ties and no losses. But a new set of galaxies can still expose the answers to the calculation.
+
+**Change only the answer.** In the supplied example code, hold the gas and stellar inputs fixed and keep the first measured velocity at 100. Change the second measured velocity from 20 to 40. The second output moves from 16.5 to 29.5. The sample uses the first measurement to set the amplitude and each measurement to limit the correction.
+
+The rule allows an increase of at most 65% of the gap when the baseline falls below the observation. Otherwise it leaves the baseline alone. On the same finite data points this cannot increase the absolute error. A fixed rule can therefore protect the score even when nobody retunes a parameter.
+
+**What the stored outputs show.** Two of the 3,375 radial records lack a baryonic log acceleration, both in UGC01281. The replay matched the velocity error improvements of the other 170 galaxies. All 3,373 comparable points obey the bound. Of 2,222 upward changes, 2,177 reach the cap within 0.0000001 in the recorded velocity units.
+
+| Calculation on the same 3,373 points | Root mean square error in log acceleration |
+|---|---:|
+| Baryonic baseline | 0.390183 |
+| Archived corrected curve | 0.180934 |
+| Fill 65% of every positive shortfall using the observed answer | 0.165830 |
+
+The last line deliberately uses the target and omits the proposed gas profile correction. Its lower error shows why the score alone cannot identify an independent physical effect. The original comparison used different row counts and reported 0.181756 for the corrected curve.
+
+**Two qualifications.** The ten ties describe radial error only. For all ten, the archived flat velocity exceeds the observed flat velocity. UGC01281 has a reported improvement of 0.013674, but its 23 complete points give zero. Without the missing baseline values at radii 0.08 and 0.23, the full score remains unverified.
+
+**What remains open.** The sample and archived outputs agree on the bound. They do not uniquely identify the code that produced every historical output. A decisive test would freeze the model, mask the test velocities during scaling and model selection, save the predictions, then reveal the measurements and score the same rows. The recovered record leaves independent prediction and a physical role for coherence unverified.
+
+[Source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/2c772d41ae465282c6d672415b1ea078636fff70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch59/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/2c772d41ae465282c6d672415b1ea078636fff70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch59/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8001754589)
+
+## Did the Bullet Cluster offsets come from a prediction?
+
+The Round 15 memos called both passes positive. The numbers changed substantially.
+
+| Reported separation | First pass | Final checkpoint | Change between reports |
+|---|---:|---:|---:|
+| Main cluster | 80.6 kpc | 306.0 kpc | +225.4 kpc |
+| Subcluster | 80.2 kpc | 182.3 kpc | +102.1 kpc |
+
+One scale factor cannot explain both revisions. The first memo describes manual extraction. The later memo calls the earlier offsets synthetic and says the revision used a published table. Those labels leave the original procedure unresolved. The first score file also describes a temporary manual reading. Earlier relaxed-cluster classifications changed with extraction. The later memos repeat the same two scores. The memos classified Abell 2261 as positive (mean absolute normalized gap 0.0907) and Abell 1689 as neutral (0.1065).
+
+**Replaying the archived calculation.** The supporting files identify page 8 of the 2006 lensing preprint. The archived CSV implies different scales for the two axes, 265.306 and 259.375 kpc per arcminute. Those scales reproduce both revised distances to three decimal places, 306.030 and 182.263 kpc. The reason for using different scales remains unclear.
+
+**Checking the conversion.** Table 2 of the archived Bradač et al. paper gives mass and gas positions relative to the same reference for each component. Subtracting the coordinates and taking the lengths at 260 kpc per arcminute gives 303.488 and 178.702 kpc. Even allowing ±0.005 arcminute rounding per coordinate at that fixed scale, the subcluster reaches at most 181.665 kpc. This bound tests coordinate rounding at the fixed scale only. The published measurement errors are larger and were not propagated. No statistical disagreement follows.
+
+**Source correction.** The archive file named `bullet_cluster_lensing_2015.pdf` contains *Fibered knots and links in lens spaces* (arXiv 1502.03345). Exclude it from cluster evidence. The filename alone cannot show that anyone used it in the calculation.
+
+**What the test established.** The closeout recorded a conditional prototype success. The replication guide awards a positive label for clear, bounded, nonzero offsets in both components. It gives no numerical tolerance for prediction error. A frozen model and a positive label do not tell us what numerical offsets it predicted before anyone consulted the observation. Establishing that would require a dated forecast, an independently extracted measurement and a scoring rule fixed in advance. The reviewed records leave that question open.
+
+[Source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/d4607ee45ff7b9c2a00837ca2ec3c1d5f8ed9fe5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch58/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/d4607ee45ff7b9c2a00837ca2ec3c1d5f8ed9fe5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch58/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8000713406)
 
 ## What does an exact prediction cost?
 
@@ -1533,7 +1578,15 @@ Across 56 batches, 1,210 of 3,258 distinct texts have been screened. Grok direct
 
 Across 57 batches, 1,213 of 3,258 distinct texts have been screened. Grok directly reviewed 325 within scope, the coordinator screened 888 more and 2,045 remain.
 
-The 57 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 58 · Did the Bullet Cluster offsets come from a prediction?](#did-the-bullet-cluster-offsets-come-from-a-prediction)** Both passes received a positive label despite revised offsets. The memos leave the independent forecast unverified. One archived lensing filename points to an unrelated mathematics paper. [Source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/d4607ee45ff7b9c2a00837ca2ec3c1d5f8ed9fe5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch58/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/d4607ee45ff7b9c2a00837ca2ec3c1d5f8ed9fe5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch58/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8000713406).
+
+Across 58 batches, 1,221 of 3,258 distinct texts have been screened. Grok directly reviewed 330 within scope, the coordinator screened 891 more and 2,037 remain.
+
+**[Batch 59 · Did the galaxy rotation curves predict unseen velocities?](#did-the-galaxy-rotation-curves-predict-unseen-velocities)** The archive reports improvement in 161 of 171 galaxies. The sample uses observed velocities to cap corrections. A control using those answers alone for the correction scores better on the same radial points. Independent prediction remains unverified. [Source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/2c772d41ae465282c6d672415b1ea078636fff70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch59/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/2c772d41ae465282c6d672415b1ea078636fff70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch59/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8001754589).
+
+Across 59 batches, 1,225 of 3,258 distinct texts have been screened. Grok directly reviewed 334 within scope, the coordinator screened 891 more and 2,033 remain.
+
+The 59 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 

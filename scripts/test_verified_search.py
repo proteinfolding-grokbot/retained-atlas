@@ -9,7 +9,14 @@ tp=read('progress/turning_points.json')['entries']
 ms=read('progress/public_evidence.json')['manuscripts']
 threads=read('docs/agent-discussion.json')['threads']
 result=project(manifest,tp,ms,threads)
-assert result == read('docs/search.json')
+published=read('docs/search.json')
+working=read('progress/public_evidence.json')['current_working_manuscript']
+metadata=published.pop('current_working_manuscript')
+assert metadata=={k:working[k] for k in ["revision","commit","blob","url","references","adopted_reference_count","reviewed_through","status"]}
+assert '/blob/'+metadata['commit']+'/' in metadata['url']
+assert len(metadata['blob'])==40 and metadata['adopted_reference_count']<=metadata['references']
+assert result == published
+assert all(entry['url'] != metadata['url'] for entry in result['entries'])
 assert len(result['entries'])==len(manifest['entries'])
 assert clean(result['entries'])
 ids={r['id'] for r in result['entries']}
