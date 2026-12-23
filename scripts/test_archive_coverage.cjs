@@ -28,8 +28,9 @@ function blob(name) {
   const body=fs.readFileSync(`docs/${name}.json`);
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
+const groupRows={3214:[3214,3777],3216:[3216,3778],3220:[3220,3224,3779],3491:[2852,2857,2861,2865,3491]};
 const stages=[];
-for(let batch=30;batch<=48;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
+for(let batch=30;batch<=49;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -43,7 +44,7 @@ for(const name of stages){
   assert.equal(new Set(delta.changes.map(x=>x[0])).size,delta.changes.length);
   for(const [row,id,prior,current] of delta.changes){
     assert.equal(inventory.documents[row][2],id);
-    const ids=row===3491?[2852,2857,2861,2865,3491]:[row];
+    const ids=groupRows[row] || [row];
     assert.deepEqual(queue.groups.filter(g=>g[0]===id).map(g=>g[1]),[ids]);
     for(const i of ids){
       assert.equal(inventory.documents[i][2],id);
@@ -61,6 +62,12 @@ for(const name of stages){
     if(stateByRow.get(rows[0])==='unread')unreadByPriority[priority-1]++;
   }
   assert.deepEqual(unreadByPriority.map((_,i)=>delta.counts[i+1]),unreadByPriority,name+' priority totals');
+  if(name==='archive-batch48-review')assert.deepEqual(counts,{
+    review_supported:{groups:294,locations:296},
+    screened_historical:{groups:868,locations:875},
+    unread:{groups:2096,locations:2280},
+    alias_only:{groups:16,locations:18}
+  });
   if(name==='archive-batch47-review')assert.deepEqual(counts,{
     review_supported:{groups:291,locations:293},
     screened_historical:{groups:865,locations:872},
@@ -204,10 +211,22 @@ assert.deepEqual(patches['archive-batch48'].changes.map(([i])=>i),rows48);
 assert.deepEqual([...direct48],[1523, 2159, 2797]);
 for(const i of rows48)assert.equal(stateByRow.get(i),direct48.has(i)?'review_supported':'screened_historical');
 assert.equal(stateByRow.get(1703),'unread');
+const rows49=[3212,3214,3216,3220,3221,3225,3228];
+const direct49=new Set(patches['archive-batch49-review'].changes.map(([i])=>i));
+assert.deepEqual(patches['archive-batch49'].changes.map(([i])=>i),rows49);
+assert.deepEqual([...direct49],[3220,3221,3225,3228]);
+const paths49=rows49.flatMap(i=>groupRows[i] || [i]);
+assert.equal(paths49.length,11);
+for(const row of rows49)for(const i of groupRows[row] || [row]){
+  assert.equal(stateByRow.get(i),direct49.has(row)?'review_supported':'screened_historical');
+}
+const reviewedPaths49=[...direct49].flatMap(i=>groupRows[i] || [i]).length;
+assert.equal(counts.review_supported.locations,296+reviewedPaths49);
+assert.equal(counts.screened_historical.locations,886-reviewedPaths49);
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size);
-assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size);
-assert.deepEqual(counts.unread,{groups:2096,locations:2280});
+assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size);
+assert.deepEqual(counts.unread,{groups:2089,locations:2269});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -324,11 +343,21 @@ async function mount(snapshot, overrides={}) {
       assert.equal(count(),expected,folder+' '+kind);
     }
   }
-  for(const row of [...writerRows,...feedbackRows,...rows46,...rows47,...rows48]){
+  for(const row of [...writerRows,...feedbackRows,...rows46,...rows47,...rows48,...paths49]){
     const id=inventory.documents[row][2];
     for(const kind of ['direct','coordinator','unread']){
       choose(kind); search(id);
       assert.equal(count(),Number(kind===states[stateByRow.get(row)]));
+    }
+  }
+  // A secondary location must find exactly the same source with all original links.
+  for(const row of [3214,3216,3220]){
+    const aliases=groupRows[row];
+    for(const i of aliases.slice(1)){
+      choose(states[stateByRow.get(i)]); search(inventory.documents[i][1]);
+      const hits=ui.ol.children.filter(item=>item.children[1].textContent.includes(inventory.documents[row][2]));
+      assert.equal(hits.length,1);
+      assert.deepEqual(hits[0].children.slice(2).map(x=>x.href),aliases.map(j=>documents[j][0]));
     }
   }
   // Search a second filename from a duplicate group, rather than its headline.
@@ -338,10 +367,10 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
-    assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[row===3491?2852:row][1]);
+    assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[groupRows[row]?.[0] ?? row][1]);
   }
   async function failsClosed(snapshot,overrides){
     const result=await mount(snapshot,overrides);
@@ -354,7 +383,8 @@ async function mount(snapshot, overrides={}) {
   for(const bad of [null,corrupt])await failsClosed(bad);
   for(const name of stages){
     await failsClosed(queue,{[name]:null});
-    const mutations=[
+    const mutations=patches[name].changes.length===0 ?
+      [r=>r.counts.review_supported++,r=>r.batch++,r=>r.columns.reverse()] : [
       r=>r.changes.pop(),
       r=>r.changes[0][1]='0'.repeat(40),
       r=>r.changes[0]=r.changes[1],
@@ -432,6 +462,15 @@ async function mount(snapshot, overrides={}) {
   const duplicateCorrection=structuredClone(patches['archive-batch48']);
   duplicateCorrection.changes.find(([i])=>i===3078).splice(0,2,1703,inventory.documents[1703][2]);
   await failsClosed(queue,{'archive-batch48':duplicateCorrection});
+  // Substituting a duplicate path must fail even though the blob and totals match.
+  for(const row of [3214,3216,3220])for(const alias of groupRows[row].slice(1)){
+    const wrongAlias=structuredClone(patches['archive-batch49']);
+    wrongAlias.changes.find(([i])=>i===row)[0]=alias;
+    await failsClosed(queue,{'archive-batch49':wrongAlias});
+  }
+  const shuffled=structuredClone(queue);
+  shuffled.groups.find(([,rows])=>rows[0]===3220)[1].reverse();
+  await failsClosed(shuffled);
   console.log('Archive coverage PASS: exact committed inventory; all review categories; alternate paths; pagination; manuscript count; missing/corrupt snapshot fallback.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
 
@@ -471,3 +510,5 @@ require('./test_phase46.cjs');
 require('./test_drift47.cjs');
 
 require('./test_pairs48.cjs');
+
+require('./test_retain49.cjs');

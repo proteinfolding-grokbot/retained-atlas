@@ -4,13 +4,81 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 48 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 49 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,162 / 3,258 | 294 | 868 | 2,096 |
+| 1,169 / 3,258 | 298 | 871 | 2,089 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 48](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 49](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## What survives while either event is possible?
+
+**Batch 49 · A sign that neither operation reads.** Prepare two alternatives by adding or subtracting the same pair of states, one labeled 00 and the other 11. If we read the first bit, the sign disappears. Reading the second bit has the same effect. Could we have discarded the sign from the start?
+
+If the only inputs we cared about were those two states, yes. A device that has to serve **every** input faces another constraint. The first event can still see the phase between 00 and 01. The second can see it between 01 and 11. The shared middle label limits what the device can erase between the far ends. At zero error, the original study proves that a common device on the same system must leave every state unchanged.
+
+### Try the new error bound
+
+Allow either full output to move a little. The comparison below shows the least distinguishability that must remain right **before** the choice. A trace distance of 1 means perfect discrimination. At 0, even the best test can only guess when the two signs are equally likely.
+
+<section id="retain49" aria-label="How much phase information must survive?">
+  <p><strong>Keep two options open.</strong> The next event can read either bit of a two-bit label. One device acts before that choice. Limit how much it may change the complete output of either event, including the state left behind, on any input.</p>
+  <div data-chooser hidden>
+    <p id="r49-caption">Choose the allowed change ε in trace distance</p>
+    <div class="r49-presets" role="group" aria-labelledby="r49-caption">
+      <button type="button" data-limit="0" aria-pressed="false">0%</button>
+      <button type="button" data-limit="5" aria-pressed="true">5%</button>
+      <button type="button" data-limit="10" aria-pressed="false">10%</button>
+      <button type="button" data-limit="cut" aria-pressed="false" aria-label="Exact threshold, about 14.64%">≈14.64%</button>
+      <button type="button" data-limit="20" aria-pressed="false">20%</button>
+    </div>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <p class="r49-title" data-heading>With ε = 5%, compare the two signs before the next event.</p>
+    <p class="r49-label">Trace distance between the plus and minus states</p>
+    <div class="r49-row">
+      <span>Adjacent · 00 and 01</span>
+      <strong data-adjacent>0.9</strong>
+      <div class="r49-track" aria-hidden="true"><span data-edge style="width:90%"></span></div>
+    </div>
+    <div class="r49-row">
+      <span>Opposite · 00 and 11</span>
+      <strong data-opposite>0.62</strong>
+      <div class="r49-track" aria-hidden="true"><span data-diagonal style="width:62%"></span></div>
+    </div>
+    <p class="r49-story" data-story>The device can reduce the opposite pair’s distance from 1 to 0.62. Any further loss would exceed the 5% limit for at least one next event.</p>
+  </div>
+  <p class="r49-note">These distances run from 0 (identical) to 1 (perfectly distinguishable). Each pair starts at 1. The example reaches the smallest possible distance for the opposite pair and keeps all label probabilities unchanged. Once either event actually reads its bit, the opposite signs become indistinguishable.</p>
+</section>
+
+At an allowed error of 0.05, the best reader still succeeds at least 81% of the time. At 0.10 that guarantee is 64%. Complete loss first becomes possible at (1−1/√2)/2. Even a device allowed to change the probabilities cannot beat this bound. It follows from testing four phase choices on each adjacent pair. [Proof and construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/bound.md) · [Numerical checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/bound.json).
+
+### Two recovered experiments
+
+[Try the original event comparison](../assets/event_sufficiency.html){ .ra-button .ra-primary } [Compare the 15 partitions](../assets/composition_gate.html){ .ra-button }
+
+The first inspector uses **00 and 10**. The second bit stays fixed, so one event can retain the sign. Move from identity to complete pinching. Every outcome probability in that comparison stays the same while two distinguishable outputs collapse to the same state.
+
+The second inspector compares what survives when both events will be completed. Switch between correlated parity and independent pinching. The local states and all four probabilities agree. A joint measurement still sees a trace distance of 1/2. These inspectors were regenerated from the original templates and code. [Original sources, checks and limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/history49.md).
+
+### Revisit the five earlier displays
+
+The original programs and templates generated these five interactive pages again during recovery. Each tests a different meaning of keeping information. [Source versions and reproduction notes](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/inspectors.md).
+
+| Open the display | What to try |
+| --- | --- |
+| [Retained motion](../assets/retained_motion.html) | Move the rotation from zero to full exchange. Compare the two signs before and after removing their phase. |
+| [Invariant completion](../assets/algebra_completion.html) | Switch between a closed example, partial enlargement and the full algebra. |
+| [Linear prediction](../assets/linear_prediction.html) | Compare the coordinates needed for one motion and for all six. |
+| [Physical predictor](../assets/physical_predictor.html) | Compare direct deletion of the parity component with a physical channel that attenuates other signals. |
+| [Single-copy readout](../assets/record_readout.html) | Contrast the example input, a deterministic record and a maximally mixed input. |
+
+### What this changes in the hypothesis
+
+[The five earlier reports](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/prior.md) trace a progression from predicting averages to reading a record on one copy. Even when a prediction can be corrected across many copies, every possible binary measurement on the specified single copy incurs a worst-case probability error of at least 1/4. The next two reports ask which relationships the device must keep intact. The new result shows how preserving two possible uses can protect a distinction neither extracts. It still assumes the options and preservation requirement. It does not show why an event occurs.
+
+[Seven sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/README.md) · [Independent review and limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/GROK_REVIEW.md) · [Research discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7979430026)
 
 ## When can a record be used?
 
@@ -1097,7 +1165,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 48 · When can a record be used?](#when-can-a-record-be-used)** With the same label frequencies, each pair can be protected perfectly by a suitable device, yet one device cannot protect all three perfectly. In a separate three-dimensional model, even a long fixed window of outcomes can omit information needed for exact prediction. [Device comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/pairs.md) · [Memory test](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/conditional.md) · [Six original sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188). Across 48 batches, 1,162 of 3,258 distinct texts have been screened. Grok directly reviewed 294 within scope, the coordinator screened 868 more and 2,096 remain.
 
-The 48 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 868 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 49 · What survives while either event is possible?](#what-survives-while-either-event-is-possible)** Each of two possible operations erases a sign. Keeping both available on every input can still require retaining that sign beforehand. At an allowed trace distance of 0.05 on each complete operation, an optimal reader can distinguish the equally likely signs with at least 81% accuracy before the choice. [New bound](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/bound.md) · [Recovered experiments](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/history49.md) · [Seven sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/dc05be720bf22caaa1056de14b31e49e49b5ec54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch49/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7979430026). Across 49 batches, 1,169 of 3,258 distinct texts have been screened. Grok directly reviewed 298 within scope, the coordinator screened 871 more and 2,089 remain.
+
+The 49 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 871 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
