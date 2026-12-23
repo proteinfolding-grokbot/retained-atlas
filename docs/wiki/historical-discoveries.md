@@ -4,13 +4,107 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 45 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 47 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,143 / 3,258 | 286 | 857 | 2,115 |
+| 1,156 / 3,258 | 291 | 865 | 2,102 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 45 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 47](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## When does a third record help?
+
+Imagine receiving three records in order, without knowing the basis in which they were written. In this experiment each write either continues the process or settles it. Seeing three occupied records tells us the first two writes continued. **Can we tell what happened on the third?**
+
+The archived [two-record studies](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/README.md) reveal a trap. A 120° phase shift can make the two answers look alike to a reader without a calibrated basis. With three records the reader can compare two successive phase shifts. The new calculation limits **how much the second shift can differ from the first**, measured around a circle. Both shifts may be large.
+
+<section id="drift47" aria-label="Three occupied records and phase drift" hidden>
+  <p id="d47-help">A reader compares three occupied records in order. Their common basis is unknown. Settlement and continuation are equally likely.</p>
+  <div class="d47-pair">
+    <label for="d47-limit">Maximum change between successive phase increments</label>
+    <strong data-degrees aria-hidden="true">60°</strong>
+  </div>
+  <input id="d47-limit" type="range" min="0" max="180" step="1" value="60" aria-describedby="d47-help">
+  <div class="d47-options" role="group" aria-label="Choose an angle limit">
+    <button type="button" data-angle="0" aria-pressed="false">0°</button>
+    <button type="button" data-angle="60" aria-pressed="true">60°</button>
+    <button type="button" data-angle="119" aria-pressed="false">119°</button>
+    <button type="button" data-angle="120" aria-pressed="false">120°</button>
+  </div>
+  <div class="d47-graph" aria-hidden="true">
+    <span class="d47-top">53%</span><span class="d47-base">50%</span>
+    <svg viewBox="0 0 360 90" preserveAspectRatio="none" focusable="false">
+      <path data-fill></path>
+      <path d="M240 0V90" stroke="#ffc87a" stroke-dasharray="3 3"></path>
+      <path data-curve fill="none" stroke="#87e4ce" stroke-width="2.5"></path>
+    </svg>
+    <i data-marker></i>
+    <div class="d47-axis"><span>0°</span><span>60°</span><span>120°</span><span>180°</span></div>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <div class="d47-pair"><span>Balanced accuracy<br><span data-kind></span></span><strong data-rate></strong></div>
+    <p data-message></p>
+  </div>
+  <p class="d47-steady"><b>When the increment repeats</b><br>At 0° the increment can be large and stays constant within each history. The optimal worst-case accuracy rounds to <b>52.7308%</b> when the alternatives may use different increments and <b>52.7664%</b> when both must use the same increment.</p>
+</section>
+
+**Why the limit matters.** If the two shifts differ by at most 60°, a joint test succeeds at least 50.52% of the time, even in the worst case. If a 120° change is allowed, all the earlier records can line up and a single final shift can erase the guarantee. Adding more aligned records cannot exclude that example. The [proof of the threshold](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/drift.md) gives a lower bound below 120°. The [exact steady results](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/three.md) use tests designed for a repeating shift.
+
+Three occupied records occur on one quarter of the initial x inputs in this model. The percentages above apply to those histories alone. A reader given stable label identities across writes has different information. It can achieve **11/16** accuracy using [which labels repeat](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/final_slip.md), even when an unknown common basis would leave only a guess.
+
+### Does a later signal prove an earlier correlation?
+
+The nine recovered studies also distinguish [signs that affect a later click](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/sign.md) from signs hidden in every sequence of ordinary outcomes. In a [separate control](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/orientation47.md), replacing a pair by independent states with the same individual statistics eliminates one signal. A later read of the pointer still detects a difference. That later signal alone cannot certify the earlier correlation.
+
+The Genesis Pin question becomes more specific. What could maintain the relation between successive records, supply a joint comparison and initiate the next write? The calculation assumes these capabilities.
+
+Grok directly supported four of the nine original texts within scope. Its check of the signed matrix started from the matrix reported by the authors. The other five studies remain historical context.
+
+[Original texts and programs](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/README.md) · [Replay results](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/replay.json) · [Review by source](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726)
+
+## Can identical outcomes hide orthogonal states?
+
+Two states are orthogonal when a suitable test can tell them apart perfectly. In the recovered receiver model, two ways to couple the same systems can leave such states while agreeing on every ordinary outcome. They agree even on the state left behind by each of the five labels, for every input.
+
+**Try changing the order.** The usual gate passes either state half the time. Mix first and the gate separates them perfectly. Resolve the gate first and the advantage vanishes.
+
+<section id="phase46" aria-label="Compare two orthogonal carrier states" hidden>
+  <p class="p46-intro">In the archived quiet_perp preparation, the first read gives label 3 with probability <strong>5/688</strong>. Starting from that result, two operations produce orthogonal states with opposite relative signs. Choose one test per run. All probabilities below are conditional on that first result.</p>
+  <div class="p46-options" role="group" aria-label="Choose a test">
+    <div class="p46-trio">
+      <button type="button" data-test="gate" aria-pressed="true">Usual gate</button>
+      <button type="button" data-test="mix" aria-pressed="false">Mix first</button>
+      <button type="button" data-test="pool" aria-pressed="false">Resolve, then mix</button>
+    </div>
+    <div class="p46-pair">
+      <button type="button" data-test="coherent" aria-pressed="false">Coherent record</button>
+      <button type="button" data-test="dephased" aria-pressed="false">Dephased record</button>
+    </div>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <strong data-question></strong>
+    <div class="p46-row">
+      <span>Calibrated operation <span class="p46-ket">(z − x)/√2</span></span>
+      <strong data-value="calibrated"></strong>
+      <div class="p46-track" aria-hidden="true"><span data-fill="calibrated"></span></div>
+    </div>
+    <div class="p46-row">
+      <span>Reversed sign <span class="p46-ket">(z + x)/√2</span></span>
+      <strong data-value="reversed"></strong>
+      <div class="p46-track" aria-hidden="true"><span data-fill="reversed"></span></div>
+    </div>
+    <div class="p46-gap">Probability gap <strong data-gap></strong></div>
+    <p data-explanation></p>
+  </div>
+</section>
+
+The [four original studies](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/README.md) compared failure paths, repeated gates and a mixer inserted between reads. The [new proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/phase.md) asks how much freedom remains when two specific branches agree exactly on probabilities and surviving states for **every** input. In this model that already forces agreement on all five. One complex number anywhere in the unit disk still governs the coherence between the pass and fail sectors. Opposite signs give the example above.
+
+The perfect distinction is conditional on a rare first result. Counting the other outcomes identically on both routes gives an overall probability difference of **5/688** per initial preparation. The extra mixing operation and access to an intact record are separate interventions. Neither is implied by the ordinary read.
+
+Grok independently reproduced the reached example and directly supported the original comparison of two failure routes. The other three original studies remain historical context.
+
+[Original texts and programs](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/README.md) · [Exact calculations](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/phase46.json) · [Review by source](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726)
 
 ## Can a receiver use its own record for feedback?
 
@@ -929,7 +1023,11 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 45 · Can a receiver use its own record for feedback?](#can-a-receiver-use-its-own-record-for-feedback)** A signal available during a read can guide an already connected receiver. With a 65% chance of identifying a return without a false alarm, a redesigned test can meet any four of five requirements. One test needs at least two thirds to meet all five. [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/threshold45.md) · [Deletion tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/deletion45.md) · [Seven original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/README.md) · [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7976667525). The model supplies the contact and its order. Across 45 batches, 1,143 of 3,258 distinct texts have been screened. Grok directly reviewed 286 within scope, the coordinator screened 857 more and 2,115 remain.
 
-The 45 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 857 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 46 · Can identical outcomes hide orthogonal states?](#can-identical-outcomes-hide-orthogonal-states)** On a branch reached with probability 5/688, two routes give every ordinary label the same probability and surviving state. An extra coupling before the read separates them perfectly. Resolving the sectors first destroys the advantage. [Four sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/README.md) · [Channel classification and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/phase.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch46/GROK_REVIEW.md).
+
+**[Batch 47 · When does a third record help?](#when-does-a-third-record-help)** With ordered joint access and an unknown common basis, three occupied records beat guessing if the change between successive phase increments has a fixed bound below 120°. At 120° one last shift can defeat any finite number of aligned earlier records. [Nine sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/README.md) · [Steady increments](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/three.md) · [Proof of the threshold](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/drift.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/GROK_REVIEW.md) · [Grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726). Across 47 batches, 1,156 of 3,258 distinct texts have been screened. Grok directly reviewed 291 within scope, the coordinator screened 865 more and 2,102 remain.
+
+The 47 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 865 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 

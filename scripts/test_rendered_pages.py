@@ -105,6 +105,36 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    drift = frame.locator('#drift47')
+    drift.wait_for(state='visible')
+    for degrees, rate in ((0, '52.6786%'), (60, '50.5215%'), (120, '50%'), (119, '50.00008%')):
+        choice = drift.locator(f'[data-angle="{degrees}"]')
+        choice.tap()
+        assert choice.get_attribute('aria-pressed') == 'true'
+        assert drift.locator('[data-rate]').inner_text() == rate
+        assert drift.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    drift.locator('#d47-limit').press('ArrowRight')
+    assert drift.locator('[data-rate]').inner_text() == '50%'
+    assert drift.locator('[data-kind]').inner_text() == 'Exact optimum'
+    drift.locator('#d47-limit').press('End')
+    assert drift.locator('[data-degrees]').inner_text() == '180°'
+    assert drift.locator('[data-rate]').inner_text() == '50%'
+    print('Batch 47 passed the phase bound, endpoint and keyboard checks')
+    witness = frame.locator('#phase46')
+    witness.wait_for(state='visible')
+    for key, u, v, gap in [('gate','1/2','1/2','0'), ('mix','1','0','1'), ('pool','1/2','1/2','0'),
+                           ('coherent','9/16','1/16','1/2'), ('dephased','5/16','5/16','0')]:
+        choice = witness.locator(f'[data-test="{key}"]')
+        if key in ('mix', 'coherent'):
+            choice.press('Space')
+        else:
+            choice.tap()
+        assert choice.get_attribute('aria-pressed') == 'true'
+        assert witness.locator('[data-value="calibrated"]').inner_text() == u
+        assert witness.locator('[data-value="reversed"]').inner_text() == v
+        assert witness.locator('[data-gap]').inner_text() == gap
+        assert witness.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 46 passed five conditional comparisons with touch and keyboard controls')
     feedback = frame.locator('#feedback45')
     feedback.wait_for(state='visible')
     for flag in ('full', 'low'):

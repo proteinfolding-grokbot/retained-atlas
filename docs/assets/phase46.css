@@ -1,0 +1,56 @@
+#phase46 {
+  background: #112131;
+  border: 1px solid #405469;
+  border-radius: 14px;
+  color: #f6f9fc;
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+  margin: 1.25rem 0 .85rem;
+  overflow-wrap: anywhere;
+  padding: clamp(12px, 3vw, 24px);
+}
+#phase46 .p46-intro { margin: 0 0 .7rem }
+#phase46 .p46-options { margin-bottom: .8rem }
+#phase46 .p46-trio, #phase46 .p46-pair {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+#phase46 .p46-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 7px }
+#phase46 button {
+  background: #1c3348;
+  border: 1px solid #8198ac;
+  border-radius: 7px;
+  color: #f6f9fc;
+  cursor: pointer;
+  font: inherit;
+  font-size: .73rem;
+  min-height: 44px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: .28rem .15rem;
+}
+#phase46 button:hover { border-color: #fff }
+#phase46 button[aria-pressed="true"] { color: #112131; background: #87e4ce; font-weight: 700 }
+#phase46 button:focus-visible { outline: 2px solid #fff; outline-offset: 2px }
+#phase46 [data-question] { display: block; font-size: .84rem; line-height: 1.35; margin-bottom: .5rem }
+#phase46 .p46-row, #phase46 .p46-gap {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: .15rem .5rem;
+  align-items: baseline;
+  margin-top: .4rem;
+}
+#phase46 .p46-ket { color: #ceddea; white-space: nowrap }
+#phase46 .p46-track {
+  grid-column: 1/-1;
+  background: #334b62;
+  height: .58rem;
+  border-radius: 5px;
+  overflow: hidden;
+}
+#phase46 [data-fill] { display: block; height: 100%; background: #87e4ce }
+#phase46 [data-fill="reversed"] { background: #ffc87a }
+#phase46 .p46-gap { margin-top: .65rem; border-top: 1px solid #52677c; padding-top: .45rem; font-weight: 700 }
+#phase46 [data-explanation] { margin: .25rem 0 0; color: #e4edf6 }
