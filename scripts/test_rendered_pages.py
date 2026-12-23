@@ -104,6 +104,31 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    history = frame.locator('#history42')
+    history.wait_for(state='visible')
+    depth = history.get_by_role('slider', name='Bits read together')
+    def check_history(bits, prefix, full, symmetry):
+        assert depth.input_value() == bits
+        assert history.locator('[data-depth]').inner_text() == bits
+        assert history.locator('[data-tv="prefix"]').inner_text() == prefix
+        assert history.locator('[data-tv="full"]').inner_text() == full
+        assert symmetry in history.locator('[data-symmetry]').inner_text()
+        assert history.locator('button[aria-pressed="true"]').count() == 1
+        assert history.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    check_history('7', '0', '1', 'Outside')
+    depth.press('ArrowRight')
+    check_history('8', '1', '1', 'Outside')
+    history.locator('[data-law="blind"]').tap()
+    check_history('8', '0', '0', 'Covariant')
+    history.locator('[data-law="first"]').tap()
+    check_history('8', '15/16', '1', 'Outside')
+    depth.press('End')
+    check_history('16', '255/256', '1', 'Outside')
+    depth.press('Home')
+    check_history('0', '0', '1', 'Outside')
+    history.locator('[data-law="parity"]').tap()
+    check_history('0', '0', '1', 'Outside')
+    print('Batch 42 prefix and full history comparisons passed touch and keyboard controls')
     reader = frame.locator('#reader41')
     reader.wait_for(state='visible')
     for angle, tv, a, b in [('45','0.000','75%','75%'),('30','0.250','87.5%','62.5%'),('0','0.500','100%','50%')]:

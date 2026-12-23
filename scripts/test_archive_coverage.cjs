@@ -29,7 +29,7 @@ function blob(name) {
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
 const stages=[];
-for(let batch=30;batch<=41;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
+for(let batch=30;batch<=42;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -61,6 +61,12 @@ for(const name of stages){
     if(stateByRow.get(rows[0])==='unread')unreadByPriority[priority-1]++;
   }
   assert.deepEqual(unreadByPriority.map((_,i)=>delta.counts[i+1]),unreadByPriority,name+' priority totals');
+  if(name==='archive-batch41-review')assert.deepEqual(counts,{
+    review_supported:{groups:266,locations:268},
+    screened_historical:{groups:829,locations:836},
+    unread:{groups:2163,locations:2347},
+    alias_only:{groups:16,locations:18}
+  });
   if(name==='archive-batch40-review')assert.deepEqual(counts,{
     review_supported:{groups:260,locations:262},
     screened_historical:{groups:798,locations:805},
@@ -99,10 +105,27 @@ for(const row of promoted)assert(bridgeRows.includes(row));
 for(const row of bridgeRows){
   assert.equal(stateByRow.get(row),promoted.has(row)?'review_supported':'screened_historical');
 }
+assert.equal(verdict.counts.review_supported,260+promoted.size);
+assert.equal(verdict.counts.screened_historical,798+bridgeRows.length-promoted.size);
+
+// Join every retained-history source, including the superseded receipts,
+// exactly once. The successful historical retry is not a blanket review.
+const histories=patches['archive-batch42'];
+const historyVerdict=patches['archive-batch42-review'];
+const historyRows=inventory.documents.flatMap(([collection,path],row)=>
+  collection==='research' && path.startsWith('physical-bridge/history_orientation/')?[row]:[]);
+assert.deepEqual(historyRows,Array.from({length:21},(_,i)=>2131+i));
+assert.deepEqual(histories.changes.map(([row])=>row).sort((a,b)=>a-b),historyRows);
+const historyDirect=new Set(historyVerdict.changes.map(([row])=>row));
+assert(historyDirect.size>0);
+for(const row of historyDirect)assert(historyRows.includes(row));
+for(const row of historyRows){
+  assert.equal(stateByRow.get(row),historyDirect.has(row)?'review_supported':'screened_historical');
+}
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,260+promoted.size);
-assert.equal(coordinator,798+bridgeRows.length-promoted.size);
-assert.deepEqual(counts.unread,{groups:2163,locations:2347});
+assert.equal(direct,266+historyDirect.size);
+assert.equal(coordinator,829+historyRows.length-historyDirect.size);
+assert.deepEqual(counts.unread,{groups:2142,locations:2326});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -203,6 +226,12 @@ async function mount(snapshot, overrides={}) {
     choose(kind); assert.equal(count(),counts[state].groups, kind);
     if(counts[state].groups) assert(ui.ol.children[0].children[1].textContent.length>0);
   }
+  // Search by the retained-history folder, including both failed and accepted records.
+  for(const [kind,expected] of [['groups',historyRows.length],['direct',historyDirect.size],
+      ['coordinator',historyRows.length-historyDirect.size],['unread',0]]){
+    choose(kind); search('physical-bridge/history_orientation/');
+    assert.equal(count(),expected,kind+' retained-history search');
+  }
   // Search a second filename from a duplicate group, rather than its headline.
   const alternate=queue.groups.find(([,rows])=>rows.length>1&&inventory.documents[rows[0]][1]!==inventory.documents[rows[1]][1]);
   assert(alternate,'need duplicate-location control');
@@ -210,7 +239,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[row===3491?2852:row][1]);
@@ -263,6 +292,20 @@ async function mount(snapshot, overrides={}) {
   const wrongBridge=structuredClone(bridge);
   wrongBridge.changes.find(([row])=>row===1542).splice(0,2,other[1][0],other[0]);
   await failsClosed(queue,{'archive-batch41':wrongBridge});
+  const wrongHistory=structuredClone(histories);
+  wrongHistory.changes.find(([row])=>row===2132).splice(0,2,other[1][0],other[0]);
+  await failsClosed(queue,{'archive-batch42':wrongHistory});
+  // Substituting a coordinator-only row from a different batch can leave
+  // every aggregate count correct. The exact source scope must reject it.
+  const crossBatch=structuredClone(historyVerdict);
+  crossBatch.changes[0].splice(0,2,...supportingRow.slice(0,2));
+  await failsClosed(queue,{'archive-batch42-review':crossBatch});
+  const historySupport=histories.changes.find(([row])=>!historyDirect.has(row));
+  if(historySupport){
+    const switched=structuredClone(historyVerdict);
+    switched.changes[0].splice(0,2,...historySupport.slice(0,2));
+    await failsClosed(queue,{'archive-batch42-review':switched});
+  }
   console.log('Archive coverage PASS: exact committed inventory; all review categories; alternate paths; pagination; manuscript count; missing/corrupt snapshot fallback.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
 
@@ -289,3 +332,5 @@ require('./test_loop38.cjs');
 require('./test_contributions40.cjs');
 
 require('./test_reader41.cjs');
+
+require('./test_history42.cjs');
