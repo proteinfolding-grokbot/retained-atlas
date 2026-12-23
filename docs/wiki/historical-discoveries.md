@@ -4,13 +4,55 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 44 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 45 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,136 / 3,258 | 281 | 855 | 2,122 |
+| 1,143 / 3,258 | 286 | 857 | 2,115 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 44 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 45 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can a receiver use its own record for feedback?
+
+**A signal can be useful at the instant it is written.** In the recovered experiment, a quiet input could produce a false click on the second read with probability 7/1044. A genuine click and a false click left the carrier in exactly the same state. Looking at that carrier afterward could never tell them apart.
+
+The researchers then asked whether a receiver could use its current signal to decide when to apply an existing operation again. On three matched histories, even a complete memory from before the read fails to reproduce the required responses. Acting as the receiver writes its record reproduces the scheduled probabilities through the first hit. The setup still supplies the operation, the connections and the order of calls.
+
+### How reliable must the current signal be?
+
+Imagine one device facing five possible histories. Three call for a return and two call for skipping it. The device gets the pointer and carrier together with a flag. The flag has one state for every return and one for every skip, independent of the pair within each history. It never falsely identifies a skip as a return. The test must match the chance of passing the next gate separately on each history.
+
+**65% is enough for any four, yet too little for all five.** Each set of four allows a different design. Choose a requirement to omit and compare the resulting prediction with its target.
+
+<section id="feedback45" aria-label="Test the five feedback requirements" hidden>
+  <div class="f45-title">How often can the flag identify a return without a false alarm?</div>
+  <div class="f45-options" role="group" aria-label="Conclusive return probability">
+    <button type="button" data-flag="low" aria-pressed="true">13/20 · 65%</button>
+    <button type="button" data-flag="full" aria-pressed="false">2/3 · 66⅔%</button>
+  </div>
+  <div class="f45-title">Choose a requirement to leave out</div>
+  <div>Each fraction is the required chance of passing the next gate on that history.</div>
+  <div class="f45-options f45-grid" role="group" aria-label="Requirement to omit">
+    <button type="button" data-omit="none" aria-pressed="true">Keep all five</button>
+    <button type="button" data-omit="A" aria-pressed="false">Return A <span>24/41</span></button>
+    <button type="button" data-omit="B" aria-pressed="false">Return B <span>53/120</span></button>
+    <button type="button" data-omit="C" aria-pressed="false">Return C <span>5/21</span></button>
+    <button type="button" data-omit="4" aria-pressed="false">Skip 4 <span>1</span></button>
+    <button type="button" data-omit="1" aria-pressed="false">Skip 1 <span>1/2</span></button>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <strong data-verdict></strong>
+    <p data-explanation></p>
+  </div>
+</section>
+
+The largest return target is only 24/41, about 58.5%. Why does a 65% flag fall short? The two skips cap the response along one pointer direction. The three returns together fix that same response at **2/3**. A flag that reaches this threshold permits one test to meet all five requirements. The [five-history proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/threshold45.md) and [five deletion tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/deletion45.md) belong to this recovery. The result concerns these five histories and the specified flag model.
+
+### What does it take to reproduce the whole output?
+
+Matching a gate probability leaves other features of the state undetermined. To reproduce the full coherent output for every input, [three ordered pairwise contacts](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/contact_depth.md) suffice and two cannot work with the specified factors and no extra memory between contacts. The four original preparations alone would not justify that lower bound. Neither result explains why a contact begins.
+
+[Original studies and programs](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/README.md) · [Implications for the hypothesis](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/analysis.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7976667525). The review supports specific claims in five of seven texts. The two studies on repeated quiet inputs remain historical context.
 
 ## Can one reader tell the two phases apart?
 
@@ -885,7 +927,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 44 · Can one reader tell the two phases apart?](#can-one-reader-tell-the-two-phases-apart)** A fixed test went from equal chances to 9/16 versus 1/16 while all five label probabilities stayed the same. A physical phase flip reversed the answer even though every resolved branch operation stayed the same. The full record already held the distinction. [Proofs and limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/analysis.md) · [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7975589649) · [Ten original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/README.md). Across 44 batches, 1,136 of 3,258 distinct texts have been screened. Grok directly reviewed 281 within scope, the coordinator screened 855 more and 2,122 remain.
 
-The 44 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 45 · Can a receiver use its own record for feedback?](#can-a-receiver-use-its-own-record-for-feedback)** A signal available during a read can guide an already connected receiver. With a 65% chance of identifying a return without a false alarm, a redesigned test can meet any four of five requirements. One test needs at least two thirds to meet all five. [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/threshold45.md) · [Deletion tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/deletion45.md) · [Seven original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e6e3b6ca9f429cdf3feefa7d62e32348cd29338/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch45/README.md) · [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7976667525). The model supplies the contact and its order. Across 45 batches, 1,143 of 3,258 distinct texts have been screened. Grok directly reviewed 286 within scope, the coordinator screened 857 more and 2,115 remain.
+
+The 45 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 857 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 

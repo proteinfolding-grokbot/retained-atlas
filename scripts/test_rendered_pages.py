@@ -105,6 +105,28 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    feedback = frame.locator('#feedback45')
+    feedback.wait_for(state='visible')
+    for flag in ('full', 'low'):
+        feedback.locator(f'[data-flag="{flag}"]').tap()
+        for k, (omit, result) in enumerate(zip(('A','B','C','4','1','none'),
+                                                ('1133/2132','7069/15360','2995/16512','16/21','13/21','13/20'))):
+            choice = feedback.locator(f'[data-omit="{omit}"]')
+            if k % 2:
+                choice.press('Space')
+            else:
+                choice.tap()
+            assert choice.get_attribute('aria-pressed') == 'true'
+            assert feedback.locator(f'[data-flag="{flag}"]').get_attribute('aria-pressed') == 'true'
+            assert feedback.locator('button[aria-pressed="true"]').count() == 2
+            verdict = feedback.locator('[data-verdict]')
+            assert verdict.get_attribute('data-feasible') == str(flag == 'full' or omit != 'none').lower()
+            if flag == 'low':
+                assert result in feedback.locator('[data-explanation]').inner_text()
+            else:
+                assert 'all five' in verdict.inner_text()
+            assert feedback.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 45 passed all twelve flag and omission settings with touch and keyboard controls')
     phase = frame.locator('#phase44')
     phase.wait_for(state='visible')
     def check_phase(turn, reader, expected):
