@@ -7,19 +7,19 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "65828f2dcfbc6c2d0489b9e94970a5d14df3559b",
-    "commit": "5da1a3dda294f2442ab156847b29ca92113c0478",
-    "evidence_commit": "10ab8120d98c33689496dda67a83e9059549f8dc",
+    "blob": "0b88fb1995ef99681307b3aea159ed1f13156bb2",
+    "commit": "1eff3fb5e791a434a3f94611509520c92c5e8abb",
+    "evidence_commit": "9256d94130169711e91a21ee90fe02411cbc2dd7",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/5da1a3dda294f2442ab156847b29ca92113c0478/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch42/GROK_REVIEW.md",
     "latest_archive_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973127952",
-    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7971755226",
-    "latest_review_integrated_science_commit": "792efdc980e3fb85dc801a95a25639ba99f15f8a",
-    "references": 260,
-    "review_scope": "Individual reviews through §5.6.62 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
-    "reviewed_through": 260,
+    "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973489499",
+    "latest_review_integrated_science_commit": "1eff3fb5e791a434a3f94611509520c92c5e8abb",
+    "references": 261,
+    "review_scope": "Individual reviews through §5.6.63 and §4.35.3. Review covers frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately.",
+    "reviewed_through": 261,
     "revision": 28,
-    "status": "Working manuscript with 260 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/5da1a3dda294f2442ab156847b29ca92113c0478/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working manuscript with 261 entries. The adopted edition ends at 189. Later entries have individual review records. Physical initiation remains open.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1eff3fb5e791a434a3f94611509520c92c5e8abb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "5da1a3dda294f2442ab156847b29ca92113c0478",
       "blob": "65828f2dcfbc6c2d0489b9e94970a5d14df3559b",
@@ -29,7 +29,8 @@
       "status": "Batch 42 review integrated. Numbered findings have separate review receipts."
     },
     "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/5da1a3dda294f2442ab156847b29ca92113c0478/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch42/review-status.json",
-    "reviewed_packet_commit": "10ab8120d98c33689496dda67a83e9059549f8dc"
+    "reviewed_packet_commit": "9256d94130169711e91a21ee90fe02411cbc2dd7",
+    "reviewed_manuscript_commit": "5654c92f2887ef7193fa3a8b40a897a117d2305f"
   },
   "heads": [
     {
@@ -43,7 +44,7 @@
       "verified": true
     }
   ],
-  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–260 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
+  "manuscript_reference_scope": "The historical review covers the original 183 entries. Entries 184–189 and later editorial changes received separate checks. The adopted edition ends at 189. Entries 190–261 belong to the research copy with scoped reviews. The historical replay excludes elapsed time. The compilation watermark is unchanged.",
   "manuscripts": [
     {
       "blob": "1f81faa8e92dd25a8d9af30043b7927e496b5658",
@@ -1060,6 +1061,22 @@
       "reviewed_packet_commit": "10ab8120d98c33689496dda67a83e9059549f8dc",
       "review_status": "Grok reproduced and conditionally supported; two 41-assertion author replays and 21 separate exact checks reported. Coordinator matched both frozen replays and corroborated 11 targeted exact checks.",
       "scope": "Fixed R/P/O cut, full-rank source, nonzero old-tag overlap, common isometry and exact first RO equality supplied. Relative scalar has an affine single-record effect (scale 1/192) but inherited token family has equal opposite-slot weights. Two normalized supported states have equal all-token expectations and F_R difference A00/10>0, ruling out nonlinear inference solely from those expectations over full support, not restricted orbit equality or richer operations. No independently enacted F_R or native occurrence."
+    },
+    {
+      "reference": 261,
+      "section": "5.6.63",
+      "evidence_commit": "9256d94130169711e91a21ee90fe02411cbc2dd7",
+      "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/9256d94130169711e91a21ee90fe02411cbc2dd7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNSPLIT_SPECTRUM.md",
+      "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973489499",
+      "review_correction_url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973591527",
+      "review_receipt_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/cc5f3b39a5859644049511a9c9b7dd694c0c43f1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNSPLIT_SPECTRUM_REVIEW.md",
+      "working_manuscript_commit": "1eff3fb5e791a434a3f94611509520c92c5e8abb",
+      "working_manuscript_section_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1eff3fb5e791a434a3f94611509520c92c5e8abb/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5663-does-the-whole-silent-matrix-require-a-state-dependent-contribution-261",
+      "finding_id": "F16/Q02-R28-UNSPLIT-SPECTRUM · Equal trace, different spectra",
+      "reviewed_packet_commit": "9256d94130169711e91a21ee90fe02411cbc2dd7",
+      "reviewed_manuscript_commit": "5654c92f2887ef7193fa3a8b40a897a117d2305f",
+      "review_status": "Grok reproduced both runs and conditionally supported the proof, reporting 43 separate exact checks. Two eigenvalue details in the review’s added controls were corrected. The theorem stands.",
+      "scope": "For the archived qubit-to-qutrit map and either four-state set, the whole blind remainder of [238] or its certified effect has a state-dependent spectrum. The unnormalized second moment of one of the three impossible-label states exceeds both Y endpoint values by more than 0.0206. The ordering can reverse for general blind effects. No subdivision, accessible record, physical output or initiation follows."
     }
   ],
   "schema": "retained-atlas.public-evidence/v1",
