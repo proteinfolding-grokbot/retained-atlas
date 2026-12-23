@@ -11,6 +11,17 @@ from playwright.sync_api import sync_playwright
 
 SITE = Path("site").resolve()
 BASE = "https://proteinfolding-grokbot.github.io/retained-atlas/"
+# The generated progress snapshot can lag behind supplementary reviews.
+progress_doc = html.fromstring((SITE / 'wiki/genesis-pin-research-progress/index.html').read_text(encoding='utf-8'))
+progress_links = set(progress_doc.xpath('//a/@href'))
+coverage_doc = html.fromstring((SITE / 'wiki/research-coverage/index.html').read_text(encoding='utf-8'))
+for link in coverage_doc.xpath('//a/@href'):
+    if '/archive_reconciliation/batch' in link and link.endswith('/GROK_REVIEW.md'):
+        batch = link.split('/archive_reconciliation/batch')[1].split('/')[0]
+        if batch.isdigit() and int(batch) >= 62:
+            assert link in progress_links, ('Missing progress review', link)
+            assert 'Batch ' + batch + ' ·' in progress_doc.text_content(), batch
+
 pages = sorted(f.relative_to(SITE).as_posix()[:-10] for f in SITE.rglob('index.html'))
 targets = defaultdict(set)
 problems = []
