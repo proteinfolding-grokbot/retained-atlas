@@ -13,7 +13,7 @@ hide: [toc]
 
 [Historical discoveries and counterexamples](historical-discoveries.md) · Organized original research, proof and visual lineages, and independent review receipts.
 
-**[Research coverage](research-coverage.md)** · Explore 267 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
+**[Research coverage](research-coverage.md)** · Explore 268 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
 [Explore 106 reconstructed pages and guides](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Early images](x-notebook.md) · [Counting leaves](four-leaf-receiver-2026-11-26.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 
