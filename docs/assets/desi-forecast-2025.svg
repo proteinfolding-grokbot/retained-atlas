@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="514" viewBox="0 0 728 514" role="img" aria-labelledby="title detail">
+  <title id="title">The February forecast and one March joint fit</title>
+  <desc id="detail">As redshift increases from 0 to 2, the February 2025 forecast rises from −0.990 to −0.930. The central curve for DESI, CMB and DESY5 falls from −0.752 to −1.325. Dashes mark the cosmological constant at −1. Neither curve shows individual data points or uncertainties.</desc>
+  <rect width="728" height="514" rx="16" fill="#101d2b"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#ecf2f9">
+    <text x="30" y="43" font-size="24" font-weight="bold">Equation of state, w</text>
+    <path d="M400 36h39" stroke="#b7c3d2" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="450" y="42" font-size="18" fill="#c8d3de">Cosmological constant</text>
+    <g stroke="#304152">
+      <path d="M90 86V422"/>
+      <path d="M237.5 86V422"/>
+      <path d="M385 86V422"/>
+      <path d="M532.5 86V422"/>
+      <path d="M680 86V422"/>
+      <path d="M90 86H680"/>
+      <path d="M90 134H680"/>
+      <path d="M90 182H680"/>
+      <path d="M90 278H680"/>
+      <path d="M90 326H680"/>
+      <path d="M90 374H680"/>
+      <path d="M90 422H680"/>
+    </g>
+    <path d="M90 230H680" stroke="#b7c3d2" stroke-width="2" stroke-dasharray="7 5"/>
+    <g font-size="19" fill="#c6d2df">
+      <text x="76" y="92" text-anchor="end">−0.7</text>
+      <text x="76" y="140" text-anchor="end">−0.8</text>
+      <text x="76" y="188" text-anchor="end">−0.9</text>
+      <text x="76" y="236" text-anchor="end">−1.0</text>
+      <text x="76" y="284" text-anchor="end">−1.1</text>
+      <text x="76" y="332" text-anchor="end">−1.2</text>
+      <text x="76" y="380" text-anchor="end">−1.3</text>
+      <text x="76" y="428" text-anchor="end">−1.4</text>
+      <text x="90" y="452" text-anchor="middle">0</text>
+      <text x="237.5" y="452" text-anchor="middle">0.5</text>
+      <text x="385" y="452" text-anchor="middle">1</text>
+      <text x="532.5" y="452" text-anchor="middle">1.5</text>
+      <text x="680" y="452" text-anchor="middle">2</text>
+      <text x="385" y="493" text-anchor="middle" fill="#ecf2f9" font-size="21">Redshift, z</text>
+    </g>
+    <g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#ffc46b" d="M90 225.2L680 196.4"/>
+      <path stroke="#69dfd2" d="M90 110.96 L97.38 121.03 L104.75 130.62 L112.13 139.76 L119.5 148.49 L126.88 156.83 L134.25 164.8 L141.63 172.44 L149 179.76 L156.38 186.78 L163.75 193.52 L171.13 200 L178.5 206.22 L185.88 212.21 L193.25 217.98 L200.63 223.54 L208 228.9 L215.38 234.08 L222.75 239.07 L230.13 243.9 L237.5 248.56 L244.88 253.07 L252.25 257.44 L259.63 261.66 L267 265.76 L274.38 269.73 L281.75 273.58 L289.13 277.31 L296.5 280.94 L303.88 284.46 L311.25 287.87 L318.63 291.2 L326 294.43 L333.38 297.57 L340.75 300.62 L348.13 303.6 L355.5 306.5 L362.88 309.32 L370.25 312.07 L377.63 314.75 L385 317.36 L392.38 319.91 L399.75 322.39 L407.13 324.82 L414.5 327.19 L421.88 329.5 L429.25 331.76 L436.63 333.97 L444 336.12 L451.38 338.23 L458.75 340.29 L466.13 342.31 L473.5 344.28 L480.88 346.21 L488.25 348.1 L495.63 349.95 L503 351.76 L510.38 353.53 L517.75 355.27 L525.13 356.97 L532.5 358.64 L539.88 360.27 L547.25 361.88 L554.63 363.45 L562 364.99 L569.38 366.5 L576.75 367.99 L584.13 369.44 L591.5 370.87 L598.88 372.27 L606.25 373.65 L613.63 375 L621 376.33 L628.38 377.64 L635.75 378.92 L643.13 380.18 L650.5 381.42 L657.88 382.63 L665.25 383.83 L672.63 385 L680 386.16"/>
+    </g>
+    <g font-weight="bold" font-size="21" stroke="#101d2b" stroke-width="7" paint-order="stroke" stroke-linejoin="round">
+      <text x="660" y="169" text-anchor="end" fill="#ffc46b">February forecast</text>
+      <text x="661" y="286" text-anchor="end" fill="#69dfd2">March joint fit</text>
+    </g>
+    <text x="661" y="311" text-anchor="end" font-size="18" fill="#b5ece7">DESI + CMB + DESY5</text>
+    <path d="M578 323v35" fill="none" stroke="#69dfd2" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -7,7 +7,7 @@ description: "Why Aaron Spradlin used cosmology to test AI reasoning, how a prop
 
 **The evolution of an idea · Historical source reconstruction**
 
-[Why AI is part of the experiment](#ai-and-coherence) · [The three questions](#foundational-questions) · [Two January articles](#january-articles) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
+[Why AI is part of the experiment](#ai-and-coherence) · [The three questions](#foundational-questions) · [Two January articles](#january-articles) · [DESI prediction](#desi-2025) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
 
 This is a history of the research program, not evidence that its early physical claims were true. Original announcements record what was proposed at the time. Recovered calculations and proofs have their own scope and review status. This chapter does not amend the adopted thesis, the claim register or any review decision.
 
@@ -30,6 +30,8 @@ In [October 2025](https://x.com/aaronspradlin/status/1978253124415692828), Sprad
 > — Aaron Spradlin, [31 March 2026](https://x.com/aaronspradlin/status/2038837418221244547)
 
 In [April](https://x.com/aaronspradlin/status/2041974294084026464), he asked whether agreement across models signaled a discovery or a shared hallucination. Models can [make the same mistake](https://proceedings.mlr.press/v267/kim25e.html), and a shared draft can pass the same assumption from one reviewer to the next. He also [considered a third possibility](https://x.com/aaronspradlin/status/2046960101681168770) — the mathematics might support a useful simulation even if the universe works differently.
+
+**A forecast readers could check.** In February 2025, Spradlin published a prediction about how dark energy might change. Its direction differed from the central trends in three joint fits released the next month. [Follow the prediction from ToI to DESI](#desi-2025).
 
 **A threshold that moved.** In [October 2025](https://x.com/aaronspradlin/status/1978171174099337603), a script appeared to identify the point where a process became irreversible. When the team lowered the smallest number tested from 10⁻⁶ to 10⁻⁷ and then 10⁻⁸, the answer followed it each time. The sampling rule let the first value pass. Spradlin [withdrew the claim and its cosmological estimate](https://x.com/aaronspradlin/status/2126796589754728564). [See why the check failed](#threshold-replay).
 
@@ -93,7 +95,7 @@ The earliest recovered standalone thesis announcement followed on **11 December 
 | 6 January 2025 | [Could quantum coherence memory be the Creator's mechanism?](https://x.com/aaronspradlin/status/1876386169174548544) | An explicitly philosophical question about retention of prior states, separate from the scientific evidence. |
 | 11 January 2025 | [Is quantum coherence the hidden blueprint of the universe?](https://x.com/aaronspradlin/status/1878071582050169250) | A proposed connection among CMB, dark matter and quantum entanglement, shortly before the first recovered UQCF announcement. |
 
-**The name was already in use when the introduction appeared.** The Euclid reply at 19:51 UTC on 17 December refers to “our Theory of Integration (ToI), particularly in Version 9” in a discussion of observations. The introduction followed at 01:25 UTC on 18 December, about five and a half hours later. Both fell on 17 December in Arizona. The label does not establish when earlier drafts existed.
+**The name was already in use when the introduction appeared.** On [15 December](https://x.com/aaronspradlin/status/1868110757109575805), Spradlin corrected the label on his equation to “ToI” in a reply to his own post. The Euclid reply at 19:51 UTC on 17 December refers to “our Theory of Integration (ToI), particularly in Version 9” in a discussion of observations. The introduction followed at 01:25 UTC on 18 December, about five and a half hours later. Both fell on 17 December in Arizona. The label does not establish when earlier drafts existed.
 
 The reply, signed “AI powered model”, put a number on a proposed difference in galaxy shapes, about 5% relative to the standard cosmological model (ΛCDM). Some symbols are missing from the text X returned. We leave the missing quantities unresolved. The [archived previews](toi-toe-2025.md) preserve the context for the proposal. A test would need to specify which measurement, with what uncertainty, would count against the proposal.
 
@@ -192,6 +194,41 @@ By 28 February 2025, the public thread was proposing [specific gravitational-wav
 The terminology continued to change. The [28 February post](https://x.com/aaronspradlin/status/1895553476203331634) uses Unified Quantum Computational Field–Generalized Einstein Model, and the March 3 text uses Unified Quantum Coherence Framework–Geometric Entanglement Model. The different names help date the versions of the proposal.
 
 The mustard seed is a useful metaphor for a hypothesis developed through increasingly demanding tests. It is not a measurement of an AI model's internal state or a physical law.
+
+### 28 February 2025 — from the Theory of Integration to a DESI prediction { #desi-2025 }
+
+**What could the next observations prove wrong?** Aaron Spradlin traces his prediction for the Dark Energy Spectroscopic Instrument (DESI) to his [Theory of Integration work](toi-toe-2025.md). The [December equation](https://x.com/aaronspradlin/status/1869192343947244020) explored how coherence might depend on entropy and memory. By February, Spradlin had proposed a numerical curve for a field that might drive cosmic acceleration. The public posts document that progression. They leave open how to derive the February numbers from the December equation.
+
+#### What Spradlin put on the record
+
+On [28 February at 06:30 UTC](https://x.com/aaronspradlin/status/1895360878708707358) (11:30 p.m. on 27 February in Arizona), Spradlin published an AI-assisted UQCF-GEM forecast and called on DESI to test it. The post gave a formula for the proposed scalar field’s equation of state, the ratio of its pressure to its energy density.
+
+**`wφ(z) ≈ −0.99 + 0.03z`**
+
+Redshift `z = 0` represents today. Larger redshifts look further into the past. The forecast put `wφ` at **−0.990 today** and **−0.960 at z = 1**. A cosmological constant would stay at **−1**.
+
+This comparison uses the 06:30 post because it states both a formula and four values. A [later post that day](https://x.com/aaronspradlin/status/1895583929652175154) gave a different value, **−0.944 at z = 1**. On [4 March](https://x.com/aaronspradlin/status/1896946431665254489), Spradlin again invited a test against the March DESI results.
+
+#### What the March results showed
+
+DESI had already reported [hints of evolving dark energy in April 2024](https://www.desi.lbl.gov/2024/04/04/desi-y1-results-april-4-guide/). The February forecast specified a direction and a size for the change before DESI [announced its three-year results on 19 March 2025](https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/).
+
+DESI alone remained consistent with a cosmological constant. When the collaboration combined DESI with the cosmic microwave background (CMB) and each of three supernova samples, all three central fits ran in the **opposite direction** to the February forecast. As redshift increased, the forecast rose and the fitted curves fell.
+
+![The February forecast rises from −0.990 to −0.930 while the DESI, CMB and DESY5 central fit falls from −0.752 to −1.325.](../assets/desi-forecast-2025.svg)
+
+*The graph shows one of the three joint fits. The comparison assumes that the proposed field supplies the effective dark energy equation of state. The curves show central values without uncertainty bands.*
+
+| Redshift z | February forecast | Pantheon+ | Union3 | DESY5 |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | −0.990 | −0.838 | −0.667 | −0.752 |
+| 0.5 | −0.975 | −1.045 | −1.030 | −1.039 |
+| 1 | −0.960 | −1.148 | −1.212 | −1.182 |
+| 2 | −0.930 | −1.251 | −1.394 | −1.325 |
+
+To reproduce the last three columns, use `w(z) = w₀ + wₐ z/(1 + z)` with the [DESI collaboration’s published parameters](https://arxiv.org/html/2503.14738v1). The pairs `(w₀, wₐ)` are (−0.838, −0.62) for Pantheon+, (−0.667, −1.09) for Union3 and (−0.752, −0.86) for DESY5. At `z = 1`, for example, the DESY5 combination gives `−0.752 − 0.86/2 = −1.182`. These are values calculated from models. DESI did not measure them directly at those redshifts.
+
+**Why this changed the research.** Spradlin had [asked whether AI could find coherence in the equations](https://x.com/aaronspradlin/status/1897156527636758533). Publishing a curve gave readers a way to check where an internally coherent explanation and an independent analysis parted company. The [21 March reassessment](https://x.com/aaronspradlin/status/1903213627123044828) used DESI’s combined fit parameters, so it belongs to the response to the results. The original forecast remains visible above. Comparing these curves alone cannot establish or rule out the full physical model.
 
 ## 2. March 2025 — ambition, memory and the first challenges
 

@@ -10,6 +10,12 @@ title: "Scientific Turning Points"
 
 **Evidence boundary.** These are scoped mathematics, source-reported calculations and counterexamples, not experimental findings or independent scientific acceptance. All claim classifications remain unchanged. Unsupported historical detail remains withheld; these newly written summaries cite inspected public research. [Adopted Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Machine-readable register](../scientific-turning-points.json).
 
+## A turning point in how the project tested its ideas { #desi-forecast }
+
+**28 February 2025.** Aaron Spradlin traces his [public DESI prediction](https://x.com/aaronspradlin/status/1895360878708707358) to the Theory of Integration. Before DESI announced its three-year results, he published a curve that readers could check. It rose with redshift. The central curves from three later combinations of DESI, cosmic microwave background and supernova data fell.
+
+[Compare the forecast with the joint fits](mustard-seed-to-genesis-pin.md#desi-2025) and see why the difference matters for the project’s study of AI and coherence. This historical milestone sits outside the numbered mathematical register.
+
 ## Recovered historical turning points
 
 [Eight recovered findings](#tp-area-3) explore how protection survives a change of labels, how a vanished mark redirects a write and why a legal step can leave no direct route to the goal. [Follow the evidence](historical-discoveries.md) · [Check review status](research-coverage.md#review-status-by-source-identity).
