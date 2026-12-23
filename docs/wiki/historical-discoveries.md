@@ -4,13 +4,79 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 43 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 44 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,126 / 3,258 | 275 | 851 | 2,132 |
+| 1,136 / 3,258 | 281 | 855 | 2,122 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 43 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 44 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can one reader tell the two phases apart?
+
+Two inputs differ only in the sign of a quantum amplitude. The writer has already stored some information about that sign in a five-label quantum record, called the tag. Choose a correction and apply it three times. The **quarter turn** changes the phase reached on the third use. Each run repeats one fixed operation.
+
+<section id="phase44" aria-label="Compare the two phase inputs" hidden>
+  <div class="p44-title">Correction</div>
+  <div class="p44-options" role="group" aria-label="Correction">
+    <button type="button" data-turn="original" aria-pressed="true">Original</button>
+    <button type="button" data-turn="quarter" aria-pressed="false">Quarter turn</button>
+  </div>
+  <div class="p44-title">How do you read the record?</div>
+  <div class="p44-options" role="group" aria-label="Reader">
+    <button type="button" data-reader="labels" aria-pressed="false">Outcome labels</button>
+    <button type="button" data-reader="fixed" aria-pressed="true">One fixed reader</button>
+    <button type="button" data-reader="best" aria-pressed="false">Best for each use</button>
+  </div>
+  <div class="p44-title">Probability gap</div>
+  <div>Subtract the chance of a yes for the − input from that for the + input. Zero means equal chances. One means perfect separation.</div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <div class="p44-row">
+      <span>Before correction</span>
+      <div class="p44-track" aria-hidden="true"><span data-fill="stop"></span></div>
+      <strong data-value="stop">0</strong>
+    </div>
+    <div class="p44-row">
+      <span>Use 1</span>
+      <div class="p44-track" aria-hidden="true"><span data-fill="1"></span></div>
+      <strong data-value="1">1/√3</strong>
+    </div>
+    <div class="p44-row">
+      <span>Use 2</span>
+      <div class="p44-track" aria-hidden="true"><span data-fill="2"></span></div>
+      <strong data-value="2">1/√3</strong>
+    </div>
+    <div class="p44-row">
+      <span>Use 3</span>
+      <div class="p44-track" aria-hidden="true"><span data-fill="3"></span></div>
+      <strong data-value="3">0</strong>
+    </div>
+    <p data-explanation></p>
+  </div>
+</section>
+
+**Try one fixed reader, then switch to the quarter turn.** In the original example, the third use restores the initial phase signal at greater strength. Any fixed reader that missed that signal at the start also misses it on use 3. A quarter turn lets the same reader shown here detect the difference on all three uses.
+
+The outcome labels alone give identical probabilities throughout. With full access to the tag, the best reader already achieves a gap of 1/√2 before correction. The gain shows what one reader can detect when information is already present. The writer can transfer the distinction to a blank tag when invoked. What starts the operation and grants coherent access remains open.
+
+Each reading above uses a separate run. The original three-use construction and the new quarter-turn control both assume a fixed phase reference. No outcome is supplied as a command.
+
+### A change the five labels cannot show
+
+In a separate experiment, the archived program corrects the carrier once. A fixed reader compares labels 0 and 4 coherently. It can detect a relative sign that disappears when the labels are read separately.
+
+| Same yes-or-no question | Plus input | Minus input | Signed gap |
+| --- | ---: | ---: | ---: |
+| Before correction | 5/16 | 5/16 | 0 |
+| Direct rotation | 1/4 | 1/4 | 0 |
+| Two label controls | 9/16 | 1/16 | 1/2 |
+| Same controls, then a physical phase flip | 1/16 | 9/16 | −1/2 |
+
+The two label controls preserve all five outcome probabilities for every input. Flipping the phase of label 0 then reverses the reader’s answer while leaving every individual branch operation unchanged. The [four archived programs](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/replay.json) reproduced their stored results twice. The [reader comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/check_tag44.py) and [phase flip](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/controls44.py) are new recovery checks.
+
+**A separate check on the original software.** In V1172 the seven event names are written before field computation. The [original animation](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%206/v1172_full_stack_package/v1172_6d_gpu_full_stack_genesis_provenance_engine.py#L470-L532) highlights them by frame number. A different part of the program reads a computed field. When given a reference field and its negative directly, the source-alignment flag distinguished them in all six modes. On 40 other test fields every Boolean flag agreed, yet roundoff left 40 distinct numerical records. The [diagnostic test](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/cert44.json) bypassed the pruning run.
+
+[Original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/README.md) · [Mathematical argument](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/analysis.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/GROK_REVIEW.md) · [Bot thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7975589649)
 
 ## Does removing an alternative change the state?
 
@@ -817,7 +883,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 43 · Does removing an alternative change the state?](#does-removing-an-alternative-change-the-state)** A record can lose a branch that already had zero probability. In the two-branch example even the complete set of answers about which views cover both alternatives gives the same pattern for opposite outcomes. One question about which branch remains distinguishes them. [Proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/analysis.md) · [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7974180845) · [Ten original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/README.md). Grok read all ten originals and tested the claims of the two result papers. Across 43 batches, 1,126 of 3,258 distinct texts have been screened. Grok directly reviewed 275 within scope, the coordinator screened 851 more and 2,132 remain.
 
-The 43 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 44 · Can one reader tell the two phases apart?](#can-one-reader-tell-the-two-phases-apart)** A fixed test went from equal chances to 9/16 versus 1/16 while all five label probabilities stayed the same. A physical phase flip reversed the answer even though every resolved branch operation stayed the same. The full record already held the distinction. [Proofs and limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/analysis.md) · [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7975589649) · [Ten original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/9feee1c49876993d81e05a79a5a378f89381491d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch44/README.md). Across 44 batches, 1,136 of 3,258 distinct texts have been screened. Grok directly reviewed 281 within scope, the coordinator screened 855 more and 2,122 remain.
+
+The 44 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
