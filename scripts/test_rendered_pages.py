@@ -105,6 +105,28 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    pairs48 = frame.locator('#pairs48')
+    pairs48.wait_for(state='visible')
+    for index, setup in enumerate(('12', 'shared', '13', 'uniform', '23', 'independent', 'shared')):
+        pick48 = pairs48.locator(f'[data-device="{setup}"]')
+        if index % 2:
+            pick48.press('Space')
+        else:
+            pick48.tap()
+        assert pick48.get_attribute('aria-pressed') == 'true'
+        assert pairs48.locator('button[aria-pressed="true"]').count() == 1
+        assert pairs48.locator('[data-label="0"]').inner_text() == ('A · 75' if setup == 'uniform' else 'A · 99')
+        for pair48 in ('12', '13', '23'):
+            if setup == 'shared':
+                distance48, accuracy48 = '53/60', '94.17%'
+            elif setup in ('uniform', pair48):
+                distance48, accuracy48 = '1', '100%'
+            else:
+                distance48, accuracy48 = '0', '50%'
+            assert pairs48.locator(f'[data-distance="{pair48}"]').inner_text() == distance48
+            assert pairs48.locator(f'[data-accuracy="{pair48}"]').inner_text() == accuracy48
+        assert pairs48.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 48 passed shared, targeted, uniform and unrelated label comparisons by touch and keyboard')
     drift = frame.locator('#drift47')
     drift.wait_for(state='visible')
     for degrees, rate in ((0, '52.6786%'), (60, '50.5215%'), (120, '50%'), (119, '50.00008%')):

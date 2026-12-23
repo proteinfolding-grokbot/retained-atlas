@@ -4,13 +4,81 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 47 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 48 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,156 / 3,258 | 291 | 865 | 2,102 |
+| 1,162 / 3,258 | 294 | 868 | 2,096 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 47](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 48](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## When can a record be used?
+
+Suppose a fair coin tells you whether a machine reversed the relative sign in a quantum state. Read the coin and you can undo the change. Now imagine the machine hides that coin and hands you another fair coin, drawn independently. The two visible coins have identical statistics. Ignoring the coins also leaves the same operation on the carrier. **Only the first coin lets you restore the original sign.**
+
+This comparison was already in the [October investigation](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/README.md). It gives a concrete reason to ask what a record is connected to, even when reading that record alone reveals nothing about the input.
+
+### Can one device handle every pair?
+
+Choose two of three sectors, numbered 1, 2 and 3. The input is an equal superposition of the chosen sectors with either a plus or a minus sign. The device gives the reader a label and the remaining quantum state. The reader knows the pair and tries to identify the sign.
+
+Hold the probabilities of the four labels at 33%, 22⅓%, 22⅓% and 22⅓%, regardless of the input. For each pair we can design a device that preserves its sign perfectly. **No one device with those same label probabilities preserves all three distinctions perfectly.** This remains true when the reader can choose a different final measurement for each pair.
+
+<section id="pairs48" aria-label="One device and three phase distinctions" hidden>
+  <p class="p48-intro">For each pair of sectors, can a reader tell the plus sign from the minus sign? The reader knows the pair, sees the label and carrier together, and can tailor the final test.</p>
+  <div class="p48-choices" role="group" aria-label="Choose a device">
+    <button type="button" data-device="shared" aria-pressed="true">Shared device</button>
+    <button type="button" data-device="independent" aria-pressed="false">Unrelated labels</button>
+    <button type="button" data-device="uniform" aria-pressed="false">Equal labels</button>
+    <button type="button" data-device="12" aria-pressed="false">Target 1–2</button>
+    <button type="button" data-device="13" aria-pressed="false">Target 1–3</button>
+    <button type="button" data-device="23" aria-pressed="false">Target 2–3</button>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <p class="p48-caption">Label probabilities in units of 1/300</p>
+    <div class="p48-law">
+      <span data-label="0"></span><span data-label="1"></span><span data-label="2"></span><span data-label="3"></span>
+    </div>
+    <div class="p48-line p48-key"><span>Pair</span><span>Trace distance</span><span>Accuracy</span></div>
+    <div class="p48-line">
+      <b>1–2</b>
+      <div class="p48-cell"><strong data-distance="12"></strong><div class="p48-bar" aria-hidden="true" data-bar="12"><span></span><span></span><span></span><span></span></div></div>
+      <b data-accuracy="12"></b>
+    </div>
+    <div class="p48-line">
+      <b>1–3</b>
+      <div class="p48-cell"><strong data-distance="13"></strong><div class="p48-bar" aria-hidden="true" data-bar="13"><span></span><span></span><span></span><span></span></div></div>
+      <b data-accuracy="13"></b>
+    </div>
+    <div class="p48-line">
+      <b>2–3</b>
+      <div class="p48-cell"><strong data-distance="23"></strong><div class="p48-bar" aria-hidden="true" data-bar="23"><span></span><span></span><span></span><span></span></div></div>
+      <b data-accuracy="23"></b>
+    </div>
+    <p data-story></p>
+  </div>
+  <p class="p48-note">The colored segments show how much each label contributes to trace distance, from 0 to 1 in total. Accuracy is the best chance of identifying the sign when both signs are equally likely.</p>
+</section>
+
+The [proof and examples](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/pairs.md) bound how well any one device can do. On at least one pair, the chance of correctly guessing an equally likely sign is strictly below 299/300. The best achievable guarantee across all three pairs is still unknown. Giving the four labels equal probabilities allows one device to preserve all three signs.
+
+### How much history does the next prediction need?
+
+In a [second investigation](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/conditional.md), an operation leaves a state that the same operation can use on the next call. The latest outcome is a direction, also called a ray. Can a predictor discard the state and keep just the most recent direction?
+
+In two dimensions it can. In three dimensions, start the predictor with exactly the right distribution of the first two directions. Show it only the second when it generates the third. Compare the first and third directions after projecting out the second. One test accepts the real history **9 times in 16** on average. It accepts **8 in 16** for every predictor of this kind. That one-in-sixteen difference is the smallest possible total variation distance between the distributions of all three outcomes.
+
+Even a longer fixed window can miss something at a later step. A classical simulation can reproduce the process by updating a hidden state. The result concerns how much history the visible records capture. It does not establish a uniquely quantum origin for memory.
+
+### Which earlier claims needed qualification?
+
+- **Conditioning and communication.** Selecting one outcome can reveal correlations that disappear on averaging. The [historical correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/conditional.md) appears in two documents. It counts as one finding. The example that survives averaging uses an existing connection to a controller.
+- **Recording can change the result.** The original pointer label leaves the next hit probability at zero on a quiet input. Flagging whether the operation fixes the amplitudes instead raises it to about 11.42%. The [reconstruction](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/activation48.md) identifies the cancelling terms that the flag separates.
+- **What was predicted.** The [dated plans](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/scope.md) distinguish an anticipated sign reversal from its observed crossing between cycles four and five. A separate one-bit study added two follow-up questions after earlier calculations had succeeded. A one-bit answer could require joint access to distant records.
+
+For the Genesis Pin, these examples separate the information a record contains from what a particular operation can use. They still assume that the operation is available and that a contact takes place.
+
+[Six original texts and replay instructions](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/README.md) · [Independent review and limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/GROK_https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188.md) · [Research discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188)
 
 ## When does a third record help?
 
@@ -1027,7 +1095,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 47 · When does a third record help?](#when-does-a-third-record-help)** With ordered joint access and an unknown common basis, three occupied records beat guessing if the change between successive phase increments has a fixed bound below 120°. At 120° one last shift can defeat any finite number of aligned earlier records. [Nine sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/README.md) · [Steady increments](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/three.md) · [Proof of the threshold](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/drift.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/3a2afe91047ce18395bd498dbe79d5a8f03b7bac/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch47/GROK_REVIEW.md) · [Grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726). Across 47 batches, 1,156 of 3,258 distinct texts have been screened. Grok directly reviewed 291 within scope, the coordinator screened 865 more and 2,102 remain.
 
-The 47 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 865 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 48 · When can a record be used?](#when-can-a-record-be-used)** With the same label frequencies, each pair can be protected perfectly by a suitable device, yet one device cannot protect all three perfectly. In a separate three-dimensional model, even a long fixed window of outcomes can omit information needed for exact prediction. [Device comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/pairs.md) · [Memory test](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/conditional.md) · [Six original sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/51ff2e46af910cca2773f80e6f0c05caa5451163/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch48/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188). Across 48 batches, 1,162 of 3,258 distinct texts have been screened. Grok directly reviewed 294 within scope, the coordinator screened 868 more and 2,096 remain.
+
+The 48 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 868 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
