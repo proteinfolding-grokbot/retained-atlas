@@ -95,8 +95,12 @@
   {"name":"archive-batch47","batch":47,"screen":[2937,2938,2992,2995,2996,3000,3137,3146,3175],"base":"d2c64850fe1d7503053a18d066ab539801e52abc"},
   {"name":"archive-batch47-review","batch":47,"promote":[2937,2996,3137,3175],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726","screening":"b2dff669372f3374781888a26a28cefc14e9c1a9"},
   {"name":"archive-batch48","batch":48,"screen":[1523,2159,2161,2661,2797,3078],"base":"727989f5a6b1b8f5a9d3d0ec119feb7896054d32"},
-  {"name":"archive-batch48-review","batch":48,"promote":[1523,2159,2797],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188","screening":"65915e52ff225a4ab58b1cfe63e69e6c38289b06"}
+  {"name":"archive-batch48-review","batch":48,"promote":[1523,2159,2797],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188","screening":"65915e52ff225a4ab58b1cfe63e69e6c38289b06"},
+  {"name":"archive-batch49","batch":49,"screen":[3212,3214,3216,3220,3221,3225,3228],"base":"aed6a20da116c19d4dcea21c367fb0e36a86d562"},
+  {"name":"archive-batch49-review","batch":49,"promote":[3220,3221,3225,3228],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7979430026","screening":"7493e977468087ed4a4dba2f55a1470f4cf4ebfa"}
  ]
+ // A decision belongs to a complete, pinned content group, including its duplicate paths.
+ const duplicateRows={"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
  function applyStage(q,byBlob,stage,receipt){
   const screen=new Set(stage.screen),promote=new Set(stage.promote)
   if(receipt?.batch!==stage.batch||!Array.isArray(receipt.changes)||receipt.changes.length!==screen.size+promote.size||
@@ -106,7 +110,7 @@
   for(const change of receipt.changes){
    if(!Array.isArray(change)||change.length!==4)throw Error('invalid source entry')
    const [row,blob,prior,current]=change,group=byBlob.get(blob)
-   const expectedRows=row===3491?[2852,2857,2861,2865,3491]:[row]
+   const expectedRows=duplicateRows[row] || [row]
    if(!group||JSON.stringify(group[1])!==JSON.stringify(expectedRows)||group[3]!==prior)
     throw Error('source mismatch')
    const screening=prior==='unread'&&current==='screened_historical'&&screen.delete(row)

@@ -105,6 +105,23 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    retain49 = frame.locator('#retain49')
+    retain49.locator('[data-chooser]').wait_for(state='visible')
+    for index, (mode, edge, opposite) in enumerate([
+        ('0','1','1'), ('5','0.9','0.62'), ('10','0.8','0.28'),
+        ('cut','0.7071','0'), ('20','0.7071','0'), ('5','0.9','0.62')
+    ]):
+        button49 = retain49.locator(f'[data-limit="{mode}"]')
+        if index % 2:
+            button49.press('Space')
+        else:
+            button49.tap()
+        assert button49.get_attribute('aria-pressed') == 'true'
+        assert retain49.locator('button[aria-pressed="true"]').count() == 1
+        assert retain49.locator('[data-adjacent]').inner_text() == edge
+        assert retain49.locator('[data-opposite]').inner_text() == opposite
+        assert retain49.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    print('Batch 49 passed exact protection, partial loss and full erasure by touch and keyboard')
     pairs48 = frame.locator('#pairs48')
     pairs48.wait_for(state='visible')
     for index, setup in enumerate(('12', 'shared', '13', 'uniform', '23', 'independent', 'shared')):
@@ -267,6 +284,38 @@ with sync_playwright() as driver:
     assert 'identical' in cover.locator('[data-conclusion]').inner_text()
     cover.locator('[data-case="split"]').tap()
     assert cover.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    # Regenerated from the original five pinned Python and canvas templates.
+    for filename49, field49, pairs49 in [
+        ('retained_motion', 'extent', [('zero','0'),('middle','32'),('swap','64')]),
+        ('algebra_completion', 'family', [('partial','B1'),('full','all_six'),('closed','B1')]),
+        ('linear_prediction', 'family', [('single','pretime'),('whole','all_six')]),
+        ('physical_predictor', 'lam', [('identity','20'),('invalid','20'),('boundary','10'),('noisier','5')]),
+        ('record_readout', 'input', [('deterministic','basis_0000'),('mixed','maximally_mixed'),('fixture','fixture')])
+    ]:
+        frame.goto(BASE + 'assets/' + filename49 + '.html')
+        for control49, expected49 in pairs49:
+            frame.locator('#'+control49).tap()
+            assert frame.locator('#'+field49).input_value() == expected49, (filename49, control49)
+            if filename49 == 'algebra_completion':
+                assert frame.locator('#mask').input_value() == ('1100' if control49 == 'closed' else '1111')
+            if filename49 == 'physical_predictor':
+                assert frame.locator('#t').input_value() == ('20' if control49 == 'identity' else '0')
+        for canvas49 in frame.locator('canvas').all():
+            assert canvas49.evaluate('c=>c.width>0 && c.height>0 && c.getContext("2d").getImageData(0,0,c.width,c.height).data.some(v=>v>0)')
+    print('Batch 49 passed five earlier inspectors, their presets and nonempty canvases')
+    frame.goto(BASE+'assets/event_sufficiency.html')
+    assert frame.locator('#context option').count() == 29
+    for key49, v49 in [('identity','0'), ('half','20'), ('pinch','40')]:
+        frame.locator('#'+key49).tap()
+        assert frame.locator('#mix').input_value() == v49
+    assert frame.locator('#chart').evaluate('(c)=>c.width>0 && c.height>0')
+    frame.goto(BASE+'assets/composition_gate.html')
+    assert frame.locator('#partition option').count() == 15
+    for key49, v49 in [('identity','0000'), ('independent','0123'), ('parity','0110'), ('signalling','0001')]:
+        frame.locator('#'+key49).tap()
+        assert frame.locator('#partition').input_value() == v49
+    assert frame.locator('#matrix').evaluate('(c)=>c.width>0 && c.height>0')
+    print('Batch 49 passed both regenerated inspectors and all seven preset buttons')
     frame.goto(BASE+'assets/third-circuit39.html')
     frame.locator('[data-n="2"]').tap()
     assert frame.locator('#mb').inner_text() == frame.locator('#ma').inner_text()
