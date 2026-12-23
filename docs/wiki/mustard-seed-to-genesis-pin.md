@@ -7,11 +7,29 @@ description: "A source-linked history of UQCF-GEM, its early coherence hypothesi
 
 **The evolution of an idea · Historical source reconstruction**
 
-The project did not begin with the formal Genesis Pin question. Its early public framing was an attempt to explain phenomena across quantum and cosmological scales in terms of coherence, memory and fractal structure. Later work narrowed that ambition into a more tractable question: what can existing informational relationships establish without importing the geometry, interaction, time or observer that the model seeks to explain?
+[The three questions](#foundational-questions) · [Two January articles](#january-articles) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
 
 This is a history of the research program, not evidence that its early physical claims were true. Original announcements record what was proposed at the time. Recovered calculations and proofs have their own scope and review status. This chapter does not amend the adopted thesis, the claim register or any review decision.
 
-[Two January articles](#january-articles) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
+## The three questions that started the research { #foundational-questions }
+
+In a [31 March 2026 account of the project’s beginnings](https://x.com/aaronspradlin/status/2038837418221244547), Aaron Spradlin recalled an unexpected suggestion from ChatGPT. What if the universe began as a fully coherent quantum information system, with time and entropy emerging later? “I did not take that as truth. I tried to falsify it,” he wrote.
+
+Spradlin traces the research to three linked questions. The wording below summarizes his account. The public X record documents the ideas across several posts, with dates given in UTC.
+
+**1. Did the universe begin in a state of quantum coherence?** On [14 December 2024](https://x.com/aaronspradlin/status/1867754136751813027), Spradlin asked, “What if the universe began in a perfect quantum order—high coherence—and the chaos we see today reflects its transition into decoherence?”
+
+**2. Is redshift a measure of coherence?** In a [5 March 2025 reply](https://x.com/aaronspradlin/status/1897157607183602025), the passage labeled “My answer” says, “Redshift is a measure of coherence not time.” The AI response follows separately. On [30 April 2026](https://x.com/aaronspradlin/status/2049917836601270406), Spradlin put the idea to Grok as a question about whether cosmological redshift measures **loss of coherence**. That goes further than using redshift as an input to the [January clustering formula](#january-articles).
+
+**3. Is decoherence entropy, and does it give time its arrow?** A [6 March 2025 post headed “Grok 3”](https://x.com/aaronspradlin/status/1897792628160442746) says “Entropy quantifies decoherence” and proposes that “decoherence (collapse) creates an arrow of time” in the model. That wording leaves open whether entropy and decoherence are identical. In a [1 April 2026 reply](https://x.com/aaronspradlin/status/2039145258798490055), Spradlin connected a coherent beginning with information loss and the arrow of time.
+
+### From a coherent beginning to observations
+
+Could the same idea explain how galaxies formed and why they cluster? The [January 2025 proposal](https://x.com/aaronspradlin/status/1879333899580715100) explored structure formation without invoking dark matter. The [January article](https://x.com/aaronspradlin/status/1882596691917860946) described fractal structure across scales. The account then published [comparisons with Planck’s measurements of gravitational lensing](#february-comparisons).
+
+Those comparisons asked how well a model could fit a measured pattern. A [later audit of six Planck fits](early-cosmology-bridge.md) reproduced the calculations. On the conservative data range, the simpler constant-amplitude model scored best once the comparison accounted for extra fitted parameters. The comparisons left open whether redshift itself measures coherence.
+
+The [March 2025 account of time](https://x.com/aaronspradlin/status/1897792628160442746) contains a clue to the later [Genesis Pin inquiry](genesis-pin-research-progress.md). The model treats each collapse step as a time step. If the model already orders those steps, where does that order come from? Genesis Pin asks what informational relationships alone can establish without supplying a clock, an observer or a sequence of events.
 
 ## 5 February 2023 — who observes the universe? { #observer-2023 }
 
@@ -204,7 +222,7 @@ The later [Patch 630 physical-backbone audit (P4)](https://github.com/proteinfol
 
 In October 2025 the account proposed explicit observational checks, including a [12 October lensing test plan](https://x.com/aaronspradlin/status/1977492938382090353). A [13 October public reply](https://x.com/aaronspradlin/status/1977579137293512926) identifies a possible units error, and a [14 October post](https://x.com/aaronspradlin/status/1977925338232680740) proposes a hallucination null audit. A test plan and correction discussion are not completed validation; the reported archive search found no posted outcome for that null audit.
 
-On 14 October 2025, the [coherence-collapse and arrow-of-time verification challenge](https://x.com/aaronspradlin/status/1978150033066455131) and its [verifier reply](https://x.com/aaronspradlin/status/1978170079826366957) posed a numerical threshold for irreversibility. The numerical threshold is not an established invariant or derivation of time. It is included because it shows how the question of an emergent arrow entered the historical research program.
+On 14 October 2025, the [coherence-collapse and arrow-of-time verification challenge](https://x.com/aaronspradlin/status/1978150033066455131) and its [verifier reply](https://x.com/aaronspradlin/status/1978170079826366957) posed a numerical threshold for irreversibility. The numerical threshold is not an established invariant or derivation of time. The October challenge turned the [earlier question about the arrow of time](#foundational-questions) into a proposed numerical test.
 
 A [13 October 2025 verification-pack proposal](https://x.com/aaronspradlin/status/1977815680587297187) specified no-signal and time-slide null controls; a [14 October neural-network test proposal](https://x.com/aaronspradlin/status/1978185619064205460) specified a permutation null. Neither linked post establishes a completed test. The proposed learning-invariant threshold must be read in light of the later [November 2026 numerical correction](https://x.com/aaronspradlin/status/2126796589754728564), not treated as a validated cross-domain law. These records show that attempts to distinguish a genuine effect from a control and to transfer the hypothesis to learning systems appeared by October 2025.
 
