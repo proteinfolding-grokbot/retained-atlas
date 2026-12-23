@@ -4,13 +4,73 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 42 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 43 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,116 / 3,258 | 273 | 843 | 2,142 |
+| 1,126 / 3,258 | 275 | 851 | 2,132 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 42 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/5da1a3dda294f2442ab156847b29ca92113c0478/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript with Batch 43 review](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Does removing an alternative change the state?
+
+Imagine two records that each allow both alternatives, **p** and **s**. The symbol **I** leaves both open. Give the first record the value **p** and leave the second at **I**. The first view loses **s**, yet the second still covers both alternatives. The minimum number of views needed to cover both stays at **one**.
+
+<section id="records43" aria-label="Compare record refinement, state change and readout" hidden>
+  <div class="r43-pair">
+    <div>
+      <strong>Before · (I, I)</strong>
+      <div>View 1 <span>p</span> <span>s</span></div>
+      <div>View 2 <span>p</span> <span>s</span></div>
+    </div>
+    <div>
+      <strong>After · (p, I)</strong>
+      <div>View 1 <span>p</span> <del aria-label="s removed">s</del></div>
+      <div>View 2 <span>p</span> <span>s</span></div>
+    </div>
+  </div>
+  <div class="r43-title">Initial probability of s</div>
+  <div class="r43-options" role="group" aria-label="Initial probability of s">
+    <button type="button" data-weight="0" aria-pressed="true">0</button>
+    <button type="button" data-weight="1" aria-pressed="false">1/4</button>
+    <button type="button" data-weight="2" aria-pressed="false">1/2</button>
+    <button type="button" data-weight="3" aria-pressed="false">3/4</button>
+  </div>
+  <div class="r43-title">What does the reader report?</div>
+  <div class="r43-options" role="group" aria-label="Choose a readout">
+    <button type="button" data-reader="sector" aria-pressed="true">Which alternative</button>
+    <button type="button" data-reader="constant" aria-pressed="false">Always the same symbol</button>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <div class="r43-row">State change · trace distance <strong data-value="state">0</strong></div>
+    <div class="r43-track" aria-hidden="true"><span data-fill="state"></span></div>
+    <div class="r43-row">Readout change · total variation <strong data-value="readout">0</strong></div>
+    <div class="r43-track" aria-hidden="true"><span data-fill="readout"></span></div>
+    <p data-explanation></p>
+  </div>
+</section>
+
+**Try zero, then one half.** Start from the diagonal state with probabilities (1 − r, r) for (p, s). Conditioning on the supplied result p gives (1, 0). The state changes by r in trace distance. A reader that distinguishes p from s sees the entire change. A constant reader sees none. At r = 0 the removed alternative already had zero probability.
+
+This compares one preparation before and after conditioning. It assumes the selected record and the reader. It leaves open how a receiver acquires the record or distinguishes two sources.
+
+### Can a reader detect a change and still miss the outcome?
+
+Suppose the first record can narrow to **either** p or s. Ask every possible group of views whether it still covers both alternatives.
+
+| Which views cover both? | Before | First keeps p | First keeps s |
+| --- | --- | --- | --- |
+| First alone | Yes | No | No |
+| Second alone | Yes | Yes | Yes |
+| Both together | Yes | Yes | Yes |
+
+The first row tells us that something changed. Both outcome columns are identical. Yet with an initially even mixture, the two conditional quantum states are orthogonal. One direct question distinguishes them perfectly. **Does the first view still contain p?**
+
+**What survives on larger trees.** The [October studies](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/README.md) show that if the indexed records are compatible vertices and together cover the same tree, at least one must still cover the whole tree. The minimum stays one at each branch. The [December proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/analysis.md) goes further. All answers about which groups cover each branch identify every internal record. When any records reach a leaf, they share one leaf. Every leaf under the smallest remaining internal record fits the same answers.
+
+Across 31 small trees the [exact replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/records43.py) found 36,537 strict refinements between compatible covers. Each changed an answer about an individual record while every minimum stayed at one. The replay assumes that a refinement occurred. It leaves open what produces a record that a receiver can use.
+
+[Expected results](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/records43.json) · [Separate recount](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/recount43.py) · [Original code check](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/check_selection43.py) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/GROK_REVIEW.md) · [Bot thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7974180845)
 
 ## Can a longer record reveal the source?
 
@@ -755,7 +815,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 42 · Can a longer record reveal the source?](#can-a-longer-record-reveal-the-source)** Each bit can look fair while the first eight together identify the source. With countably additive laws on the events generated by finite joint prefixes, any difference in the full history already appears at some finite depth. Perfect separation can still require an unbounded wait. The [proof and correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/5da1a3dda294f2442ab156847b29ca92113c0478/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch42/analysis.md) explain when symmetry keeps every record blind. No interaction is derived. [Grok’s independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973127952) covered 7 of the [21 new sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/5da1a3dda294f2442ab156847b29ca92113c0478/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch42/README.md) in full. Across 42 batches, 1,116 of 3,258 distinct texts have been screened. Grok directly reviewed 273 within scope, 843 retain coordinator screening and 2,142 remain.
 
-The 42 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 43 · Does removing an alternative change the state?](#does-removing-an-alternative-change-the-state)** A record can lose a branch that already had zero probability. In the two-branch example even the complete set of answers about which views cover both alternatives gives the same pattern for opposite outcomes. One question about which branch remains distinguishes them. [Proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/analysis.md) · [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7974180845) · [Ten original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d57028421b66996f76a22cf7ef32257aaa0cb3d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch43/README.md). Grok read all ten originals and tested the claims of the two result papers. Across 43 batches, 1,126 of 3,258 distinct texts have been screened. Grok directly reviewed 275 within scope, the coordinator screened 851 more and 2,132 remain.
+
+The 43 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 798 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 

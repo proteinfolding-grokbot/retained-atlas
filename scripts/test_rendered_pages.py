@@ -104,6 +104,30 @@ with sync_playwright() as driver:
     result.value.close()
     print("Touch navigation to a historical record, a table and a separate source tab passed")
     frame.goto(BASE+'wiki/historical-discoveries/')
+    records = frame.locator('#records43')
+    records.wait_for(state='visible')
+    def check_records(weight, reader, distance, contrast):
+        assert records.locator('[data-weight="'+weight+'"]').get_attribute('aria-pressed') == 'true'
+        assert records.locator('[data-reader="'+reader+'"]').get_attribute('aria-pressed') == 'true'
+        assert records.locator('button[aria-pressed="true"]').count() == 2
+        assert records.locator('[data-value="state"]').inner_text() == distance
+        assert records.locator('[data-value="readout"]').inner_text() == contrast
+        assert records.locator('.r43-pair del').inner_text() == 's'
+        assert records.evaluate('(n)=>n.scrollWidth<=n.clientWidth+1')
+    check_records('0', 'sector', '0', '0')
+    records.get_by_role('button', name='1/2', exact=True).tap()
+    check_records('2', 'sector', '1/2', '1/2')
+    records.locator('[data-reader="constant"]').press('Space')
+    check_records('2', 'constant', '1/2', '0')
+    records.locator('[data-weight="3"]').tap()
+    check_records('3', 'constant', '3/4', '0')
+    records.locator('[data-reader="sector"]').press('Enter')
+    check_records('3', 'sector', '3/4', '3/4')
+    records.locator('[data-weight="1"]').tap()
+    check_records('1', 'sector', '1/4', '1/4')
+    records.locator('[data-weight="0"]').tap()
+    check_records('0', 'sector', '0', '0')
+    print('Batch 43 record, state and readout comparison passed touch and keyboard controls')
     history = frame.locator('#history42')
     history.wait_for(state='visible')
     depth = history.get_by_role('slider', name='Bits read together')
