@@ -99,6 +99,12 @@ with sync_playwright() as driver:
     frame.wait_for_url("**/view/phase_50_1d_retained_register_proof.csv/")
     assert frame.locator('article tbody tr').count() == 30
     frame.goto(BASE+'wiki/genesis-pin-research-progress/')
+    article = frame.locator('article.md-content__inner')
+    latest_batch = max(int(p.stem.split('-')[1][5:]) for p in Path('docs').glob('archive-batch[0-9]*-review.json'))
+    for n in range(52, latest_batch + 1):
+        links = article.locator('a[href*="historical-discoveries"]').all_inner_texts()
+        assert sum(label.startswith(f'Batch {n} ·') for label in links) == 1, f'Progress link for Batch {n} missing or duplicated'
+    assert f'Across {latest_batch} batches,' in article.inner_text()
     with context.expect_page() as result:
         frame.get_by_role("link", name="Batch 01", exact=True).tap()
     assert frame.url.startswith(BASE+'wiki/genesis-pin-research-progress/')
