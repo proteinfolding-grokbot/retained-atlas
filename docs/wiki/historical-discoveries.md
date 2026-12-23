@@ -4,13 +4,25 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 56 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 57 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,210 / 3,258 | 323 | 887 | 2,048 |
+| 1,213 / 3,258 | 325 | 888 | 2,045 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/771aaac03962937a51a20f828ebc721def194cb7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9b33be0541917d8bf2525be4532ed59ae330d45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## What does an exact prediction cost?
+
+Suppose a measurement gives either +1 or −1. In the archived four-qubit model, a channel can erase a parity distinction that the chosen predictions never use. At the strongest uniform signal that still permits complete erasure in this family, every other traceless Pauli mean falls by half. Doubling the readings restores their average.
+
+The cost appears in repeated observations. If the original mean is a, the original variance is 1 − a². Doubling the new readings gives variance 4 − a². The increase is always three per shot for this estimator. At zero mean the variance quadruples. At mean one a previously certain result now has variance three, so no single ratio works for all inputs.
+
+The earlier simulation found 255 predictor directions including identity for the fully pinched seed and six supplied motions. Parity symmetry explains the upper bound. Establishing the numerical dimension also required the archived rank calculation. Two other masks needed all 256 directions.
+
+This sharpens the distinction between accessible information and the effort required to read it. The channel still uses four qubits, and the erased parity cannot be reconstructed from its output. The simulation supplies the operations and readout. It establishes no independent physical trigger.
+
+[Calculation](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9b33be0541917d8bf2525be4532ed59ae330d45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch57/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9b33be0541917d8bf2525be4532ed59ae330d45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch57/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7999718898)
 
 ## Can every pair fit while the whole fails?
 
@@ -1517,7 +1529,11 @@ Across 55 batches, 1,208 of 3,258 distinct texts have been screened. Grok direct
 
 Across 56 batches, 1,210 of 3,258 distinct texts have been screened. Grok directly reviewed 323 within scope, the coordinator screened 887 more and 2,048 remain.
 
-The 56 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 57 · What does an exact prediction cost?](#what-does-an-exact-prediction-cost)** Erasing unused parity halves the remaining signals at the uniform boundary. Doubling each measured value restores its mean and adds three units of variance per shot. [Calculation](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9b33be0541917d8bf2525be4532ed59ae330d45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch57/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9b33be0541917d8bf2525be4532ed59ae330d45/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch57/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7999718898).
+
+Across 57 batches, 1,213 of 3,258 distinct texts have been screened. Grok directly reviewed 325 within scope, the coordinator screened 888 more and 2,045 remain.
+
+The 57 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
