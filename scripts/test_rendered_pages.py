@@ -1,5 +1,6 @@
 """Run after the build. Serve only local bytes in an embedded Chrome tab, including on CI."""
 from collections import defaultdict
+from hashlib import sha256
 import json
 import mimetypes
 from pathlib import Path
@@ -314,6 +315,22 @@ with sync_playwright() as driver:
     frame.goto(BASE+'wiki/research-coverage/')
     explorer.locator('ol li a').first.wait_for()
     assert not explorer.locator('[data-status-warning]').is_visible()
+    asset = 'assets/coverage.js'
+    version = sha256((SITE / asset).read_bytes()).hexdigest()[:16]
+    sources = frame.locator('script[src*="assets/coverage.js"]').evaluate_all(
+        '(scripts) => scripts.map(s => s.src)')
+    assert sources == [BASE + asset + '?v=' + version], sources
+    for scope, label in [('direct', 'Fresh direct independent review'),
+                         ('coordinator', 'Coordinator historical screening'),
+                         ('unread', 'Awaiting scientific screening'),
+                         ('aliases', 'Alias of already path-matched content')]:
+        row = frame.locator('article tbody tr').filter(
+            has=frame.locator('td:first-child', has_text=label))
+        total = int(row.locator('td').nth(1).inner_text().replace(',', ''))
+        explorer.locator('select').select_option(scope)
+        shown = explorer.locator('output').inner_text()
+        assert shown.endswith(f' shown of {total} identity groups'), (scope, total, shown)
+    print('Verified archive script version and all four explorer totals against the published table')
     for scope, filename in [('direct', 'A11_SAFE_PREFIX_NONEXTENSION.md'),
                             ('coordinator', 'A11_EXTENSION_SCOPE.md')]:
         explorer.locator('select').select_option(scope)

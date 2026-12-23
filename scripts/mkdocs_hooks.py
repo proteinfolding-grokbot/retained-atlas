@@ -9,6 +9,7 @@ converted to America/Phoenix. Pages deploy needs a full git history
 The home page also gets og:description (the same text as meta description) and
 JSON-LD dateModified from the generated date_modified front matter.
 """
+from hashlib import sha256
 import html as html_lib
 import json, os, re, subprocess
 from datetime import datetime, timezone, timedelta
@@ -86,6 +87,13 @@ def on_pre_page(page, config, files):
 
 def on_post_page(output, page, config):
     meta = page.meta or {}
+    # Each recovery adds a receipt to the explorer's script. A cached copy can
+    # validate its older subset and silently show totals from a previous batch.
+    if page.url.strip('/') == 'wiki/research-coverage':
+        asset = 'assets/coverage.js'
+        version = sha256((Path(config.docs_dir) / asset).read_bytes()).hexdigest()[:16]
+        output = re.sub(r'(<script\b[^>]*?\bsrc=["\'][^"\']*?assets/coverage\.js)(?=["\'])',
+                        rf'\1?v={version}', output)
     # Amazon documents noarchive as a model-training opt-out; it does not prohibit indexing.
     # TDMRep reservation is independent of search discovery.
     if '</head>' in output:
