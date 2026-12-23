@@ -1,0 +1,70 @@
+#records43 {
+  --r43-leaf: #87e4ce;
+  --r43-change: #ffc87a;
+  color: #f6f9fc;
+  background: #112131;
+  border: 1px solid #405469;
+  border-radius: 14px;
+  margin: 1.25rem 0 .85rem;
+  padding: clamp(12px, 3vw, 24px);
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+#records43 * { box-sizing: border-box }
+#records43 .r43-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px }
+#records43 .r43-pair > div {
+  text-align: center;
+  background: #1c3348;
+  padding: 10px 4px;
+  border-radius: 8px;
+}
+#records43 .r43-pair strong { font-size: .73rem; color: white }
+#records43 .r43-pair div div {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  font-size: .7rem;
+}
+#records43 .r43-pair :is(span,del) {
+  display: inline-grid;
+  place-content: center;
+  font-weight: 700;
+  width: 1.65em;
+  height: 1.65em;
+  background: var(--r43-leaf);
+  color: #112131;
+  border-radius: 50%;
+}
+#records43 .r43-pair del {
+  background: transparent;
+  color: var(--r43-change);
+  border: 1px dashed;
+  text-decoration: line-through 2px;
+}
+#records43 .r43-title { margin: .75rem 0 .3rem; font-weight: 700 }
+#records43 .r43-options { display: flex; gap: 6px }
+#records43 button {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  font-size: .73rem;
+  cursor: pointer;
+  background: #1c3348;
+  border: 1px solid #8198ac;
+  color: #f6f9fc;
+  border-radius: 7px;
+  padding: .25rem .15rem;
+  overflow-wrap: anywhere;
+}
+#records43 button[aria-pressed="true"] { background: var(--r43-leaf); color: #112131; font-weight: 700 }
+#records43 button:focus-visible { outline: 2px solid white; outline-offset: 2px }
+#records43 .r43-row { display: flex; justify-content: space-between; gap: 6px; align-items: baseline; margin: .65rem 0 .2rem }
+#records43 .r43-row strong { color: #fff; font-size: .95rem; white-space: nowrap }
+#records43 .r43-track { height: 14px; border-radius: 4px; background: #38536d; overflow: hidden }
+#records43 .r43-track span { display: block; height: 100%; background: var(--r43-leaf) }
+#records43 [data-fill="readout"] { background: var(--r43-change) }
+#records43 [data-explanation] { color: #e4edf6; margin: .8rem 0 0 }
