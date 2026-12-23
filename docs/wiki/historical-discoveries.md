@@ -4,13 +4,29 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 55 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 56 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,208 / 3,258 | 322 | 886 | 2,050 |
+| 1,210 / 3,258 | 323 | 887 | 2,048 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/6417cb80f3a795427784eac836e455cc36e46c6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/771aaac03962937a51a20f828ebc721def194cb7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can every pair fit while the whole fails?
+
+Give a tree two units to distribute among a root and three leaves. Each view keeps just the root and one leaf. The other leaves fold into the root. Every view reports one unit on its leaf and one at the root.
+
+Pick any two views. Put one unit on each visible leaf and zero at their shared root. Both reports check out. Now put all three views together. The leaves require three units from a total of two. Only a root value of −1 balances the accounts.
+
+On a finite tree with the same root and all ancestors retained in each view, compatible signed rational sources determine one assignment on the union. Each vertex's own amount is its subtree total minus the totals of its immediate children. Nonnegative amounts require this difference to be nonnegative everywhere. Pairwise checks miss the deficit here.
+
+The result sharpens what a collective test can detect. It leaves information outside the union unresolved and supplies no physical process that selects a response. The recovery checked every integer assignment of leaf demands up to the common total for totals zero through six. A separate check on increasing rooted trees with up to five vertices compared the formula against direct enumeration at total two. Of 29,091 compatible ordered source pairs, 3,884 lacked a nonnegative completion. These counts include repeated shapes and do not estimate a physical frequency.
+
+Two earlier simulations illustrate what had to be supplied. One imposes a record dependency and outcome scripts. The next compares coherent encoding with removing coherence between record alternatives. Both descriptions give the same record probabilities. These two reports received coordinator screening only.
+
+The earlier pruning baseline remains credited to Batch 37 alone.
+
+[Proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/771aaac03962937a51a20f828ebc721def194cb7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch56/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/771aaac03962937a51a20f828ebc721def194cb7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch56/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7998706529)
 
 ## Which distinction did the record discard?
 
@@ -1497,7 +1513,11 @@ Across 54 batches, 1,198 of 3,258 distinct texts have been screened. Grok direct
 
 Across 55 batches, 1,208 of 3,258 distinct texts have been screened. Grok directly reviewed 322 within scope, the coordinator screened 886 more and 2,050 remain.
 
-The 55 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 56 · Can every pair fit while the whole fails?](#can-every-pair-fit-while-the-whole-fails)** Every pair of views fits a two-unit budget. Together their three leaves require a negative amount at the root. Overlap agreement alone cannot guarantee a nonnegative whole. [Proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/771aaac03962937a51a20f828ebc721def194cb7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch56/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/771aaac03962937a51a20f828ebc721def194cb7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch56/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7998706529).
+
+Across 56 batches, 1,210 of 3,258 distinct texts have been screened. Grok directly reviewed 323 within scope, the coordinator screened 887 more and 2,048 remain.
+
+The 56 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
