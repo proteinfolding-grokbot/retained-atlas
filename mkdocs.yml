@@ -32,6 +32,8 @@ extra_css:
   - assets/retain49.css
   - assets/faces50.css
   - assets/cuts50.css
+  - assets/reach51.css
+  - assets/spread51.css
   - assets/phase46.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
@@ -55,6 +57,8 @@ extra_javascript:
   - assets/retain49.js
   - assets/faces50.js
   - assets/cuts50.js
+  - assets/reach51.js
+  - assets/spread51.js
   - assets/phase46.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js

@@ -4,13 +4,134 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**22 December 2026 · R28 archive reconciliation** · Grok has reviewed all 50 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 51 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,177 / 3,258 | 305 | 872 | 2,081 |
+| 1,184 / 3,258 | 312 | 872 | 2,074 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 50](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can a local rule stay local when repeated?
+
+**Batch 51 · How far can a rule reach?** Imagine a square grid whose opposite edges join. Each arrow carries a current. At every point, as much flows in as flows out. We want to change the pattern while preserving that balance.
+
+[Batch 50](#does-a-local-imbalance-require-a-distant-response) started with an imbalance. Here we start with a balanced pattern. A rule can add together shifted copies of the whole pattern with different weights. We require the rule to treat all positions, rotations and reflections consistently and to be linear.
+
+### Two ways of limiting a single application
+
+Suppose we allow shifts by at most two steps. We can weight a straight shift and a diagonal shift independently. If instead we apply the nearest-neighbor sum twice, a diagonal destination can be reached by two routes and a straight one by only one. That fixes a ratio we might never have intended to impose.
+
+<section id="reach51" aria-label="Support radius and polynomial degree">
+  <p class="r51-lead"><strong>Two ways to limit a response.</strong> Choose a number to set both limits. The radius tells us how far a shift may go in horizontal and vertical steps. The degree tells us how many times we may apply the nearest-neighbor sum A.</p>
+  <div data-panel hidden>
+    <div class="r51-picker" role="group" aria-label="Set both limits in steps">
+      <button type="button" data-r="0" aria-pressed="false">0</button>
+      <button type="button" data-r="1" aria-pressed="false">1</button>
+      <button type="button" data-r="2" aria-pressed="true">2</button>
+      <button type="button" data-r="3" aria-pressed="false">3</button>
+      <button type="button" data-r="4" aria-pressed="false">4</button>
+      <button type="button" data-r="5" aria-pressed="false">5</button>
+      <button type="button" data-r="6" aria-pressed="false">6</button>
+    </div>
+    <div class="r51-body">
+      <div class="r51-side">
+        <div class="r51-modes" role="group" aria-label="Choose grid labels">
+          <button type="button" data-view="orbits" aria-pressed="true">Shift classes</button>
+          <button type="button" data-view="walks" aria-pressed="false">Walk counts</button>
+        </div>
+        <div data-grid aria-hidden="true"></div>
+        <p class="r51-key"><span class="r51-chip"></span> At the limit <span class="r51-chip r51-inner"></span> Closer</p>
+        <p data-caption></p>
+        <p class="r51-sr" data-description></p>
+      </div>
+      <div class="r51-results" role="status" aria-live="polite" aria-atomic="true">
+        <p class="r51-title">Independent coefficients</p>
+        <p class="r51-stat"><span data-support></span><strong data-sdim></strong></p>
+        <div class="r51-bar" aria-hidden="true"><span data-sbar></span></div>
+        <p class="r51-stat"><span data-poly></span><strong data-pdim></strong></p>
+        <div class="r51-bar" aria-hidden="true"><span data-pbar></span></div>
+        <p class="r51-answer" data-answer></p>
+        <p data-detail></p>
+        <p data-edge></p>
+      </div>
+    </div>
+  </div>
+  <p data-fallback>On the 7 × 7 grid, support within 0 through 6 steps allows 1, 2, 4, 6, 8, 9 and 10 independent coefficients. Matching degree limits allow 1 through 7. At two steps, a diagonal site has two shortest walks and a straight site has one. A quadratic polynomial fixes their weight ratio, while a radius-two rule can vary them independently.</p>
+  <p class="r51-note">Every polynomial of degree at most r in A has support within r steps. The comparison uses symmetry-preserving shift kernels on the 7 × 7 periodic grid, restricted to cycles. The grid shows shifts from the gold center, with opposite sides joined. Neither limit follows from symmetry alone.</p>
+</section>
+
+On this grid there are four independent choices at radius two and just three for a quadratic in the neighbor sum. The straight two-step rule alone takes a polynomial of degree nine to express in that sum. [Exact walk counts and proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/locality.md).
+
+### What happens when the rule is repeated?
+
+Try the nearest-neighbor average on the 7 × 7 grid. At the sixth application there are 20 shortest paths to each farthest position. Switch to the larger grid and compare the two averaging rules there. One can reach the farthest position. The other repeats exactly the same nine shifts forever.
+
+<section id="spread51" aria-label="Which powers include the farthest shifts?">
+  <p><strong>Which powers include the farthest shifts?</strong> Compare two grid sizes, two averages and one signed rule. Use the same rule in every factor of the chosen power.</p>
+  <div data-panel hidden>
+    <div class="s51-rules" role="group" aria-label="Grid and averaging rule">
+      <button type="button" data-rule="seven" aria-pressed="true">7 × 7 · Neighbors</button>
+      <button type="button" data-rule="signed" aria-pressed="false">7 × 7 · Signed</button>
+      <button type="button" data-rule="nine" aria-pressed="false">9 × 9 · Neighbors</button>
+      <button type="button" data-rule="thirds" aria-pressed="false">9 × 9 · Multiples of 3</button>
+    </div>
+    <p data-ruletext></p>
+    <p class="s51-label">Power n</p>
+    <div class="s51-powers" role="group" aria-label="Choose a power">
+      <button type="button" data-power="1" aria-pressed="false">1</button>
+      <button type="button" data-power="2" aria-pressed="false">2</button>
+      <button type="button" data-power="3" aria-pressed="false">3</button>
+      <button type="button" data-power="4" aria-pressed="false">4</button>
+      <button type="button" data-power="5" aria-pressed="false">5</button>
+      <button type="button" data-power="6" aria-pressed="true">6</button>
+      <button type="button" data-power="7" aria-pressed="false">7</button>
+      <button type="button" data-power="8" aria-pressed="false">8</button>
+    </div>
+    <div class="s51-compare">
+      <div class="s51-map">
+        <div data-grid aria-hidden="true"></div>
+        <p class="s51-key">Dots show positive weights. Pink bars show negative weights. Gold outlines mark the four farthest shifts. The center is zero displacement. Opposite sides join.</p>
+        <p class="s51-sr" data-description></p>
+      </div>
+      <div class="s51-readings" role="status" aria-live="polite" aria-atomic="true">
+        <p class="s51-title" data-heading></p>
+        <p class="s51-stat">Nonzero shifts <strong data-count></strong></p>
+        <p class="s51-stat">Radius / maximum <strong data-radius></strong></p>
+        <p class="s51-stat">Weight at each corner <strong data-weight></strong></p>
+        <p class="s51-stat">First power with corners <strong data-first></strong></p>
+        <p data-story></p>
+      </div>
+    </div>
+  </div>
+  <p data-fallback>The four-neighbor average first includes the farthest shifts at power six on the 7 × 7 grid and power eight on the 9 × 9 grid. On the 9 × 9 grid, averaging over the nine shifts whose coordinates are multiples of three gives the same rule at every positive power, with no corner shifts.</p>
+  <p class="s51-caveat">Each picture shows only the coefficients of the selected power. A power describes algebraic composition. It implies no elapsed time or physical signal. Even a shift with a nonzero coefficient can leave a given current unchanged.</p>
+</section>
+
+**A result added during recovery.** On a 7 × 7 grid, every rule of the stated kind that does more than multiply the pattern by a single number includes a farthest shift in at least one of its first eight powers. When the shift weights are nonnegative, six applications suffice. The nearest-neighbor average shows why five are sometimes too few.
+
+**Why the two bounds differ.** Select **7 × 7 · Signed** and switch between powers 7 and 8. If every shift has a nonnegative weight, routes can only add. With signed weights, different routes can cancel. We found a rule whose contributions at every farthest shift cancel exactly through seven applications. At the eighth, a positive contribution remains. This can happen even when the rule preserves uniform currents and never increases the overall length of a current vector. [Exact proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/sharp.md) · [Numerical illustration](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/illustration.py).
+
+| Rule on the 7 × 7 grid | Applications 1–5 | Application 6 | Application 7 | Application 8 |
+| --- | --- | --- | --- | --- |
+| Nearest-neighbor average | Zero | 5/1,024 | 35/8,192 | 315/32,768 |
+| Signed example | Zero | Zero | Zero | Positive |
+
+The entries give the weight at each farthest shift. They do not measure the response of a particular input.
+
+There is a precise size condition. Among odd side lengths of at least three, this guarantee for every such nonscalar rule holds exactly for prime side lengths. On a 9 × 9 grid, take the average over shifts by 0, 3 or −3 in each coordinate. Repeating that average changes nothing. Its greatest shift distance is six, short of the maximum eight. A similar construction works for every odd composite side length. [Prime-grid proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/persistence.md) · [Eight-power bound and exceptions](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/locality.md).
+
+### Why this matters for the hypothesis
+
+The historical work asked whether existing symmetries or composition requirements choose the response. The new test shows that requiring a rule to remain short of the farthest shift under **every** repetition would leave only scaling on prime grids. We have no derivation of that extra requirement or of repetition itself.
+
+Reaching a shift in the formula and producing a detectable effect are separate questions. A uniform pattern of current is unchanged by the nearest-neighbor average. Even when a farthest shift appears, its weight can be arbitrarily small.
+
+### What the archive actually establishes
+
+The old calculation counts 1,024 rules that are unchanged by a second application, including the zero rule. That count allows independent real weights. With rational matrices only 16 survive. Neither count picks out one rule. The historical audit considered fourteen families of possible restrictions. Other principles remain open. [Why the numbers differ](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/algebra.md).
+
+All 46 historical tests passed twice. We reproduced all seven saved result files byte for byte. The pinned study directories contained no interactive displays. Both comparisons above were built for this recovery. [Seven original texts](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/sources.json) · [Replay instructions](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/replay.md) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/GROK_REVIEW.md) · [Research discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7994677752).
 
 ## Does a local imbalance require a distant response?
 
@@ -1284,7 +1405,9 @@ The next historical sequence narrows the assumptions separating an informational
 
 **[Batch 50 · Does a local imbalance require a distant response?](#does-a-local-imbalance-require-a-distant-response)** The same imbalance can be corrected on one edge or on 85 edges. Two linear rules that respect all grid symmetries can agree on 18 nearby circulations. Three carefully placed readings within three steps determine the rule in this model. The model leaves open what would require that rule. [Three readings](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/rings.md) · [Moving the cut](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/cuts.md) · [Eight sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/382e09dfc7f44c92d8c7c99badc7202727239b93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch50/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7980257342). Across 50 batches, 1,177 of 3,258 distinct texts have been screened. Grok directly reviewed 305 within scope, the coordinator screened 872 more and 2,081 remain.
 
-The 50 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 51 · Can a local rule stay local when repeated?](#can-a-local-rule-stay-local-when-repeated)** On the 7 × 7 grid every linear rule on balanced currents that respects all grid symmetries and does more than scale the input uses a farthest shift within eight applications. Signed weights can require all eight. With nonnegative shift coefficients, six suffice. On the 9 × 9 grid an averaging rule can miss the farthest shift forever. This describes what the rule includes. A particular current may stay unchanged. [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/persistence.md) · [Bounds and exceptions](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/locality.md) · [Seven sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/README.md) · [Review limits](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae686c9cdd06febbb9100554a75f2d47c316aa54/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch51/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7994677752). Across 51 batches, 1,184 of 3,258 distinct texts have been screened. Grok directly reviewed 312 within scope, the coordinator screened 872 more and 2,074 remain.
+
+The 51 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
