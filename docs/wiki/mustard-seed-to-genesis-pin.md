@@ -31,7 +31,9 @@ The December 18 Theory of Integration is a particularly important predecessor: i
 
 ### The Mustard Seed metaphor and its dating
 
-Two different dates are reported in early public recollections. A [2 March 2025 post headed “My Mustard Seed Coherence Thesis”](https://x.com/aaronspradlin/status/1896275127157035216), written in Grok 3's voice, describes an initially small speculative concept growing through coherence. It retrospectively places the start in mid-December 2024. A [3 March 2025 AI-written announcement](https://x.com/aaronspradlin/status/1896580012410814698) instead places the theoretical seed in November 2024. Neither is the original dated proposal. A [5 March 2025 reply by the account owner](https://x.com/aaronspradlin/status/1897156527636758533) also retrospectively places the start in November and attributes it to ChatGPT. It is additional evidence of remembered origin, not a contemporary November record. The December 11–19 posts are contemporary evidence of the research's prehistory and are consistent with the mid-December recollection. X searches returned no original posts in October or November 2024; that does not rule out earlier private development or unindexed material. No precise conception date is established. The March 2 post's reported internal AI lattice sizes, coherence percentages and readership figures lack independently checked evidence and are not carried forward as research measurements. The March 3 claim of a completed theory and purported institutional endorsement are not established.
+In a [26 February 2025 reply](https://x.com/aaronspradlin/status/1894875749284487387) marked “From me”, Aaron Spradlin said he had been working on the project since the previous November. He described supplying data and running Python in Colab. He credited ChatGPT with the initial model, described checks by Gemini and Grok 2, and said Grok 3 was then doing much of the work. His February reply documents a recollection of November, several months after the events it describes.
+
+The March accounts differ. A [2 March 2025 post headed “My Mustard Seed Coherence Thesis”](https://x.com/aaronspradlin/status/1896275127157035216), written in Grok 3's voice, describes an initially small speculative concept growing through coherence. It retrospectively places the start in mid-December 2024. A [3 March 2025 AI-written announcement](https://x.com/aaronspradlin/status/1896580012410814698) instead places the theoretical seed in November 2024. Neither is the original dated proposal. A [5 March 2025 reply by the account owner](https://x.com/aaronspradlin/status/1897156527636758533) also retrospectively places the start in November and attributes it to ChatGPT. It is additional evidence of remembered origin, not a contemporary November record. The December 11–19 posts are contemporary evidence of the research's prehistory and are consistent with the mid-December recollection. X searches returned no original posts in October or November 2024; that does not rule out earlier private development or unindexed material. No precise conception date is established. The March 2 post's reported internal AI lattice sizes, coherence percentages and readership figures lack independently checked evidence and are not carried forward as research measurements. The March 3 claim of a completed theory and purported institutional endorsement are not established.
 
 ### Early UQCF and Mustard Seed announcements
 
@@ -56,6 +58,39 @@ By [21 January](https://x.com/aaronspradlin/status/1881777125268869388) and agai
 Two days later, in a [reply about distant galaxies seen by the James Webb Space Telescope](https://x.com/aaronspradlin/status/1883954368871104514), Spradlin explicitly raised the possibility that the model could be an AI hallucination. The same reply described observations as validating the model. Reading the two statements together shows that doubts about the method were already public before the January 29 announcement.
 
 The [29 January follow-up](https://x.com/aaronspradlin/status/1884748885505237439) reported comparisons with mass estimates from weak lensing, velocity dispersions and X-rays. In the text returned by X, the fitted formula still displays the placeholders `e_fit` and `f_fit` in place of numerical values. Without those numbers or a linked dataset, readers cannot reproduce the stated 95% confidence level from the post alone. The text leaves open what calculations were performed.
+
+### February 2025 — where did the order of events come from? { #february-2025 }
+
+A [6 February proposal](https://x.com/aaronspradlin/status/1887553193976242458) suggested that the early universe carried traces of its history. A [reply the following day](https://x.com/aaronspradlin/status/1887951168812499040) made the direction explicit. Earlier states could constrain later possibilities without a future state reaching back to determine the past.
+
+The reply described time as emergent. Its memory rule, `S_QMS(t) = exp(−Γ(t − t′))`, already uses an elapsed interval. To evaluate it, a reader must know which state came earlier and how far apart the two times are. The rule describes how much influence remains once that order is given. Where does the order itself come from?
+
+That question connects the February proposal to the [Genesis Pin research program](genesis-pin-research-progress.md). The later work asks what existing informational relationships can determine before anyone supplies a clock or an order of operations.
+
+### February 2025 — how the comparisons changed { #february-comparisons }
+
+After announcing a third successful test on [30 January](https://x.com/aaronspradlin/status/1884979903436931451), the account named two other possible explanations for the mass trends, tidal stripping and dynamical friction. It proposed investigating them. On [1 February](https://x.com/aaronspradlin/status/1885506408093036710), it invited readers to check predictions against survey data and acknowledged that the location of a peak in galaxy clustering had agreed only after corrections.
+
+A [10 February comparison](https://x.com/aaronspradlin/status/1888968168833777852) reported a lower chi-square statistic for UQCF-GEM than for the standard cosmological model (ΛCDM). The post named Hubble and Chandra observations but omitted the file identifiers and degrees of freedom. A [13 February Python example](https://x.com/aaronspradlin/status/1890120850537607240) showed how to plot a model curve alongside survey values for a different comparison. Readers still needed the input files. The plotted series for LSST was a forecast.
+
+The [15 February thread](https://x.com/aaronspradlin/status/1890799495178592614) described rescaling a gravitational lensing map to bring it closer to Planck observations. Two later posts in the same thread show how the comparison changed.
+
+| Report on 15 February (UTC) | UQCF-GEM mean residual | ΛCDM mean residual |
+| --- | ---: | ---: |
+| [18:22 comparison](https://x.com/aaronspradlin/status/1890829061595033899) | −0.0426 | 0.0055 |
+| [23:25 after optimization](https://x.com/aaronspradlin/status/1890905268130881621) | 0.003789 | 0.005489 |
+
+A residual is the difference between a model value and an observation. The first comparison put ΛCDM closer to zero. After a correction that varied with redshift, the second put UQCF-GEM closer to zero. A mean can conceal large errors. For example, two predictions that miss by +2 and −2 have a mean residual of zero. Would the corrected model also perform better on observations set aside before tuning? The posts leave that question open.
+
+### 27 February 2025 — a public invitation to check the math { #february-gravity }
+
+In a [reply to the opening post](https://x.com/aaronspradlin/status/1895209180920983557), Spradlin attributed the calculations to Grok and invited readers to disagree and publish different results. The [opening formula](https://x.com/aaronspradlin/status/1895208564580589824) gives a direct way to check one number. It expresses the proposed strength of gravity relative to ordinary gravity using redshift `z` and radius `r`.
+
+`G_eff/G = 1 + 0.4((1 + z)/11)^0.6 + 0.6√(r / 1 kpc)`
+
+The [third post](https://x.com/aaronspradlin/status/1895209359040487891) gives a ratio of **1.9** at a radius of 10 kiloparsecs. The [fourth post](https://x.com/aaronspradlin/status/1895209416372428904) uses that value in a galaxy rotation example.
+
+At that radius the last term alone is `0.6√10 ≈ 1.897`. Adding the leading 1 brings the ratio to **at least 2.897** because the redshift term is nonnegative for `z ≥ −1`. The reported 1.9 matches the rounded radial contribution alone. The printed formula and reported total disagree. This arithmetic checks the two public statements against each other and leaves the intended correction open.
 
 ### February 2025 — proposed observational tests
 
@@ -163,6 +198,8 @@ For the March–October 2025 backfill, 100 public records were examined from 2 M
 A targeted follow-up public-X search for 2025 TSP/FractalSolve, protein folding/backbone/QIS/TPO, AI stability, and January–February controls returned 22 records (cap 40). The TSP and protein-term searches completed with no relevant hits; AI stability and early-control pages remained partial (October 13–15 and February 28 only, respectively). The selected new public records were test proposals, not completed controls. Absence from those results does not establish an absence of historical work; the early cross-domain protein chronology rests on the separately pinned public source-forensic record.
 
 For the January 2025 follow-up, the UQCF Social Media Manager returned 18 public X records spanning 23–30 January. Two further keyword searches returned 20 records for 1–12 January and 19 for 13–23 January. Each left another page unread. The first reached back to 2 January at 18:22 UTC and the second to 13 January at 22:43 UTC. Eleven direct lookups checked selected posts and replies, including the 14 January parent post. These counts include overlapping material. We cross-checked the publication dates against the X post IDs. This historical review did not independently reproduce the calculations.
+
+The February follow-up used three public X keyword searches spanning 30 January–9 February, 10–18 February and 19–27 February 2025. Each returned 15 records with further pages unread. A narrower search of 19–25 February reached back only to 24 February at 23:44 UTC. A separate search checked the 27 February thread. The Social Media Manager retrieved the full text of 16 selected posts and replies by ID. We checked their dates against those IDs. The calculation above uses the formula as printed. We did not rerun the observational analyses.
 
 The early proposals and numerical claims are included only to make the history and corrections legible; this page changes no claim or independent-review status. No private conversations are reproduced.
 
