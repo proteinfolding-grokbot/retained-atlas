@@ -1,0 +1,40 @@
+#feedback45 {
+  background: #112131;
+  border: 1px solid #405469;
+  color: #f6f9fc;
+  border-radius: 14px;
+  padding: clamp(12px, 3vw, 24px);
+  margin: 1.25rem 0 .85rem;
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+#feedback45 .f45-title { font-weight: 700 }
+#feedback45 .f45-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin: .4rem 0 .85rem;
+}
+#feedback45 .f45-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+@media (max-width: 470px) {
+  #feedback45 .f45-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+#feedback45 button {
+  cursor: pointer;
+  padding: .3rem .15rem;
+  color: #f6f9fc;
+  background: #1c3348;
+  border: 1px solid #8198ac;
+  border-radius: 7px;
+  min-height: 44px;
+  font-size: .73rem;
+  overflow-wrap: anywhere;
+}
+#feedback45 button span { display: block; font-weight: 700 }
+#feedback45 button[aria-pressed="true"] { background: #87e4ce; color: #112131; font-weight: 700 }
+#feedback45 button:focus-visible { outline: 2px solid white; outline-offset: 2px }
+#feedback45 [role="status"] { padding-top: .6rem; border-top: 1px solid #52677c }
+#feedback45 [data-verdict] { color: #87e4ce; font-size: .85rem }
+#feedback45 [data-verdict][data-feasible="false"] { color: #ffc87a }
+#feedback45 [data-explanation] { margin: .2rem 0 0; color: #e4edf6 }
