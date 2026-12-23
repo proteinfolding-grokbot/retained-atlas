@@ -4,13 +4,38 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 54 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 55 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,198 / 3,258 | 320 | 878 | 2,060 |
+| 1,208 / 3,258 | 322 | 886 | 2,050 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/274598528986d872b23e922f9f3780dea1ceabd2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/6417cb80f3a795427784eac836e455cc36e46c6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Which distinction did the record discard?
+
+**Batch 55 · A test with four positions.** Imagine a token on four squares. One rule lets you rotate it around the square. Another lets you flip its horizontal coordinate, its vertical coordinate, or both. Either rule can take the token from any starting square to any destination. A record of those 16 possibilities cannot tell the rules apart.
+
+Now ask one yes-or-no question. **Can you apply the same move twice and finish somewhere other than where you started?**
+
+| Move | First step from the top left | Second use of the same move |
+| --- | --- | --- |
+| Quarter-turn clockwise | Top right | Bottom right |
+| Horizontal flip | Top right | Top left |
+| Vertical flip | Bottom left | Top left |
+| Flip both coordinates | Bottom right | Top left |
+
+Every flip undoes itself. A quarter-turn does not. This one bit distinguishes the two archived models, provided the record can identify repeated uses of the same move. Recording only the start and finish of arbitrary two-step paths loses that information.
+
+### Why the later comparison needs a different interpretation
+
+The earlier v15.52 audit rejected an example built from labels. The v15.53 repair computed the reachable pairs from each model. In v15.54 the program returned a fixed diagram for all three candidates. Changing only the supplied probability table changed the CHSH score from 4 to 2 while leaving the diagram unchanged.
+
+A score of 4 exceeds both the Bell-local bound of 2 and the standard quantum bound of 2√2. The program was given those probabilities. It did not produce them from a quantum state.
+
+**What the recovery test caught.** Two observers share a bit that is zero one third of the time and one otherwise. Each reports it regardless of the setting. This is a local model, yet the historical verifier missed it because it tried equal weights on distinct strategies. That limits the test outside the original examples. The score-4 rejection still follows from the bound.
+
+[Proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/6417cb80f3a795427784eac836e455cc36e46c6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch55/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/6417cb80f3a795427784eac836e455cc36e46c6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch55/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7998136229) · [Original audit](obstruction-line.md)
 
 ## Can one face distinguish two response laws?
 
@@ -1468,7 +1493,11 @@ The next historical sequence narrows the assumptions separating an informational
 
 Across 54 batches, 1,198 of 3,258 distinct texts have been screened. Grok directly reviewed 320 within scope, the coordinator screened 878 more and 2,060 remain.
 
-The 54 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 55 · Which distinction did the record discard?](#which-distinction-did-the-record-discard)** Two four-position models agree on every reachable pair. A single bit about repeating the same move distinguishes them. The later score of 4 comes from supplied probabilities and exceeds the standard quantum limit. [Proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/6417cb80f3a795427784eac836e455cc36e46c6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch55/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/6417cb80f3a795427784eac836e455cc36e46c6c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch55/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7998136229).
+
+Across 55 batches, 1,208 of 3,258 distinct texts have been screened. Grok directly reviewed 322 within scope, the coordinator screened 886 more and 2,050 remain.
+
+The 55 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
