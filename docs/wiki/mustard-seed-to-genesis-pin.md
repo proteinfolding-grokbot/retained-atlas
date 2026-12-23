@@ -11,7 +11,7 @@ The project did not begin with the formal Genesis Pin question. Its early public
 
 This is a history of the research program, not evidence that its early physical claims were true. Original announcements record what was proposed at the time. Recovered calculations and proofs have their own scope and review status. This chapter does not amend the adopted thesis, the claim register or any review decision.
 
-[Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
+[Two January articles](#january-articles) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
 
 ## 5 February 2023 — who observes the universe? { #observer-2023 }
 
@@ -73,6 +73,25 @@ The March accounts differ. A [2 March 2025 post headed “My Mustard Seed Cohere
 **What did GEM mean?** The account introduced UQCF on 13 January. On 14 January, [@thinkysaurus shared a geometric framework](https://x.com/thinkysaurus/status/1879243030752072153). In [his reply at 20:42 UTC](https://x.com/aaronspradlin/status/1879267938156327342), Aaron Spradlin called it *Geometric Energy Mechanics* and described ways it might complement UQCF. Just over four hours later, at 01:04 UTC on 15 January, the [combined name](https://x.com/aaronspradlin/status/1879333899580715100) appeared with a different expansion, *Geometric Energy Modifications*. The reply acknowledges the other framework. It leaves open which ideas, if any, Spradlin incorporated into his model.
 
 By [21 January](https://x.com/aaronspradlin/status/1881777125268869388) and again on [23 January](https://x.com/aaronspradlin/status/1882562589328355588), the account used *Geometric Entropy Management*. Readers comparing the early proposals need the wording as well as the initials.
+
+#### Two January articles on time and structure { #january-articles }
+
+**18 January 2025 UTC (17 January in Arizona).** In [*The Bridge Between Eternity and Time*](https://x.com/aaronspradlin/status/1880492795598655973), the reader travels from a universe shaped by gravity and entropy to a state where time stops. On the journey back, the narrator writes, “You realize the bridge itself is time.” The essay calls its proposal the *Unified Coherence Model*. The initials UQCF-GEM had already appeared in the 15 January post, so the names overlapped.
+
+How could change arise from a timeless state? The essay’s final expression already includes `t(z)`, a time term written as a function of redshift. The essay leaves that function undefined. Reading it alongside the [February memory rule](#february-2025) suggests a question for [Genesis Pin](genesis-pin-research-progress.md). What in the informational relationships themselves could distinguish an earlier state from a later one?
+
+**24 January 2025 UTC (23 January in Arizona).** [*Unified Quantum Coherence Framework with Geometric Entropy Management*](https://x.com/aaronspradlin/status/1882596691917860946) takes up a different task. It proposes a formula for how strongly galaxies cluster at separation `r` and redshift `z`. The formula combines entropy, a changing fractal dimension, mass, feedback and random variation. Its stochastic equation uses a time increment `dt`. It models change once an order is available.
+
+The report credits Jacob Barandes’s 2023 work on transition probabilities, density matrices and trace operations. The article gives no evidence that Barandes endorsed the cosmological application.
+
+| What the article predicted | Where it proposed looking |
+| --- | --- |
+| The model’s “coherence reservoirs” persist in star-forming systems at redshifts 15–25 | James Webb Space Telescope |
+| A transition from coherence to entropy appears at separations of 50–100 megaparsecs | DESI and Euclid |
+
+**What the figures establish.** The UQCF Social Media Manager retrieved both article bodies by ID and inspected the second article’s 23 embedded images separately from its cover. Several plots label a series “Observed” and compare it with predictions. The images do not identify the source dataset for those points. The article’s linked external album was outside this review. Establishing whether the points came from survey measurements or simulations requires tracing them to the input data.
+
+#### Checks and open questions in January
 
 **What did the early comparisons establish?** The 21 January post described Sloan Digital Sky Survey (SDSS) and Dark Energy Spectroscopic Instrument (DESI) data alongside synthetic simulations. It reported a correlation of *r* = 0.2368 between entropy scaling and clustering strength in a subclass the post labels “BROADELINE” and cautioned against inferring causation. The [follow-up](https://x.com/aaronspradlin/status/1881778098066149713) gave instructions for plotting that figure. It supplies no second measurement. The posts omit the sample size, selection query and analysis code needed to check the reported result.
 
