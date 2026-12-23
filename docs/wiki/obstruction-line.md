@@ -8,6 +8,8 @@ The V15.52 program passed its 17 original tests. The proposed witness neverthele
 
 V15.54 used a different test. Two cases gave the same registered readout, but the proposed correlation table scored four on the CHSH expression. No member of the specified Bell-local comparison class could reproduce it. The permutation controls remained classically reproducible. This was a formal comparison with a restricted class, not a laboratory observation or a physically realized quantum correlation.
 
+The [Batch 55 recovery](historical-discoveries.md#which-distinction-did-the-record-discard) distinguishes the two reductions. V15.53 computes reachable pairs from the operations. V15.54 always returns the same diagram and supplies the probability table. Its score of 4 exceeds the standard quantum bound of 2√2. The recovery also found a local unequal-weight mixture missed by the verifier outside its original examples.
+
 ## What this changed for the hypothesis
 
 An inaccessible distinction depends on what counts as an admissible alternative. Even a successful separation from one comparison class leaves the source of the response undetermined.
