@@ -34,6 +34,13 @@ def on_page_markdown(markdown, page, **kwargs):
                 missing.append(next(p for p in paragraphs if p.startswith(prefix)))
         if f'Across {latest} batches,' not in markdown:
             missing.append(next(p for p in paragraphs if p.startswith(f'Across {latest} batches,')))
+        # Code and data supplements have no inventory patch. Restore their
+        # reviewed paragraphs without changing the inventory cutoff.
+        for paragraph in paragraphs:
+            if paragraph.startswith('**[Batch ') and 'GROK_REVIEW.md' in paragraph:
+                number = int(paragraph.split()[1])
+                if number > latest and f'**[Batch {number} ·' not in markdown:
+                    missing.append(paragraph)
         if missing:
             anchor = '**[Batch 51 ·'
             before, found, tail = markdown.partition(anchor)
