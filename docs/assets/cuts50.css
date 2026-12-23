@@ -1,0 +1,77 @@
+#cuts50 {
+  --c50-ink: #f3f8fe;
+  --c50-soft: #c5d7e6;
+  --c50-green: #89e9d4;
+  --c50-violet: #e5bcff;
+  container-type: inline-size;
+  color: var(--c50-ink);
+  background: #102535;
+  border: 1px solid #40576b;
+  border-radius: 14px;
+  padding: clamp(12px, 2.6vw, 22px);
+  margin: 1.1rem 0 .8rem;
+  font-size: .78rem;
+  line-height: 1.46;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+#cuts50 [hidden] {display: none}
+#cuts50 p {margin: 0}
+#cuts50 strong {color: inherit}
+#cuts50 .c50-choices, #cuts50 .c50-cols {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  margin: .7rem 0;
+}
+#cuts50 .c50-cols {
+  gap: 4px;
+  grid-template-columns: repeat(7, minmax(0,1fr));
+  margin: .48rem 0 .65rem;
+}
+#cuts50 button {
+  font: inherit;
+  font-size: .72rem;
+  font-weight: 600;
+  line-height: 1.16;
+  color: inherit;
+  cursor: pointer;
+  min-height: 44px;
+  background: #1d384e;
+  border: 1px solid #839db5;
+  border-radius: 7px;
+  min-width: 0;
+  padding: .27rem .1rem;
+}
+#cuts50 button[aria-pressed=true] {color: #102535; background: var(--c50-green); border-color: var(--c50-green)}
+#cuts50 [data-cut][aria-pressed=true] {background: var(--c50-violet); border-color: var(--c50-violet)}
+#cuts50 button:hover {border-color: white}
+#cuts50 button:focus-visible {outline: 2px solid white; outline-offset: 2px}
+#cuts50 .c50-layout {display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr); align-items: center; gap: .9rem}
+#cuts50 .c50-figure {max-width: 440px; margin: auto; min-width: 0}
+#cuts50 .c50-readout {min-width: 0}
+#cuts50 svg {display: block; width: 100%; height: auto; background: #091c2a; border-radius: 10px}
+#cuts50 .c50-caption, #cuts50 .c50-note, #cuts50 .c50-cut {font-size: .7rem; color: var(--c50-soft)}
+#cuts50 .c50-cut strong {color: var(--c50-violet)}
+#cuts50 .c50-caption {margin-top: .38rem}
+#cuts50 .c50-metric {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem;
+  font-size: .71rem;
+  padding: .2rem 0;
+  border-top: 1px solid #456174;
+}
+#cuts50 .c50-metric strong {font-size: .86rem; color: var(--c50-green); flex-shrink: 0}
+#cuts50 .c50-metric [data-flow] {color: var(--c50-violet)}
+#cuts50 .c50-story {margin-top: .52rem}
+#cuts50 .c50-note {margin-top: .72rem; padding-top: .52rem; border-top: 1px solid #456174}
+#cuts50 [data-fallback] {margin-top: .5rem}
+@container (max-width: 555px) {
+  #cuts50 .c50-layout {grid-template-columns: minmax(0,1fr); gap: .62rem}
+  #cuts50 .c50-choices {grid-template-columns: repeat(2, minmax(0,1fr))}
+}
+@container (max-width: 235px) {
+  #cuts50 .c50-cols {grid-template-columns: repeat(4, minmax(0,1fr))}
+}
