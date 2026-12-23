@@ -4,13 +4,41 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 59 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**23 December 2026 · R28 archive reconciliation** · Grok has reviewed all 60 thematic batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 1,225 / 3,258 | 334 | 891 | 2,033 |
+| 1,232 / 3,258 | 339 | 893 | 2,026 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/2c772d41ae465282c6d672415b1ea078636fff70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 51](https://github.com/proteinfoldingengine/WetLabEngine/blob/314edfa20004e666a61a569e9135ebd90d1d7a6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## What did the WALLABY holdout withhold?
+
+A test can reserve new galaxies while still showing the calculation their measured velocities. To distinguish those two questions, we replayed the ten-galaxy Round 13A gas-only pilot and examined the separate 13Q.10 holdout report.
+
+**The pilot.** The archived 12D implementation uses the first observed velocity to set the amplitude. The 13A pilot also limits each increase to 65% of the gap between the observed velocity and a lower baseline. If the baseline already meets or exceeds the observation, the rule adds nothing. The correction therefore cannot make the same point's absolute error worse.
+
+We kept the first measurement for calibration and excluded it from scoring in rows two and three. Rows two and three differ only in whether the cap applies. Positive values mean the corrected curve reduced root mean square error relative to the baseline. Each galaxy has equal weight.
+
+| Pilot calculation | Points scored | Mean improvement | Better / tied / worse |
+|---|---:|---:|---:|
+| Archived rule | 232 | +6.557220 | 7 / 3 / 0 |
+| Later points with cap | 222 | +6.090389 | 7 / 3 / 0 |
+| Later points without cap | 222 | −74.062075 | 0 / 3 / 7 |
+| Later points, uncapped with baseline calibration | 222 | −19.740507 | 0 / 0 / 10 |
+| Later points, fill 65% of every positive measured shortfall | 222 | +7.024372 | 9 / 1 / 0 |
+
+The final row deliberately uses the observation. It beats the pilot without the proposed shape for the correction. This is a check on the score, not a physical predictor.
+
+The change shows how much the pilot score depends on the measured shortfall. Removing the cap changes the model. Rows two and three still use the first observation. Row four substitutes the baseline at that location.
+
+**The separate holdout.** The report lists ten different galaxies and 100 points. It reports ten improvements averaging 50.251108. Nine reported flat velocities fall below the measured values. Two of the three largest gains reduce the listed error by 65% to printed precision. This is consistent with the cap, but the summary cannot identify the exact historical calculation.
+
+**Catalog overlap.** Eight of the ten holdout identifiers also appear in a flat catalog stored under Round 10B. Four of those eight have different point counts. A matching identifier establishes neither identical radial data nor use in fitting. Folder names alone cannot establish chronology.
+
+The archive supports a distinction between new galaxies and hidden answers. To test independent prediction, reserve the later velocities for scoring alone, disclose any calibration point, and save each predicted curve before revealing the withheld measurements. These records leave a physical effect of coherence unverified.
+
+[Source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/314edfa20004e666a61a569e9135ebd90d1d7a6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch60/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/314edfa20004e666a61a569e9135ebd90d1d7a6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch60/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8002559576)
 
 ## Did the galaxy rotation curves predict unseen velocities?
 
@@ -1586,7 +1614,11 @@ Across 58 batches, 1,221 of 3,258 distinct texts have been screened. Grok direct
 
 Across 59 batches, 1,225 of 3,258 distinct texts have been screened. Grok directly reviewed 334 within scope, the coordinator screened 891 more and 2,033 remain.
 
-The 59 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
+**[Batch 60 · What did the WALLABY holdout withhold?](#what-did-the-wallaby-holdout-withhold)** Seven pilot galaxies improved with a cap based on measured velocities. Seven worsened when we removed it. The separate holdout names new galaxies but leaves prediction of hidden velocities unverified. [Source audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/314edfa20004e666a61a569e9135ebd90d1d7a6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch60/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/blob/314edfa20004e666a61a569e9135ebd90d1d7a6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch60/GROK_REVIEW.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8002559576).
+
+Across 60 batches, 1,232 of 3,258 distinct texts have been screened. Grok directly reviewed 339 within scope, the coordinator screened 893 more and 2,026 remain.
+
+The 60 batches preserve all source identities, exact source links, positive results, counterexamples and corrections. The original v16.23/v16.28 reviews were self-reviews; v16.39 had separate reviewers. Fresh grouped Grok verification is distinct from either. The 872 coordinator-screened historical records and original campaigns are not individually recertified. The replays for Batches 32–36 illustrate the new constructions. Earlier archived visuals retain their own source and scope. No original figure for the three Batch 05 proof groups has yet been identified in the frozen visual index.
 
 [Current coverage and review status](research-coverage.md#review-status-by-source-identity) · [Frozen baseline](https://github.com/proteinfoldingengine/WetLabEngine/blob/bbc2aae18bdf3824ede8cf1ad423a0b02cc4bf89/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/TRIAGE_3469.json) · [Original artifact explorer and 291 unique visual identities](research-coverage.md#explore-the-evidence) · [Research progress](genesis-pin-research-progress.md).
 
