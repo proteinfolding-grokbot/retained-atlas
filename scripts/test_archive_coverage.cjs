@@ -29,7 +29,7 @@ function blob(name) {
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
 const stages=[];
-for(let batch=30;batch<=45;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
+for(let batch=30;batch<=47;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -61,6 +61,12 @@ for(const name of stages){
     if(stateByRow.get(rows[0])==='unread')unreadByPriority[priority-1]++;
   }
   assert.deepEqual(unreadByPriority.map((_,i)=>delta.counts[i+1]),unreadByPriority,name+' priority totals');
+  if(name==='archive-batch45-review')assert.deepEqual(counts,{
+    review_supported:{groups:286,locations:288},
+    screened_historical:{groups:857,locations:864},
+    unread:{groups:2115,locations:2299},
+    alias_only:{groups:16,locations:18}
+  });
   if(name==='archive-batch44-review')assert.deepEqual(counts,{
     review_supported:{groups:281,locations:283},
     screened_historical:{groups:855,locations:862},
@@ -176,10 +182,20 @@ const feedbackDirect=new Set(feedbackVerdict.changes.map(([i])=>i));
 assert.deepEqual(feedback.changes.map(([i])=>i),feedbackRows);
 assert.deepEqual([...feedbackDirect],[1744,1841,1842,2709,3193]);
 for(const i of feedbackRows)assert.equal(stateByRow.get(i),feedbackDirect.has(i)?'review_supported':'screened_historical');
+const rows46=[1839, 1840, 2831, 3135];
+const direct46=new Set(patches['archive-batch46-review'].changes.map(([i])=>i));
+assert.deepEqual(patches['archive-batch46'].changes.map(([i])=>i),rows46);
+assert.deepEqual([...direct46],[1839]);
+for(const i of rows46)assert.equal(stateByRow.get(i),direct46.has(i)?'review_supported':'screened_historical');
+const rows47=[2937, 2938, 2992, 2995, 2996, 3000, 3137, 3146, 3175];
+const direct47=new Set(patches['archive-batch47-review'].changes.map(([i])=>i));
+assert.deepEqual(patches['archive-batch47'].changes.map(([i])=>i),rows47);
+assert.deepEqual([...direct47],[2937, 2996, 3137, 3175]);
+for(const i of rows47)assert.equal(stateByRow.get(i),direct47.has(i)?'review_supported':'screened_historical');
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,275+writerDirect.size+feedbackDirect.size);
-assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size);
-assert.deepEqual(counts.unread,{groups:2115,locations:2299});
+assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size);
+assert.deepEqual(counts.unread,{groups:2102,locations:2286});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -296,7 +312,7 @@ async function mount(snapshot, overrides={}) {
       assert.equal(count(),expected,folder+' '+kind);
     }
   }
-  for(const row of writerRows){
+  for(const row of [...writerRows,...feedbackRows,...rows46,...rows47]){
     const id=inventory.documents[row][2];
     for(const kind of ['direct','coordinator','unread']){
       choose(kind); search(id);
@@ -310,7 +326,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[row===3491?2852:row][1]);
@@ -395,6 +411,12 @@ async function mount(snapshot, overrides={}) {
   const overcredit=structuredClone(feedbackVerdict);
   overcredit.changes[0].splice(0,2,...feedback.changes.find(([i])=>i===2997).slice(0,2));
   await failsClosed(queue,{'archive-batch45-review':overcredit});
+  const provisional=structuredClone(patches['archive-batch47']);
+  provisional.base_blob=patches['archive-batch46-review'].screening_blob;
+  await failsClosed(queue,{'archive-batch47':provisional});
+  const misplaced=structuredClone(patches['archive-batch46-review']);
+  misplaced.changes[0]=[...patches['archive-batch47'].changes[0].slice(0,2),'screened_historical','review_supported'];
+  await failsClosed(queue,{'archive-batch46-review':misplaced});
   console.log('Archive coverage PASS: exact committed inventory; all review categories; alternate paths; pagination; manuscript count; missing/corrupt snapshot fallback.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
 
@@ -429,3 +451,6 @@ require('./test_records43.cjs');
 require('./test_phase44.cjs');
 
 require('./test_feedback45.cjs');
+
+require('./test_phase46.cjs');
+require('./test_drift47.cjs');

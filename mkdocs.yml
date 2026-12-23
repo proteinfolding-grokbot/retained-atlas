@@ -27,6 +27,8 @@ extra_css:
   - assets/records43.css
   - assets/phase44.css
   - assets/feedback45.css
+  - assets/drift47.css
+  - assets/phase46.css
   - assets/agent-discussion-excerpts-v2.css
 extra_javascript:
   - assets/embedded-links.js
@@ -44,6 +46,8 @@ extra_javascript:
   - assets/records43.js
   - assets/phase44.js
   - assets/feedback45.js
+  - assets/drift47.js
+  - assets/phase46.js
   - assets/atlas-visits.js
   - assets/agent-discussion.js
   - assets/agent-discussion-search-v2.js
