@@ -10,11 +10,11 @@ title: "Scientific Turning Points"
 
 **Evidence boundary.** These are scoped mathematics, source-reported calculations and counterexamples, not experimental findings or independent scientific acceptance. All claim classifications remain unchanged. Unsupported historical detail remains withheld; these newly written summaries cite inspected public research. [Adopted Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Machine-readable register](../scientific-turning-points.json).
 
-## A turning point in how the project tested its ideas { #desi-forecast }
+## Why the February 2025 DESI forecast was withdrawn { #desi-forecast }
 
-**28 February 2025.** Aaron Spradlin traces his [public DESI prediction](https://x.com/aaronspradlin/status/1895360878708707358) to the Theory of Integration. Before DESI announced its three-year results, he published a curve that readers could check. It rose with redshift. The central curves from three later combinations of DESI, cosmic microwave background and supernova data fell.
+**Withdrawn as supporting evidence on 22 December 2026.** Aaron Spradlin traces his [28 February 2025 forecast](https://x.com/aaronspradlin/status/1895360878708707358) to the Theory of Integration. He published it before DESI announced its three-year results. A check of the posted numbers showed that the field alone required more energy than the model allowed in total.
 
-[Compare the forecast with the joint fits](mustard-seed-to-genesis-pin.md#desi-2025) and see why the difference matters for the project’s study of AI and coherence. This historical milestone sits outside the numbered mathematical register.
+[Check the original numbers and the withdrawal](mustard-seed-to-genesis-pin.md#desi-2025). The forecast changed the question. Could readers reproduce the prediction from the equations before comparing it with observations? This entry remains outside the numbered mathematical register.
 
 ## Recovered historical turning points
 
