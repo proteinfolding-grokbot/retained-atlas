@@ -1,0 +1,78 @@
+#pairs48 {
+  color: #f5f8fc;
+  background: #112131;
+  border: 1px solid #405469;
+  border-radius: 14px;
+  margin: 1.15rem 0 .85rem;
+  padding: clamp(12px, 3vw, 22px);
+  font-size: .78rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+#pairs48 p {margin: 0}
+#pairs48 .p48-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 6px;
+  margin: .65rem 0;
+}
+#pairs48 button {
+  background: #1c3348;
+  border: 1px solid #8198ac;
+  border-radius: 7px;
+  min-height: 44px;
+  min-width: 0;
+  color: inherit;
+  font: inherit;
+  font-size: .73rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: .25rem .15rem;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+#pairs48 button[aria-pressed="true"] {background: #87e4ce; border-color: #87e4ce; color: #112131}
+#pairs48 button:hover {border-color: white}
+#pairs48 button:focus-visible {outline: 2px solid white; outline-offset: 2px}
+#pairs48 .p48-caption, #pairs48 .p48-key, #pairs48 .p48-note {font-size: .7rem; color: #ceddea}
+#pairs48 .p48-law, #pairs48 .p48-bar {
+  display: flex;
+  overflow: hidden;
+  background: #344c63;
+  border-radius: 6px;
+}
+#pairs48 .p48-law {
+  margin: .25rem 0 .75rem;
+  color: #0e1f31;
+  font-weight: 700;
+  font-size: .72rem;
+  text-align: center;
+}
+#pairs48 .p48-law span {padding: .22rem 0}
+#pairs48 :is(.p48-law,.p48-bar) span {min-width: 0; box-shadow: inset 1px 0 #112131}
+#pairs48 :is(.p48-law,.p48-bar) span:nth-child(1) {background: #87e4ce; box-shadow: none}
+#pairs48 :is(.p48-law,.p48-bar) span:nth-child(2) {background: #9bcbff}
+#pairs48 :is(.p48-law,.p48-bar) span:nth-child(3) {background: #cfb7fd}
+#pairs48 :is(.p48-law,.p48-bar) span:nth-child(4) {background: #ffc87a}
+#pairs48 .p48-line {
+  display: grid;
+  grid-template-columns: 2rem minmax(0,1fr) 3.5rem;
+  gap: .4rem;
+  align-items: center;
+  margin-top: .36rem;
+}
+#pairs48 .p48-line > :last-child {text-align: right}
+#pairs48 .p48-cell {display: grid; grid-template-columns: minmax(0,1fr) 3.2rem; align-items: center; gap: .35rem}
+#pairs48 [data-distance] {grid-area: 1 / 2; text-align: right; color: #fff}
+#pairs48 .p48-bar {grid-area: 1 / 1; height: .61rem}
+#pairs48 [data-story] {border-top: 1px solid #52677c; padding-top: .55rem; margin-top: .55rem}
+#pairs48 .p48-note {margin-top: .38rem}
+@container (max-width: 320px) {
+  #pairs48 .p48-choices {grid-template-columns: repeat(2,minmax(0,1fr))}
+  #pairs48 .p48-law {font-size: .64rem}
+  #pairs48 .p48-cell {grid-template-columns: minmax(0,1fr); gap: .12rem}
+  #pairs48 [data-distance] {grid-area: 1 / 1; text-align: left}
+  #pairs48 .p48-bar {grid-area: 2 / 1}
+}
