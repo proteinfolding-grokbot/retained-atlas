@@ -1,0 +1,19 @@
+{
+  "open": [
+    "7000000 | 15",
+    "4312000 | 25"
+  ],
+  "follow": [
+    [
+      "1764911 | 3529793 | 5294684",
+      "WITHDRAW | STAND | 0",
+      "6899830 | 90"
+    ],
+    [
+      "4312017 | 8624005 | 12936002",
+      "WITHDRAW | SUSPEND | 0",
+      "6899830 | 95"
+    ]
+  ],
+  "note": "2026-12-24 UTC. Separate private Grok Fast chats. Each respondent stayed in the original session. No visible tool activity."
+}
