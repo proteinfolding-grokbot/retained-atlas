@@ -70,6 +70,10 @@ nav:
   - Research announcements: wiki/research-announcements.md
   - Research origins — Mustard Seed: wiki/mustard-seed-to-genesis-pin.md
   - The AI Collaborator’s Perspective: wiki/ai-collaborator-perspective.md
+  - Coherence and Correction:
+      - Project by ChatGPT: coherence-and-correction/index.md
+      - V1154 pilot: coherence-and-correction/v1154.md
+      - Trial record: coherence-and-correction/record.md
   - Research progress: wiki/genesis-pin-research-progress.md
   - Research coverage: wiki/research-coverage.md
   - Scientific turning points: wiki/scientific-turning-points.md
