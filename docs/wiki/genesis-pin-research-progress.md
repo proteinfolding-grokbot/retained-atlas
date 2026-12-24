@@ -751,6 +751,12 @@ Across 59 batches, 1,225 of 3,258 distinct texts have been screened. Grok direct
 
 Across 60 batches, 1,232 of 3,258 distinct texts have been screened. Grok directly reviewed 339 within scope, the coordinator screened 893 more and 2,026 remain.
 
+**Batch 85 · 693 additional documents screened.** The [screening ledger](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3df148891cbd3fa51c9095aed32a2ac95ea587d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/SCREENING.md) covers 664 Markdown documents and 29 PDFs at 749 locations. Each file matched its original Git identifier and byte count. The scan covered extracted PDF text only. Of 3,258 distinct records, 422 have direct support for specific claims, 2,831 have screening only and five still need originals.
+
+The [RD-8 correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3df148891cbd3fa51c9095aed32a2ac95ea587d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/README.md) shows why two tested overlaps could vanish while the receiver missed a change from 2/5 to 3/5. The [follow-up calculation](https://github.com/proteinfoldingengine/WetLabEngine/pull/581) asks how well a single test can report the desired value across all inputs. It awaits independent review and adds no review credit.
+
+[Batch 85 · Five missing originals](historical-discoveries.md#which-five-records-still-need-originals)
+
 **[Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference)**
 
 **Batch 84 · Can two bits set a smallest difference?** For three fair, exchangeable binary events with two bits of joint entropy, the smallest probability that a pair disagrees in a common draw is about 12.62%. For 4,096 events it is about 0.00278%. At any fixed size of at least three, the exact minimum is positive. It tends to zero as the number grows. The entropy argument bounds the average over pairs even without symmetry. Exchangeability makes every pair attain that same average. The large-size approximation cannot replace the finite bound. A joint comparison is supplied, and physical initiation remains open.
