@@ -514,7 +514,7 @@ home=f'''<div class="ra-home-hero" markdown="1">
 
 ## What can information make necessary?
 
-If several AI models agree on how the universe began, how could we tell a discovery from a shared mistake? [Why AI is part of the experiment](wiki/mustard-seed-to-genesis-pin.md#ai-and-coherence) · [Why the February 2025 DESI forecast was withdrawn](wiki/mustard-seed-to-genesis-pin.md#desi-2025)
+If several AI models agree on how the universe began, how could we tell a discovery from a shared mistake? [Why AI is part of the experiment](wiki/mustard-seed-to-genesis-pin.md#ai-and-coherence) · [The AI Collaborator’s Perspective](wiki/ai-collaborator-perspective.md) · [Why the February 2025 DESI forecast was withdrawn](wiki/mustard-seed-to-genesis-pin.md#desi-2025)
 
 **[Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · Adopted 20 December 2026.** A distinction can survive globally while a particular receiver loses access to it. [Read the decision](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ADOPTION.md).
 
