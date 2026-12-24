@@ -10,7 +10,7 @@ title: "Historical discoveries and counterexamples"
 | ---: | ---: | ---: | ---: |
 | 1,405 / 3,258 | 394 | 1,011 | 1,853 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 76](https://github.com/proteinfoldingengine/WetLabEngine/blob/5afac8a64e4063af6539c7d0b66b0ebaf7202d0e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 76](https://github.com/proteinfoldingengine/WetLabEngine/blob/ef6ad8010882d69c4afb26d16eb46678a1ce9b39/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
 ## Does a shared record force transfer?
 
@@ -31,11 +31,31 @@ If 192 could take every exit available to 204, it could reach 260. That connecti
 
 In the full ten-row pattern, no two rows share two outputs. A state with two exits can accept only one input. A state with one exit can accept at most four. That gives an upper limit of four allowed pairs per state. Covering all 20 with five states forces one state for each output, up to renaming, when starting from scratch.
 
-Of the 34,825 relations in the full archive, 6,317 have no recorded event strictly between their endpoints. For each pattern we found five such pairs that cannot share a state with one another. This lower bound survives any single deletion in at least one pattern. The two bounds cannot simply be added.\n\n### How sensitive is the result?\n\nIn pattern II, permitting just one extra pair (210 to 282) lowers the minimum from five to four with the original recorded intermediates held fixed. This changes the permitted output table only. It does not recompute the causal order. Inputs 147 and 210 can then share one state with exits 282 and 332. Three of the four combinations were already allowed. The fourth is the single error. This example shows why an absent connection matters as much as an observed one.
+Of the 34,825 relations in the full archive, 6,317 have no recorded event strictly between their endpoints. For each pattern we found five such pairs that cannot share a state with one another. This lower bound survives any single deletion in at least one pattern. The two bounds cannot simply be added.
+
+### How sensitive is the result?
+
+In pattern II, permitting just one extra pair (210 to 282) lowers the minimum from five to four with the original recorded intermediates held fixed. This changes the permitted output table only. It does not recompute the causal order. Inputs 147 and 210 can then share one state with exits 282 and 332. Three of the four combinations were already allowed. The fourth is the single error. This example shows why an absent connection matters as much as an observed one.
 
 If every connection must pass through an intermediate state and every input at that state may use every available exit, the minimum is five states per pattern. Requiring exactly one state per input raises that minimum to ten. Even with all recorded middle events available for free, five more states are needed under the first rule. Allow direct connections and zero extra states suffice. The archive constrains which combinations are possible. It leaves open whether any transfer occurs.
 
 [Proof and sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/5afac8a64e4063af6539c7d0b66b0ebaf7202d0e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch76/README.md) · [Exact check](https://github.com/proteinfoldingengine/WetLabEngine/blob/5afac8a64e4063af6539c7d0b66b0ebaf7202d0e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch76/check76.py) · [Reuse test](https://github.com/proteinfoldingengine/WetLabEngine/blob/5afac8a64e4063af6539c7d0b66b0ebaf7202d0e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch76/reuse76.py) · [One-error test](https://github.com/proteinfoldingengine/WetLabEngine/blob/5afac8a64e4063af6539c7d0b66b0ebaf7202d0e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch76/error76.py) · [Review scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/5afac8a64e4063af6539c7d0b66b0ebaf7202d0e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch76/GROK_REVIEW.md) · [Grok on the bot thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8020809517)
+
+### When one extra connection stops being enough
+
+Keep the recorded middle events available for free. Every remaining connection needs an intermediate state. Any input using that state can take any of its exits. We counted how many originally forbidden connections would have to become permissible to save one state.
+
+| Endpoints compared | What permits a saving? |
+|---|---|
+| First pattern | No single extra connection works. |
+| Second pattern | Only 210 → 282 reduces five states to four. |
+| Both patterns with all cross comparisons | Only 192 → 332 reduces ten states to nine. |
+| Add row 208 | No single extra connection works. |
+| All 370 non-target events and the same ten targets | Exactly 13 extra connections are needed to reach nine states. |
+
+For the last row, 224 connections still need an intermediary. A count over 1,013 subsets of the outputs forces at least 13 new permissions. A construction using the two output pairs {286, 282} and {229, 282} and seven individual outputs achieves 13. This test changes only the table of permissions. Direct paths that need no intermediate state would remove the requirement entirely. The result does not show that a transfer occurred.
+
+[Derivation](https://github.com/proteinfoldingengine/WetLabEngine/blob/f43f967d0294d217e47008d24498a9dcfa773e90/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/silence_discrepancy/ARCHIVE.md) · [Exact replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/f43f967d0294d217e47008d24498a9dcfa773e90/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/silence_discrepancy/threshold.py) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8021515810)
 
 ## Three dimensions survive any single deletion
 
