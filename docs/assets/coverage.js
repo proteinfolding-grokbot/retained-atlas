@@ -133,7 +133,9 @@
   {"name":"archive-batch74","batch":74,"screen":[380,381,382,383,384,385,386,399,400,401,402,403,404,446,447,448,449,450,451,452,476,482,483,508,509,510,520,521,560,561,562,563],"base":"aec6e3035c626a5ad6299b809a3f5c85fff1347b"},
   {"name":"archive-batch74-review","batch":74,"promote":[482,483,508,509,510,520,521,560,561],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8019337579","screening":"b900b0a354fd172a38b2c839f31f92ca5b932842"},
   {"name":"archive-batch75","batch":75,"screen":[456,457,458,465,466,467,470,473,474,475,477,480,481,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499,500,501,502,503,504,505,533,564,565,566],"base":"2fa5b8569b3d589551daa86d7ceaaacc20e99c58"},
-  {"name":"archive-batch75-review","batch":75,"promote":[470,474,493,495,533,565],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8020059537","screening":"5a1ebdd200c50ab815d4fef5114871624ed57ea6"}
+  {"name":"archive-batch75-review","batch":75,"promote":[470,474,493,495,533,565],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8020059537","screening":"5a1ebdd200c50ab815d4fef5114871624ed57ea6"},
+  {"name":"archive-batch76","batch":76,"screen":[1338,1339,1340,1341,1342,1343,1344,1345,1346,1347,1348,1349,1350,1351,1352,1353,1354,1355,1374,1375,1376,1377,1378,2097,2098,2099,2100,2101,2102,2103,2104,2105,2106,2107,2108,2109,2110,2111,2112,2113,2114,2115,2116,2117,2118,2119],"base":"bb37b1c67f635f3a314b0692a79c8a2c49a6103a"},
+  {"name":"archive-batch76-review","batch":76,"promote":[1347,2097,2108,2111,2113,2114,2115,2116],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8020809517","screening":"5f1a86f51cf8c093ef1c2dfb91dc25ff1f5e526c"}
  ]
  // A decision belongs to a complete, pinned content group, including its duplicate paths.
  const duplicateRows={"446":[446,453],"275":[275,276],"3218":[3218,3222],"3219":[3219,3223],"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
