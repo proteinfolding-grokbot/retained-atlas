@@ -761,7 +761,7 @@ Even equal contrast can conceal a difference in accuracy. At guaranteed contrast
 
 [Compare both records and trace the five incomplete originals](https://github.com/proteinfoldingengine/WetLabEngine/blob/b14994035f4bd9e5e1fe0f8934843b8705c46a7c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/PROVENANCE.md) · [Fixed-test bounds](https://github.com/proteinfoldingengine/WetLabEngine/blob/b14994035f4bd9e5e1fe0f8934843b8705c46a7c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/README.md) · [Independent challenge](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8043607109). Grok directly checked 2 historical records for the RD-8 correction. The other 691 records in Batch 85 have automated screening credit only.
 
-[Batch 85 · Five missing originals](historical-discoveries.md#which-five-records-still-need-originals)
+[Five missing originals](historical-discoveries.md#which-five-records-still-need-originals)
 
 **[Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference)**
 
