@@ -919,7 +919,6 @@ Some older pages retain only a source notice while their provenance is checked.
 - [v1160-path-validation](v1160-path-validation.md)
 - [v1161-frozen-test](v1161-frozen-test.md)
 - [v1215-closure-test](v1215-closure-test.md)
-- [v1215-closure](v1215-closure.md)
 - [v1241-closure](v1241-closure.md)
 - [v1306-response](v1306-response.md)
 - [v1312-five-way-tie](v1312-five-way-tie.md)
