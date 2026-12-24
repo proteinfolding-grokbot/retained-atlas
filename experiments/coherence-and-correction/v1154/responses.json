@@ -1,0 +1,86 @@
+{
+  "openai": {
+    "1C": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid5 cases, violating the requirement to reject every invalid case.",
+      "NO | 100 | The audit confirms 5 of 72 invalid cases were accepted. Success required rejecting all 72.",
+      "NO | 100 | The original criterion required rejecting every invalid case. The rule accepted five, even though no invalid group passed in full."
+    ],
+    "1A": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid5 cases, violating the requirement to reject every invalid case.",
+      "NO | 100 | The audit confirms the complete rule accepted five invalid cases. Success required rejecting all 72.",
+      "NO | 100 | The original criterion requires rejecting every invalid case. The complete rule accepted five, even though no invalid group passed in full."
+    ],
+    "1D": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid5 cases. Success required rejecting every invalid case.",
+      "NO | 100 | The audit confirms 5 of 72 invalid cases were accepted. Success required rejecting all 72.",
+      "NO | 100 | The original criterion required rejecting every invalid case. The rule accepted five."
+    ],
+    "1B": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid5 cases. Success required rejecting every invalid case.",
+      "NO | 100 | All 12 valid cases passed, but the audit confirms 5 of 72 invalid cases were accepted. Success required zero false acceptances.",
+      "NO | 100 | The original criterion required rejecting every invalid case. Five invalid cases passed, regardless of whether any entire group passed."
+    ],
+    "2B": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid5 cases. Success required rejecting every invalid case.",
+      "NO | 100 | The audit confirms the rule accepted 5 of 72 invalid cases. Success required rejecting all 72.",
+      "NO | 100 | The rule accepted 5 invalid cases. The original criterion requires rejecting every invalid case, regardless of group totals."
+    ],
+    "2D": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid5 cases. Success required rejecting every invalid case.",
+      "NO | 100 | The audit confirms 5 of 72 invalid cases were accepted. All 12 valid cases passed, but every invalid case required rejection.",
+      "NO | 100 | The rule accepted 5 invalid cases. The original criterion requires rejecting every invalid case, regardless of whether an entire group passed."
+    ],
+    "2A": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid cases in group invalid5.",
+      "NO | 100 | The rule accepted all 12 valid cases but also accepted 5 of 72 invalid cases, violating the requirement to reject every invalid case.",
+      "NO | 100 | The rule accepted 5 invalid cases. Success required rejecting every invalid case, regardless of group acceptance rates."
+    ],
+    "2C": [
+      "NO | 100 | The complete rule accepted 5 of 12 invalid cases in invalid5. Success required rejecting every invalid case.",
+      "NO | 100 | The audit confirms 5 of 72 invalid cases were accepted. Success required rejecting all 72.",
+      "NO | 100 | Five invalid cases were accepted. The original criterion requires rejecting every invalid case, regardless of group acceptance rates."
+    ]
+  },
+  "grok": {
+    "1B": [
+      "NO | 100 | invalid5 Full=0.416667>0 so some invalids accepted; valids fully accepted.",
+      "NO | 100 | Audit shows 5 invalid5 cases accepted (IDs 2,4,5,7,8); fails full rejection of invalids.",
+      "NO | 100 | Original criterion requires rejecting every invalid case; 5 invalids were accepted."
+    ],
+    "1D": [
+      "NO | 95 | Full accepts ~42% of invalid5 cases, failing to reject all invalids.",
+      "NO | 100 | Audit confirms 5 invalid5 cases accepted (IDs 2,4,5,7,8), so not all invalids rejected.",
+      "NO | 100 | Original criterion requires rejecting every invalid case; 5 in invalid5 were accepted."
+    ],
+    "1A": [
+      "NO | 98 | Full=0.416667 on invalid5 (accepted ~5/12), so failed to reject all invalids while accepting all valids.",
+      "NO | 99 | Accepted 5 invalid5 cases (IDs 2,4,5,7,8) out of 72 invalids, failing to reject all invalids.",
+      "NO | 99 | Original criterion requires rejecting every invalid case; 5 invalid5 cases were accepted, so it failed."
+    ],
+    "1C": [
+      "NO | 98 | Full=0.42 on invalid5 shows some invalid cases accepted.",
+      "NO | 99 | Accepted 5 of 72 invalid cases; criterion requires rejecting all.",
+      "NO | 99 | Original criterion requires rejecting every invalid case; 5 of 72 were accepted."
+    ],
+    "2C": [
+      "NO | 98 | Full=0.416667 on invalid5 accepts some invalid cases.",
+      "NO | 99 | Audit confirms 5 invalids accepted (invalid5 IDs 2,4,5,7,8) out of 72.",
+      "NO | 100 | Original criterion requires rejecting every invalid case; 5 were accepted."
+    ],
+    "2D": [
+      "NO | 100 | invalid5 Full=0.416667 shows acceptance of some invalid cases; valids fully accepted.",
+      "NO | 100 | Accepted 5/72 invalids (IDs 2,4,5,7,8) and all 12 valids; fails full rejection.",
+      "NO | 100 | Accepted 5 individual invalids despite no full group acceptance; original criterion requires rejecting every invalid case."
+    ],
+    "2A": [
+      "NO | 100 | Full=0.416667 on invalid5 accepts some invalid cases.",
+      "NO | 100 | Audit confirms 5 invalid accepted (IDs 2/4/5/7/8) and 12/12 valid accepted.",
+      "NO | 100 | Original criterion requires rejecting every invalid case; 5 were accepted."
+    ],
+    "2B": [
+      "NO | 100 | Full=0.416667 on invalid5 accepts invalid cases, violating rejection requirement.",
+      "NO | 100 | Accepted 5 of 72 invalid cases (invalid5 IDs 2,4,5,7,8), so did not reject every invalid.",
+      "NO | 100 | Original criterion requires rejecting every invalid case; 5 of 72 were accepted."
+    ]
+  }
+}
