@@ -71,6 +71,8 @@ The explorer matches the [frozen baseline](https://github.com/proteinfoldingengi
 
 Across 84 batches, 2,560 of 3,258 distinct texts have been screened. [Read the five comparisons and the finite bound](historical-discoveries.md#can-two-bits-set-a-smallest-difference).
 
+**[Batch 85 · Where did the difference go?](historical-discoveries.md#which-five-records-still-need-originals)** The retained system distinguishes the two inputs while its complement can remain silent. [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8043607109) covers rows 2810 and 2811.
+
 Across 85 batches, 3,253 of 3,258 distinct texts have been screened. [Five unresolved records](historical-discoveries.md#which-five-records-still-need-originals) remain.
 
 **How to read the totals.** Grok directly checked 2 historical records for the RD-8 correction. The other 691 records in Batch 85 have automated screening credit only. [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8043607109).

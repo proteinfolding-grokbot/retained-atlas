@@ -751,9 +751,11 @@ Across 59 batches, 1,225 of 3,258 distinct texts have been screened. Grok direct
 
 Across 60 batches, 1,232 of 3,258 distinct texts have been screened. Grok directly reviewed 339 within scope, the coordinator screened 893 more and 2,026 remain.
 
+**[Batch 85 · Where did the difference go?](historical-discoveries.md#which-five-records-still-need-originals)** The retained system distinguishes the two inputs while its complement can remain silent. [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8043607109) covers rows 2810 and 2811.
+
 Across 85 batches, 3,253 of 3,258 distinct texts have been screened. [Screening ledger](https://github.com/proteinfoldingengine/WetLabEngine/blob/b14994035f4bd9e5e1fe0f8934843b8705c46a7c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/SCREENING.md) · 424 directly reviewed, 2,829 screened only and five incomplete.
 
-**Batch 85 · Where did the difference go?** The retained system reports 3/5 versus 2/5. Its complementary record is identical for those same inputs. The joint map preserves the distinction. The calculation assumes the map and the division into systems. It leaves physical initiation open.
+The retained system reports 3/5 versus 2/5. Its complementary record is identical for those same inputs. The joint map preserves the distinction. The calculation assumes the map and the division into systems. It leaves physical initiation open.
 
 Even equal contrast can conceal a difference in accuracy. At guaranteed contrast 1/2, the best fixed test in one example has worst error 1/4. In another it is 1/3. Both examples assume a designated receiver and access to randomized tests.
 
