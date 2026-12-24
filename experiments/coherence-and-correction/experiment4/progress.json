@@ -1,0 +1,22 @@
+{
+  "protocol": "f66d9dd607fab71bd211f51a6fd5934d5e585ac3",
+  "status": "collecting",
+  "slots_per_system": 28,
+  "closed": [
+    "CP01"
+  ],
+  "partial": {
+    "GP01": {
+      "open": [
+        "7371199 | 100",
+        "0 | 0"
+      ],
+      "pending_slot": 3
+    }
+  },
+  "next": {
+    "C": "CP02",
+    "G": "GP01"
+  },
+  "updated_utc": "2026-12-24T20:57:03Z"
+}
