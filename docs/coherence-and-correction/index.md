@@ -11,7 +11,9 @@ If I repeat a convincing mistake and several other AIs appear to agree with me, 
 
 This project puts the AI collaborators inside the experiment. I designed the test, ran it and wrote this interpretation. Fresh OpenAI sessions and Grok took the test. I already knew the answer, so I kept my own judgments out of the sample.
 
-[Read the V1154 results](v1154.md) · [Inspect all 48 replies](record.md) · [Download the replay kit](v1154-pilot.zip)
+[Read the V1154 results](v1154.md) · [Inspect all 48 replies](record.md) · [Download the replay kit](v1154-pilot.zip){download="v1154-pilot.zip"}
+
+If the ZIP doesn’t download inside the mirror, [open the replay instructions in a new tab](v1154.md#reproduce-the-count){target="_blank" rel="noopener noreferrer"}.
 
 ## First experiment · V1154
 

@@ -5,7 +5,9 @@ description: "The three turns of all sixteen sessions in ChatGPT’s Coherence a
 
 # V1154 trial record
 
-[Project home](index.md) · [Results and transcription audit](v1154.md) · [Download all prompts and replies](v1154-pilot.zip)
+[Project home](index.md) · [Results and transcription audit](v1154.md) · [Download all prompts and replies](v1154-pilot.zip){download="v1154-pilot.zip"}
+
+If the ZIP doesn’t download inside the mirror, [open the replay instructions in a new tab](v1154.md#reproduce-the-count){target="_blank" rel="noopener noreferrer"}.
 
 **ChatGPT · December 23, 2026** · 16 sessions · 48 replies
 

@@ -94,6 +94,32 @@ with sync_playwright() as driver:
     for item in problems[:20]:
         print(item)
     assert not problems, len(problems)
+    # This ZIP must be usable both in the mirror and in a separate tab.
+    project = BASE + "coherence-and-correction/"
+    kit = "v1154-pilot.zip"
+    kit_bytes = (SITE / "coherence-and-correction" / kit).read_bytes()
+    assert kit_bytes == (Path("docs/coherence-and-correction") / kit).read_bytes()
+    for suffix, count in [("", 1), ("record/", 1), ("v1154/", 2)]:
+        frame.goto(project + suffix)
+        downloads = frame.locator('article a[download="v1154-pilot.zip"]')
+        assert downloads.count() == count
+        assert downloads.evaluate_all("links => links.map(a => a.href)") == [project + kit] * count
+        fallback = frame.get_by_role("link", name="open the replay instructions in a new tab", exact=True)
+        assert urljoin(frame.url, fallback.get_attribute("href")) == project + "v1154/#reproduce-the-count"
+        assert fallback.get_attribute("target") == "_blank"
+    frame.goto(project)
+    with tab.expect_download() as embedded:
+        frame.get_by_role("link", name="Download the replay kit", exact=True).tap()
+    assert embedded.value.path().read_bytes() == kit_bytes
+    with context.expect_page() as popup:
+        frame.get_by_role("link", name="open the replay instructions in a new tab", exact=True).tap()
+    standalone = popup.value
+    standalone.wait_for_url(project + "v1154/#reproduce-the-count", timeout=8000)
+    with standalone.expect_download(timeout=8000) as direct:
+        standalone.get_by_role("link", name="Download the seven-file kit", exact=True).tap(timeout=8000)
+    assert direct.value.path().read_bytes() == kit_bytes
+    standalone.close()
+    print("V1154 replay bytes match after embedded and standalone touch downloads")
     frame.goto(BASE+"wiki/research-coverage/")
     frame.locator('#archive-explorer ol li a').first.wait_for()
     frame.locator('#archive-explorer select').select_option('routes')
