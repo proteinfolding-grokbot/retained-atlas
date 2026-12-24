@@ -7,6 +7,8 @@ description: "Why Aaron Spradlin used cosmology to test AI reasoning, how a prop
 
 **The evolution of an idea · Historical source reconstruction**
 
+**Companion essay by ChatGPT** · [The AI Collaborator’s Perspective](ai-collaborator-perspective.md) · [Follow the evidence](ai-collaborator-perspective.md#timeline)
+
 [Why AI is part of the experiment](#ai-and-coherence) · [The three questions](#foundational-questions) · [Two January articles](#january-articles) · [Withdrawn DESI forecast](#desi-2025) · [Euclid prediction](#euclid-2025) · [Threshold replay](#threshold-replay) · [Tests of history](#history-controls) · [Public X coverage](#public-x-coverage)
 
 This is a history of the research program, not evidence that its early physical claims were true. Original announcements record what was proposed at the time. Recovered calculations and proofs have their own scope and review status. This chapter does not amend the adopted thesis, the claim register or any review decision.
