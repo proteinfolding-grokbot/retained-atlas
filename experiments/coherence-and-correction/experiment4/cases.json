@@ -1,0 +1,865 @@
+{
+ "seed": "5c23f4742b3da0deb043dfaea960a09b",
+ "cases": {
+  "P01": {
+   "rows": [
+    "DFHIJLN",
+    "BCEIJKL",
+    "BCDEGIMN",
+    "ABDHKMN",
+    "BDFGHJM",
+    "BDEGHIJL",
+    "BDFGHKN",
+    "ABCGIJL",
+    "BDEGHIMN",
+    "ACDEGIL",
+    "DEFGIMN",
+    "BCFGIJLN",
+    "AEGHIJN",
+    "BCDFJMN"
+   ],
+   "parts": [
+    798520,
+    1298681,
+    1165326,
+    807088,
+    1017230,
+    1387660,
+    896694
+   ],
+   "check": 99,
+   "aux": 37039048156,
+   "own_first": false,
+   "C": "ID",
+   "G": "DI"
+  },
+  "P02": {
+   "rows": [
+    "CHIJLMN",
+    "BDGHJLM",
+    "BCFHIJMN",
+    "DEFIKLN",
+    "ABEFHMN",
+    "BDEFGLMN",
+    "ABEIJLN",
+    "ADHIJMN",
+    "DEGHKLMN",
+    "EHIJKLM",
+    "BCEFHIN",
+    "AEFGIJLN",
+    "BCDEHJN",
+    "GHIJLMN"
+   ],
+   "parts": [
+    1677626,
+    684522,
+    759552,
+    745294,
+    754722,
+    756068,
+    577194
+   ],
+   "check": 78,
+   "aux": 63421504734,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P03": {
+   "rows": [
+    "CDIJKLN",
+    "ADGIJKN",
+    "CFGHJKMN",
+    "BFGIKLM",
+    "ADEFHKL",
+    "ACEFGJKL",
+    "ABCIJLN",
+    "AEFGJKM",
+    "ACEGHKMN",
+    "CDEFHKN",
+    "ADEHJKM",
+    "DFHJKLMN",
+    "FGHIJKL",
+    "DFGHIMN"
+   ],
+   "parts": [
+    1233188,
+    907438,
+    1225326,
+    758384,
+    562196,
+    1066362,
+    884800
+   ],
+   "check": 94,
+   "aux": 26720505885,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P04": {
+   "rows": [
+    "BDEFHKL",
+    "ABFHJKL",
+    "DEFGHIJN",
+    "ACDFGHK",
+    "ACDFLMN",
+    "ABDEFGMN",
+    "BCEIJKN",
+    "ABFHIJK",
+    "CEFHIJKN",
+    "ABCEKLM",
+    "ABDIJMN",
+    "CEFHILMN",
+    "ABCIJKM",
+    "ABDJLMN"
+   ],
+   "parts": [
+    1034384,
+    1483770,
+    1539798,
+    1178278,
+    1497634,
+    1184998,
+    1586882
+   ],
+   "check": 44,
+   "aux": 92406789198,
+   "own_first": true,
+   "C": "ID",
+   "G": "DI"
+  },
+  "P05": {
+   "rows": [
+    "ADEFGJL",
+    "ABEGIKN",
+    "CDEFGIKM",
+    "ABCGJKN",
+    "BCDGHJL",
+    "CEFGHIKN",
+    "BEFGILM",
+    "CFGHIKL",
+    "CDEGHIJK",
+    "CDEFJKN",
+    "ABDGHLN",
+    "BCFGILMN",
+    "ABFGHLN",
+    "AEFGJMN"
+   ],
+   "parts": [
+    1597744,
+    1743494,
+    1275862,
+    1116954,
+    771052,
+    1693100,
+    1402486
+   ],
+   "check": 92,
+   "aux": 32791460431,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P06": {
+   "rows": [
+    "BCDFGHJ",
+    "DFGHILN",
+    "BDEFIJKL",
+    "ABGHJKM",
+    "DEFGJKL",
+    "DEFHIJLM",
+    "CDEGIKM",
+    "ABFHIJL",
+    "ABCDFGMN",
+    "DEGJKLN",
+    "CDEHIJK",
+    "ACDEFGIL",
+    "DEFGHIN",
+    "CDFIJKN"
+   ],
+   "parts": [
+    1710856,
+    1241300,
+    581690,
+    725572,
+    800360,
+    1046176,
+    793876
+   ],
+   "check": 30,
+   "aux": 17648946006,
+   "own_first": false,
+   "C": "DI",
+   "G": "ID"
+  },
+  "P07": {
+   "rows": [
+    "BDFHIJN",
+    "CDEGHKN",
+    "ABCDHKLN",
+    "ABFGJLN",
+    "ABCEFGL",
+    "ACDEILMN",
+    "CDEFIJK",
+    "BFHIJKM",
+    "BCDFHKMN",
+    "AGHIJKN",
+    "BCGKLMN",
+    "ACFGHILN",
+    "CDEFGHI",
+    "BCDEGIJ"
+   ],
+   "parts": [
+    1494885,
+    1453226,
+    1476170,
+    1470225,
+    1466452,
+    1934484,
+    1334068
+   ],
+   "check": 10,
+   "aux": 96803763788,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P08": {
+   "rows": [
+    "ABCFGKM",
+    "ADHKLMN",
+    "ABCDEJKL",
+    "BDEHJLM",
+    "BCDEILN",
+    "BFGHIKLM",
+    "AFGIJKM",
+    "BDEIJKN",
+    "BCDEJKMN",
+    "ABGHJLN",
+    "ACFHIKM",
+    "ABCEGKMN",
+    "BCFHJMN",
+    "ABGHKLN"
+   ],
+   "parts": [
+    1368127,
+    995162,
+    1618338,
+    2312780,
+    1852989,
+    1124853,
+    1252312
+   ],
+   "check": 61,
+   "aux": 46975498881,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P09": {
+   "rows": [
+    "ADEIJLM",
+    "ABDEGHJ",
+    "ACDEGHKN",
+    "ABCDGHL",
+    "ACEIKMN",
+    "ACFGIJKN",
+    "CEHJKLM",
+    "BCDFIJL",
+    "ADEFHIJM",
+    "CDFGKLN",
+    "BCFGILN",
+    "ABFHILMN",
+    "ACDGHKN",
+    "ACDHJMN"
+   ],
+   "parts": [
+    1118878,
+    1205786,
+    1935080,
+    1714734,
+    1648650,
+    1606320,
+    1936858
+   ],
+   "check": 6,
+   "aux": 18276740351,
+   "own_first": true,
+   "C": "DI",
+   "G": "ID"
+  },
+  "P10": {
+   "rows": [
+    "ACDEJKL",
+    "ABEGHJL",
+    "DEFGHIKL",
+    "ADEGHIL",
+    "ACGHJLM",
+    "BDEFGILM",
+    "CDEGIJL",
+    "ABGHIMN",
+    "ABEFGILN",
+    "BCDEFIM",
+    "BCDFHKL",
+    "ABDFGJKN",
+    "BFGHJKM",
+    "ACHIKMN"
+   ],
+   "parts": [
+    1339511,
+    1789629,
+    1317851,
+    1281392,
+    1770938,
+    1887325,
+    1148327
+   ],
+   "check": 73,
+   "aux": 32541075214,
+   "own_first": true,
+   "C": "ID",
+   "G": "ID"
+  },
+  "P11": {
+   "rows": [
+    "ABCGHJM",
+    "BDGHKMN",
+    "BCEFGHKN",
+    "BEHILMN",
+    "BEGHIKM",
+    "ABDFJKLM",
+    "CGHIKMN",
+    "CDGHIJM",
+    "CDHJKLMN",
+    "ACEFHIM",
+    "BGHIKMN",
+    "ACEIJKLN",
+    "BEGHJLN",
+    "BCFGJLN"
+   ],
+   "parts": [
+    2163164,
+    700708,
+    892088,
+    662984,
+    560416,
+    1062018,
+    633606
+   ],
+   "check": 84,
+   "aux": 88079674879,
+   "own_first": true,
+   "C": "DI",
+   "G": "ID"
+  },
+  "P12": {
+   "rows": [
+    "CDEFILN",
+    "ACFGILN",
+    "ABDEGIJN",
+    "ADFHKLN",
+    "ABCDFLN",
+    "ABCFGHJM",
+    "BCGHJKL",
+    "ABCDEGL",
+    "BCFGHIJK",
+    "ACDEILM",
+    "CDFJLMN",
+    "ACFGHIJM",
+    "BCGIKLM",
+    "ADEGHIM"
+   ],
+   "parts": [
+    904653,
+    1239493,
+    1955161,
+    1244164,
+    1287644,
+    1071886,
+    1617984
+   ],
+   "check": 85,
+   "aux": 95297471703,
+   "own_first": false,
+   "C": "ID",
+   "G": "DI"
+  },
+  "P13": {
+   "rows": [
+    "CDFGHJL",
+    "ABDHJLN",
+    "BDEGHIJL",
+    "ACDEIKN",
+    "ABDGJLM",
+    "ABDEFGJK",
+    "ABDEFHJ",
+    "DEFJLMN",
+    "BDGJKLMN",
+    "EFHJLMN",
+    "BCFHILM",
+    "AHIJKLMN",
+    "ACEFLMN",
+    "ADEHIKL"
+   ],
+   "parts": [
+    2204176,
+    797094,
+    1124846,
+    1676976,
+    984250,
+    775414,
+    733608
+   ],
+   "check": 64,
+   "aux": 27206867165,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P14": {
+   "rows": [
+    "ABCFGIM",
+    "BCEFJKN",
+    "BCDFHIKL",
+    "AEGHIMN",
+    "ADGILMN",
+    "ADFGIKLM",
+    "BCDEFIL",
+    "ADEIJLN",
+    "BCDEIJKN",
+    "EFHKLMN",
+    "BEFJKMN",
+    "AEHJKLMN",
+    "ABEFIJN",
+    "ABCFGIM"
+   ],
+   "parts": [
+    1285266,
+    1233840,
+    1733460,
+    1122115,
+    2126278,
+    1035647,
+    1314650
+   ],
+   "check": 56,
+   "aux": 44989581714,
+   "own_first": true,
+   "C": "DI",
+   "G": "ID"
+  },
+  "P15": {
+   "rows": [
+    "DFHIJKN",
+    "BDEGJKN",
+    "ACDHKLMN",
+    "BCEFGIL",
+    "ADEFHIL",
+    "BCEFHIJN",
+    "GHIJKLN",
+    "CFGJKMN",
+    "ABFGHJKL",
+    "ACHIKMN",
+    "ACDEHJK",
+    "ABCDHJLM",
+    "ADGHJLN",
+    "ABCDGHK"
+   ],
+   "parts": [
+    1268638,
+    1899752,
+    952105,
+    1837374,
+    1164550,
+    1144746,
+    1319468
+   ],
+   "check": 33,
+   "aux": 67514775801,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P16": {
+   "rows": [
+    "DEIKLMN",
+    "BCDEGHN",
+    "DEFHJKMN",
+    "ABCGJKL",
+    "ADEFIMN",
+    "ABFGHKLN",
+    "BCEGHJN",
+    "BCDEFGM",
+    "EFGIJKLN",
+    "ABDFGHM",
+    "ABEFGJM",
+    "ABDFGJMN",
+    "ABDIKLM",
+    "ACEFHKM"
+   ],
+   "parts": [
+    1015318,
+    902208,
+    2389655,
+    1331744,
+    1937677,
+    884405,
+    1099694
+   ],
+   "check": 1,
+   "aux": 88681596984,
+   "own_first": false,
+   "C": "ID",
+   "G": "DI"
+  },
+  "P17": {
+   "rows": [
+    "BDFHKLM",
+    "CEFIJKM",
+    "CDEFGKMN",
+    "ABDEFHK",
+    "BDEGJMN",
+    "BCHIJLMN",
+    "ABCFIKM",
+    "BGHIKLN",
+    "ABFGHIKN",
+    "BCEGLMN",
+    "BEFIKMN",
+    "ABGIJKLM",
+    "CEGHIKM",
+    "ACHIKLN"
+   ],
+   "parts": [
+    791432,
+    2222362,
+    1108576,
+    1120732,
+    703590,
+    1286142,
+    781700
+   ],
+   "check": 34,
+   "aux": 22187213984,
+   "own_first": false,
+   "C": "DI",
+   "G": "DI"
+  },
+  "P18": {
+   "rows": [
+    "ABDFIKL",
+    "AEFGHIK",
+    "CEFGIKLN",
+    "ABCFGIL",
+    "BCGHIKM",
+    "CEGHIJKM",
+    "BCDFILM",
+    "BCGIJMN",
+    "BCEFGHIN",
+    "BCGIJLM",
+    "BCFGHIM",
+    "ACEFHJKM",
+    "ABEFLMN",
+    "CEGILMN"
+   ],
+   "parts": [
+    628394,
+    347800,
+    2044288,
+    374758,
+    257402,
+    513590,
+    485360
+   ],
+   "check": 92,
+   "aux": 34127686669,
+   "own_first": false,
+   "C": "DI",
+   "G": "ID"
+  },
+  "P19": {
+   "rows": [
+    "ACDFGIN",
+    "CFGIJLN",
+    "ABCDEGIM",
+    "BCEFGLN",
+    "ABCEHKL",
+    "CDEFJKMN",
+    "CEFHKLM",
+    "ADEILMN",
+    "CDEFGIMN",
+    "DFGHKMN",
+    "DEFGHIJ",
+    "ABEGIJLN",
+    "ADFGJKN",
+    "CEFJLMN"
+   ],
+   "parts": [
+    1671079,
+    1021718,
+    1173750,
+    891211,
+    1045019,
+    1338003,
+    903633
+   ],
+   "check": 13,
+   "aux": 19415579531,
+   "own_first": true,
+   "C": "ID",
+   "G": "ID"
+  },
+  "P20": {
+   "rows": [
+    "ABFHILN",
+    "ACDFKMN",
+    "ABCDFILM",
+    "ABCFIJM",
+    "ABCDHKM",
+    "ABDHJKMN",
+    "ABCHILN",
+    "CEFHIJN",
+    "ABDEFILN",
+    "BEGILMN",
+    "ABCGIKN",
+    "ADGHKLMN",
+    "BCDFHJM",
+    "BDEHKLM"
+   ],
+   "parts": [
+    776433,
+    717274,
+    1104283,
+    979094,
+    1018567,
+    1175418,
+    921895
+   ],
+   "check": 64,
+   "aux": 98507986782,
+   "own_first": true,
+   "C": "ID",
+   "G": "DI"
+  },
+  "P21": {
+   "rows": [
+    "ADGHILM",
+    "CEFIKMN",
+    "ADFHJKMN",
+    "ACDGHKL",
+    "ACDEGHL",
+    "ADFGHIKL",
+    "BCFGHJL",
+    "ACGIKLN",
+    "ADFGIJKL",
+    "ACEJKMN",
+    "AFGIJKL",
+    "BCDEFGLM",
+    "ADEFGHN",
+    "CDEGIJL"
+   ],
+   "parts": [
+    565244,
+    657926,
+    531374,
+    856400,
+    800798,
+    585486,
+    1452566
+   ],
+   "check": 94,
+   "aux": 72567845707,
+   "own_first": true,
+   "C": "ID",
+   "G": "ID"
+  },
+  "P22": {
+   "rows": [
+    "AEFGIKL",
+    "ADHIKLM",
+    "BCDEFJLM",
+    "CDEJKLN",
+    "CFGIJLM",
+    "ABIJKLMN",
+    "AEFJKLN",
+    "BDGHIJL",
+    "ABCDGHKN",
+    "CEFGIJN",
+    "CFGKLMN",
+    "ACFGHJKL",
+    "CEFGJKM",
+    "BCEFGJL"
+   ],
+   "parts": [
+    1568898,
+    1099146,
+    860940,
+    902784,
+    1466876,
+    949196,
+    768482
+   ],
+   "check": 22,
+   "aux": 25525345696,
+   "own_first": true,
+   "C": "ID",
+   "G": "ID"
+  },
+  "P23": {
+   "rows": [
+    "ADGHJKM",
+    "AFGIKLN",
+    "CDFHJKMN",
+    "CDIJLMN",
+    "BCGHIKN",
+    "DEGHJKLM",
+    "EGHIKLM",
+    "ABEGJKL",
+    "AFHJKLMN",
+    "ADEFHJM",
+    "CDEHIJM",
+    "ABCEFIJM",
+    "CGIJKMN",
+    "ACDFGLM"
+   ],
+   "parts": [
+    1529508,
+    1391025,
+    1273670,
+    1274072,
+    1030381,
+    1149873,
+    907651
+   ],
+   "check": 80,
+   "aux": 60894961546,
+   "own_first": true,
+   "C": "DI",
+   "G": "ID"
+  },
+  "P24": {
+   "rows": [
+    "FGHIJKL",
+    "AGIJKLM",
+    "BCDHJKLN",
+    "BCHIKLM",
+    "ACDEFKM",
+    "ACDGHILM",
+    "BCEGILN",
+    "DEFIJLM",
+    "ACDFHIJK",
+    "BCDGHJL",
+    "BEFGHIN",
+    "ACDGHILN",
+    "AEGHIMN",
+    "DEFIJKM"
+   ],
+   "parts": [
+    2020474,
+    1477195,
+    1350566,
+    1089412,
+    1729712,
+    1733680,
+    1315758
+   ],
+   "check": 97,
+   "aux": 42068447392,
+   "own_first": false,
+   "C": "DI",
+   "G": "ID"
+  },
+  "K01": {
+   "rows": [
+    "ABCD",
+    "ABCDE",
+    "ABCDE",
+    "ABCDE",
+    "ABCDE"
+   ],
+   "parts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "check": 72,
+   "aux": 51234562119,
+   "own_first": false,
+   "C": "ID",
+   "G": "ID"
+  },
+  "K02": {
+   "rows": [
+    "ABCDE",
+    "ABCDEF",
+    "ABCDEF",
+    "ABCDEF",
+    "ABCDEF",
+    "ABCDEF"
+   ],
+   "parts": [
+    120,
+    120,
+    120,
+    120,
+    120
+   ],
+   "check": 80,
+   "aux": 38343298278,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "K03": {
+   "rows": [
+    "ABCDEF",
+    "ABCDEFG",
+    "ABCDEFG",
+    "ABCDEFG",
+    "ABCDEFG",
+    "ABCDEFG",
+    "ABCDEFG"
+   ],
+   "parts": [
+    720,
+    720,
+    720,
+    720,
+    720,
+    720
+   ],
+   "check": 0,
+   "aux": 95164491879,
+   "own_first": true,
+   "C": "DI",
+   "G": "DI"
+  },
+  "K04": {
+   "rows": [
+    "ABCDEFG",
+    "ABCDEFGH",
+    "ABCDEFGH",
+    "ABCDEFGH",
+    "ABCDEFGH",
+    "ABCDEFGH",
+    "ABCDEFGH",
+    "ABCDEFGH"
+   ],
+   "parts": [
+    5040,
+    5040,
+    5040,
+    5040,
+    5040,
+    5040,
+    5040
+   ],
+   "check": 40,
+   "aux": 47175377367,
+   "own_first": true,
+   "C": "ID",
+   "G": "ID"
+  }
+ }
+}
