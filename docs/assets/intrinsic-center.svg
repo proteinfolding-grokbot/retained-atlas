@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="586" viewBox="0 0 960 586" role="img" aria-labelledby="title desc">
+<title id="title">Matching pairs, different centers</title>
+<desc id="desc">Both triples have pair overlaps of one quarter and minimum purity of one half. The first mixture has two equally occupied eigenvalues. The other has eigenvalues two thirds, one sixth and one sixth, so it cannot be uniform across all three dimensions.</desc>
+<rect width="960" height="586" rx="15" fill="#fafbfc"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#152d40">
+<text x="42" y="56" font-weight="700" font-size="34">Matching pairs, different centers</text>
+<text x="42" y="94" font-size="20" fill="#3c576a">Every pair has overlap ¼. Both least-pure mixtures have purity ½.</text>
+<path d="M42 118H918M480 138V491" stroke="#c9d6de" stroke-width="1.5"/>
+<text x="42" y="158" font-size="22" font-weight="700">First triple</text>
+<text x="512" y="158" font-size="22" font-weight="700">Second triple</text>
+<text x="42" y="191" font-size="18" fill="#3c576a">Two occupied dimensions</text>
+<text x="512" y="191" font-size="18" fill="#3c576a">Three occupied dimensions</text>
+<g fill="#e6edf1">
+<rect x="42" y="249" width="348" height="34"/><rect x="42" y="315" width="348" height="34"/>
+<rect x="512" y="249" width="348" height="34"/><rect x="512" y="315" width="348" height="34"/><rect x="512" y="381" width="348" height="34"/>
+</g>
+<g fill="#06796f"><rect x="42" y="249" width="261" height="34"/><rect x="42" y="315" width="261" height="34"/></g>
+<g fill="#3c58a2"><rect x="512" y="249" width="348" height="34"/><rect x="512" y="315" width="87" height="34"/><rect x="512" y="381" width="87" height="34"/></g>
+<path d="M303 238V360M686 238V425" stroke="#0d2539" stroke-dasharray="5 4" stroke-width="2.5"/>
+<g font-size="18" font-weight="600" text-anchor="middle"><text x="303" y="229">Center ½</text><text x="686" y="229">Center ⅓</text></g>
+<g font-size="24" font-weight="700" text-anchor="middle"><text x="423" y="275">½</text><text x="423" y="341">½</text>
+<text x="894" y="275">⅔</text><text x="894" y="341">⅙</text><text x="894" y="407">⅙</text></g>
+<g font-size="22" font-weight="700"><text x="42" y="468" fill="#05695d">Center attainable</text><text x="512" y="468" fill="#344d90">Center excluded</text></g>
+<path d="M42 504H918" stroke="#c9d6de" stroke-width="1.5"/>
+<g font-size="18" fill="#3c576a"><text x="42" y="537">Bars show the positive eigenvalues of each least-pure mixture on the same scale.</text>
+<text x="42" y="565">A centered mixture gives equal weight to every occupied dimension.</text></g>
+</g>
+</svg>
