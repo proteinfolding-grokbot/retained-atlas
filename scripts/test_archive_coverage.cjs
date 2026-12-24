@@ -37,6 +37,7 @@ stages.push('archive-batch72','archive-batch72-review');
 stages.push('archive-batch73','archive-batch73-review');
 stages.push('archive-batch74','archive-batch74-review');
 stages.push('archive-batch75','archive-batch75-review');
+stages.push('archive-batch76','archive-batch76-review');
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -256,6 +257,8 @@ assert.deepEqual(patches['archive-batch73'].changes.map(c=>c[0]),[387,388,405,40
 assert.deepEqual(patches['archive-batch74'].changes.map(c=>c[0]),[380,381,382,383,384,385,386,399,400,401,402,403,404,446,447,448,449,450,451,452,476,482,483,508,509,510,520,521,560,561,562,563]);assert.deepEqual(patches['archive-batch74-review'].changes.map(c=>c[0]),[482,483,508,509,510,520,521,560,561]);
 assert.deepEqual(patches["archive-batch75"].changes.map(c=>c[0]),[456,457,458,465,466,467,470,473,474,475,477,480,481,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499,500,501,502,503,504,505,533,564,565,566]);
 assert.deepEqual(patches["archive-batch75-review"].changes.map(c=>c[0]),[470,474,493,495,533,565]);
+assert.deepEqual(patches["archive-batch76"].changes.map(c=>c[0]),[1338,1339,1340,1341,1342,1343,1344,1345,1346,1347,1348,1349,1350,1351,1352,1353,1354,1355,1374,1375,1376,1377,1378,2097,2098,2099,2100,2101,2102,2103,2104,2105,2106,2107,2108,2109,2110,2111,2112,2113,2114,2115,2116,2117,2118,2119]);
+assert.deepEqual(patches["archive-batch76-review"].changes.map(c=>c[0]),[1347,2097,2108,2111,2113,2114,2115,2116]);
 const rows61=[268,584,585,586,587,588,589,590,591,592,593,594];
 assert.deepEqual(patches["archive-batch61"].changes.map(([i])=>i),rows61);
 assert.deepEqual(patches["archive-batch61-review"].changes.map(([i])=>i),[268,584,585,586,587,588,589,590,591,592,593,594]);
@@ -291,12 +294,12 @@ assert.deepEqual([...direct51],[3241,3242,3243,3244,3245,3246,3247]);
 for(const row of rows51){
   assert.equal(stateByRow.get(row),direct51.has(row)?'review_supported':'screened_historical');
 }
-assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9+6);
-assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24+33);
+assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9+6+8);
+assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24+33+38);
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6);
-assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23+33);
-assert.deepEqual(counts.unread,{groups:1899,locations:2075});
+assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6+8);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23+33+38);
+assert.deepEqual(counts.unread,{groups:1853,locations:2029});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -437,7 +440,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes,...patches["archive-batch50"].changes,...patches["archive-batch51"].changes,...patches["archive-batch52"].changes,...patches["archive-batch53"].changes,...patches["archive-batch54"].changes,...patches["archive-batch55"].changes,...patches["archive-batch56"].changes,...patches["archive-batch57"].changes,...patches["archive-batch58"].changes,...patches["archive-batch59"].changes,...patches["archive-batch60"].changes,...patches["archive-batch61"].changes,...patches["archive-batch70"].changes,...patches["archive-batch71"].changes,...patches["archive-batch72"].changes,...patches["archive-batch73"].changes,...patches["archive-batch74"].changes,...patches["archive-batch75"].changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes,...patches["archive-batch50"].changes,...patches["archive-batch51"].changes,...patches["archive-batch52"].changes,...patches["archive-batch53"].changes,...patches["archive-batch54"].changes,...patches["archive-batch55"].changes,...patches["archive-batch56"].changes,...patches["archive-batch57"].changes,...patches["archive-batch58"].changes,...patches["archive-batch59"].changes,...patches["archive-batch60"].changes,...patches["archive-batch61"].changes,...patches["archive-batch70"].changes,...patches["archive-batch71"].changes,...patches["archive-batch72"].changes,...patches["archive-batch73"].changes,...patches["archive-batch74"].changes,...patches["archive-batch75"].changes,...patches["archive-batch76"].changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[groupRows[row]?.[0] ?? row][1]);
