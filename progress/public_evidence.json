@@ -7,8 +7,8 @@
   },
   "current_working_manuscript": {
     "adopted_reference_count": 189,
-    "blob": "8c17d1ea57859968b875eb25d6b0be9fb2e25fa0",
-    "commit": "61c94900517d4b50da8611f0c3e648b7d60ab022",
+    "blob": "0836bbe56c40ed26b865271488bc8918bdb39e6f",
+    "commit": "b2e14dffaea68515fbc5556c1defc64c343662d6",
     "evidence_commit": "36e59326177bf8c44250d16f628fb1dd56adf545",
     "latest_archive_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/61c94900517d4b50da8611f0c3e648b7d60ab022/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch82/GROK_REVIEW.md",
     "latest_code_supplement_receipt": "https://github.com/proteinfoldingengine/WetLabEngine/blob/441f0b6fa68b00cfb8edc5c43d4a3a4a4706908a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch81/MIXED_REVIEW.md",
@@ -17,11 +17,11 @@
     "latest_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8019523379",
     "latest_review_integrated_science_commit": "980ff9c824cddd41bb4aefbf94aec5e387411e92",
     "references": 278,
-    "review_scope": "Individual reviews through \u00a75.6.80 and \u00a74.35.3. Reviews cover frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately. References 261 and 278 have separately reviewed companions in \u00a7\u00a75.6.63.1 and 5.6.80.1. The latter review also covers the fixed-table follow-up to Batch 76. The additional \u00a75.6.80.2 review reproduces the weighted Gram tolerance packet and fixed directional upper-cap control. \u00a75.6.80.3 independently reproduced the quantitative calibrated-response floor, with the reviewer control qualified in the evidence receipt. \u00a75.6.80.4 is independently reproduced and conditionally supported: the first full null is independent of all actual ray comparisons, exact weighted Gram, signed target and second full null in the complex model including singular rows. \u00a75.6.80.5 independently reproduced and conditionally supported: a relative anchor rank defect suffices for the calibrated floor; full-null assumption is weakened mathematically. \u00a75.6.80.6 independently reproduced and conditionally supported a strict relative-rank-loss configuration in the calibrated domain, with coordinator controls. \u00a75.6.80.7 independently reproduced and conditionally supported the sharp fixed-spectator response floor, with exact coordinator controls and the relaxed-PSD claim qualified. \u00a75.6.80.5.1 classifies anchor completions, closes the small-\u03b2 question and includes two exact counterexamples. Independent review applies to the frozen packet. \u00a75.6.80.1.1 resolves the minimum signed error for silence at exact Gram, including complex phases, the equality case and the full-rank limit. Review covers the frozen proof and draft. \u00a75.6.80.8 independently reproduced and conditionally supported removal of only the second full null; exact sharp floor 9/28 and two attainable positive prior responses in the fixed-spectator rank-loss stratum.",
+    "review_scope": "Individual reviews through \u00a75.6.80 and \u00a74.35.3. Reviews cover frozen mathematical packets, not the full working paper or later editorial text. Archive reviews tracked separately. References 261 and 278 have separately reviewed companions in \u00a7\u00a75.6.63.1 and 5.6.80.1. The latter review also covers the fixed-table follow-up to Batch 76. The additional \u00a75.6.80.2 review reproduces the weighted Gram tolerance packet and fixed directional upper-cap control. \u00a75.6.80.3 independently reproduced the quantitative calibrated-response floor, with the reviewer control qualified in the evidence receipt. \u00a75.6.80.4 is independently reproduced and conditionally supported: the first full null is independent of all actual ray comparisons, exact weighted Gram, signed target and second full null in the complex model including singular rows. \u00a75.6.80.5 independently reproduced and conditionally supported: a relative anchor rank defect suffices for the calibrated floor; full-null assumption is weakened mathematically. \u00a75.6.80.6 independently reproduced and conditionally supported a strict relative-rank-loss configuration in the calibrated domain, with coordinator controls. \u00a75.6.80.7 independently reproduced and conditionally supported the sharp fixed-spectator response floor, with exact coordinator controls and the relaxed-PSD claim qualified. \u00a75.6.80.5.1 classifies anchor completions, closes the small-\u03b2 question and includes two exact counterexamples. Independent review applies to the frozen packet. \u00a75.6.80.1.1 resolves the minimum signed error for silence at exact Gram, including complex phases, the equality case and the full-rank limit. Review covers the frozen proof and draft. \u00a75.6.80.8 independently reproduced and conditionally supported removal of only the second full null; exact sharp floor 9/28 and two attainable positive prior responses in the fixed-spectator rank-loss stratum. \u00a75.6.80.5.2 establishes a sharp projection bound at partial rank loss and conditional two-overlap forcing.",
     "reviewed_through": 278,
     "revision": 28,
-    "status": "Working copy with 278 references. In the supplied six-slot model, silence with relative rank loss and exact logical Gram costs at least 1.42807938820939\u2026% relative signed matrix error. Five independent rows attain the minimum. Six can approach it. Removing the second full null lowers the fixed-spectator calibrated rank-loss floor from 41/126 to 9/28 while both prior response minima remain positive. Physical initiation remains open. The adopted edition ends at 189.",
-    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/61c94900517d4b50da8611f0c3e648b7d60ab022/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
+    "status": "Working copy with 278 references. In the supplied six-slot model, silence with relative rank loss and exact logical Gram costs at least 1.42807938820939\u2026% relative signed matrix error. Five independent rows attain the minimum. Six can approach it. Removing the second full null lowers the fixed-spectator calibrated rank-loss floor from 41/126 to 9/28 while both prior response minima remain positive. Two overlaps can force rank loss under four matrix constraints while all fifteen magnitudes can leave the response order undecided. Physical initiation remains open. The adopted edition ends at 189.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/b2e14dffaea68515fbc5556c1defc64c343662d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md",
     "latest_archive_integrated_manuscript": {
       "commit": "61c94900517d4b50da8611f0c3e648b7d60ab022",
       "blob": "8c17d1ea57859968b875eb25d6b0be9fb2e25fa0",
@@ -33,8 +33,8 @@
     "archive_status_update": "https://github.com/proteinfoldingengine/WetLabEngine/blob/61c94900517d4b50da8611f0c3e648b7d60ab022/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch82/review-status.json",
     "reviewed_packet_commit": "36e59326177bf8c44250d16f628fb1dd56adf545",
     "reviewed_manuscript_commit": "acb1dc1a23ee9fd087af66926750be00a1aaa78d",
-    "latest_companion_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8036192643",
-    "latest_companion_section": "5.6.80.8",
+    "latest_companion_review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8036840456",
+    "latest_companion_section": "5.6.80.5.2",
     "reviewed_companions": [
       {
         "section": "5.6.80.1",
@@ -111,6 +111,14 @@
         "evidence": "b9f94c1aa1709b9db5e751546fe1de8a240a5f82",
         "receipt": "759d058f1167bf05693a7c6df47f656e1446438f",
         "reviewed_manuscript": "e3b233a0ef52961f374b3df10d530d83cc819e38"
+      },
+      {
+        "section": "5.6.80.5.2",
+        "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8036840456",
+        "manuscript": "b2e14dffaea68515fbc5556c1defc64c343662d6",
+        "evidence": "4b6e25e2d0716f830ff6521c6c781411be78f519",
+        "receipt": "20d1a8959421506d3dbeab2316ac8dffd622b6e0",
+        "reviewed_manuscript": "71b7bb47e57add2c547a312600e9baded4c6dfdb"
       }
     ]
   },
