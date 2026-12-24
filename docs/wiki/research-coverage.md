@@ -69,6 +69,8 @@ The explorer matches the [frozen baseline](https://github.com/proteinfoldingengi
 | Alias of already path-matched content; no review inferred | 16 | 18 |
 | **Total** | **3,274** | **3,469** |
 
+Across 84 batches, 2,560 of 3,258 distinct texts have been screened. [Read the five comparisons and the finite bound](historical-discoveries.md#can-two-bits-set-a-smallest-difference).
+
 **How to read the totals.** Batch 84 screened 500 distinct texts automatically. Grok checked five historical claims directly. The other 495 received screening credit only. Two failed exports remain unresolved. The ledger records matching lines for follow-up. A keyword hit does not validate a claim.
 
 The 16 alias groups are outside the 3,258-content scientific screening denominator. A path match, alias or artifact link is not proof of a scientific claim. Unread content is not represented as verified research.
