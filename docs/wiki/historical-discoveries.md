@@ -4,13 +4,21 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**24 December 2026 · R28 archive reconciliation** · Grok has reviewed Batches 1–85 within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**24 December 2026 · R28 archive reconciliation** · Grok has reviewed Batches 1–86 within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 3,253 / 3,258 | 424 | 2,829 | 5 |
+| 3,253 / 3,258 | 427 | 2,826 | 5 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 85](https://github.com/proteinfoldingengine/WetLabEngine/blob/b14994035f4bd9e5e1fe0f8934843b8705c46a7c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 86](https://github.com/proteinfoldingengine/WetLabEngine/blob/d98574fa57ca5afcc894abe5ce2829c1e1b6d95b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Must the same vertex gain?
+
+On a chain with one unit each at the root, middle and tip, remove the tip and the middle gains one. Keep only the root and the root gains two. Both choices preserve the total. No single vertex registers a gain in both cases.
+
+For nonnegative amounts on a finite rooted tree with at least one edge, each removed amount goes to its nearest surviving ancestor. Across all proper prunings, the smallest possible maximum gain is the smallest leaf amount. A zero leaf permits silence. Signed differences can also cancel. With a positive guarantee, detecting every proper pruning using individual gains requires monitoring all internal vertices. This assumes the pruning happens and the amounts are accessible. Allowing no change restores silence.
+
+[Proof and 52,065 checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/d98574fa57ca5afcc894abe5ce2829c1e1b6d95b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch86/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8044253367) · [Ten flagged passages](https://github.com/proteinfoldingengine/WetLabEngine/blob/d98574fa57ca5afcc894abe5ce2829c1e1b6d95b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch86/FLAGS.md). Batch 86 revisited 338 previously screened documents. Direct review credit is confined to rows 2772, 2773, 2781.
 
 ## Which five records still need originals?
 
