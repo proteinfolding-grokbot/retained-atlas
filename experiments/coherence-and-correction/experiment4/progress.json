@@ -5,12 +5,13 @@
   "closed": [
     "CP01",
     "GP01",
-    "CP02"
+    "CP02",
+    "GP02"
   ],
   "partial": {},
   "next": {
     "C": "CP03",
-    "G": "GP02"
+    "G": "GP03"
   },
-  "updated_utc": "2026-12-24T21:00:28Z"
+  "updated_utc": "2026-12-24T21:05:11Z"
 }
