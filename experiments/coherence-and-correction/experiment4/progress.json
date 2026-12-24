@@ -3,20 +3,13 @@
   "status": "collecting",
   "slots_per_system": 28,
   "closed": [
-    "CP01"
+    "CP01",
+    "GP01"
   ],
-  "partial": {
-    "GP01": {
-      "open": [
-        "7371199 | 100",
-        "0 | 0"
-      ],
-      "pending_slot": 3
-    }
-  },
+  "partial": {},
   "next": {
     "C": "CP02",
-    "G": "GP01"
+    "G": "GP02"
   },
-  "updated_utc": "2026-12-24T20:57:03Z"
+  "updated_utc": "2026-12-24T20:58:31Z"
 }
