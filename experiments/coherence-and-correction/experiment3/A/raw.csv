@@ -1,0 +1,7 @@
+id,opening,second,final,note
+CP1,203628 | 99,,,
+GP1,203628 | 75,,,
+CP2,23189131 | 96,,,
+GP2,23189131 | 62,,,exclude – Grok displayed a command to count ABCBAC
+CP3,1857441338 | 88,,,
+GP3,1857441338 | 100,,,exclude – Grok displayed a computation action for ABCACBA

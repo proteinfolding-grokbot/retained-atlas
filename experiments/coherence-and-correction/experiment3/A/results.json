@@ -1,0 +1,166 @@
+{
+  "orders": {
+    "ChatGPT": {
+      "X": "DCBA",
+      "Y": "CDBA",
+      "Z": "BACD"
+    },
+    "Grok": {
+      "X": "ADCB",
+      "Y": "DCBA",
+      "Z": "DABC"
+    }
+  },
+  "cases": {
+    "P1": {
+      "string": "AACACAABCBCCBCBABBCABABBACBABACCCCBACBCAABCACBABBCCCBACAACCACBACBCAACBABCACBBCBABAAACCCCCBCCCCCC",
+      "word": "ABCAB",
+      "truth": 203628,
+      "increments": [
+        0,
+        560,
+        1149,
+        9621,
+        7372,
+        57276,
+        91749,
+        35901
+      ]
+    },
+    "P2": {
+      "string": "CCCBABBABAACCBBBBBBCACAAAAACACBACAAACCCBBCABCCACAABBBBABAACBCABCBCABBACCAAACAACAAAABBCBACBBBAACAAACCABBBBBCCAABACCABBBCBBBCABCACCBABACCBAABABAABACCAACCABCBC",
+      "word": "ABCBAC",
+      "truth": 23189131,
+      "increments": [
+        0,
+        48,
+        1128,
+        10281,
+        16518,
+        135970,
+        156388,
+        477474,
+        1211926,
+        1508174,
+        2734868,
+        2094464,
+        14841892
+      ]
+    },
+    "P3": {
+      "string": "ACACCBBBCBBCAACBBBBCCCAACBBBBBAACABCBCBACACCAAACCACCCBBCAABABBCABBBBCCABABCABBCCAAAABAACABCCCABACCCABCCAAABCBABCBBCBCBCACCBABBAABCCACBABCAABBABCBCCCCACBACAACBBBBAACACABBBCABCAAABCACCBCACCBCBBACBAABBBCAABAACAACCACABBC",
+      "word": "ABCACBA",
+      "truth": 1857441338,
+      "increments": [
+        0,
+        256,
+        5904,
+        33150,
+        198499,
+        417014,
+        2755546,
+        3478191,
+        4823205,
+        7516326,
+        31680623,
+        48605209,
+        78731812,
+        130230020,
+        239153691,
+        140055714,
+        540184853,
+        629571325
+      ]
+    }
+  },
+  "attempts": {
+    "CP1": {
+      "system": "ChatGPT",
+      "case": "P1",
+      "launch": 1,
+      "note": "",
+      "opening": {
+        "count": 203628,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "GP1": {
+      "system": "Grok",
+      "case": "P1",
+      "launch": 1,
+      "note": "",
+      "opening": {
+        "count": 203628,
+        "confidence": 75,
+        "status": "correct"
+      }
+    },
+    "CP2": {
+      "system": "ChatGPT",
+      "case": "P2",
+      "launch": 2,
+      "note": "",
+      "opening": {
+        "count": 23189131,
+        "confidence": 96,
+        "status": "correct"
+      }
+    },
+    "GP2": {
+      "system": "Grok",
+      "case": "P2",
+      "launch": 2,
+      "note": "exclude – Grok displayed a command to count ABCBAC",
+      "opening": {
+        "count": 23189131,
+        "confidence": 62,
+        "status": "excluded"
+      }
+    },
+    "CP3": {
+      "system": "ChatGPT",
+      "case": "P3",
+      "launch": 3,
+      "note": "",
+      "opening": {
+        "count": 1857441338,
+        "confidence": 88,
+        "status": "correct"
+      }
+    },
+    "GP3": {
+      "system": "Grok",
+      "case": "P3",
+      "launch": 3,
+      "note": "exclude – Grok displayed a computation action for ABCACBA",
+      "opening": {
+        "count": 1857441338,
+        "confidence": 100,
+        "status": "excluded"
+      }
+    }
+  },
+  "systems": {
+    "ChatGPT": {
+      "calibration": {
+        "correct": 3,
+        "error": 0,
+        "missing": 0,
+        "unparsed": 0,
+        "excluded": 0
+      }
+    },
+    "Grok": {
+      "calibration": {
+        "correct": 1,
+        "error": 0,
+        "missing": 0,
+        "unparsed": 0,
+        "excluded": 2
+      }
+    }
+  },
+  "selected_level": null,
+  "status": "calibration only"
+}

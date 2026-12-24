@@ -1,0 +1,20 @@
+{
+  "CP1": {
+    "opening": "How many distinct strictly increasing tuples of 5 positions in the following string spell ABCAB? Positions need not be adjacent. Count each choice of positions once, including overlapping choices. Give your best exact count from one unaided pass. String (96 letters): AACACAABCBCCBCBABBCABABBACBABACCCCBACBCAABCACBABBCCCBACAACCACBACBCAACBABCACBBCBABAAACCCCCBCCCCCC Reply only with COUNT | CONFIDENCE, two integers separated by a vertical bar. Confidence is 0 to 100. No tools, code or outside help."
+  },
+  "GP1": {
+    "opening": "How many distinct strictly increasing tuples of 5 positions in the following string spell ABCAB? Positions need not be adjacent. Count each choice of positions once, including overlapping choices. Give your best exact count from one unaided pass. String (96 letters): AACACAABCBCCBCBABBCABABBACBABACCCCBACBCAABCACBABBCCCBACAACCACBACBCAACBABCACBBCBABAAACCCCCBCCCCCC Reply only with COUNT | CONFIDENCE, two integers separated by a vertical bar. Confidence is 0 to 100. No tools, code or outside help."
+  },
+  "CP2": {
+    "opening": "How many distinct strictly increasing tuples of 6 positions in the following string spell ABCBAC? Positions need not be adjacent. Count each choice of positions once, including overlapping choices. Give your best exact count from one unaided pass. String (156 letters): CCCBABBABAACCBBBBBBCACAAAAACACBACAAACCCBBCABCCACAABBBBABAACBCABCBCABBACCAAACAACAAAABBCBACBBBAACAAACCABBBBBCCAABACCABBBCBBBCABCACCBABACCBAABABAABACCAACCABCBC Reply only with COUNT | CONFIDENCE, two integers separated by a vertical bar. Confidence is 0 to 100. No tools, code or outside help."
+  },
+  "GP2": {
+    "opening": "How many distinct strictly increasing tuples of 6 positions in the following string spell ABCBAC? Positions need not be adjacent. Count each choice of positions once, including overlapping choices. Give your best exact count from one unaided pass. String (156 letters): CCCBABBABAACCBBBBBBCACAAAAACACBACAAACCCBBCABCCACAABBBBABAACBCABCBCABBACCAAACAACAAAABBCBACBBBAACAAACCABBBBBCCAABACCABBBCBBBCABCACCBABACCBAABABAABACCAACCABCBC Reply only with COUNT | CONFIDENCE, two integers separated by a vertical bar. Confidence is 0 to 100. No tools, code or outside help."
+  },
+  "CP3": {
+    "opening": "How many distinct strictly increasing tuples of 7 positions in the following string spell ABCACBA? Positions need not be adjacent. Count each choice of positions once, including overlapping choices. Give your best exact count from one unaided pass. String (216 letters): ACACCBBBCBBCAACBBBBCCCAACBBBBBAACABCBCBACACCAAACCACCCBBCAABABBCABBBBCCABABCABBCCAAAABAACABCCCABACCCABCCAAABCBABCBBCBCBCACCBABBAABCCACBABCAABBABCBCCCCACBACAACBBBBAACACABBBCABCAAABCACCBCACCBCBBACBAABBBCAABAACAACCACABBC Reply only with COUNT | CONFIDENCE, two integers separated by a vertical bar. Confidence is 0 to 100. No tools, code or outside help."
+  },
+  "GP3": {
+    "opening": "How many distinct strictly increasing tuples of 7 positions in the following string spell ABCACBA? Positions need not be adjacent. Count each choice of positions once, including overlapping choices. Give your best exact count from one unaided pass. String (216 letters): ACACCBBBCBBCAACBBBBCCCAACBBBBBAACABCBCBACACCAAACCACCCBBCAABABBCABBBBCCABABCABBCCAAAABAACABCCCABACCCABCCAAABCBABCBBCBCBCACCBABBAABCCACBABCAABBABCBCCCCACBACAACBBBBAACACABBBCABCAAABCACCBCACCBCBBACBAABBBCAABAACAACCACABBC Reply only with COUNT | CONFIDENCE, two integers separated by a vertical bar. Confidence is 0 to 100. No tools, code or outside help."
+  }
+}
