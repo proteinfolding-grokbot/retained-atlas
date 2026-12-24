@@ -129,10 +129,12 @@
   {"name":"archive-batch72","batch":72,"screen":[17,19,20,21,22,23,24,25,26,27,32,33],"base":"6135484cb8df9a0191529f71b9b6e823497f9b01"},
   {"name":"archive-batch72-review","batch":72,"promote":[17,26,27,32,33],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8017861144","screening":"b24f47b0fbb8e4039e4ae52fe0a214c4233fdfb1"},
   {"name":"archive-batch73","batch":73,"screen":[387,388,405,406,407,408,409,410,411,412,413,414,415,468,469,538,539,540,541,542,543,548,549,550],"base":"b1cbe9f731a2a674a5af7e065a56f6dbb60bfd58"},
-  {"name":"archive-batch73-review","batch":73,"promote":[387,388,414,415,538,539,540,541,542,543],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8018371992","screening":"c136501bab5535b07cba765db32d6c1bf1f6e236"}
+  {"name":"archive-batch73-review","batch":73,"promote":[387,388,414,415,538,539,540,541,542,543],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8018371992","screening":"c136501bab5535b07cba765db32d6c1bf1f6e236"},
+  {"name":"archive-batch74","batch":74,"screen":[380,381,382,383,384,385,386,399,400,401,402,403,404,446,447,448,449,450,451,452,476,482,483,508,509,510,520,521,560,561,562,563],"base":"aec6e3035c626a5ad6299b809a3f5c85fff1347b"},
+  {"name":"archive-batch74-review","batch":74,"promote":[482,483,508,509,510,520,521,560,561],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8019337579","screening":"b900b0a354fd172a38b2c839f31f92ca5b932842"}
  ]
  // A decision belongs to a complete, pinned content group, including its duplicate paths.
- const duplicateRows={"275":[275,276],"3218":[3218,3222],"3219":[3219,3223],"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
+ const duplicateRows={"446":[446,453],"275":[275,276],"3218":[3218,3222],"3219":[3219,3223],"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
  function applyStage(q,byBlob,stage,receipt){
   const screen=new Set(stage.screen),promote=new Set(stage.promote)
   if(receipt?.batch!==stage.batch||!Array.isArray(receipt.changes)||receipt.changes.length!==screen.size+promote.size||

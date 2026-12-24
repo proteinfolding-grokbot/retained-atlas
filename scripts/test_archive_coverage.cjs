@@ -28,13 +28,14 @@ function blob(name) {
   const body=fs.readFileSync(`docs/${name}.json`);
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
-const groupRows={275:[275,276],3218:[3218,3222],3219:[3219,3223],3214:[3214,3777],3216:[3216,3778],3220:[3220,3224,3779],3491:[2852,2857,2861,2865,3491]};
+const groupRows={446:[446,453],275:[275,276],3218:[3218,3222],3219:[3219,3223],3214:[3214,3777],3216:[3216,3778],3220:[3220,3224,3779],3491:[2852,2857,2861,2865,3491]};
 const stages=[];
 for(let batch=30;batch<=61;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 stages.push('archive-batch70','archive-batch70-review');
 stages.push('archive-batch71','archive-batch71-review');
 stages.push('archive-batch72','archive-batch72-review');
 stages.push('archive-batch73','archive-batch73-review');
+stages.push('archive-batch74','archive-batch74-review');
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -251,6 +252,7 @@ for (const key of ['archive-batch70','archive-batch70-review']) assert.deepEqual
 assert.deepEqual(patches['archive-batch71'].changes.map(c=>c[0]),[35,36,37,38,39]);assert.deepEqual(patches['archive-batch71-review'].changes.map(c=>c[0]),[36,38]);
 assert.deepEqual(patches['archive-batch72'].changes.map(c=>c[0]),[17,19,20,21,22,23,24,25,26,27,32,33]);assert.deepEqual(patches['archive-batch72-review'].changes.map(c=>c[0]),[17,26,27,32,33]);
 assert.deepEqual(patches['archive-batch73'].changes.map(c=>c[0]),[387,388,405,406,407,408,409,410,411,412,413,414,415,468,469,538,539,540,541,542,543,548,549,550]);assert.deepEqual(patches['archive-batch73-review'].changes.map(c=>c[0]),[387,388,414,415,538,539,540,541,542,543]);
+assert.deepEqual(patches['archive-batch74'].changes.map(c=>c[0]),[380,381,382,383,384,385,386,399,400,401,402,403,404,446,447,448,449,450,451,452,476,482,483,508,509,510,520,521,560,561,562,563]);assert.deepEqual(patches['archive-batch74-review'].changes.map(c=>c[0]),[482,483,508,509,510,520,521,560,561]);
 const rows61=[268,584,585,586,587,588,589,590,591,592,593,594];
 assert.deepEqual(patches["archive-batch61"].changes.map(([i])=>i),rows61);
 assert.deepEqual(patches["archive-batch61-review"].changes.map(([i])=>i),[268,584,585,586,587,588,589,590,591,592,593,594]);
@@ -286,12 +288,12 @@ assert.deepEqual([...direct51],[3241,3242,3243,3244,3245,3246,3247]);
 for(const row of rows51){
   assert.equal(stateByRow.get(row),direct51.has(row)?'review_supported':'screened_historical');
 }
-assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10);
-assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14);
+assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9);
+assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24);
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10);
-assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14);
-assert.deepEqual(counts.unread,{groups:1970,locations:2147});
+assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23);
+assert.deepEqual(counts.unread,{groups:1938,locations:2114});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -432,7 +434,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes,...patches["archive-batch50"].changes,...patches["archive-batch51"].changes,...patches["archive-batch52"].changes,...patches["archive-batch53"].changes,...patches["archive-batch54"].changes,...patches["archive-batch55"].changes,...patches["archive-batch56"].changes,...patches["archive-batch57"].changes,...patches["archive-batch58"].changes,...patches["archive-batch59"].changes,...patches["archive-batch60"].changes,...patches["archive-batch61"].changes,...patches["archive-batch70"].changes,...patches["archive-batch71"].changes,...patches["archive-batch72"].changes,...patches["archive-batch73"].changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes,...patches["archive-batch50"].changes,...patches["archive-batch51"].changes,...patches["archive-batch52"].changes,...patches["archive-batch53"].changes,...patches["archive-batch54"].changes,...patches["archive-batch55"].changes,...patches["archive-batch56"].changes,...patches["archive-batch57"].changes,...patches["archive-batch58"].changes,...patches["archive-batch59"].changes,...patches["archive-batch60"].changes,...patches["archive-batch61"].changes,...patches["archive-batch70"].changes,...patches["archive-batch71"].changes,...patches["archive-batch72"].changes,...patches["archive-batch73"].changes,...patches["archive-batch74"].changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[groupRows[row]?.[0] ?? row][1]);
