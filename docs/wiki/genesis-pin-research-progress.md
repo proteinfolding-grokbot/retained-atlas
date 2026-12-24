@@ -800,6 +800,8 @@ Across 59 batches, 1,225 of 3,258 distinct texts have been screened. Grok direct
 
 Across 60 batches, 1,232 of 3,258 distinct texts have been screened. Grok directly reviewed 339 within scope, the coordinator screened 893 more and 2,026 remain.
 
+**[Batch 88 · Does quantum overlap rule out doing nothing?](historical-discoveries.md#does-quantum-overlap-rule-out-doing-nothing)** Two nonorthogonal states can stay unchanged. Any common complete measurement must give them at least one possible outcome in common. The states alone do not require a measurement to occur. [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/923964ccad17953c9daddad4687a056760933466/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch88/README.md). Independent review pending. Counts remain at Batch 87.
+
 **[Batch 87 · What rules out doing nothing?](historical-discoveries.md#what-rules-out-doing-nothing)** Safety and repeatability permit identity. A precise extra overlap condition selects the smallest safe output. It leaves the origin of the condition and physical initiation open. [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/8e72fc9b7177902020c94e447b1559950b575317/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch87/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8044592925).
 
 Across 87 batches, 3,253 of 3,258 distinct texts have been screened. 430 directly reviewed, 2,823 screened only and five incomplete. Batch 87 revisited 174 previously screened documents. Direct review credit is confined to rows 2584, 2637, 3173.
