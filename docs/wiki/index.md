@@ -5,7 +5,7 @@ hide: [toc]
 
 # Historical Research Archive
 
-[Batch 86 · Must the same vertex gain?](historical-discoveries.md#must-the-same-vertex-gain) · [Batch 87 · What rules out doing nothing?](historical-discoveries.md#what-rules-out-doing-nothing) · [Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference) · [Batch 85 · Five missing originals](historical-discoveries.md#which-five-records-still-need-originals) · 3,253 of 3,258 texts screened, including 430 with direct review.
+[Batch 86 · Must the same vertex gain?](historical-discoveries.md#must-the-same-vertex-gain) · [Batch 88 · Does quantum overlap rule out doing nothing?](historical-discoveries.md#does-quantum-overlap-rule-out-doing-nothing) · [Batch 87 · What rules out doing nothing?](historical-discoveries.md#what-rules-out-doing-nothing) · [Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference) · [Batch 85 · Five missing originals](historical-discoveries.md#which-five-records-still-need-originals) · 3,253 of 3,258 texts screened, including 430 with direct review.
 
 <div class="ar-library" markdown="1">
 
@@ -17,7 +17,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 278 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 278 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/8e72fc9b7177902020c94e447b1559950b575317/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Extensions have scoped reviews; not adopted.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 278 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/0dca8b3079b5adc530129a5fb4d337416581b1c9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Extensions have scoped reviews; not adopted.
 
 [Explore 106 reconstructed pages and guides](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Early images](x-notebook.md) · [Counting leaves](four-leaf-receiver-2026-11-26.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 

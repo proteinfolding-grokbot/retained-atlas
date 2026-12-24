@@ -8,9 +8,9 @@ title: "Historical discoveries and counterexamples"
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 3,253 / 3,258 | 430 | 2,823 | 5 |
+| 3,253 / 3,258 | 432 | 2,821 | 5 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 87](https://github.com/proteinfoldingengine/WetLabEngine/blob/8e72fc9b7177902020c94e447b1559950b575317/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 88](https://github.com/proteinfoldingengine/WetLabEngine/blob/0dca8b3079b5adc530129a5fb4d337416581b1c9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
 ## Does quantum overlap rule out doing nothing?
 
@@ -22,7 +22,9 @@ In Batch 87 each input view permits labels between a minimum and the view itself
 
 Of 1,152 overlap graphs across three finite families, 431 forced the minimum under those assumptions. The earlier immediate-neighbor test identified 116. A more distant input can rule out a label even when the immediate predecessor cannot. These counts concern label laws. They give no probability for a physical event.
 
-[Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/923964ccad17953c9daddad4687a056760933466/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch88/README.md) · [Working paper draft](https://github.com/proteinfoldingengine/WetLabEngine/pull/588). Independent review pending.
+The replay uses commuting states with a common minimum. Grok checked six additional cases involving different minima. The general mixed-state result rests on the proof. The two original records retain their historical scientific status.
+
+[Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/0dca8b3079b5adc530129a5fb4d337416581b1c9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch88/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045869215). Batch 88 revisited two previously screened texts. Direct review covers rows 1910 and 1960.
 
 ## What rules out doing nothing?
 
