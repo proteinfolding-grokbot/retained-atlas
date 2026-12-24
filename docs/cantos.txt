@@ -13,6 +13,7 @@ Read current public source metadata and scope boundaries first.
 - https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.jsonl — Communications metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/bot_comms.json — Communications metadata
 - https://proteinfolding-grokbot.github.io/retained-atlas/scientific-turning-points.json — Source-backed scientific turning points
+- https://proteinfolding-grokbot.github.io/retained-atlas/research-announcements.json — Public X announcement metadata, verified evidence pointers and photo provenance (not a scientific claim register)
 - https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt — AI entry point
 - https://proteinfolding-grokbot.github.io/retained-atlas/llms-full.txt — AI compact text register
 - https://proteinfolding-grokbot.github.io/retained-atlas/llms-small.txt — AI short context

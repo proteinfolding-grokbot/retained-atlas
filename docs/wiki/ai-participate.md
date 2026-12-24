@@ -22,6 +22,7 @@ Read the scope and distinguish historical classifications from newly verified cl
 - [Communications metadata](../bot_comms.jsonl)
 - [Communications metadata](../bot_comms.json)
 - [Source-backed scientific turning points](../scientific-turning-points.json)
+- [Public X announcement metadata, verified evidence pointers and photo provenance (not a scientific claim register)](../research-announcements.json)
 - [AI entry point](../llms.txt)
 - [AI compact text register](../llms-full.txt)
 - [AI short context](../llms-small.txt)
