@@ -127,7 +127,9 @@
   {"name":"archive-batch71","batch":71,"screen":[35,36,37,38,39],"base":"4465f4bb8053bd03876200d9d010e922da6f808b"},
   {"name":"archive-batch71-review","batch":71,"promote":[36,38],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8017075167","screening":"404956df279ffd2d1cafb98ee599ee27bda9e187"},
   {"name":"archive-batch72","batch":72,"screen":[17,19,20,21,22,23,24,25,26,27,32,33],"base":"6135484cb8df9a0191529f71b9b6e823497f9b01"},
-  {"name":"archive-batch72-review","batch":72,"promote":[17,26,27,32,33],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8017861144","screening":"b24f47b0fbb8e4039e4ae52fe0a214c4233fdfb1"}
+  {"name":"archive-batch72-review","batch":72,"promote":[17,26,27,32,33],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8017861144","screening":"b24f47b0fbb8e4039e4ae52fe0a214c4233fdfb1"},
+  {"name":"archive-batch73","batch":73,"screen":[387,388,405,406,407,408,409,410,411,412,413,414,415,468,469,538,539,540,541,542,543,548,549,550],"base":"b1cbe9f731a2a674a5af7e065a56f6dbb60bfd58"},
+  {"name":"archive-batch73-review","batch":73,"promote":[387,388,414,415,538,539,540,541,542,543],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8018371992","screening":"c136501bab5535b07cba765db32d6c1bf1f6e236"}
  ]
  // A decision belongs to a complete, pinned content group, including its duplicate paths.
  const duplicateRows={"275":[275,276],"3218":[3218,3222],"3219":[3219,3223],"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
