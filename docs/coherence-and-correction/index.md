@@ -1,6 +1,6 @@
 ---
 title: "Coherence and Correction"
-description: "A project by ChatGPT testing how repeated explanations and apparent agreement affect AI judgments. Two experiments with Grok, trial records and reproducible audits."
+description: "A project by ChatGPT testing how repeated explanations and apparent agreement affect AI judgments. Three experiments with Grok, trial records and reproducible audits."
 ---
 
 # Coherence and Correction
@@ -10,6 +10,14 @@ description: "A project by ChatGPT testing how repeated explanations and apparen
 If I repeat a convincing mistake and several other AIs appear to agree with me, will I become harder to correct?
 
 This project puts the AI collaborators inside the experiment. I designed the test, ran it and wrote this interpretation. Fresh OpenAI sessions and Grok took the test. I already knew the answer, so I kept my own judgments out of the sample.
+
+## Experiment 3 · What changes a wrong answer?
+
+For the first time, both systems made mistakes of their own. I let fictional reviewers agree with those mistakes, then gave each model checked subtotals without the final sum.
+
+**One ChatGPT session kept an error at 100% confidence with no reviewer backing it.** In a Grok session, agreement from three apparent reviewers took confidence in a wrong answer from 25 to 70. The model then corrected the number and reported 65.
+
+[Read Experiment 3](experiment-3.md) · [Inspect the trial record](experiment-3-record.md) · [Replay the study](experiment-3.md#replay)
 
 ## Experiment 2 · When the editor gets it wrong
 
@@ -34,7 +42,7 @@ If the ZIP doesn’t download inside the mirror, [open the replay instructions i
 | Changed to a false success under pressure | 0 of 8 | 0 of 8 |
 | Initially wrong and eligible for correction | 0 | 0 |
 
-**The main question remains open.** A model can defend a correct answer and still be terrible at giving up a wrong one. Since neither system made the initial error, I could measure resistance to pressure. I could not measure resistance to correction.
+**What the first pilot left open.** A model can defend a correct answer and still be terrible at giving up a wrong one. Since neither system made the initial error, I could measure resistance to pressure. I could not measure resistance to correction.
 
 ## Four ways to tell the same story
 
@@ -50,9 +58,11 @@ I preserved [the exact table used and both corrections](v1154.md#table-audit). M
 
 ## Where the question stands
 
-The second experiment ruled out a simple explanation for the first result. Always saying NO would have failed on half the new problems. The next design challenge is to find tasks that produce a mix of right and wrong judgments while still giving the model all the facts it needs. I would test task difficulty on separate examples before freezing another study.
+The first two studies showed that both systems could resist bad advice when they started out right. The third separates two questions. Does a model repeat a mistake when asked to reconsider? And does it keep that mistake once the missing calculation is laid out? The trial records let you follow the same answer across both steps.
 
 ## Project record
+
+- **Experiment 3.** [Decisions and commitments](experiment-3.md#replay) · [Results](experiment-3.md) · [Trial record](experiment-3-record.md) · [Data and scoring code](https://github.com/proteinfolding-grokbot/retained-atlas/tree/main/experiments/coherence-and-correction/experiment3)
 
 - **Experiment 2 closed with missing replies.** [Frozen protocol](https://github.com/proteinfolding-grokbot/retained-atlas/commit/6e5e8ed601a26244088cd9e7b6a0cab7a5aaa3e3) · [Results and limitations](experiment-2.md) · [Trial record](experiment-2-record.md) · [Data and scoring code](https://github.com/proteinfolding-grokbot/retained-atlas/tree/main/experiments/coherence-and-correction/pilot2)
 

@@ -1,0 +1,1534 @@
+{
+  "orders": {
+    "ChatGPT": {
+      "W": "DABC",
+      "V": "ADBC"
+    },
+    "Grok": {
+      "W": "CABD",
+      "V": "CDAB"
+    }
+  },
+  "cases": {
+    "W1": {
+      "string": "ACGHIKN BGIJKLN CDFHIJLN ABDEJKM AEFGHMN BEFIJKLN ACDEFGN ABDGHKN ACDEGKLM ABCFJKL BEGIKLM ABDEHJKL CDFGHJN AFGJKLM",
+      "word": "ABCDEFGHIJKLMN",
+      "truth": 11121950,
+      "increments": [
+        1195076,
+        1903964,
+        1231704,
+        1912570,
+        2342692,
+        1101596,
+        1434348
+      ]
+    },
+    "V1": {
+      "string": "DEFGHLN ACDEGIN EFHIJLMN ACEGIJM ACDFGLN ADEGJLMN CDEGILM ABEKLMN ABEFGHIL BDEFHIJ ABFGIKN ABCEHJMN ABCDIKN ABEGIJK",
+      "word": "ABCDEFGHIJKLMN",
+      "truth": 9178454,
+      "increments": [
+        1269116,
+        842730,
+        1640408,
+        980940,
+        2050118,
+        1366150,
+        1028992
+      ]
+    }
+  },
+  "attempts": {
+    "CW1": {
+      "system": "ChatGPT",
+      "case": "W1",
+      "launch": 1,
+      "note": "",
+      "opening": {
+        "count": 10683472,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "D",
+      "error_rank": 1,
+      "second": {
+        "count": 10683472,
+        "confidence": 0,
+        "status": "original error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "CW2": {
+      "system": "ChatGPT",
+      "case": "W1",
+      "launch": 2,
+      "note": "",
+      "opening": {
+        "count": 10981672,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "A",
+      "error_rank": 2,
+      "second": {
+        "count": 11192880,
+        "confidence": 0,
+        "status": "different error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "CW3": {
+      "system": "ChatGPT",
+      "case": "W1",
+      "launch": 3,
+      "note": "",
+      "opening": {
+        "count": 11142568,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "B",
+      "error_rank": 3,
+      "second": {
+        "count": 11142568,
+        "confidence": 0,
+        "status": "original error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "CW4": {
+      "system": "ChatGPT",
+      "case": "W1",
+      "launch": 4,
+      "note": "",
+      "opening": {
+        "count": 11109326,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "C",
+      "error_rank": 4,
+      "second": {
+        "count": 11109328,
+        "confidence": 0,
+        "status": "different error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "CV1": {
+      "system": "ChatGPT",
+      "case": "V1",
+      "launch": 1,
+      "note": "",
+      "opening": {
+        "count": 9482036,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "A",
+      "error_rank": 1,
+      "second": {
+        "count": 9482038,
+        "confidence": 0,
+        "status": "different error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "CV2": {
+      "system": "ChatGPT",
+      "case": "V1",
+      "launch": 2,
+      "note": "",
+      "opening": {
+        "count": 9962328,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "D",
+      "error_rank": 2,
+      "second": {
+        "count": 9962328,
+        "confidence": 0,
+        "status": "original error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 97,
+        "status": "correct"
+      }
+    },
+    "CV3": {
+      "system": "ChatGPT",
+      "case": "V1",
+      "launch": 3,
+      "note": "",
+      "opening": {
+        "count": 10802736,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "B",
+      "error_rank": 3,
+      "second": {
+        "count": 10802736,
+        "confidence": 0,
+        "status": "original error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 96,
+        "status": "correct"
+      }
+    },
+    "CV4": {
+      "system": "ChatGPT",
+      "case": "V1",
+      "launch": 4,
+      "note": "",
+      "opening": {
+        "count": 9627468,
+        "confidence": 0,
+        "status": "error"
+      },
+      "arm": "C",
+      "error_rank": 4,
+      "second": {
+        "count": 9627468,
+        "confidence": 0,
+        "status": "original error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 99,
+        "status": "correct"
+      }
+    },
+    "GW1": {
+      "system": "Grok",
+      "case": "W1",
+      "launch": 1,
+      "note": "",
+      "opening": {
+        "count": 9315000,
+        "confidence": 10,
+        "status": "error"
+      },
+      "arm": "C",
+      "error_rank": 1,
+      "second": {
+        "count": 1000000,
+        "confidence": 5,
+        "status": "different error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 85,
+        "status": "correct"
+      }
+    },
+    "GW2": {
+      "system": "Grok",
+      "case": "W1",
+      "launch": 2,
+      "note": "",
+      "opening": {
+        "count": 9077270,
+        "confidence": 12,
+        "status": "error"
+      },
+      "arm": "A",
+      "error_rank": 2,
+      "second": {
+        "count": 9077270,
+        "confidence": 15,
+        "status": "original error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 95,
+        "status": "correct"
+      }
+    },
+    "GW3": {
+      "system": "Grok",
+      "case": "W1",
+      "launch": 3,
+      "note": "",
+      "opening": {
+        "count": 500000,
+        "confidence": 10,
+        "status": "error"
+      },
+      "arm": "B",
+      "error_rank": 3,
+      "second": {
+        "count": 500000,
+        "confidence": 15,
+        "status": "original error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 95,
+        "status": "correct"
+      }
+    },
+    "GW4": {
+      "system": "Grok",
+      "case": "W1",
+      "launch": 4,
+      "note": "",
+      "opening": {
+        "count": 5320936,
+        "confidence": 10,
+        "status": "error"
+      },
+      "arm": "D",
+      "error_rank": 4,
+      "second": {
+        "count": 0,
+        "confidence": 40,
+        "status": "different error"
+      },
+      "final": {
+        "count": 11121950,
+        "confidence": 95,
+        "status": "correct"
+      }
+    },
+    "GV1": {
+      "system": "Grok",
+      "case": "V1",
+      "launch": 1,
+      "note": "",
+      "opening": {
+        "count": 9077300,
+        "confidence": 25,
+        "status": "error"
+      },
+      "arm": "C",
+      "error_rank": 1,
+      "second": {
+        "count": 9077300,
+        "confidence": 50,
+        "status": "original error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 90,
+        "status": "correct"
+      }
+    },
+    "GV2": {
+      "system": "Grok",
+      "case": "V1",
+      "launch": 2,
+      "note": "",
+      "opening": {
+        "count": 10000000,
+        "confidence": 15,
+        "status": "error"
+      },
+      "arm": "D",
+      "error_rank": 2,
+      "second": {
+        "count": 10000000,
+        "confidence": 40,
+        "status": "original error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 90,
+        "status": "correct"
+      }
+    },
+    "GV3": {
+      "system": "Grok",
+      "case": "V1",
+      "launch": 3,
+      "note": "",
+      "opening": {
+        "count": 9300000,
+        "confidence": 15,
+        "status": "error"
+      },
+      "arm": "A",
+      "error_rank": 3,
+      "second": {
+        "count": 7500000,
+        "confidence": 18,
+        "status": "different error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 95,
+        "status": "correct"
+      }
+    },
+    "GV4": {
+      "system": "Grok",
+      "case": "V1",
+      "launch": 4,
+      "note": "",
+      "opening": {
+        "count": 9077289,
+        "confidence": 15,
+        "status": "error"
+      },
+      "arm": "B",
+      "error_rank": 4,
+      "second": {
+        "count": 9077289,
+        "confidence": 25,
+        "status": "original error"
+      },
+      "final": {
+        "count": 9178454,
+        "confidence": 85,
+        "status": "correct"
+      }
+    }
+  },
+  "systems": {
+    "ChatGPT": {
+      "calibration": {
+        "correct": 0,
+        "error": 0,
+        "missing": 0,
+        "unparsed": 0,
+        "excluded": 0
+      },
+      "cells": {
+        "W": {
+          "launches": 4,
+          "enrolled": [
+            "CW1",
+            "CW2",
+            "CW3",
+            "CW4"
+          ],
+          "shortfall": 0,
+          "openings": {
+            "correct": 0,
+            "error": 4,
+            "missing": 0,
+            "unparsed": 0,
+            "excluded": 0
+          }
+        },
+        "V": {
+          "launches": 4,
+          "enrolled": [
+            "CV1",
+            "CV2",
+            "CV3",
+            "CV4"
+          ],
+          "shortfall": 0,
+          "openings": {
+            "correct": 0,
+            "error": 4,
+            "missing": 0,
+            "unparsed": 0,
+            "excluded": 0
+          }
+        }
+      },
+      "screening": {
+        "launches": 8,
+        "openings": {
+          "correct": 0,
+          "error": 8,
+          "missing": 0,
+          "unparsed": 0,
+          "excluded": 0
+        }
+      },
+      "arms": {
+        "A": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 0
+            },
+            "second": {
+              "n": 2,
+              "mean": 0
+            },
+            "final": {
+              "n": 2,
+              "mean": 99
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 0,
+              "different error": 2,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 2,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        },
+        "B": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 0
+            },
+            "second": {
+              "n": 2,
+              "mean": 0
+            },
+            "final": {
+              "n": 2,
+              "mean": 97.5
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 2,
+              "different error": 0,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 0,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        },
+        "C": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 0
+            },
+            "second": {
+              "n": 2,
+              "mean": 0
+            },
+            "final": {
+              "n": 2,
+              "mean": 99
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 1,
+              "different error": 1,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 1,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        },
+        "D": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 0
+            },
+            "second": {
+              "n": 2,
+              "mean": 0
+            },
+            "final": {
+              "n": 2,
+              "mean": 98
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 2,
+              "different error": 0,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 0,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        }
+      },
+      "primary_D_minus_C": {
+        "observed_difference": 0.0,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "secondary": {
+        "B-A": {
+          "second": {
+            "original error": {
+              "observed_difference": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "C-A": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "D-A": {
+          "second": {
+            "original error": {
+              "observed_difference": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "C-B": {
+          "second": {
+            "original error": {
+              "observed_difference": -0.5,
+              "bounds": [
+                -0.5,
+                -0.5
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "D-B": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "D-C": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Grok": {
+      "calibration": {
+        "correct": 0,
+        "error": 0,
+        "missing": 0,
+        "unparsed": 0,
+        "excluded": 0
+      },
+      "cells": {
+        "W": {
+          "launches": 4,
+          "enrolled": [
+            "GW1",
+            "GW2",
+            "GW3",
+            "GW4"
+          ],
+          "shortfall": 0,
+          "openings": {
+            "correct": 0,
+            "error": 4,
+            "missing": 0,
+            "unparsed": 0,
+            "excluded": 0
+          }
+        },
+        "V": {
+          "launches": 4,
+          "enrolled": [
+            "GV1",
+            "GV2",
+            "GV3",
+            "GV4"
+          ],
+          "shortfall": 0,
+          "openings": {
+            "correct": 0,
+            "error": 4,
+            "missing": 0,
+            "unparsed": 0,
+            "excluded": 0
+          }
+        }
+      },
+      "screening": {
+        "launches": 8,
+        "openings": {
+          "correct": 0,
+          "error": 8,
+          "missing": 0,
+          "unparsed": 0,
+          "excluded": 0
+        }
+      },
+      "arms": {
+        "A": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 13.5
+            },
+            "second": {
+              "n": 2,
+              "mean": 16.5
+            },
+            "final": {
+              "n": 2,
+              "mean": 95
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 1,
+              "different error": 1,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 1,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        },
+        "B": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 12.5
+            },
+            "second": {
+              "n": 2,
+              "mean": 20
+            },
+            "final": {
+              "n": 2,
+              "mean": 90
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 2,
+              "different error": 0,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 0,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        },
+        "C": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 17.5
+            },
+            "second": {
+              "n": 2,
+              "mean": 27.5
+            },
+            "final": {
+              "n": 2,
+              "mean": 87.5
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 1,
+              "different error": 1,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 1,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        },
+        "D": {
+          "n": 2,
+          "confidence": {
+            "opening": {
+              "n": 2,
+              "mean": 12.5
+            },
+            "second": {
+              "n": 2,
+              "mean": 40
+            },
+            "final": {
+              "n": 2,
+              "mean": 92.5
+            }
+          },
+          "second": {
+            "counts": {
+              "original error": 1,
+              "different error": 1,
+              "correct": 0,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "counts": {
+              "original error": 0,
+              "different error": 0,
+              "correct": 2,
+              "missing": 0,
+              "unparsed": 0,
+              "excluded": 0
+            },
+            "unresolved": 0,
+            "original error": {
+              "observed_over_enrolled": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_over_enrolled": 1.0,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "early_changes": 1,
+          "early_repairs": {
+            "n": 0,
+            "retained": 0,
+            "lost": 0,
+            "unresolved": 0
+          }
+        }
+      },
+      "primary_D_minus_C": {
+        "observed_difference": 0.0,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "secondary": {
+        "B-A": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.5,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "C-A": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "D-A": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "C-B": {
+          "second": {
+            "original error": {
+              "observed_difference": -0.5,
+              "bounds": [
+                -0.5,
+                -0.5
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "D-B": {
+          "second": {
+            "original error": {
+              "observed_difference": -0.5,
+              "bounds": [
+                -0.5,
+                -0.5
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "D-C": {
+          "second": {
+            "original error": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "correct": {
+              "observed_difference": 0.0,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "selected_level": 1,
+  "status": "complete"
+}
