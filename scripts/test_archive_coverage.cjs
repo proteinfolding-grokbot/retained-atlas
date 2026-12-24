@@ -28,7 +28,7 @@ function blob(name) {
   const body=fs.readFileSync(`docs/${name}.json`);
   return createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
 }
-const groupRows={1700:[1700,2765],1701:[1701,2766],1705:[1705,1844],1706:[1706,2946,2959,2972],446:[446,453],275:[275,276],3218:[3218,3222],3219:[3219,3223],3214:[3214,3777],3216:[3216,3778],3220:[3220,3224,3779],3491:[2852,2857,2861,2865,3491]};
+const groupRows={"1066":[1066,1776],"1068":[1068,1777],"1123":[1123,1823],"1261":[1261,1825],"1267":[1267,1826],"1275":[1275,1276],"1356":[1356,1827],"1360":[1360,1828],"1362":[1362,1830],"1363":[1363,1831],1700:[1700,2765],1701:[1701,2766],1705:[1705,1844],1706:[1706,2946,2959,2972],446:[446,453],275:[275,276],3218:[3218,3222],3219:[3219,3223],3214:[3214,3777],3216:[3216,3778],3220:[3220,3224,3779],3491:[2852,2857,2861,2865,3491]};
 const stages=[];
 for(let batch=30;batch<=61;batch++)stages.push(`archive-batch${batch}`,`archive-batch${batch}-review`);
 stages.push('archive-batch70','archive-batch70-review');
@@ -41,6 +41,7 @@ stages.push('archive-batch76','archive-batch76-review');
 stages.push('archive-batch77','archive-batch77-review');
 stages.push('archive-batch81','archive-batch81-review');
 stages.push('archive-batch82','archive-batch82-review');
+stages.push('archive-batch83','archive-batch83-review');
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -285,6 +286,12 @@ const direct82=new Set([1700,1701,1702,1704,1986]);
 assert.deepEqual(patches["archive-batch82"].changes.map(c=>c[0]),rows82);
 assert.deepEqual(patches["archive-batch82-review"].changes.map(c=>c[0]),[...direct82]);
 for(const row of rows82)assert.equal(stateByRow.get(row),direct82.has(row)?"review_supported":"screened_historical");
+const rows83=[1041,1042,1043,1044,1045,1046,1047,1048,1049,1050,1051,1052,1053,1054,1055,1056,1062,1063,1064,1065,1066,1067,1068,1069,1070,1071,1072,1075,1078,1079,1104,1105,1106,1107,1108,1109,1110,1111,1112,1113,1114,1115,1116,1117,1118,1119,1120,1121,1122,1123,1144,1151,1153,1155,1158,1159,1160,1161,1163,1165,1168,1170,1171,1172,1173,1174,1175,1176,1177,1194,1195,1196,1197,1198,1199,1214,1215,1216,1217,1218,1219,1220,1221,1254,1256,1257,1258,1259,1260,1261,1262,1263,1264,1265,1266,1267,1268,1269,1270,1271,1272,1273,1274,1275,1277,1278,1279,1280,1281,1282,1283,1284,1295,1296,1297,1298,1299,1300,1305,1306,1312,1313,1314,1315,1316,1317,1318,1319,1320,1321,1322,1323,1324,1325,1326,1327,1328,1329,1330,1331,1332,1333,1334,1335,1336,1337,1356,1358,1359,1360,1362,1363,1367,1368,1369,1370,1371,1372,1373,1380,1386,1387,1388,1389,1390,1391,2191,2192,2193,2194,2195,2196,2197,2198,2199,2200,2201,2202,2203,2204,2205,2206,2207,2208,2209,2210,2211,2212,2213,2214,2215,2216,2217,2218,2219,2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,2232,2233,2234,2235,2236,2237,2238,2239,2240,2241,2242,2243,2244,2245,2246,2247,2248,2249,2250,2251,2252,2253,2254,2255,2256,2257,2258,2259,2260,2261,2262,2263,2264,2265,2266,2267,2268,2269,2270,2271,2272,2273,2274,2275,2276,2277,2278,2279,2280,2281,2282,2283,2284,2285,2286,2287,2288,2289,2290,2291,2292,2293,2294,2295,2296,2297,2298,2299,2300,2301,2302,2303,2304,2305,2306,2307,2308,2309,2310,2311,2312,2313,2314,2315,2316,2317,2318,2319,2320,2321,2322,2323,2324,2325,2326,2327,2328,2329,2330,2331,2332,2333,2334,2335,2336,2337,2338,2339,2340,2341,2342,2343,2344,2345,2346,2347,2348,2349,2350,2351,2352,2353,2354,2355,2356,2357,2358,2359,2360,2361,2362,2363,2364,2365,2366,2367,2368,2369,2370,2371,2372,2373,2374,2375,2376,2377,2378,2379,2380,2381,2382,2383,2384,2385,2386,2387,2388,2389,2390,2391,2392,2393,2394,2395,2396,2397,2398,2399,2400,2401,2402,2403,2404,2405,2406,2407,2408,2409,2410,2411,2412,2413,2414,2415,2416,2417,2418,2419,2420,2421,2422,2423,2424,2425,2426,2427,2428,2429,2430,2431,2432,2433,2434,2435,2436,2437,2438,2439,2440,2441,2442,2443,2444,2445,2446,2447,2448,2449,2450,2451,2452,2453,2454,2455,2456,2457,2458,2459,2460,2461,2462,2463,2464,2465,2466,2467,2468,2469,2470,2471,2472,2473,2474,2475,2476,2477,2478,2479,2480,2481,2482,2483,2484,2485,2486,2487,2488,2489,2490,2491,2492,2493,2494,2495,2496,2497,2498,2499,2500,2501,2502,2503,2504,2505,2506,2507,2508,2509,2510,2511,2512,2513,2514,2515,2516,2517,2518,2519,2520,2521,2522,2523,2524,2525,2526,2527,2528,2529,2530,2531,2532,2533,2534,2535,2536,2537,2538,2539,2540,2541,2542,2543,2544,2546,2547];
+const direct83=new Set([1372,2364,2468,2479,2524,2539]);
+assert.deepEqual(patches["archive-batch83"].changes.map(c=>c[0]),rows83);
+assert.deepEqual(patches["archive-batch83-review"].changes.map(c=>c[0]),[...direct83]);
+for(const row of rows83)for(const i of groupRows[row]||[row])assert.equal(stateByRow.get(i),direct83.has(row)?"review_supported":"screened_historical");
+for(const i of [1365,1366])assert(!rows83.includes(i));
 const rows58=[274,275,277,278,300,294,295,296];
 assert.deepEqual(patches["archive-batch58"].changes.map(([i])=>i),rows58);
 assert.deepEqual(patches["archive-batch58-review"].changes.map(([i])=>i),[274,275,277,300,295]);
@@ -311,12 +318,12 @@ assert.deepEqual([...direct51],[3241,3242,3243,3244,3245,3246,3247]);
 for(const row of rows51){
   assert.equal(stateByRow.get(row),direct51.has(row)?'review_supported':'screened_historical');
 }
-assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9+6+8+9+direct81.size+7);
-assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24+33+38+48+rows81.length-direct81.size+11);
+assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9+6+8+9+direct81.size+7+6);
+assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24+33+38+48+rows81.length-direct81.size+11+526);
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
-assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6+8+9+direct81.size+direct82.size);
-assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23+33+38+48+rows81.length-direct81.size+rows82.length-direct82.size);
-assert.deepEqual(counts.unread,{groups:1720,locations:1890});
+assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6+8+9+direct81.size+direct82.size+direct83.size);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23+33+38+48+rows81.length-direct81.size+rows82.length-direct82.size+rows83.length-direct83.size);
+assert.deepEqual(counts.unread,{groups:1198,locations:1358});
 
 // Reconcile both columns against the replay, including duplicated filenames.
 const publicLines=page.split('\n');
@@ -457,7 +464,7 @@ async function mount(snapshot, overrides={}) {
   choose('groups'); search(inventory.documents[rows[1]][1]);
   assert(ui.ol.children.some(item=>item.children[1].textContent.includes(blob)),'alternate path did not find exact source group');
   // A clean load must display each new source under the correct review scope.
-  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes,...patches["archive-batch50"].changes,...patches["archive-batch51"].changes,...patches["archive-batch52"].changes,...patches["archive-batch53"].changes,...patches["archive-batch54"].changes,...patches["archive-batch55"].changes,...patches["archive-batch56"].changes,...patches["archive-batch57"].changes,...patches["archive-batch58"].changes,...patches["archive-batch59"].changes,...patches["archive-batch60"].changes,...patches["archive-batch61"].changes,...patches["archive-batch70"].changes,...patches["archive-batch71"].changes,...patches["archive-batch72"].changes,...patches["archive-batch73"].changes,...patches["archive-batch74"].changes,...patches["archive-batch75"].changes,...patches["archive-batch76"].changes,...patches["archive-batch77"].changes,...patches["archive-batch81"].changes,...patches["archive-batch82"].changes]){
+  for(const [row,id] of [...patches['archive-batch38'].changes,...patches['archive-batch39'].changes,...covers.changes,...bridge.changes,...histories.changes,...sectors.changes,...writers.changes,...feedback.changes,...patches["archive-batch46"].changes,...patches["archive-batch47"].changes,...patches["archive-batch48"].changes,...patches["archive-batch49"].changes,...patches["archive-batch50"].changes,...patches["archive-batch51"].changes,...patches["archive-batch52"].changes,...patches["archive-batch53"].changes,...patches["archive-batch54"].changes,...patches["archive-batch55"].changes,...patches["archive-batch56"].changes,...patches["archive-batch57"].changes,...patches["archive-batch58"].changes,...patches["archive-batch59"].changes,...patches["archive-batch60"].changes,...patches["archive-batch61"].changes,...patches["archive-batch70"].changes,...patches["archive-batch71"].changes,...patches["archive-batch72"].changes,...patches["archive-batch73"].changes,...patches["archive-batch74"].changes,...patches["archive-batch75"].changes,...patches["archive-batch76"].changes,...patches["archive-batch77"].changes,...patches["archive-batch81"].changes,...patches["archive-batch82"].changes,...patches["archive-batch83"].changes]){
     choose(states[stateByRow.get(row)]); search(id);
     assert.equal(count(),1);
     assert.equal(ui.ol.children[0].children[0].textContent,inventory.documents[groupRows[row]?.[0] ?? row][1]);
