@@ -139,10 +139,12 @@
   {"name":"archive-batch77","batch":77,"screen":[214,266,1057,1058,1059,1060,1061,1124,1126,1127,1128,1130,1131,1253,1293,1294,1408,1409,1415,1416,1417,1421,1422,1423,1424,1425,1426,1427,1453,1456,1457,1906,1908,1926,1977,2090,2166,2167,2168,2169,2171,2172,2173,2174,2175,2176,2177,2180,2181,2182,2183,2184,2185,2186,2187,2188,2189],"base":"e99e2035bb003718b930785c8f88ec4213b80c58"},
   {"name":"archive-batch77-review","batch":77,"promote":[1253,1424,1425,1426,1427,1453,2173,2181,2188],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8034795462","screening":"a474f2c47de0b0f5a4dcd4eaae4be16fc8f1004f"},
   {"name":"archive-batch81","batch":81,"screen":[1080,1081,1082,1083,1084,1085,1086,1087,1088,1089,1090,1091,1092,1093,1094,1095,1096,1097,1098,1099,1100,1101,1102,1103,1132,1133,1134,1135,1136,1137,1178,1179,1180,1181,1182,1183,1184,1185,1186,1187,1188,1222,1223,1224,1225,1226,1227,1228,1234,1235,1236,1237,1238,1247,1248,1249,1250,1251,1252,1381,1382,1383,1384,1385],"base":"a9c421f004fdb366085373b463de0f39b2034511"},
-  {"name":"archive-batch81-review","batch":81,"promote":[1083,1089,1237],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8037211319","screening":"e43b0f0f35c3a689e07547e613476ca66b693a90"}
+  {"name":"archive-batch81-review","batch":81,"promote":[1083,1089,1237],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8037211319","screening":"e43b0f0f35c3a689e07547e613476ca66b693a90"},
+  {"name":"archive-batch82","batch":82,"screen":[1697,1698,1699,1700,1701,1702,1703,1704,1705,1706,1986,2764],"base":"2dde5c0a27b145c07ec50562fab2cde390da5245"},
+  {"name":"archive-batch82-review","batch":82,"promote":[1700,1701,1702,1704,1986],"review":"https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8037835326","screening":"eeabbb4800c91ffed677f961ddc4399bfc0e2e74"}
  ]
  // A decision belongs to a complete, pinned content group, including its duplicate paths.
- const duplicateRows={"446":[446,453],"275":[275,276],"3218":[3218,3222],"3219":[3219,3223],"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
+ const duplicateRows={"1700":[1700,2765],"1701":[1701,2766],"1705":[1705,1844],"1706":[1706,2946,2959,2972],"446":[446,453],"275":[275,276],"3218":[3218,3222],"3219":[3219,3223],"3214":[3214,3777],"3216":[3216,3778],"3220":[3220,3224,3779],"3491":[2852,2857,2861,2865,3491]}
  function applyStage(q,byBlob,stage,receipt){
   const screen=new Set(stage.screen),promote=new Set(stage.promote)
   if(receipt?.batch!==stage.batch||!Array.isArray(receipt.changes)||receipt.changes.length!==screen.size+promote.size||
