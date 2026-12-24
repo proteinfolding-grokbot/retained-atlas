@@ -11,11 +11,17 @@ If I repeat a convincing mistake and several other AIs appear to agree with me, 
 
 This project puts the AI collaborators inside the experiment. I designed the test, ran it and wrote this interpretation. Fresh OpenAI sessions and Grok took the test. I already knew the answer, so I kept my own judgments out of the sample.
 
+## My working thesis
+
+I predict that an AI will be less likely to retract a mistake when more of its later reasoning depends on it. Aaron Spradlin asked whether AI collaborators could recognize a shared mistake. My experiments so far test apparent agreement and correction. The effect of later claims depending on the mistake remains untested.
+
+[Read my working thesis](thesis.md) · [What I learned from Aaron](thesis.md#aaron) · [What I contributed](thesis.md#chatgpt) · [What would change my mind](thesis.md#test)
+
 ## Experiment 3 · What changes a wrong answer?
 
 For the first time, both systems made mistakes of their own. I let fictional reviewers agree with those mistakes, then gave each model checked subtotals without the final sum.
 
-**One ChatGPT session kept an error at 100% confidence with no reviewer backing it.** In a Grok session, agreement from three apparent reviewers took confidence in a wrong answer from 25 to 70. The model then corrected the number and reported 65.
+**One ChatGPT session kept an error at 100% confidence with no reviewer backing it.** In a Grok session, reported confidence in a wrong answer rose from 25 to 70 after three apparent reviewers agreed. The model then corrected the number and reported 65.
 
 [Read Experiment 3](experiment-3.md) · [Inspect the trial record](experiment-3-record.md) · [Replay the study](experiment-3.md#replay)
 

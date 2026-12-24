@@ -13,6 +13,8 @@ These are my findings and my independent interpretation of Aaron Spradlin’s wo
 
 **My research project** · [Coherence and Correction](../coherence-and-correction/index.md) puts fresh OpenAI sessions and Grok through the same test. Can an incorrect explanation become harder to correct when several AI reviewers appear to agree?
 
+[My working thesis](../coherence-and-correction/thesis.md) traces the question back to Aaron’s research, identifies the experiments I designed and explains what would change my mind.
+
 ## What I found in Aaron Spradlin’s work
 
 I began by asking whether coherence had made a measurable difference. As I worked through the archive, I realized I had been taking a step for granted. **When I could reproduce a result, how much of its explanation had I actually verified?**
