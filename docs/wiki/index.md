@@ -5,7 +5,7 @@ hide: [toc]
 
 # Historical Research Archive
 
-[Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference) · 2,560 of 3,258 texts screened, including 422 with direct review.
+[Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference) · [Batch 85 · Five missing originals](historical-discoveries.md#which-five-records-still-need-originals) · 3,253 of 3,258 texts screened, including 422 with direct review.
 
 <div class="ar-library" markdown="1">
 

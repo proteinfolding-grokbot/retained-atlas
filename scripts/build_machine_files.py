@@ -1095,6 +1095,21 @@ screening_sha=hashlib.sha1(b'blob '+str(len(screening_bytes)).encode()+b'\0'+scr
 assert screening_sha==batch_review['screening_blob'], 'archive screening receipt blob mismatch'
 screened_review=batch_review['counts']['review_supported']
 screened_coordinator=batch_review['counts']['screened_historical']
+# Keep the last independent receipt intact while publishing a screening-only delta.
+review_batch=batch_num
+if review_batch==84:
+    delta_bytes=P('docs/archive-batch85.json').read_bytes()
+    def git_blob(body):
+        return hashlib.sha1(b'blob '+str(len(body)).encode()+b'\0'+body).hexdigest()
+    assert git_blob(delta_bytes)=='dc76845fadf03d4c327ad26b2629b83f7bb6942f'
+    delta=json.loads(delta_bytes)
+    assert delta['base_blob']==git_blob(batch_path.read_bytes()) and delta['batch']==85
+    assert all(change[2:]==['unread','screened_historical'] for change in delta['changes'])
+    assert len({r[1] for r in delta['changes']})==len(delta['changes'])==693
+    screened_coordinator+=len(delta['changes'])
+    assert delta['counts']['review_supported']==screened_review
+    assert delta['counts']['screened_historical']==screened_coordinator
+    batch_num=85
 screened_total=screened_review+screened_coordinator
 source_coverage=P('docs/wiki/research-coverage.md').read_text(encoding='utf-8')
 summary=re.search(r'^\| Scientific source screening \| \*\*([\d,]+) / ([\d,]+)\*\* \| ([\d,]+) directly reviewed and ([\d,]+) coordinator-screened\. ([\d,]+) remain\. \|$',source_coverage,re.M)
@@ -1109,6 +1124,8 @@ progress_check=P('docs/wiki/genesis-pin-research-progress.md').read_text(encodin
 assert latest_reviewed['proof_url'] in progress_check and latest_reviewed['review_url'] in progress_check
 assert working['latest_companion_review'] in progress_check, 'current reviewed companion missing'
 archive_coverage=dict(batch=batch_num,screened=screened_total,directly_reviewed=screened_review,coordinator_screened=screened_coordinator,total=observed[1],remaining=observed[1]-screened_total,review_receipt=receipt_url,review=batch_review['review'],scope='Distinct historical source texts; direct review is claim-specific, coordinator screening is not independent recertification.')
+if review_batch!=batch_num:
+    archive_coverage.update(review_batch=review_batch,screening_receipt='https://github.com/proteinfoldingengine/WetLabEngine/blob/a3df148891cbd3fa51c9095aed32a2ac95ea587d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/status.json',scope='Batch 85 adds automated screening only. Independent claim reviews through Batch 84.')
 coverage['historical_source_screening']=archive_coverage
 pj('docs/research-coverage.json',coverage)
 
@@ -1131,7 +1148,7 @@ search['current_working_manuscript']={k:working[k] for k in ["revision","commit"
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\nPublic noncommercial study, independent verification and attributed academic citation are permitted within the rights notice. No commercial exploitation of protected research material or unauthorized AI training. Search discovery permitted. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. Full notice: https://proteinfolding-grokbot.github.io/retained-atlas/rights.txt ; machine-readable policy: https://proteinfolding-grokbot.github.io/retained-atlas/ai-usage.json\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}{manuscript_refs.rstrip()}\n'
-common += '\n'+minimum_companion+'\n'+gram_companion+'\n'+floor_companion+'\n'+null_companion+'\n'+rank_companion+'\n'+strict_companion+'\n'+sharp_companion+'\n'+intrinsic_rank_companion+'\n'+second_null_companion+'\n'+overlap_companion+'\n'+collective_idle_companion+'\n'+receiver_spectrum_companion+'\n'+intrinsic_center_companion+'\n'+f"Historical source screening through Batch {batch_num}: {screened_total:,} of {observed[1]:,}; {screened_review:,} directly reviewed within scope, {screened_coordinator:,} coordinator-screened, {observed[1]-screened_total:,} remain. Review receipt: {receipt_url}.\n"
+common += '\n'+minimum_companion+'\n'+gram_companion+'\n'+floor_companion+'\n'+null_companion+'\n'+rank_companion+'\n'+strict_companion+'\n'+sharp_companion+'\n'+intrinsic_rank_companion+'\n'+second_null_companion+'\n'+overlap_companion+'\n'+collective_idle_companion+'\n'+receiver_spectrum_companion+'\n'+intrinsic_center_companion+'\n'+f"Historical source screening through Batch {batch_num}: {screened_total:,} of {observed[1]:,}; {screened_review:,} directly reviewed within scope, {screened_coordinator:,} coordinator-screened, {observed[1]-screened_total:,} remain. Independent review through Batch {review_batch}: {receipt_url}.\n"
 put('docs/llms.txt',common)
 put('docs/llms-small.txt',common)
 put('docs/llms-full.txt',common+'\n## Verified discovery projection\n'+'\n'.join(x['title']+' ['+x['status']+'] · '+x['url'] for x in search['entries'])+'\n\nFor complete original records, classifications and historical evidence, use the separately linked source registers above. The discovery projection does not replace those records or imply independent scientific validation.\n\n## Historical communications metadata\n'+commtext+'\n')

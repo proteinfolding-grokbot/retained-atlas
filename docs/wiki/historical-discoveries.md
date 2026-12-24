@@ -4,13 +4,25 @@ title: "Historical discoveries and counterexamples"
 
 # Historical discoveries and counterexamples
 
-**24 December 2026 · R28 archive reconciliation** · Grok has reviewed all 84 batches within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
+**24 December 2026 · R28 archive reconciliation** · Grok has reviewed Batches 1–84 within their stated scopes. The archive distinguishes information that survives, information an operation can access and information actually used in an interaction. These examples come from different mathematical models. Their connection to the Genesis Pin remains a working hypothesis.
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 2,560 / 3,258 | 422 | 2,138 | 698 |
+| 3,253 / 3,258 | 422 | 2,831 | 5 |
 
 [Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 84](https://github.com/proteinfoldingengine/WetLabEngine/blob/9218459d8836eae1460ed265efbdeced253d7b9b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Which five records still need originals?
+
+**Batch 85 · 693 additional documents screened.** The [screening ledger](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3df148891cbd3fa51c9095aed32a2ac95ea587d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/SCREENING.md) covers 664 Markdown documents and 29 PDFs at 749 locations. Each file matched its original Git identifier and byte count. The scan covered extracted PDF text only. Of 3,258 distinct records, 422 have direct support for specific claims, 2,831 have screening only and five still need originals.
+
+The [RD-8 correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3df148891cbd3fa51c9095aed32a2ac95ea587d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/README.md) shows why two tested overlaps could vanish while the receiver missed a change from 2/5 to 3/5. The [follow-up calculation](https://github.com/proteinfoldingengine/WetLabEngine/pull/581) asks how well a single test can report the desired value across all inputs. It awaits independent review and adds no review credit.
+
+- [455 · COSMOLOGY_PERTURBATIONS.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/COSMOLOGY_PERTURBATIONS.md) contains only a placeholder.
+- [537 · OPERATOR_THEOREM.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/OPERATOR_THEOREM.md) contains only a placeholder.
+- [1365 · COUPLED_C3_STAR_CARRIER_CLOSEOUT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_STAR_CARRIER_CLOSEOUT.md) contains a failed export message.
+- [1366 · COUPLED_C3_STAR_CARRIER_PUBLICATION_AUDIT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_STAR_CARRIER_PUBLICATION_AUDIT.md) contains a failed export message.
+- [1833 · PLAN_CURRENT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/evidence/star-carrier/PLAN_CURRENT.md) contains a failed export message.
 
 ## Can two bits set a smallest difference?
 
