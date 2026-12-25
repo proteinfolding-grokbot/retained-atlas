@@ -55,12 +55,13 @@
     "GP20",
     "CK04",
     "GP21",
-    "GP22"
+    "GP22",
+    "GP23"
   ],
   "partial": {},
   "next": {
     "C": null,
-    "G": "GP23"
+    "G": "GP24"
   },
-  "updated_utc": "2026-12-25T06:53:54Z"
+  "updated_utc": "2026-12-25T06:58:55Z"
 }
