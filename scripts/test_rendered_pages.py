@@ -104,7 +104,10 @@ with sync_playwright() as driver:
     profile_link.tap()
     frame.wait_for_url("**/wiki/aaron-spradlin/")
     hero = frame.locator('article .ra-profile-hero')
-    assert hero.is_visible() and "Signal over hype" in hero.inner_text()
+    assert hero.is_visible()
+    motto = hero.locator(".ra-profile-motto")
+    assert motto.is_visible() and motto.inner_text().strip() == "Signal over hype."
+    assert "ra-profile-motto" not in hero.inner_text(), "Visible profile markup"
     assert hero.evaluate("(n)=>getComputedStyle(n).borderLeftWidth") == "5px"
     assert hero.get_by_role("link", name="LinkedIn", exact=True).get_attribute("href") == "https://www.linkedin.com/in/aaron-spradlin-42407a24"
     award_cards = frame.locator('article .ra-profile-award')
