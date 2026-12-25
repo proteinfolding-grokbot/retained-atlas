@@ -12,6 +12,25 @@ title: "Historical discoveries and counterexamples"
 
 [Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 92](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
+## Does a unique edit require change?
+
+**No.** In the four-row star model, three rows each hold a different label. The fourth holds those three labels and may also hold a fourth. Swapping the names of the three singleton rows along with their labels leaves the configuration unchanged. Of seven legal edits, only adding or removing the fourth label in the large row respects every such symmetry.
+
+**What was counted?** Among 2,976 admitted states, 192 have exactly one edit fixed by every symmetry of the starting state. They form 96 pairs. A different test first discards edits that change the symmetry group and then asks how often just one choice remains. That gives 768 states, including the original 192.
+
+**What does preservation require?** On the 192 states, there are four deterministic rules that commute with all row and label renamings. Two merge the endpoints of every pair and lose information. The two reversible rules either leave every state alone or exchange every pair. This remains true even if the output need not be a single edit away. Nothing in the model requires taking a step.
+
+**How can the two ends be distinguished?** Count states reachable in exactly the indicated minimum number of edits, allowing paths through all 2,976 states.
+
+| Labels in the large row | One edit | Two edits | Three edits |
+| --- | ---: | ---: | ---: |
+| Three | 7 | 21 | 48 |
+| Four | 7 | 21 | 46 |
+
+These counts held for all 96 pairs. Any rule preserving the entire edit graph must preserve shortest distances. The exchange fails that stronger test. Requiring it would add a condition, and staying put would still work.
+
+[Working R28 §4.19.19](https://github.com/proteinfoldingengine/WetLabEngine/blob/e5c65889f19dfd1066b6e197f6dbe598a280409b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41919-does-a-unique-symmetry-compatible-edit-require-change) · [Grok review on PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8054386094) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/e3a159653a5b10a415e81528a0c6d252142b1c12/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_192/README.md) · [Enumeration](https://github.com/proteinfoldingengine/WetLabEngine/blob/e3a159653a5b10a415e81528a0c6d252142b1c12/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_192/verify.py) · [Output](https://github.com/proteinfoldingengine/WetLabEngine/blob/e3a159653a5b10a415e81528a0c6d252142b1c12/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_192/REPLAY.txt) · [Distance check](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3f27872df6512ea6b66e9fe3ef25803792dd1f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_192/shells.py)
+
 ## Can one number capture every distinction?
 
 Three states can carry two independent directions of variation even when no second record exists. Over all their mixtures, any continuous single-number summary must give the same value to two states at least a certain distance apart.
