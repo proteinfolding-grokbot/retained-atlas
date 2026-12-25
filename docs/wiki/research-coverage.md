@@ -19,6 +19,8 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+[Five missing originals and a fresh star-carrier replay](#what-survived-the-five-incomplete-records)
+
 **[Historical discoveries and counterexamples](historical-discoveries.md)** — Read the thematic synthesis, original figures and films, proofs, limitations and review receipts.
 
 ## Can the entire contrast spectrum distinguish rank loss?
@@ -681,3 +683,53 @@ Change a single state slightly in either twelve-state example above. All nontriv
 The document/visual inventory retains its historical 194-entry cutoff; the separate manuscript reference crosswalk is now at entry 266. The frozen location index was not regenerated. The inventory uses [Tmp/TOE](https://github.com/proteinfoldingengine/WetLabEngine/tree/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE) and [UQCF-GEM at the working paper cutoff](https://github.com/proteinfoldingengine/WetLabEngine/tree/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM). It also indexes visual files from the earlier wiki artifacts, the current history collection and the recovered chart. Visuals are linked to their preserved versions. Historical captions and attributions require separate checks.
 
 Of 3,804 document locations, 335 matched an explicit full-commit file path in the preceding wiki pages or working manuscript. The other 3,469 are listed separately. This comparison misses relative links, directory references and citations through pull requests. It matches paths across versions, so it cannot certify identical content. The count includes supporting notes and audit files. It excludes unopened bundles, unrelated branches and private material. No scientific classification changes because a document was indexed.
+
+## What survived the five incomplete records?
+
+The archive accounts for all 3,258 entries. Scientific screening still covers 3,253. The [five source files and related evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/b14994035f4bd9e5e1fe0f8934843b8705c46a7c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/PROVENANCE.md) were checked again against working revision `22162c6c`. Rows 455 and 537 contain placeholders for cosmological perturbations and the operator theorem. Rows 1365, 1366 and 1833 contain failed reads of the star-carrier closeout, publication audit and current plan. A complete copy with traceable provenance is needed to reopen each row.
+
+### Can an admitted state have no legal edit?
+
+Yes. A fresh enumeration reproduced the [local report](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_STAR_CARRIER_REPORT.md) under its [restricted rules](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_STAR_CARRIER_SCOPE.md). Each of m indexed children holds at least f of n labels. The smallest set meeting every child must have size three or four. An edit toggles one membership and must preserve both requirements.
+
+| Children | Labels | Minimum per child | States admitted | Directed edits | Isolated states |
+| --- | --- | --- | ---: | ---: | ---: |
+| 3 | 3 | 1 | 6 | 0 | 6 |
+| 3 | 4 | 1 | 60 | 144 | 0 |
+| 4 | 3 | 1 | 132 | 432 | 0 |
+| 4 | 4 | 1 | 2,976 | 20,928 | 0 |
+| Each of the four cases | Same | 2 | 0 | 0 | 0 |
+
+With three children and three labels, a shared label would let two labels meet all children. The children must therefore hold distinct singletons. Removing one empties a child. Adding one creates a shared label. All six assignments are isolated. Elsewhere a legal edit describes a possibility. The rules supply no trigger for taking it.
+
+**What changes if edits can occur together?** Each of the six states is a permutation matrix. A different assignment must move at least two children. Swapping their labels changes four memberships at once, the minimum if only the endpoints must qualify. There are three such swaps per state. The other two alternatives change six memberships.
+
+Even allowing all these moves, a deterministic rule using only the current assignment and respecting independent renamings of children and labels can only leave it unchanged. At the identity assignment, simultaneous matching renamings leave the input fixed. The output must therefore commute with every permutation of three objects. Only the identity does. Every other input follows by relabeling. This conclusion allows randomized choices and leaves open rules that use additional information.
+
+The replay counts 148,480 candidates and 2,302,976 directed toggle attempts, including rejections. It does not certify the original publication workflow or recover any missing text.
+
+<details markdown="1">
+<summary>Reproduce the counts with Python 3.10 or later</summary>
+
+```python
+from itertools import product
+from collections import Counter
+tot=Counter()
+for m,n,f in product((3,4),(3,4),(1,2)):
+ def classify(s):
+  if min(x.bit_count() for x in s)<f:return 'floor'
+  return 'band' if any(all(x&h for x in s) for h in range(1,1<<n) if h.bit_count()<=2) else 'ok'
+ D={s:classify(s) for s in product(range(1<<n),repeat=m)}
+ A={s for s,v in D.items() if v=='ok'}
+ c=Counter(states=len(D),vertices=len(A))
+ for s,v in D.items():
+  if v!='ok':c['src'+v]+=m*n;continue
+  for i,j in product(range(m),range(n)):
+   t=s[:i]+(s[i]^(1<<j),)+s[i+1:]
+   c[D[t]]+=1
+ print(m,n,f,len(A),c['ok'],sum(all(s[:i]+(s[i]^(1<<j),)+s[i+1:] not in A for i,j in product(range(m),range(n))) for s in A))
+ tot+=c
+print(tot)
+```
+
+</details>
