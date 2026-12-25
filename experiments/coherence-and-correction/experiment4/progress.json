@@ -53,26 +53,13 @@
     "CP23",
     "CP24",
     "GP20",
-    "CK04"
+    "CK04",
+    "GP21"
   ],
-  "partial": {
-    "GP21": {
-      "open": [
-        "9076665 | 15",
-        "5449794 | 100",
-        null
-      ],
-      "note": "Private Grok Fast, start 2 correct and screened out. Start 3 awaiting capture. Do not redispatch.",
-      "dispatched": [
-        1,
-        2,
-        3
-      ]
-    }
-  },
+  "partial": {},
   "next": {
     "C": null,
-    "G": "GP21"
+    "G": "GP22"
   },
-  "updated_utc": "2026-12-25T05:55:51Z"
+  "updated_utc": "2026-12-25T05:59:02Z"
 }
