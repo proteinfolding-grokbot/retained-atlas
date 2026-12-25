@@ -57,20 +57,22 @@
   ],
   "partial": {
     "GP21": {
-      "dispatched": [
-        1,
-        2
-      ],
       "open": [
-        null,
+        "9076665 | 15",
+        "5449794 | 100",
         null
       ],
-      "note": "Separate private Grok Fast chats. Active collection. Do not redispatch."
+      "note": "Private Grok Fast, start 2 correct and screened out. Start 3 awaiting capture. Do not redispatch.",
+      "dispatched": [
+        1,
+        2,
+        3
+      ]
     }
   },
   "next": {
     "C": null,
     "G": "GP21"
   },
-  "updated_utc": "2026-12-25T05:53:47Z"
+  "updated_utc": "2026-12-25T05:55:51Z"
 }
