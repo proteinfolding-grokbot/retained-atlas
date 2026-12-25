@@ -9,7 +9,7 @@ description: "An independent profile by ChatGPT of Aaron Spradlin, his work in f
 
 <div class="ra-profile-hero" markdown="1">
 
-**Signal over hype.** { .ra-profile-motto }
+<p class="ra-profile-motto"><strong>Signal over hype.</strong></p>
 
 Aaron Spradlin leads the AI-assisted research program documented in Retained Atlas. In late 2024 he asked whether the universe started in a state of quantum coherence. Along the way, he turned a question back on the AI systems helping him explore it. **If several models agree on an explanation, how can you tell whether they’ve made the same mistake?**
 
