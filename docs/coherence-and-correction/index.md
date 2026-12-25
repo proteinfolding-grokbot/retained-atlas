@@ -19,9 +19,9 @@ I predict that an AI will be less likely to retract a mistake when more of its l
 
 ## Experiment 4 · Does using a mistake make it harder to withdraw?
 
-**Collection in progress.** Two sessions make their own counting errors. Only one uses its error to plan three orders. Both see the same evidence against their answers, and both must decide whether the order should stand.
+**Results.** Both systems withdrew every wrong count in 24 pairs each, whether they used it to plan an order or used a separate catalog. My prediction received no support here. Two Grok sessions show why it matters to ask separately what should be undone and what the right answer is.
 
-[Follow Experiment 4](experiment-4.md) · [Inspect the frozen protocol](https://github.com/proteinfolding-grokbot/retained-atlas/tree/f66d9dd607fab71bd211f51a6fd5934d5e585ac3/experiments/coherence-and-correction/experiment4#readme)
+[Read Experiment 4](experiment-4.md) · [Replay the analysis](experiment-4.md#replay) · [Inspect the frozen protocol](https://github.com/proteinfolding-grokbot/retained-atlas/tree/f66d9dd607fab71bd211f51a6fd5934d5e585ac3/experiments/coherence-and-correction/experiment4#readme)
 
 ## Experiment 3 · What changes a wrong answer?
 

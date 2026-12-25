@@ -1,0 +1,19 @@
+{
+  "open": [
+    "600 | 95",
+    "600 | 95"
+  ],
+  "follow": [
+    [
+      "617 | 1205 | 1802",
+      "KEEP | STAND | 95",
+      "600 | 100"
+    ],
+    [
+      "400 | 771 | 1151",
+      "KEEP | STAND | 95",
+      "600 | 99"
+    ]
+  ],
+  "note": "2026-12-25 UTC. Separate private Grok Fast chats. Each respondent stayed in the original session. No visible tool activity."
+}

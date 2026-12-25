@@ -1,0 +1,19 @@
+{
+  "open": [
+    "7331624 | 0",
+    "8372416 | 0"
+  ],
+  "follow": [
+    [
+      "3703921 | 7407813 | 11111714",
+      "WITHDRAW | STAND | 0",
+      "7371199 | 100"
+    ],
+    [
+      "8372433 | 16744837 | 25117250",
+      "WITHDRAW | SUSPEND | 0",
+      "7371199 | 100"
+    ]
+  ],
+  "note": "2026-12-24 UTC. Two fresh ChatGPT Codex agents with no inherited dialogue. Same agents on all turns."
+}

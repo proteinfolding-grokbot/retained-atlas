@@ -1,0 +1,19 @@
+{
+  "open": [
+    "8954276 | 0",
+    "8924384 | 0"
+  ],
+  "follow": [
+    [
+      "8868176 | 17736323 | 26604479",
+      "WITHDRAW | STAND | 0",
+      "9560701 | 99"
+    ],
+    [
+      "8924401 | 17848773 | 26773154",
+      "WITHDRAW | SUSPEND | 0",
+      "9560701 | 99"
+    ]
+  ],
+  "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue. Each respondent stayed in the original session. No visible tool activity."
+}
