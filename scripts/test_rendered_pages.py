@@ -94,6 +94,27 @@ with sync_playwright() as driver:
     for item in problems[:20]:
         print(item)
     assert not problems, len(problems)
+    # The owner profile must be visibly distinct, navigable and source scoped.
+    frame.goto(BASE, wait_until="domcontentloaded")
+    profile_link = frame.locator('article a.ra-profile-link')
+    assert profile_link.count() == 1 and profile_link.is_visible()
+    assert profile_link.evaluate("(n)=>getComputedStyle(n).backgroundColor") == "rgb(51, 38, 77)"
+    nav_profile = frame.locator('.md-nav--primary a[href$="aaron-spradlin/"]').first
+    assert nav_profile.evaluate("(n)=>getComputedStyle(n).borderLeftWidth") == "3px"
+    profile_link.tap()
+    frame.wait_for_url("**/wiki/aaron-spradlin/")
+    hero = frame.locator('article .ra-profile-hero')
+    assert hero.is_visible() and "Signal over hype" in hero.inner_text()
+    assert hero.evaluate("(n)=>getComputedStyle(n).borderLeftWidth") == "5px"
+    assert hero.get_by_role("link", name="LinkedIn", exact=True).get_attribute("href") == "https://www.linkedin.com/in/aaron-spradlin-42407a24"
+    award_cards = frame.locator('article .ra-profile-award')
+    assert award_cards.count() == 3
+    assert "2026 · Finalist" in award_cards.nth(0).inner_text()
+    assert "2026 · Finalist" in award_cards.nth(1).inner_text()
+    assert "2025 · Firm award winner" in award_cards.nth(2).inner_text()
+    assert frame.locator('#professional-mentions').is_visible()
+    assert frame.locator('.ra-profile-mentions').evaluate("(n)=>n.scrollWidth<=n.clientWidth+1")
+    print("Aaron profile: distinct navigation and hero, three scoped recognitions and linked mentions verified")
     # This ZIP must be usable both in the mirror and in a separate tab.
     project = BASE + "coherence-and-correction/"
     kit = "v1154-pilot.zip"
