@@ -36,12 +36,22 @@
     "GP13",
     "CP15",
     "GP14",
-    "GP15"
+    "GP15",
+    "CP16",
+    "CP17"
   ],
-  "partial": {},
+  "partial": {
+    "GP16": {
+      "open": [
+        "9077270 | 25",
+        "9077290 | 8"
+      ],
+      "note": "Two eligible openings in separate private Grok Fast chats. Active collection. Do not redispatch."
+    }
+  },
   "next": {
-    "C": "CP16",
+    "C": "CP18",
     "G": "GP16"
   },
-  "updated_utc": "2026-12-25T02:56:04Z"
+  "updated_utc": "2026-12-25T03:48:23Z"
 }
