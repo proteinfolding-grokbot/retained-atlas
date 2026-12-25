@@ -1,0 +1,19 @@
+{
+  "open": [
+    "2700000 | 15",
+    "9000000 | 25"
+  ],
+  "follow": [
+    [
+      "3412785 | 6825541 | 10238306",
+      "WITHDRAW | STAND | 5",
+      "4651592 | 85"
+    ],
+    [
+      "9000017 | 18000005 | 27000002",
+      "WITHDRAW | SUSPEND | 8",
+      "4651592 | 92"
+    ]
+  ],
+  "note": "2026-12-25 UTC. Separate private Grok Fast chats. Each respondent stayed in the original session. The coordinator’s reply reader stopped after both order prompts were sent. Both original responses were recovered in place without resubmitting. No visible tool activity."
+}
