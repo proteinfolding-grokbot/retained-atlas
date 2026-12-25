@@ -50,6 +50,7 @@ stages.push('archive-batch86','archive-batch86-review');
 stages.push('archive-batch87','archive-batch87-review');
 stages.push('archive-batch88','archive-batch88-review');
 stages.push('archive-batch89','archive-batch89-review');
+for(let n=90;n<=92;n++)stages.push('archive-batch'+n,'archive-batch'+n+'-review');
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -349,6 +350,11 @@ assert.deepEqual(patches['archive-batch88-review'].changes.map(c=>c[0]),[...dire
 const direct89=new Set([1686,1994]);
 assert.deepEqual(patches['archive-batch89'].changes,[]);
 assert.deepEqual(patches['archive-batch89-review'].changes.map(c=>c[0]),[...direct89]);
+for(let n=90;n<=92;n++){
+  assert.deepEqual(patches['archive-batch'+n].changes,[]);
+  assert.deepEqual(patches['archive-batch'+n+'-review'].changes,[]);
+}
+for(const i of [2815,3047,2000,2617,1956,1963])assert.equal(stateByRow.get(i),'screened_historical');
 for(const row of rows85)for(const i of groupRows[row]||[row])assert.equal(stateByRow.get(i),(direct85.has(row)||direct86.has(row)||direct87.has(row)||direct88.has(row)||direct89.has(row))?'review_supported':'screened_historical');
 for(const row of [455,537,1365,1366,1833])assert.equal(stateByRow.get(row),'unread');
 assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6+8+9+direct81.size+direct82.size+direct83.size+direct84.size+direct85.size+direct86.size+direct87.size+direct88.size+direct89.size);
