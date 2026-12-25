@@ -14,6 +14,16 @@ title: "Historical discoveries and counterexamples"
 
 **Historical reconciliation closed with five documented exceptions · 24 December 2026.** All 3,258 source identities are accounted for. Of the 3,253 screened texts, 434 received direct AI review within scope and 2,819 received coordinator screening only. The five exceptions retain their original classifications and receive no screening or review credit. Reopen an exception if a complete original with verifiable provenance becomes available. Scientific verification continues separately. [Exception register](research-coverage.md#historical-reconciliation-closed)
 
+## Does a third dimension supply an observer reference?
+
+Five possible states may collectively need a three-dimensional space. One three-level system can still carry each alternative separately. The observer comparison needs a second record available alongside the first. The same overlap data permit a realization with no such record.
+
+Pick two distinct states. Their plane leaves a perpendicular direction. Even if a separate reference is prepared using this direction twice, the whole-record swap test sees no change under the proposed partial swap. Pairing the direction with one original state can reveal the change. The construction supplies the joint preparation and comparison. Collective consistency alone supplies neither.
+
+A separate coordinator check outside Grok’s reviewed packet found that an independently prepared reference using the original pair alone also works. Its probability gap is (1−r)²/16, where r is the squared overlap. The remaining requirement is simultaneous access to a suitable reference.
+
+[Working R28 §4.19.27](https://github.com/proteinfoldingengine/WetLabEngine/blob/fba9e6f9613a4ff9fc6b2f033a63f6d5d65b00bd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41927-does-a-third-dimension-supply-an-observer-reference) · [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/2673ad34f6821311dccf81a0edf7697bdedc9344/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_reference) · [Grok independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8069897699)
+
 ## Can unordered rays determine a subsystem exchange?
 
 The preceding example named three qubits and assumed a symmetry. Here we begin with 21 unordered quantum rays in one eight-dimensional space. Eight rays stand out as a basis. Twelve more connect them in a cube and fix their relative phases. The three directions of that cube give three qubit factors. The last ray singles out one direction and treats the other two equally. Exchanging those two is the only nonidentity unitary symmetry up to global phase.
