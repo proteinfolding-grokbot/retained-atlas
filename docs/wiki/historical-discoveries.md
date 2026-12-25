@@ -14,6 +14,14 @@ title: "Historical discoveries and counterexamples"
 
 **Historical reconciliation closed with five documented exceptions · 24 December 2026.** All 3,258 source identities are accounted for. Of the 3,253 screened texts, 434 received direct AI review within scope and 2,819 received coordinator screening only. The five exceptions retain their original classifications and receive no screening or review credit. Reopen an exception if a complete original with verifiable provenance becomes available. Scientific verification continues separately. [Exception register](research-coverage.md#historical-reconciliation-closed)
 
+## Can coexistence force entanglement without an event?
+
+Imagine three qubits A, B and C. Suppose their joint state lies entirely in the space symmetric under exchanging B and C. Then A has exactly the same pair state with C as with B, after relabeling. If A and B are entangled, A and C must already be entangled too. The three-qubit W state shows that these requirements can coexist.
+
+What does the work here? Keep the entire AB state and every individual qubit state from that example, but attach C independently. Now AC is a product. Equal individual states alone cannot replace the symmetry condition. The inference uses one common quantum state and specified subsystems. It requires no clock, interaction, measurement or observer and gives no account of how the state came to exist.
+
+[Working R28 §4.19.25](https://github.com/proteinfoldingengine/WetLabEngine/blob/49fe63ff8edaee3b384c35b172f1d0a25ae83fe0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41925-can-coexistence-force-entanglement-without-an-event) · [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/f3071d7aa6a50dfc9a3397dd533e46963da30bbd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/coexistence_swap) · [Grok independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8057354331)
+
 ## Can five relational properties compel an event?
 
 **A missing answer can be fixed even when nobody writes it down.** The [five observations from reconciliation](#how-recurring-patterns-shaped-the-hypothesis) suggest a common test. Keep the recorded data fixed and consider every allowed way to fill in the gaps. If all agree on an answer, those data determine it. For a specified list of questions, keeping exactly the distinctions between different lists of answers is sufficient and minimal. The test cannot tell us which questions to ask.
