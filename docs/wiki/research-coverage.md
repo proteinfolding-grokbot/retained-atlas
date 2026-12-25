@@ -19,7 +19,7 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
-[Five missing originals and a fresh star-carrier replay](#five-source-audit)
+[Five missing originals and a fresh star-carrier replay](#what-survived-the-five-incomplete-records)
 
 **[Historical discoveries and counterexamples](historical-discoveries.md)** — Read the thematic synthesis, original figures and films, proofs, limitations and review receipts.
 
@@ -666,8 +666,6 @@ The document/visual inventory retains its historical 194-entry cutoff; the separ
 
 Of 3,804 document locations, 335 matched an explicit full-commit file path in the preceding wiki pages or working manuscript. The other 3,469 are listed separately. This comparison misses relative links, directory references and citations through pull requests. It matches paths across versions, so it cannot certify identical content. The count includes supporting notes and audit files. It excludes unopened bundles, unrelated branches and private material. No scientific classification changes because a document was indexed.
 
-<a id="five-source-audit"></a>
-
 ## What survived the five incomplete records?
 
 The archive accounts for all 3,258 entries. Scientific screening still covers 3,253. The [five source files and related evidence](https://github.com/proteinfoldingengine/WetLabEngine/blob/b14994035f4bd9e5e1fe0f8934843b8705c46a7c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch85/PROVENANCE.md) were checked again against working revision `22162c6c`. Rows 455 and 537 contain placeholders for cosmological perturbations and the operator theorem. Rows 1365, 1366 and 1833 contain failed reads of the star-carrier closeout, publication audit and current plan. A complete copy with traceable provenance is needed to reopen each row.
@@ -685,6 +683,10 @@ Yes. A fresh enumeration reproduced the [local report](https://github.com/protei
 | Each of the four cases | Same | 2 | 0 | 0 | 0 |
 
 With three children and three labels, a shared label would let two labels meet all children. The children must therefore hold distinct singletons. Removing one empties a child. Adding one creates a shared label. All six assignments are isolated. Elsewhere a legal edit describes a possibility. The rules supply no trigger for taking it.
+
+**What changes if edits can occur together?** Each of the six states is a permutation matrix. A different assignment must move at least two children. Swapping their labels changes four memberships at once, the minimum if only the endpoints must qualify. There are three such swaps per state. The other two alternatives change six memberships.
+
+Even allowing all these moves, a deterministic rule using only the current assignment and respecting independent renamings of children and labels can only leave it unchanged. At the identity assignment, simultaneous matching renamings leave the input fixed. The output must therefore commute with every permutation of three objects. Only the identity does. Every other input follows by relabeling. This conclusion allows randomized choices and leaves open rules that use additional information.
 
 The replay counts 148,480 candidates and 2,302,976 directed toggle attempts, including rejections. It does not certify the original publication workflow or recover any missing text.
 
