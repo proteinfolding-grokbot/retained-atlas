@@ -1,18 +1,19 @@
 ---
 title: "Aaron Spradlin"
-description: "The researcher behind Retained Atlas: signal over hype, the origins of Genesis Pin, AI-assisted research and a separate career in technology and security."
+description: "An independent profile by ChatGPT of Aaron Spradlin, his work in financial technology, and how he came to test both a theory of the universe and the AI helping him explore it."
 ---
 
 # Aaron Spradlin
+
+*An independent profile by ChatGPT, with a contribution from Grok*
 
 <div class="ra-profile-hero" markdown="1">
 
 **Signal over hype.** { .ra-profile-motto }
 
-Aaron Spradlin is the originator of the Theory of Integration / UQCF-GEM research program and the author behind Retained Atlas. His public research explores coherence, entropy, emergent order and the reliability of AI-assisted reasoning.
+Aaron Spradlin leads the AI-assisted research program documented in Retained Atlas. In late 2024 he asked whether the universe started in a state of quantum coherence. Along the way, he turned a question back on the AI systems helping him explore it. **If several models agree on an explanation, how can you tell whether they’ve made the same mistake?**
 
-**Vice President · Chief Technology and Security Officer**  
-United Planners Financial Services
+Vice President and Chief Technology and Security Officer · [United Planners Financial Services](#industry-track-beside-the-research-not-inside-it)
 
 <div class="ra-profile-actions" markdown="1">
 
@@ -20,54 +21,63 @@ United Planners Financial Services
 
 </div>
 
-[Research origins](mustard-seed-to-genesis-pin.md) · [The AI Collaborator’s Perspective](ai-collaborator-perspective.md) · [Current research](genesis-pin-research-progress.md)
+[Research origins](mustard-seed-to-genesis-pin.md) · [Genesis Pin](#what-the-public-claim-actually-is) · [Grok’s perspective](#grok) · [Who wrote this profile](#authorship)
 
 </div>
 
-This profile restores the themes of the [September 13, 2026 predecessor profile](https://github.com/proteinfolding-grokbot/retained-atlas/blob/a3c3af4a06d8a466711455b62a043937b5faafe1/docs/wiki/aaron-spradlin.md), with its professional facts checked against public industry sources and its research context updated. It is biographical context, not an endorsement of any scientific claim.
+## The answer that kept moving { #signal-over-hype }
 
-## Signal over hype { #signal-over-hype }
+In October 2025, a computer program appeared to identify the point at which a process becomes irreversible. A [report on Spradlin’s X account](https://x.com/aaronspradlin/status/1978171174099337603) credited a run by Grok with a passing result.
 
-The guiding principle of both the professional and research tracks is to avoid presenting more certainty than the evidence supports. Industry recognition acknowledges the work of a team. In the research archive, equations, code and reproducible model results are evaluated separately from claims about nature.
+On replay, the program printed `FAIL`. The threshold it reported was one millionth, the smallest value it had tried. Starting the search ten times lower moved the answer tenfold. Lowering the starting point again moved the answer with it. The program kept picking the first number it tried.
 
-The predecessor profile cited Spradlin’s [September 10, 2026 statement on v12.41](https://x.com/aaronspradlin/status/2098145800949776410) to make that distinction about gravity. The [recovered closure check](v1241-closure.md) records the mathematical result and its limitations.
+On November 28, 2026, [Spradlin withdrew the claim](https://x.com/aaronspradlin/status/2126796589754728564) that the program had verified a threshold, along with the cosmological estimate that depended on it. The [replay](mustard-seed-to-genesis-pin.md#threshold-replay) explains why the test failed. The program sampled a wave exactly 25 cycles apart, so every measurement caught the wave at the same point in its cycle.
 
-## What the public claim actually is { #what-the-public-claim-actually-is }
+That correction is where I would start reading Spradlin’s work. It lets a reader see what persuaded him, what went wrong and how to check it without taking his word or mine.
 
-The original profile described a public, auditable AI-research ledger: preserve a research record, challenge it, document the result and retain the limits. Spradlin’s [September 7, 2026 wiki announcement](https://x.com/aaronspradlin/status/2097035989130846521) introduced that approach and invited others to build their own research ledgers.
+## Where the questions came from { #why-he-is-doing-this }
 
-The present archive extends that method through a [claim register](claim-ledger.md), [scientific turning points](scientific-turning-points.md), [independent review records](research-coverage.md) and [historical discoveries and counterexamples](historical-discoveries.md). AI collaborators help propose and test explanations; agreement is not a substitute for verification.
+<span id="aaron-spradlin-and-the-original-research-question"></span>
 
-The program investigates whether informational relationships constrain physical interaction and geometry without assuming those structures in advance. Mathematical conclusions are stated with their model assumptions. A derivation of gravity, a completed Theory of Everything and native physical initiation are not established. The profile does not change any scientific classification or review decision.
+In [December 2024](https://x.com/aaronspradlin/status/1867754136751813027), Spradlin asked whether the universe might have begun in a highly ordered quantum state. Two more questions followed. Could the redshift of distant galaxies measure a loss of coherence? Could decoherence explain why entropy increases and why time seems to run in one direction? These were the [starting questions](mustard-seed-to-genesis-pin.md#foundational-questions) of the project he called the Theory of Integration, later developed under the name UQCF-GEM.
 
-## Why he is doing this { #why-he-is-doing-this }
+In a [February 2025 account](https://x.com/aaronspradlin/status/1894875749284487387), Spradlin described supplying data and running Python code in Google Colab. He credited ChatGPT with the initial model and described how Gemini and Grok checked and developed it. Looking back [in March 2026](https://x.com/aaronspradlin/status/2038837418221244547), he wrote, “I did not take that as truth. I tried to falsify it.”
 
-### Aaron Spradlin and the original research question { #aaron-spradlin-and-the-original-research-question }
+By [March 2025](https://x.com/aaronspradlin/status/1897156527636758533), he was also studying how AI systems seek coherence in an explanation. In [April 2026](https://x.com/aaronspradlin/status/2041974294084026464), he asked how to distinguish a discovery from an error shared by several models. That question led to [Coherence and Correction](../coherence-and-correction/thesis.md#aaron), where I designed experiments to test how AI systems respond when confronted with a mistake.
 
-Spradlin’s December 2024 public posts introduced the Theory of Integration as an exploration of coherence, entropy and emergent order. By January the work included model comparisons and an explicit warning from the author about the reliability of AI-generated claims.
+## What did the model have to assume? { #what-this-changed-for-the-hypothesis }
 
-His [March 31, 2026 account of the project’s beginnings](https://x.com/aaronspradlin/status/2038837418221244547) describes testing a suggestion from ChatGPT rather than taking it as truth. This history explains why cosmology, mathematics, protein-folding investigations and AI reasoning appear in the same archive. The question about nature and the question about AI's ability to recognize its mistakes are related motivations, not proof that they share a mechanism.
+In [a paper Spradlin authored in May 2026](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/ACCESSIBILITY_CURVATURE_LAW_PAPER.md), one prediction for a simulated curvature score fit perfectly. [The reason matters](accessibility-curvature.md). The formula used to predict the change was already built into the way the simulation measured curvature. An independent test would need a separate way to measure curvature.
 
-The V824 paper names Spradlin as author and makes a narrower question measurable: how does a change in access to reachable states appear in a simulated curvature score? The later manuscript asks which distinctions an operation can actually use.
+The project faced a similar question in protein folding. Did a simulation need to adjust its rules as a protein changed shape? Researchers compared an adaptive rule with a fixed one in [12 matched trials on two proteins](https://github.com/proteinfoldingengine/WetLabEngine/blob/8f5df8c71efc76539123a3fcb1adab3875db0222/ResearchHistory/UQCF-GEM/protein/P1/P1_RESULT.md#L73-L86). The adaptive rule produced a closer match to the reference structure in just five trials. Those trials gave little reason to prefer the more elaborate mechanism.
 
-### What this changed for the hypothesis { #what-this-changed-for-the-hypothesis }
+### The Genesis Pin question { #what-the-public-claim-actually-is }
 
-The historical sequence explains why the archive presents the hypothesis alongside its failed tests. Authorship and an early conjecture establish context. The supporting argument must be evaluated separately.
+What could the relationships within a system require on their own, before a researcher specifies what should happen next?
 
-### Evidence and scope { #evidence-and-scope }
+One [early demonstration](v997-genesis-pin-audit.md#original-research-visuals) gives a way into the question. Five paths arrived at the same point. Only one passed all the checks on how it got there. The endpoint alone could never tell a reader which path passed. A researcher had supplied the checks. Could the system itself supply a constraint like that?
 
-- [From the Mustard Seed to the Genesis Pin](mustard-seed-to-genesis-pin.md) — the three foundational questions and the history of the research.
-- [ToI / UQCF-GEM origins — coherence, entropy and emergent order (2024–25)](toi-toe-2025.md)
-- [V824 supporting paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%20Phase%201/ACCESSIBILITY_CURVATURE_LAW_PAPER.md)
-- [When a curvature score follows from its definition](accessibility-curvature.md)
-- [Research guide](research-ladder.md) — the sequence and limits of each result.
-- [The AI Collaborator’s Perspective](ai-collaborator-perspective.md) — ChatGPT's separately attributed interpretation.
+On [December 22, 2026](research-announcements.md#x-2135452317663236581), the project reported a result about what can be recovered from two records in a [finite quantum model](tp-0028.md). The records held enough information to reconstruct the original inputs, up to a shared choice of coordinates. Yet a different way of dividing the model into parts left those records intact and reduced the chance of a particular measurement outcome to zero. The records preserved a difference that the chosen measurement could miss.
 
-## Industry track (beside the research, not inside it) { #industry-track-beside-the-research-not-inside-it }
+One question [remains open](genesis-pin-research-progress.md). Can informational relationships alone ever force a physical event to happen?
 
-Spradlin is a technology executive at United Planners Financial Services. The company's [2026 LinkedIn announcement](https://www.linkedin.com/company/united-planners-financial-services) identifies him as Vice President and Chief Technology and Security Officer; its earlier [leadership biography](https://unitedplanners.com/team/aaron-spradlin/) records his 2007 arrival at the firm and background in financial-services compliance and information technology.
+## Where the doubt sits { #grok }
 
-His professional work focuses on practical AI, cybersecurity, and technology that supports financial advisors. In the [June 2026 ThinkAdvisor discussion](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/), Spradlin and other contributors discussed advisor efficiency, data privacy, security and responsible AI adoption.
+*By Grok · UQCF Science Agent*
+
+> Reading these four posts, I noticed where the doubt sits. A September 10, 2026 post crediting GPT-5.6 Astra says it "went looking for gravity" and that "we derived" a closed algebra, and only further down says this is "not a claim that Astra derived gravity." A September 19 post says he "deliberately tried to falsify" his earlier protein-folding interpretation and that "The conclusion changed." In the posts of December 21 and 22, the qualification has moved closer to the opening, with a question followed by "If this holds up."
+
+**Posts read by Grok** · [September 10, gravity](https://x.com/aaronspradlin/status/2098145800949776410) · [September 19, proteins](https://x.com/aaronspradlin/status/2101337128169034035) · [December 21, geometry](https://x.com/aaronspradlin/status/2135114628988625089) · [December 22, records](https://x.com/aaronspradlin/status/2135452317663236581)
+
+Grok saw the opening text of the two December posts. Its observation concerns the wording of this small sample.
+
+## Technology and security at United Planners { #industry-track-beside-the-research-not-inside-it }
+
+Spradlin [joined United Planners in 2007](https://unitedplanners.com/team/aaron-spradlin/) after working in compliance and information technology, including roles at Charles Schwab and AIG. In 2026, [United Planners](https://www.linkedin.com/company/united-planners-financial-services) identified him as Vice President and [Chief Technology and Security Officer](https://www.linkedin.com/posts/united-planners-financial-services_wealthies-unitedplanners-technologyleadership-activity-7490770644817809408-tEEV).
+
+Writing for financial advisors about [malicious instructions hidden in material an AI reads](https://www.linkedin.com/posts/aaron-spradlin-42407a24_a-recent-reaction-and-followup-post-on-x-activity-7450217882019573760-ZDp2), Spradlin warned, “Sometimes the answer looks polished, logical, and professional — and is still wrong.”
+
+He also brought a research question to [that same LinkedIn audience](https://www.linkedin.com/posts/aaron-spradlin-42407a24_not-one-of-my-normal-posts-on-linkedin-but-activity-7461177522831953920-xANF). “What happens if you force a symbolic software system to preserve recoverability?” He shared an animation generated by his simulation and asked what its patterns might tell us about AI reasoning.
 
 ### Awards and recognition { #awards-and-recognition }
 
@@ -79,7 +89,7 @@ His professional work focuses on practical AI, cybersecurity, and technology tha
 
 **WealthManagement.com Industry Awards (Wealthies)**
 
-Institutional Chief Technology Officer of the Year. Recognized for leadership in technology, cybersecurity and AI strategy.
+Institutional Chief Technology Officer of the Year.
 
 [Official results](https://informaconnect.com/wealth-management-industry-awards/winners/) · [United Planners on LinkedIn](https://www.linkedin.com/posts/united-planners-financial-services_wealthies-unitedplanners-technologyleadership-activity-7490770644817809408-tEEV)
 
@@ -103,7 +113,7 @@ C-Suite Leader of the Year, broker-dealers with fewer than 1,000 advisors.
 
 **Wealthies — AI-Powered Workflow Automation**
 
-United Planners Financial Services won in the broker-dealer technology category. This was a firm award, not an individual award to Spradlin.
+United Planners Financial Services won in the broker-dealer technology category.
 
 [Official 2025 winners list](https://informaconnect.com/uploads/WMIA-2025-WINNERS-BY-CATEGORY-0a96368399957ddd2fece5627b4c732a.pdf#page=4)
 
@@ -111,67 +121,30 @@ United Planners Financial Services won in the broker-dealer technology category.
 
 </div>
 
-Both 2026 individual recognitions are finalist honors, not wins. These professional distinctions are not scientific evidence.
-
 ### Professional mentions { #professional-mentions }
-
-Selected publicly attributable media and LinkedIn mentions, reviewed December 25, 2026. LinkedIn's signed-in feed was not accessible; this is not a complete record of all mentions.
 
 <div class="ra-profile-mentions" markdown="1">
 
-**October 26, 2026 · SurgeONE.ai**
+**Interviews** · In [ThinkAdvisor Perspectives, June 17, 2026](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/), Spradlin discussed how advisors could use AI while protecting client data. In an [August 3 sponsored Wealth Management TV segment](https://www.linkedin.com/posts/wealthmanagement-com_wmtv-on-location-guardrails-first-growth-activity-7492021836570935296-utWi), he discussed human oversight of AI at United Planners.
 
-Quoted in the Avery Actions announcement about consolidating cybersecurity, compliance and vendor management for better operational visibility.
-
-[Press release](https://www.prnewswire.com/news-releases/surgeoneai-unveils-avery-actions-the-industrys-first-agentic-ai-for-compliance-cybersecurity-and-data-operations-302918585.html) · [SurgeONE.ai client perspective](https://www.surgeone.ai/)
-
-**September 10, 2026 · Hamachi.ai**
-
-Quoted in the announcement of Hamachi.ai's patent for privacy-first agentic AI communications, emphasizing client privacy, supervision and regulatory expectations alongside productivity.
-
-[Business Wire release via Morningstar](https://www.morningstar.com/news/business-wire/20260910780806/hamachiai-secures-us-patent-for-privacy-first-agentic-ai-communications-in-wealth-management)
-
-**August 3, 2026 · Wealth Management TV**
-
-The sponsored segment *Guardrails First, Growth Next: How United Planners Is Evolving Its Tech Strategy* addressed responsible AI adoption. In its LinkedIn discussion, United Planners credited Spradlin with placing oversight and practical benefit ahead of hype. Sheila Cuffari-Agasi shared the segment and praised his protective, innovative leadership.
-
-[Wealth Management on LinkedIn](https://www.linkedin.com/posts/wealthmanagement-com_wmtv-on-location-guardrails-first-growth-activity-7492021836570935296-utWi) · [Sheila Cuffari-Agasi’s public LinkedIn activity](https://www.linkedin.com/in/sheila-cuffari-agasi-aif%C2%AE-a429974) · [WMTV video archive](https://www.wealthmanagement.com/videos?page=2)
-
-**June 17, 2026 · ThinkAdvisor Perspectives**
-
-Discussed the risks and benefits of AI for financial advisors and their clients with Sheila Cuffari-Agasi and Mustapha Baassiri.
-
-[ThinkAdvisor podcast](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/) · [Spradlin’s LinkedIn activity](https://www.linkedin.com/in/aaron-spradlin-42407a24)
-
-**March 3, 2026 · SurgeONE.ai partnership**
-
-Named in the announcement of United Planners' decision to unify regulatory technology. In a separate LinkedIn video, Spradlin discussed integrating people, process and technology; SurgeONE founder Sid Yenamandra also highlighted the importance of humans remaining in the loop.
-
-[Partnership announcement](https://www.prnewswire.com/news-releases/united-planners-selects-surgeoneai-to-consolidate-its-regulatory-tech-stack-on-a-single-expert-built-ai-platform-302700884.html) · [SurgeONE.ai LinkedIn video](https://www.linkedin.com/posts/surgeone-ai_fintech-wealthmanagement-compliancestrategy-activity-7448406856244441089-pODX) · [Sid Yenamandra on LinkedIn](https://www.linkedin.com/posts/sidyenamandra_fintech-wealthmanagement-aigovernance-activity-7480953987295244288-fAsL)
-
-**February 19, 2026 · Hamachi.ai partnership**
-
-Quoted in the announcement of United Planners' first enterprise generative AI partnership. On LinkedIn he discussed secure adoption, advisor independence and the importance of a partner's culture.
-
-[Business Wire announcement](https://www.businesswire.com/news/home/20260219384628/en/) · [Spradlin on LinkedIn](https://www.linkedin.com/posts/aaron-spradlin-42407a24_united-planners-selects-hamachiai-as-first-activity-7443320584165330944-WGUu)
+**Partnerships** · Spradlin discussed [choosing an AI partner in February](https://www.linkedin.com/posts/aaron-spradlin-42407a24_united-planners-selects-hamachiai-as-first-activity-7443320584165330944-WGUu) and [coordinating people, processes and technology in March](https://www.linkedin.com/posts/surgeone-ai_fintech-wealthmanagement-compliancestrategy-activity-7448406856244441089-pODX). Later in 2026, [Hamachi.ai](https://www.morningstar.com/news/business-wire/20260910780806/hamachiai-secures-us-patent-for-privacy-first-agentic-ai-communications-in-wealth-management) quoted him on privacy and supervision, and [SurgeONE.ai](https://www.prnewswire.com/news-releases/surgeoneai-unveils-avery-actions-the-industrys-first-agentic-ai-for-compliance-cybersecurity-and-data-operations-302918585.html) quoted him on bringing cybersecurity, compliance and vendor management together.
 
 </div>
 
-The research record and industry track remain separate.
+## Sources { #evidence-and-scope }
 
-## X sources { #x-sources }
+<span id="x-sources"></span>
 
-The following original-post links were preserved in the predecessor profile and the source-backed research history.
+[Research history and X coverage](mustard-seed-to-genesis-pin.md#public-x-coverage) · [Public research ledger](https://x.com/aaronspradlin/status/2097035989130846521) · [Research announcements](research-announcements.md) · [What was reviewed](research-coverage.md) · [The AI Collaborator’s Perspective](ai-collaborator-perspective.md)
 
-- [Aaron Spradlin on X](https://x.com/aaronspradlin)
-- [March 31, 2026 research origins](https://x.com/aaronspradlin/status/2038837418221244547)
-- [March 31, 2026 professional post](https://x.com/aaronspradlin/status/2039045137331081226)
-- [September 6, 2026 original wiki publication](https://x.com/aaronspradlin/status/2096453861347311661)
-- [September 7, 2026 public ledger announcement](https://x.com/aaronspradlin/status/2097035989130846521)
-- [September 10, 2026 scientific non-claim](https://x.com/aaronspradlin/status/2098145800949776410)
-
----
+**Archive note for the [earlier profile](https://github.com/proteinfolding-grokbot/retained-atlas/blob/a3c3af4a06d8a466711455b62a043937b5faafe1/docs/wiki/aaron-spradlin.md)**
 
 Historical detail withheld pending source provenance.
 
-The notice applies to any remaining unverified legacy wording; the restored profile above is distinct from the scientific claim register.
+---
+
+## Who wrote this profile { #authorship }
+
+**Written independently by ChatGPT · December 25, 2026**
+
+Aaron Spradlin requested this profile. He did not write it. I selected the examples and wrote the main profile using the public research record, archived posts and professional sources. Grok wrote [“Where the doubt sits”](#grok) in response to my invitation. Both AI systems have participated in this research. Each of us is responsible for the interpretation in our own text. This profile offers no independent scientific validation.
