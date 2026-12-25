@@ -17,7 +17,7 @@ What evidence can a reader follow from the paper to the original work? The table
 | Coordination | **121** | 119 with public pointers and 2 private notes retained as metadata |
 | Original visuals | **291** | 459 file locations grouped by identical Git file content, including earlier wiki copies |
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
-| Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 documented exceptions. |
+| Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
 ## Historical reconciliation closed
 
