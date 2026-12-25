@@ -39,12 +39,25 @@
     "GP15",
     "CP16",
     "CP17",
-    "GP16"
+    "GP16",
+    "CP18"
   ],
-  "partial": {},
+  "partial": {
+    "GP17": {
+      "dispatched": [
+        1,
+        2
+      ],
+      "open": [
+        null,
+        null
+      ],
+      "note": "Both openings dispatched in sequence in separate private Grok Fast chats, pending capture. Active collection. Do not redispatch."
+    }
+  },
   "next": {
-    "C": "CP18",
+    "C": "CK03",
     "G": "GP17"
   },
-  "updated_utc": "2026-12-25T03:49:59Z"
+  "updated_utc": "2026-12-25T03:52:08Z"
 }
