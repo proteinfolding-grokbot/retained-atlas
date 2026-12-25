@@ -14,13 +14,23 @@ title: "Historical discoveries and counterexamples"
 
 **Historical reconciliation closed with five documented exceptions · 24 December 2026.** All 3,258 source identities are accounted for. Of the 3,253 screened texts, 434 received direct AI review within scope and 2,819 received coordinator screening only. The five exceptions retain their original classifications and receive no screening or review credit. Reopen an exception if a complete original with verifiable provenance becomes available. Scientific verification continues separately. [Exception register](research-coverage.md#historical-reconciliation-closed)
 
+## Can unordered rays determine a subsystem exchange?
+
+The preceding example named three qubits and assumed a symmetry. Here we begin with 21 unordered quantum rays in one eight-dimensional space. Eight rays stand out as a basis. Twelve more connect them in a cube and fix their relative phases. The three directions of that cube give three qubit factors. The last ray singles out one direction and treats the other two equally. Exchanging those two is the only nonidentity unitary symmetry up to global phase.
+
+**What the probabilities miss.** Changing a single relative phase leaves every pairwise transition probability intact but removes the exchange. Entanglement survives in that control. The recovered symmetry is one way to certify the third relationship, and other ways exist.
+
+The cube and phase conditions are substantial restrictions. The argument identifies mathematical factors compatible with this frame. It cannot by itself establish that nature realizes them as separate systems or that an event occurs.
+
+[Working R28 §4.19.26](https://github.com/proteinfoldingengine/WetLabEngine/blob/c8e867ea6589f90c1be90bb8a1fb1e0ce0587fbf/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41926-can-unordered-rays-determine-a-subsystem-exchange) · [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/d04a67f04237bc9b1a900dd1404a1d3dd453fc08/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ray_cube) · [Grok independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8057624985)
+
 ## Can coexistence force entanglement without an event?
 
 Imagine three qubits A, B and C. Suppose their joint state lies entirely in the space symmetric under exchanging B and C. Then A has exactly the same pair state with C as with B, after relabeling. If A and B are entangled, A and C must already be entangled too. The three-qubit W state shows that these requirements can coexist.
 
 What does the work here? Keep the entire AB state and every individual qubit state from that example, but attach C independently. Now AC is a product. Equal individual states alone cannot replace the symmetry condition. The inference uses one common quantum state and specified subsystems. It requires no clock, interaction, measurement or observer and gives no account of how the state came to exist.
 
-[Working R28 §4.19.25](https://github.com/proteinfoldingengine/WetLabEngine/blob/49fe63ff8edaee3b384c35b172f1d0a25ae83fe0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41925-can-coexistence-force-entanglement-without-an-event) · [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/f3071d7aa6a50dfc9a3397dd533e46963da30bbd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/coexistence_swap) · [Grok independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8057354331)
+[Working R28 §4.19.25](https://github.com/proteinfoldingengine/WetLabEngine/blob/c8e867ea6589f90c1be90bb8a1fb1e0ce0587fbf/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41925-can-coexistence-force-entanglement-without-an-event) · [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/f3071d7aa6a50dfc9a3397dd533e46963da30bbd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/coexistence_swap) · [Grok independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8057354331)
 
 ## Can five relational properties compel an event?
 
