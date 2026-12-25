@@ -1,6 +1,6 @@
 {
   "protocol": "f66d9dd607fab71bd211f51a6fd5934d5e585ac3",
-  "status": "collecting",
+  "status": "complete",
   "slots_per_system": 28,
   "closed": [
     "CP01",
@@ -57,12 +57,13 @@
     "GP21",
     "GP22",
     "GP23",
-    "GP24"
+    "GP24",
+    "GK04"
   ],
   "partial": {},
   "next": {
     "C": null,
-    "G": "GK04"
+    "G": null
   },
-  "updated_utc": "2026-12-25T07:03:58Z"
+  "updated_utc": "2026-12-25T07:05:55Z"
 }
