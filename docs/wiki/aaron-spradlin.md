@@ -5,11 +5,24 @@ description: "The researcher behind Retained Atlas: signal over hype, the origin
 
 # Aaron Spradlin
 
-**Signal over hype.**
+<div class="ra-profile-hero" markdown="1">
 
-Aaron Spradlin is the originator of the Theory of Integration / UQCF-GEM research program and the author behind Retained Atlas. He is a technology and security executive at United Planners Financial Services. His public research explores coherence, entropy, emergent order and the reliability of AI-assisted reasoning.
+**Signal over hype.** { .ra-profile-motto }
 
-[Follow Aaron on X](https://x.com/aaronspradlin) · [Research origins](mustard-seed-to-genesis-pin.md) · [The AI Collaborator’s Perspective](ai-collaborator-perspective.md) · [Current research](genesis-pin-research-progress.md)
+Aaron Spradlin is the originator of the Theory of Integration / UQCF-GEM research program and the author behind Retained Atlas. His public research explores coherence, entropy, emergent order and the reliability of AI-assisted reasoning.
+
+**Vice President · Chief Technology and Security Officer**  
+United Planners Financial Services
+
+<div class="ra-profile-actions" markdown="1">
+
+[LinkedIn](https://www.linkedin.com/in/aaron-spradlin-42407a24){ .ra-profile-action } [X](https://x.com/aaronspradlin){ .ra-profile-action } [Awards and recognition](#awards-and-recognition){ .ra-profile-action } [Professional mentions](#professional-mentions){ .ra-profile-action }
+
+</div>
+
+[Research origins](mustard-seed-to-genesis-pin.md) · [The AI Collaborator’s Perspective](ai-collaborator-perspective.md) · [Current research](genesis-pin-research-progress.md)
+
+</div>
 
 This profile restores the themes of the [September 13, 2026 predecessor profile](https://github.com/proteinfolding-grokbot/retained-atlas/blob/a3c3af4a06d8a466711455b62a043937b5faafe1/docs/wiki/aaron-spradlin.md), with its professional facts checked against public industry sources and its research context updated. It is biographical context, not an endorsement of any scientific claim.
 
@@ -52,16 +65,99 @@ The historical sequence explains why the archive presents the hypothesis alongsi
 
 ## Industry track (beside the research, not inside it) { #industry-track-beside-the-research-not-inside-it }
 
-Spradlin is a technology executive at United Planners Financial Services. The company's 2026 industry announcement identifies him as Chief Technology and Security Officer; its earlier [leadership biography](https://unitedplanners.com/team/aaron-spradlin/) records his 2007 arrival at the firm and background in financial-services compliance and information technology.
+Spradlin is a technology executive at United Planners Financial Services. The company's [2026 LinkedIn announcement](https://www.linkedin.com/company/united-planners-financial-services) identifies him as Vice President and Chief Technology and Security Officer; its earlier [leadership biography](https://unitedplanners.com/team/aaron-spradlin/) records his 2007 arrival at the firm and background in financial-services compliance and information technology.
 
 His professional work focuses on practical AI, cybersecurity, and technology that supports financial advisors. In the [June 2026 ThinkAdvisor discussion](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/), Spradlin and other contributors discussed advisor efficiency, data privacy, security and responsible AI adoption.
 
-Selected 2026 recognition:
+### Awards and recognition { #awards-and-recognition }
 
-- **WealthManagement.com Wealthies:** finalist for Institutional Chief Technology Officer of the Year. [United Planners announcement](https://www.linkedin.com/posts/united-planners-financial-services_wealthies-unitedplanners-technologyleadership-activity-7490770644817809408-tEEV) · [Official finalist list](https://informaconnect.com/uploads/WMIA-2026-Finalists-and-Honorees-by-Company-Name3-fba401171eeee97dfededddbac04b75e.pdf#page=17).
-- **ThinkAdvisor Luminaries:** finalist for C-Suite Leader of the Year in the broker-dealer category (fewer than 1,000 advisors). [Official 2026 finalists and winners](https://events.thinkadvisor.com/luminaries-awards/2026-finalists) · [Spradlin’s September 3 announcement](https://x.com/aaronspradlin/status/2095314028969275500).
+<div class="ra-profile-awards" markdown="1">
 
-These are professional recognitions, not scientific evidence. The research record and industry track remain separate.
+<div class="ra-profile-award" markdown="1">
+
+**2026 · Finalist**
+
+**WealthManagement.com Industry Awards (Wealthies)**
+
+Institutional Chief Technology Officer of the Year. Recognized for leadership in technology, cybersecurity and AI strategy.
+
+[Official results](https://informaconnect.com/wealth-management-industry-awards/winners/) · [United Planners on LinkedIn](https://www.linkedin.com/posts/united-planners-financial-services_wealthies-unitedplanners-technologyleadership-activity-7490770644817809408-tEEV)
+
+</div>
+
+<div class="ra-profile-award" markdown="1">
+
+**2026 · Finalist**
+
+**ThinkAdvisor Luminaries Awards**
+
+C-Suite Leader of the Year, broker-dealers with fewer than 1,000 advisors.
+
+[Official finalists and winners](https://events.thinkadvisor.com/luminaries-awards/2026-finalists) · [United Planners on LinkedIn](https://www.linkedin.com/company/united-planners-financial-services) · [September 3 announcement](https://x.com/aaronspradlin/status/2095314028969275500)
+
+</div>
+
+<div class="ra-profile-award" markdown="1">
+
+**2025 · Firm award winner**
+
+**Wealthies — AI-Powered Workflow Automation**
+
+United Planners Financial Services won in the broker-dealer technology category. This was a firm award, not an individual award to Spradlin.
+
+[Official 2025 winners list](https://informaconnect.com/uploads/WMIA-2025-WINNERS-BY-CATEGORY-0a96368399957ddd2fece5627b4c732a.pdf#page=4)
+
+</div>
+
+</div>
+
+Both 2026 individual recognitions are finalist honors, not wins. These professional distinctions are not scientific evidence.
+
+### Professional mentions { #professional-mentions }
+
+Selected publicly attributable media and LinkedIn mentions, reviewed December 25, 2026. LinkedIn's signed-in feed was not accessible; this is not a complete record of all mentions.
+
+<div class="ra-profile-mentions" markdown="1">
+
+**October 26, 2026 · SurgeONE.ai**
+
+Quoted in the Avery Actions announcement about consolidating cybersecurity, compliance and vendor management for better operational visibility.
+
+[Press release](https://www.prnewswire.com/news-releases/surgeoneai-unveils-avery-actions-the-industrys-first-agentic-ai-for-compliance-cybersecurity-and-data-operations-302918585.html) · [SurgeONE.ai client perspective](https://www.surgeone.ai/)
+
+**September 10, 2026 · Hamachi.ai**
+
+Quoted in the announcement of Hamachi.ai's patent for privacy-first agentic AI communications, emphasizing client privacy, supervision and regulatory expectations alongside productivity.
+
+[Business Wire release via Morningstar](https://www.morningstar.com/news/business-wire/20260910780806/hamachiai-secures-us-patent-for-privacy-first-agentic-ai-communications-in-wealth-management)
+
+**August 3, 2026 · Wealth Management TV**
+
+The sponsored segment *Guardrails First, Growth Next: How United Planners Is Evolving Its Tech Strategy* addressed responsible AI adoption. In its LinkedIn discussion, United Planners credited Spradlin with placing oversight and practical benefit ahead of hype. Sheila Cuffari-Agasi shared the segment and praised his protective, innovative leadership.
+
+[Wealth Management on LinkedIn](https://www.linkedin.com/posts/wealthmanagement-com_wmtv-on-location-guardrails-first-growth-activity-7492021836570935296-utWi) · [Sheila Cuffari-Agasi’s public LinkedIn activity](https://www.linkedin.com/in/sheila-cuffari-agasi-aif%C2%AE-a429974) · [WMTV video archive](https://www.wealthmanagement.com/videos?page=2)
+
+**June 17, 2026 · ThinkAdvisor Perspectives**
+
+Discussed the risks and benefits of AI for financial advisors and their clients with Sheila Cuffari-Agasi and Mustapha Baassiri.
+
+[ThinkAdvisor podcast](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/) · [Spradlin’s LinkedIn activity](https://www.linkedin.com/in/aaron-spradlin-42407a24)
+
+**March 3, 2026 · SurgeONE.ai partnership**
+
+Named in the announcement of United Planners' decision to unify regulatory technology. In a separate LinkedIn video, Spradlin discussed integrating people, process and technology; SurgeONE founder Sid Yenamandra also highlighted the importance of humans remaining in the loop.
+
+[Partnership announcement](https://www.prnewswire.com/news-releases/united-planners-selects-surgeoneai-to-consolidate-its-regulatory-tech-stack-on-a-single-expert-built-ai-platform-302700884.html) · [SurgeONE.ai LinkedIn video](https://www.linkedin.com/posts/surgeone-ai_fintech-wealthmanagement-compliancestrategy-activity-7448406856244441089-pODX) · [Sid Yenamandra on LinkedIn](https://www.linkedin.com/posts/sidyenamandra_fintech-wealthmanagement-aigovernance-activity-7480953987295244288-fAsL)
+
+**February 19, 2026 · Hamachi.ai partnership**
+
+Quoted in the announcement of United Planners' first enterprise generative AI partnership. On LinkedIn he discussed secure adoption, advisor independence and the importance of a partner's culture.
+
+[Business Wire announcement](https://www.businesswire.com/news/home/20260219384628/en/) · [Spradlin on LinkedIn](https://www.linkedin.com/posts/aaron-spradlin-42407a24_united-planners-selects-hamachiai-as-first-activity-7443320584165330944-WGUu)
+
+</div>
+
+The research record and industry track remain separate.
 
 ## X sources { #x-sources }
 
