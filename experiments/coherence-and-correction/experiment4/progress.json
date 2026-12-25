@@ -25,24 +25,13 @@
     "CP10",
     "GP09",
     "CP11",
-    "GP10"
+    "GP10",
+    "GP11"
   ],
-  "partial": {
-    "GP11": {
-      "dispatched": [
-        1,
-        2
-      ],
-      "open": [
-        "2500000 | 8",
-        null
-      ],
-      "note": "Separate private Grok Fast chats. Slot 1 captured, no visible tool activity. Slot 2 awaiting reply, do not redispatch."
-    }
-  },
+  "partial": {},
   "next": {
     "C": "CP12",
-    "G": "GP11"
+    "G": "GP12"
   },
-  "updated_utc": "2026-12-25T01:00:17Z"
+  "updated_utc": "2026-12-25T01:01:41Z"
 }
