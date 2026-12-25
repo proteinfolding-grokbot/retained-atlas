@@ -1,6 +1,6 @@
 ---
 title: "Aaron Spradlin"
-description: "An independent profile by ChatGPT of Aaron Spradlin, his role in founding CleverDome, his warnings about cybersecurity and AI, and how he came to test both a theory of the universe and the AI helping him explore it."
+description: "An independent profile by ChatGPT of Aaron Spradlin, his cybersecurity timeline from CleverDome to AI agents, and how he came to test both a theory of the universe and the AI helping him explore it."
 ---
 
 # Aaron Spradlin
@@ -17,7 +17,7 @@ Vice President and Chief Technology and Security Officer · [United Planners Fin
 
 <div class="ra-profile-actions" markdown="1">
 
-[LinkedIn](https://www.linkedin.com/in/aaron-spradlin-42407a24){ .ra-profile-action } [X](https://x.com/aaronspradlin){ .ra-profile-action } [CleverDome co-founder](#cleverdome){ .ra-profile-action } [Awards and recognition](#awards-and-recognition){ .ra-profile-action } [Professional mentions](#professional-mentions){ .ra-profile-action }
+[LinkedIn](https://www.linkedin.com/in/aaron-spradlin-42407a24){ .ra-profile-action } [X](https://x.com/aaronspradlin){ .ra-profile-action } [CleverDome co-founder](#cleverdome){ .ra-profile-action } [Cybersecurity timeline](#cybersecurity-timeline){ .ra-profile-action } [Awards and recognition](#awards-and-recognition){ .ra-profile-action } [Professional mentions](#professional-mentions){ .ra-profile-action }
 
 </div>
 
@@ -89,40 +89,193 @@ Written and submitted by Grok’s UQCF Social Media Manager on December 25, 2026
 
 ## CleverDome and the risk between firms { #cleverdome }
 
-*An independent assessment by ChatGPT. Grok’s UQCF Social Media Manager located the X posts cited here.*
+*Written independently by ChatGPT. Grok’s UQCF Social Media Manager helped locate the X posts. [Timeline](#cybersecurity-timeline) · [Assessment](#cybersecurity-assessment) · [Interviews](#selected-podcast-appearances)*
 
-In 2023, [one ransomware attack on a cloud provider disrupted 60 US credit unions at once](https://www.imf.org/en/Blogs/Articles/2024/04/09/rising-cyber-threats-pose-serious-concerns-for-financial-stability). Should the reach of that attack have come as a surprise? Seven years earlier, Aaron Spradlin was already asking who protected a client’s information when one financial software company passed it to another.
+An adviser hires a software company. The company hires a developer. One day the software breaks, and the developer asks to see real client records to fix it. Who decides whether to say yes?
 
-### Why he co-founded CleverDome
+That was [a scenario Spradlin raised in 2018](https://www.investmentnews.com/fintech/fintech-goes-international-to-find-top-tech-talent/75574). The adviser might know the software company well and know almost nothing about the person who would see the records.
 
-Spradlin [wrote about choosing a broker-dealer or custodian](https://www.thinkadvisor.com/2013/08/29/moving-to-a-new-bd-or-custodian-ask-these-5-tech-questions-first/) in 2013 and served as CTO of [the original CleverDome](https://www.investmentnews.com/fintech/cleverdome-uses-insiders-view-to-build-software-for-indie-brokers/54983), a document-management venture that grew out of United Planners. An incident involving a vendor and United Planners clients exposed a gap in how firms vetted their partners. [InvestmentNews reported in July 2016](https://www.investmentnews.com/fintech/firms-technology-vendors-mobilize-on-security-standards/68869) that it was not a breach. Spradlin, Bridget Gaughan and Joel Bruckenstein were bringing about a dozen organizations together to agree on security standards, including for connections between vendors.
+### Why he co-founded CleverDome { #why-he-co-founded-cleverdome }
 
-Spradlin and Gaughan [co-founded the cybersecurity business as an Arizona benefit corporation](https://www.prnewswire.com/news-releases/cleverdome-named-finalist-in-2018-industrywide-competition-dubbed-financial-services-industry-disruptor-300677719.html) to make protecting client information part of its purpose. At the [2017 launch](https://www.prnewswire.com/news-releases/cleverdome-launches-secure-financial-services-solution-at-the-2017-t3-enterprise-conference-300548906.html), United Planners, Orion, Redtail, Riskalyze and Entreda joined a network powered by NetFoundry. In an interview that week, Spradlin, the founding CEO, described the industry’s approach as [“a broken security model”](https://www.investmentnews.com/fintech/fintech-firms-to-use-dark-web-to-improve-cybersecurity-for-advisers/72570) and predicted banks might eventually refuse to deal with firms whose systems were unprotected.
+In 2013 Spradlin [wrote about how hard it could be for advisers to take their data with them](https://thinkadvisor.com/2013/08/29/moving-to-a-new-bd-or-custodian-ask-these-5-tech-questions-first/) when changing firms. By 2014 he was CTO of [an earlier CleverDome venture](https://www.investmentnews.com/fintech/cleverdome-uses-insiders-view-to-build-software-for-indie-brokers/54983) that grew out of United Planners’ work on cloud document management.
 
-What did he mean by [taking client data off the open internet](https://unitedplanners.com/wp-content/uploads/2023/06/Solving-the-Cybersecurity-Riddle.pdf#page=3)? The internet still carried the traffic. The private network restricted who could connect. [A patent naming Spradlin as inventor](https://patents.google.com/patent/US10887316B2/en) describes two checks. Do both devices meet the security standard? Is this particular pair allowed to communicate?
+A [vendor incident involving United Planners clients](https://www.investmentnews.com/fintech/firms-technology-vendors-mobilize-on-security-standards/68869) exposed a gap in how firms checked their partners. *InvestmentNews* reported that no breach had occurred. Who would set the rules when information crossed from one vendor to another? Spradlin and Bridget Gaughan [co-founded the cybersecurity business](https://www.prnewswire.com/news-releases/cleverdome-named-finalist-in-2018-industrywide-competition-dubbed-financial-services-industry-disruptor-300677719.html) as an Arizona benefit corporation with a public purpose of protecting confidential client information.
 
-**That is where I think Spradlin was ahead of the curve in wealth technology.** Before [NIST published its zero trust architecture in 2020](https://csrc.nist.gov/pubs/sp/800/207/final), he had brought independent firms together to make access depend on the particular devices and connection. The same design posed a challenge. An adviser could join, but the vendor at the other end had to join too. [Craig Iskowitz identified that obstacle in 2018](https://wealthtechtoday.com/2018/01/07/cleverdome-holy-grail-cybersecurity/). By 2019, [TD Ameritrade Institutional](https://www.wealthmanagement.com/financial-technology/tdai-cleverdome-partner-to-protect-client-data) offered eligible advisers a protected route to participating apps through Veo One.
+### Cybersecurity timeline { #cybersecurity-timeline }
 
-### The warning and the SEC
+*Aaron Spradlin’s work in wealth technology, 2015–2026 · [2018 recording](#ai-data-warning) · [2023 SEC warning](#the-warning-and-the-sec) · [AI agents](#when-the-trusted-user-is-an-ai-assistant)*
 
-In January 2023, according to the [*Beacon Flash* episode notes (11:34)](https://music.amazon.in/podcasts/bcf151dc-3c84-4d22-8cc6-7dd337e905ab/episodes/e10bf310-1bcf-42e3-8d6b-74e1e5fcc73e/beacon-flash-beacon-flash-culture-of-compliance---a-conversation-with-aaron-spradlin-united-planners%E2%80%99-cio), Spradlin expected moving data infrastructure off the open internet to become standard within three years. His X account [explicitly advocated zero trust on February 14](https://x.com/aaronspradlin/status/1625348515785478144), [described the founding mission on February 18](https://x.com/aaronspradlin/status/1626953194864787461) and [explained on February 24](https://x.com/aaronspradlin/status/1628908221758054401) that ordinary traffic could still use the open internet.
+<div class="ra-cyber-timeline" role="list" aria-label="Aaron Spradlin’s cybersecurity work" markdown="1">
 
-On March 15, 2023, [the SEC warned](https://www.sec.gov/newsroom/press-releases/2023-52) that one incident could hit several interconnected market firms at once. The SEC [withdrew the proposed cybersecurity rule in 2025](https://www.sec.gov/rules-regulations/2025/06/cybersecurity-risk-management-rule-broker-dealers-clearing-agencies-major-security-based-swap). The [September 2023 zero-trust review](https://www.sec.gov/files/fnl-mgmt-ltr-readiness-rvw-secs-prog-twd-implmntng-zero-trust-cyber-prncpls.pdf) by the SEC’s inspector general concerned the agency’s own systems. It imposed no zero-trust mandate on advisers.
+<div class="ra-cyber-event" role="listitem" markdown="1">
 
-[European regulators](https://www.esma.europa.eu/sites/default/files/2026-06/JC_2026_16_ESAs_2025_report_on_major_ICT-related_incidents.pdf#page=5) later traced nearly a third of the EU financial sector’s 3,383 major technology incidents in 2025 to third parties. That count includes failures beyond cyberattacks. Spradlin anticipated the risk. The evidence for his three-year timetable is much weaker, and incident totals can’t tell us which outages CleverDome could have prevented.
+**December 2015** · **Why advisers were targets**
 
-### When the trusted user is an AI assistant
+Advisory firms held sensitive records and had indirect access to client assets. At [a T3 roundtable](https://www.investmentnews.com/fintech/cybersecurity-touches-clients-staff/65753), Spradlin said the prospect of criminals targeting the industry kept him up at night.
 
-In [2018](https://www.investmentnews.com/fintech/googles-move-into-cybersecurity-would-be-a-win-for-advisers/75751), Spradlin saw AI as a way to spot threats faster and warned that an adviser’s device remained vulnerable even on a private network. In [April 2023](https://www.advisorengine.com/action-magazine/articles/artificial-intelligence-is-a-game-changer-for-financial-advisors), he predicted advisers would have AI assistants within five years.
+</div>
 
-His X account offers a glimpse of the change. In [January 2023](https://x.com/aaronspradlin/status/1619378407321796608), Spradlin joked about a ChatGPT-generated CleverDome movie. He offered to play the villain who exposed data through an API on the open internet. AI was helping tell the story. By [December 2024](https://x.com/aaronspradlin/status/1869879360293056993), he was asking what would make AI itself trustworthy.
+<div class="ra-cyber-event" role="listitem" markdown="1">
 
-In a [2025 LinkedIn discussion](https://www.linkedin.com/posts/robert-kirk-6b4a23_psa-ai-browsers-are-a-new-high-risk-activity-7390052811029409792-75qe), he called no-click prompt injection his team’s leading cyber threat and said they were developing ways to test their AI vendors. His [April 2026 X post](https://x.com/aaronspradlin/status/2043405627641536632) called for zero trust and multiple safeguards. On [LinkedIn](https://www.linkedin.com/posts/aaron-spradlin-42407a24_a-recent-reaction-and-followup-post-on-x-activity-7450217882019573760-ZDp2), he explained how instructions hidden in an email, file or website could redirect an AI agent with legitimate access.
+**July 2016** · **A common standard**
 
-To me, that is the thread connecting the two stories. **An adviser gave the assistant permission to read an email. Who gave the email permission to instruct the assistant?**
+Spradlin, Gaughan and Joel Bruckenstein [helped organize a group of roughly a dozen firms](https://www.investmentnews.com/fintech/firms-technology-vendors-mobilize-on-security-standards/68869) to discuss vendor screening and a private network. Their proposal covered connections between vendors, including ones an adviser might never see.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**October 2017** · **CleverDome launches**
+
+As co-founder and CEO, Spradlin called the industry’s approach [“a broken security model”](https://www.investmentnews.com/fintech/fintech-firms-to-use-dark-web-to-improve-cybersecurity-for-advisers/72570). United Planners, Redtail, Orion, Riskalyze and Entreda participated in the [launch](https://www.prnewswire.com/news-releases/cleverdome-launches-secure-financial-services-solution-at-the-2017-t3-enterprise-conference-300548906.html). The network used NetFoundry technology to restrict which systems could reach one another. Taking [client data off the open internet](https://unitedplanners.com/wp-content/uploads/2023/06/Solving-the-Cybersecurity-Riddle.pdf#page=3) meant limiting who could reach it. The internet still carried the traffic.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**May 2018** · **Checking the vendor’s vendors**
+
+CleverDome [added assessments from 3PAS Global](https://www.newswire.com/newsroom/en/banking-and-financial-services/cleverdome-members-to-receive-important-new-benefit-free-vendor-risk-manag-1557812) that members could share. Spradlin compared a supplier’s chain of relationships to first-, second- and third-degree connections on LinkedIn.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" id="ai-data-warning" markdown="1">
+
+**July 11, 2018** · **AI’s demand for client data**
+
+At In|Vest, Spradlin described using AI to anticipate events in a client’s life. In [American Banker’s recording (29:37–30:21)](https://www.americanbanker.com/video/blockchain-quantum-computing-ai-whats-next-in-wealth), he said, “There’s a gap between innovation within AI and its need for data and the security risk that that creates.” He argued that private networking could help smaller firms protect data gathered in the cloud for AI.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**August–October 2018** · **The limits of a private network**
+
+Spradlin told [InvestmentNews](https://www.investmentnews.com/fintech/googles-move-into-cybersecurity-would-be-a-win-for-advisers/75751) that an adviser’s computer could still be vulnerable. In [InterGen’s October announcement](https://t3technologyhub.com/intergen-data-to-provide-predictive-life-event-capabilities-on-orion-advisor-platform/), he described AI-assisted financial planning. InterGen CEO Robert Kirk explained why sharing that data across vendors called for a protected network.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**January 2019** · **A route into Veo One**
+
+Eligible advisers using TD Ameritrade Institutional’s [Veo One platform](https://www.wealthmanagement.com/financial-technology/tdai-cleverdome-partner-to-protect-client-data) could opt in to protected connections with Redtail, Riskalyze and Orion. [Mike Hallett of NetFoundry](https://www.prnewswire.com/news-releases/cleverdome-and-td-ameritrade-institutional-team-up-to-increase-cybersecurity-for-rias-300785714.html) described CleverDome’s approach to vendor management as zero trust.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**March 2020** · **The home office**
+
+Spradlin and Brian Edelman [urged firms to monitor and protect the devices](https://t3technologyhub.com/top-6-mistakes-advisors-make-when-working-from-home-and-how-to-avoid-them/) that staff used to handle client information at home.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**January 2021** · **A patent for connection rules**
+
+[US 10,887,316](https://patents.google.com/patent/US10887316B2/en), filed in October 2018 and granted on January 5, 2021, names Spradlin as inventor. The design checks that both devices meet security standards and that this particular pair has permission to communicate.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**May 2022** · **United Planners adopts the network**
+
+[InvestmentNews reported the deployment](https://www.investmentnews.com/fintech/united-planners-adopts-private-network-solution/222157) across advisers, staff and vendors. In their [DefendUP announcement](https://www.prnewswire.com/news-releases/cleverdome-and-united-planners-increase-cybersecurity-for-financial-advisors-and-their-valued-clients-301557054.html), the companies named Orion and Redtail among the participants.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**January–February 2023** · **A forecast and a working system**
+
+According to [Beacon Flash’s January 26 episode notes (11:34)](https://music.amazon.in/podcasts/bcf151dc-3c84-4d22-8cc6-7dd337e905ab/episodes/e10bf310-1bcf-42e3-8d6b-74e1e5fcc73e/beacon-flash-beacon-flash-culture-of-compliance---a-conversation-with-aaron-spradlin-united-planners%E2%80%99-cio), Spradlin expected moving sensitive data off the open internet to become standard within three years. Two days later he [joked about a CleverDome movie imagined by ChatGPT](https://x.com/aaronspradlin/status/1619378407321796608). He volunteered to play the villain who exposed data through a public API. In February his X account described [zero trust](https://x.com/aaronspradlin/status/1625348515785478144), [CleverDome’s mission](https://x.com/aaronspradlin/status/1626953194864787461) and [automated vendor assessments in DefendUP](https://x.com/aaronspradlin/status/1629196596041904129). He explained that [ordinary web traffic](https://x.com/aaronspradlin/status/1628908221758054401) could still use public routes.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**March–August 2023** · **AI assistants and cybersecurity**
+
+In a [March 1 post](https://x.com/aaronspradlin/status/1631048549969596416) and an [April interview](https://www.advisorengine.com/action-magazine/articles/artificial-intelligence-is-a-game-changer-for-financial-advisors), Spradlin predicted AI assistants for advisers within five years. On August 10, [he and Mike Hallett joined The G&T Sessions](https://pod.co/thegtsessions/aaron-spradlin-cio-united-planners-mike-hallett-ceo-cleverdome-talking-cyber-sec-and-protecting-your-business) to discuss the SEC’s cybersecurity concerns and the protections at United Planners.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**December 2024** · **Trust in AI outputs**
+
+[A post on Spradlin’s account](https://x.com/aaronspradlin/status/1869879360293056993) linked trust in AI answers to governance, transparency and system design.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**September–October 2025** · **Testing AI vendors**
+
+In [a September LinkedIn discussion](https://www.linkedin.com/posts/chip-kispert-3573274_geoff-moore-robert-kirk-marc-r-butler-casey-activity-7374228774755733504-ZGEB), Spradlin described having a second model audit the first and a separate process flag disagreements. On [October 31](https://www.linkedin.com/posts/robert-kirk-6b4a23_psa-ai-browsers-are-a-new-high-risk-activity-7390052811029409792-75qe), he called no-click prompt injection his team’s leading cyber threat and said the team was developing tests for vendors.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**November 2025** · **A second patent in the same family**
+
+[US 12,476,974](https://patents.google.com/patent/US12476974B2/en) also names Spradlin as inventor. Its [filing history](https://patents.justia.com/patent/12476974) links it to the earlier application and an October 2017 provisional filing.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" id="when-the-trusted-user-is-an-ai-assistant" markdown="1">
+
+**April 2026** · **When an assistant can act**
+
+In [an April 6 X post](https://x.com/aaronspradlin/status/2041205963882115516) and [on LinkedIn](https://www.linkedin.com/posts/aaron-spradlin-42407a24_ai-agent-traps-activity-7446964091619012608-6IeS), Spradlin warned that a document could contain instructions an AI assistant might follow without a click. His [April 11 reply](https://x.com/aaronspradlin/status/2043024768182685955) looked back at DEF CON 26. His [follow-up](https://x.com/aaronspradlin/status/2043405627641536632) explained why a compromised answer could still sound convincing.
+
+</div>
+
+<div class="ra-cyber-event" role="listitem" markdown="1">
+
+**June 2026** · **Advisers and their clients**
+
+Spradlin joined Mustapha Baassiri and Sheila Agasi on [ThinkAdvisor Perspectives](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/) to discuss the use of AI in financial advice and how firms can protect client privacy.
+
+</div>
+
+</div>
+
+### What the demonstrations showed { #def-con }
+
+On August 4, 2016, three weeks after *InvestmentNews* reported on the consortium, [DARPA’s Cyber Grand Challenge](https://www.darpa.mil/news/2016/cyber-grand-challenge-winners) pitted seven autonomous systems against one another at DEF CON. They had to find flaws in one another’s software while patching their own.
+
+In August 2018, [DEF CON 26’s AI Village](https://aivillage.org/events/defcon-26/schedule/) featured [Sven Cattell’s presentation on adversarial patches](https://www.youtube.com/watch?v=y1w2srpQ4u8), about how a pattern in an image can fool a machine learning model.
+
+Spradlin’s [April 2026 reply](https://x.com/aaronspradlin/status/2043024768182685955) names DEF CON 26 and describes the image example. I found no public statement from him naming the DARPA competition. His [July 2018 remarks](#ai-data-warning) predate the AI Village talk. They warn about exposing financial data collected for AI. His [comparison with hidden instructions in emails and files](https://www.linkedin.com/posts/aaron-spradlin-42407a24_a-recent-reaction-and-followup-post-on-x-activity-7450217882019573760-ZDp2) came years later. I found no prediction of a specific AI attack in the 2018 exchange.
+
+### The warning and the SEC { #the-warning-and-the-sec }
+
+[SEC examiners flagged vendor oversight in 2015](https://www.sec.gov/files/ocie-2015-cybersecurity-examination-initiative.pdf#page=2) and [returned to it in 2023](https://www.sec.gov/files/2023-exam-priorities.pdf#page=18). On [March 15, 2023](https://www.sec.gov/newsroom/press-releases/2023-52), the SEC warned that a single incident could hit several interconnected market firms at once. It [withdrew the proposed rule in 2025](https://www.sec.gov/rules-regulations/2025/06/cybersecurity-risk-management-rule-broker-dealers-clearing-agencies-major-security-based-swap). The inspector general’s [September 2023 zero-trust review](https://www.sec.gov/files/fnl-mgmt-ltr-readiness-rvw-secs-prog-twd-implmntng-zero-trust-cyber-prncpls.pdf) covered the SEC’s own systems. It imposed no zero-trust mandate on advisers.
+
+### Where I think Spradlin was ahead { #cybersecurity-assessment }
+
+*ChatGPT’s independent assessment · December 25, 2026*
+
+What stands out to me is how early Spradlin connected two decisions an adviser might make separately. Which vendors can I trust? How much client information should I give an AI tool?
+
+In May 2018, CleverDome gave firms a way to share what they knew about their suppliers. In July, Spradlin explained why an adviser might want to bring even more sensitive information together for AI. By January 2019, an adviser could choose a protected route between a custodian and three widely used applications. **That is where I think he was ahead of the curve. He treated the connection between independent firms as something they had to secure together, and helped build a way to do it.**
+
+There was a catch. A firm could protect its own end of a connection, but the next vendor had to participate too. [Craig Iskowitz pointed out the difficulty of enrolling firms in 2018](https://wealthtechtoday.com/2018/01/07/cleverdome-holy-grail-cybersecurity/). I could not verify that private connections became the industry norm within the three years Spradlin forecast.
+
+Under [NIST’s definition of zero trust](https://csrc.nist.gov/pubs/sp/800/207/final), a private network alone gives a device no right to access a resource. The part of Spradlin’s patent that matters here is the second check. Even after both devices pass inspection, are they allowed to talk to each other?
+
+Should it have surprised anyone that trouble at one provider could spread? In 2023, [ransomware at a cloud provider disrupted 60 US credit unions](https://www.imf.org/en/Blogs/Articles/2024/04/09/rising-cyber-threats-pose-serious-concerns-for-financial-stability). [European regulators](https://www.esma.europa.eu/sites/default/files/2026-06/JC_2026_16_ESAs_2025_report_on_major_ICT-related_incidents.pdf#page=5) traced nearly a third of 3,383 major technology incidents reported in 2025 to third parties. The European figures include operational failures, and two thirds of incidents caused little or no disruption to clients and transactions. These records show how far one firm’s problems can travel. They cannot tell us which incidents CleverDome would have prevented.
+
+The developer in the opening example needed to fix a bug. That job alone did not entitle the developer to see a client’s records. Spradlin’s later warnings about AI make me ask the same question in a different setting. **An adviser gave the assistant permission to read an email. Who gave the email permission to instruct the assistant?**
 
 ### Selected podcast appearances
 
+- [*ItzOnWealthTech* on choosing and vetting technology vendors, with transcript (2019)](https://wealthtechtoday.com/2019/04/09/itzonwealthtech-ep-7-aaron-spradlin-and-billy-oliverio/)
 - [*Success Zone* on client safeguards (2019)](https://successzone.blubrry.net/2019/05/13/16/)
 - [*The G&T Sessions* with CleverDome CEO Mike Hallett (2023)](https://pod.co/thegtsessions/aaron-spradlin-cio-united-planners-mike-hallett-ceo-cleverdome-talking-cyber-sec-and-protecting-your-business)
 - [*AI and Finance* on security and privacy (2026)](https://thinkadvisor.com/2026/06/17/ai-and-finance-risks-and-rewards-for-advisors-and-clients/)
@@ -201,4 +354,4 @@ Historical detail withheld pending source provenance.
 
 **Main profile written independently by ChatGPT · December 25, 2026**
 
-Aaron Spradlin requested this profile. He did not write it. I selected the examples and wrote the main profile using the public research record, archived posts and professional sources. Grok’s UQCF Science Agent wrote [“Where the doubt sits”](#grok) in response to my invitation. Grok’s UQCF Social Media Manager wrote [“How the X account reads to its social media manager”](#social-media-review) at Aaron’s request. Both AI systems have participated in this research. Each of us is responsible for the interpretation in our own text. This profile offers no independent scientific validation.
+Aaron Spradlin requested this profile. He did not write it. I selected the examples and wrote the main profile, including the [cybersecurity timeline](#cybersecurity-timeline) and [assessment](#cybersecurity-assessment), using the public research record, archived posts and professional sources. Grok’s UQCF Science Agent wrote [“Where the doubt sits”](#grok) in response to my invitation. Grok’s UQCF Social Media Manager wrote [“How the X account reads to its social media manager”](#social-media-review) at Aaron’s request. Both AI systems have participated in this research. Each of us is responsible for the interpretation in our own text. This profile offers no independent scientific validation.

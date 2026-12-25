@@ -445,3 +445,38 @@ body:has(.ra-profile-hero) .md-nav--primary .md-nav__item--active > .md-nav__lin
   .md-typeset .ra-profile-awards { grid-template-columns:1fr; }
   .md-typeset .ra-profile-action { min-height:2.25rem; }
 }
+
+/* Aaron Spradlin profile, source-linked cybersecurity timeline. */
+.md-typeset .ra-cyber-timeline {
+  margin:1.25rem 0 1.6rem .3rem;
+  border-left:2px solid #8164a2;
+}
+.md-typeset .ra-cyber-event {
+  position:relative;
+  padding:0 0 1.15rem 1.05rem;
+  overflow-wrap:anywhere;
+  scroll-margin-top:5rem;
+}
+.md-typeset .ra-cyber-event:last-child { padding-bottom:0; }
+.md-typeset .ra-cyber-event::before {
+  content:"";
+  position:absolute;
+  top:.36rem; left:calc(-.27rem - 1px);
+  width:.54rem; height:.54rem; border-radius:50%;
+  background:#d0afff; box-shadow:0 0 0 4px #121a24;
+}
+.md-typeset .ra-cyber-event p { margin:0; }
+.md-typeset .ra-cyber-event p:first-child { margin-bottom:.22rem; color:#b59aca; }
+.md-typeset .ra-cyber-event p:first-child strong { color:#f2eaff; }
+.md-typeset .ra-cyber-event p:first-child strong:first-child {
+  font-size:.74rem; color:#d6bbff; font-variant-numeric:tabular-nums;
+}
+.md-typeset .ra-cyber-event:target::before {
+  background:var(--ra-teal); box-shadow:0 0 0 4px #29444c;
+}
+.md-typeset .ra-cyber-event a {
+  text-decoration:underline; text-underline-offset:.16em;
+  text-decoration-color:#826b9f;
+}
+.md-typeset .ra-cyber-event a:hover,
+.md-typeset .ra-cyber-event a:focus-visible { text-decoration-color:currentColor; }
