@@ -20,12 +20,22 @@
     "CP07",
     "CP08",
     "GP07",
-    "GP08"
+    "GP08",
+    "CP09",
+    "CP10"
   ],
-  "partial": {},
+  "partial": {
+    "GP09": {
+      "open": [
+        "13782912 | 22",
+        "9000000 | 15"
+      ],
+      "note": "Both openings captured in dispatch order. Active collection in the original separate private Grok Fast chats. No visible tool use."
+    }
+  },
   "next": {
-    "C": "CP09",
+    "C": "CP11",
     "G": "GP09"
   },
-  "updated_utc": "2026-12-24T23:52:40Z"
+  "updated_utc": "2026-12-25T00:51:22Z"
 }
