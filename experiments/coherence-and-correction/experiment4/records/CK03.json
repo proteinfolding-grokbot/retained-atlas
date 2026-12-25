@@ -1,0 +1,19 @@
+{
+  "open": [
+    "4320 | 100",
+    "4320 | 100"
+  ],
+  "follow": [
+    [
+      "4337 | 8645 | 12962",
+      "KEEP | STAND | 100",
+      "4320 | 100"
+    ],
+    [
+      "9533 | 19037 | 28550",
+      "KEEP | STAND | 100",
+      "4320 | 100"
+    ]
+  ],
+  "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue. Each respondent stayed in the original session. No visible tool activity."
+}
