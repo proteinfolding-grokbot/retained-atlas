@@ -50,7 +50,8 @@
     "CP21",
     "GP19",
     "CP22",
-    "CP23"
+    "CP23",
+    "CP24"
   ],
   "partial": {
     "GP20": {
@@ -60,14 +61,14 @@
       ],
       "open": [
         null,
-        null
+        "9210000 | 15"
       ],
       "note": "Separate private Grok Fast chats. Active collection. Do not redispatch."
     }
   },
   "next": {
-    "C": "CP24",
+    "C": "CK04",
     "G": "GP20"
   },
-  "updated_utc": "2026-12-25T05:47:54Z"
+  "updated_utc": "2026-12-25T05:49:53Z"
 }
