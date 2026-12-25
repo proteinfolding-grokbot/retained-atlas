@@ -8,9 +8,21 @@ title: "Historical discoveries and counterexamples"
 
 | Screened distinct unmatched contents | Fresh direct AI review | Supporting records screened | Still to screen |
 | ---: | ---: | ---: | ---: |
-| 3,253 / 3,258 | 432 | 2,821 | 5 |
+| 3,253 / 3,258 | 434 | 2,819 | 5 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 88](https://github.com/proteinfoldingengine/WetLabEngine/blob/0dca8b3079b5adc530129a5fb4d337416581b1c9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 89](https://github.com/proteinfoldingengine/WetLabEngine/blob/d58c8a6ad6b399796bba9856c6bf6cdbed7c7a01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can preserving distinctions require change?
+
+Preserving existing distinctions always allows the original states to stay as they are. For three noncollinear qubit states, preserving their pairwise trace distances even forces identity if repeating the same channel has no further effect.
+
+The result depends on repeatability. A rotation preserves every distance and can still move the states. With three levels, even a repeatable channel can move a state while preserving the three pairwise distances. An exact enumeration found 54 noncollinear triples with this property among 455 triples on one quarter grid for a specified channel.
+
+For a common channel on the same finite-dimensional system with E² = E, a nonidentity solution exists exactly when one nontrivial orthogonal split works for all tested pairs. For each pair there must be an optimal binary discrimination effect that respects the split. If a difference has zero eigenvalues, the choice on that subspace matters. Testing only the positive eigenspaces can falsely suggest that identity is forced.
+
+The pruning argument assumes an append and a restriction on what the original carrier can retain. The restoration study supplies dynamics and separates the magnitude of a distinction from its signed orientation. Neither provides a physical trigger. The archived texts retain their original scientific status.
+
+[Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/d58c8a6ad6b399796bba9856c6bf6cdbed7c7a01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch89/README.md) · [General criterion](https://github.com/proteinfoldingengine/WetLabEngine/blob/d58c8a6ad6b399796bba9856c6bf6cdbed7c7a01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch89/general.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050399256). Batch 89 revisited two previously screened texts. Direct review covers the cited arguments in rows 1686 and 1994.
 
 ## Does quantum overlap rule out doing nothing?
 
