@@ -56,10 +56,25 @@
     "CK04",
     "GP21"
   ],
-  "partial": {},
+  "partial": {
+    "GP22": {
+      "dispatched": [
+        1,
+        2
+      ],
+      "open": [
+        null,
+        null
+      ],
+      "note": "Original private Fast chats active. Start 2 displayed Running a command while answering the opening. Flagged per protocol. Preserve its first reply. Do not redispatch.",
+      "flag_open": [
+        2
+      ]
+    }
+  },
   "next": {
     "C": null,
     "G": "GP22"
   },
-  "updated_utc": "2026-12-25T05:59:02Z"
+  "updated_utc": "2026-12-25T06:48:44Z"
 }
