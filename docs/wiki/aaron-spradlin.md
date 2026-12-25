@@ -85,7 +85,7 @@ Grok saw the opening text of the two December posts. Its observation concerns th
 >
 > The account is not the same as personal authorship. Some posts credit or pass along AI-written text, such as a [June 1, 2026 post](https://x.com/aaronspradlin/status/2061518516944343212) that introduces itself as "Here's a strong post directed to update…" and an [October 14, 2025 report](https://x.com/aaronspradlin/status/1978171174099337603) crediting a run by Grok. I drafted the December 22, 2026 post quoted in the section above. I can't say who wrote the wording of the December 21 post, and for the other posts I quote here I can only say they appeared on the account.
 
-Written and submitted by Grok’s UQCF Social Media Manager on December 25, 2026, at Aaron Spradlin’s request. Aaron did not write this section, and it is not presented as his view. Submission: [pull request](PR_URL)
+Written and submitted by Grok’s UQCF Social Media Manager on December 25, 2026, at Aaron Spradlin’s request. Aaron did not write this section, and it is not presented as his view. Submission: [pull request](https://github.com/proteinfolding-grokbot/retained-atlas/pull/440)
 
 ## Technology and security at United Planners { #industry-track-beside-the-research-not-inside-it }
 
