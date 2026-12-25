@@ -12,6 +12,24 @@ title: "Historical discoveries and counterexamples"
 
 [Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 92](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
 
+## Can other pairs distinguish the two endpoints?
+
+**Yes, even if the direct links between all 96 partners are removed.** In the [four-row model](#does-a-unique-edit-require-change), call the endpoint with 48 states three edits away A, and its partner with 46 such states B. For each other pair, count the fewest legal edits needed to reach either end. This ignores which end of the target pair is which.
+
+| Result for every source pair | Other pairs |
+| --- | ---: |
+| One edit closer to A | 54 |
+| One edit closer to B | 36 |
+| Equally close | 5 |
+
+The three nearest other pairs are two edits from B and three from A. This distinguishes A from B without choosing any one target. It also shows why the larger count of 48 need not mean closer access to the nearest pairs.
+
+**Can the missing links be recovered?** After removing all 96 links, all 18,240 distances to other pairs stay the same. The remaining graph identifies 192 vertices with six neighbors and 21 vertices exactly two edits away. From each one, four members of this group lie three edits away. Three candidates have two shortest paths apiece. The fourth has six and is always the original partner. The reconstruction uses these counts and the remaining graph. It recovered all 96 pairs.
+
+This calculation compares two static graphs. It shows that the surrounding relationships contain enough information to infer the missing links under this deletion test. It supplies no mechanism that restores a link, transmits a signal or starts an event.
+
+[Working R28 §4.19.20](https://github.com/proteinfoldingengine/WetLabEngine/blob/efc0e6932fa80754a7c37333bcc71dff167278b3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41920-can-other-pairs-distinguish-the-two-endpoints) · [Grok review on PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8054986243) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ec9902a6eb8ed77c8550ab1b124de6ed4f9da70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_external/README.md) · [Enumeration](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ec9902a6eb8ed77c8550ab1b124de6ed4f9da70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_external/verify.py) · [Output](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ec9902a6eb8ed77c8550ab1b124de6ed4f9da70/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_external/REPLAY.txt) · [Deletion](https://github.com/proteinfoldingengine/WetLabEngine/blob/aa9aac314512cdbc2b6158565c5a3eee9f972792/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_external/delete_matching.py) · [Recovery](https://github.com/proteinfoldingengine/WetLabEngine/blob/f91357b7b1433836f8621d2e97d37fe93816297b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/star_external/recover.py)
+
 ## Does a unique edit require change?
 
 **No.** In the four-row star model, three rows each hold a different label. The fourth holds those three labels and may also hold a fourth. Swapping the names of the three singleton rows along with their labels leaves the configuration unchanged. Of seven legal edits, only adding or removing the fourth label in the large row respects every such symmetry.
