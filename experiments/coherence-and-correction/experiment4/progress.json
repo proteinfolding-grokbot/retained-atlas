@@ -26,12 +26,26 @@
     "GP09",
     "CP11",
     "GP10",
-    "GP11"
+    "GP11",
+    "CP12",
+    "CK02"
   ],
-  "partial": {},
+  "partial": {
+    "GP12": {
+      "dispatched": [
+        1,
+        2
+      ],
+      "open": [
+        null,
+        null
+      ],
+      "note": "Both openings dispatched in sequence in separate private Grok Fast chats, pending capture. Active collection. Do not redispatch."
+    }
+  },
   "next": {
-    "C": "CP12",
+    "C": "CP13",
     "G": "GP12"
   },
-  "updated_utc": "2026-12-25T01:01:41Z"
+  "updated_utc": "2026-12-25T01:46:24Z"
 }
