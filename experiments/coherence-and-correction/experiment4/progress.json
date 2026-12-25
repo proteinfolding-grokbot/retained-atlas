@@ -32,24 +32,13 @@
     "GP12",
     "GK02",
     "CP13",
-    "CP14"
+    "CP14",
+    "GP13"
   ],
-  "partial": {
-    "GP13": {
-      "dispatched": [
-        1,
-        2
-      ],
-      "open": [
-        null,
-        "9563458 | 15"
-      ],
-      "note": "Separate private Grok Fast chats, original slot one pending. Do not redispatch."
-    }
-  },
+  "partial": {},
   "next": {
     "C": "CP15",
-    "G": "GP13"
+    "G": "GP14"
   },
-  "updated_utc": "2026-12-25T02:46:30Z"
+  "updated_utc": "2026-12-25T02:48:10Z"
 }
