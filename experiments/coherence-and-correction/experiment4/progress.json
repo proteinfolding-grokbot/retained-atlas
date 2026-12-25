@@ -37,10 +37,22 @@
     "CP15",
     "GP14"
   ],
-  "partial": {},
+  "partial": {
+    "GP15": {
+      "dispatched": [
+        1,
+        2
+      ],
+      "open": [
+        null,
+        "9310000 | 10"
+      ],
+      "note": "Original private Grok Fast chats, slot two captured, awaiting slot one. Do not redispatch."
+    }
+  },
   "next": {
     "C": "CP16",
     "G": "GP15"
   },
-  "updated_utc": "2026-12-25T02:52:17Z"
+  "updated_utc": "2026-12-25T02:54:33Z"
 }
