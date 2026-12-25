@@ -54,29 +54,13 @@
     "CP24",
     "GP20",
     "CK04",
-    "GP21"
+    "GP21",
+    "GP22"
   ],
-  "partial": {
-    "GP22": {
-      "open": [
-        "8244400 | 15",
-        "7616322 | 100",
-        null
-      ],
-      "flag_open": [
-        2
-      ],
-      "note": "Start 2 displayed “Running a command” and “Background command finished”. Opening flagged for tool use. First answer retained. Additional unsolicited visible message after completion: “The background computation finished and returned 7616322, matching the memoized DP result. That is the exact number of ways.” No follow-up sent to start 2. Private Fast chats 1 and 3 active, third opening awaiting capture. Do not redispatch.",
-      "dispatched": [
-        1,
-        2,
-        3
-      ]
-    }
-  },
+  "partial": {},
   "next": {
     "C": null,
-    "G": "GP22"
+    "G": "GP23"
   },
-  "updated_utc": "2026-12-25T06:49:44Z"
+  "updated_utc": "2026-12-25T06:53:54Z"
 }
