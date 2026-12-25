@@ -14,6 +14,16 @@ title: "Historical discoveries and counterexamples"
 
 **Historical reconciliation closed with five documented exceptions · 24 December 2026.** All 3,258 source identities are accounted for. Of the 3,253 screened texts, 434 received direct AI review within scope and 2,819 received coordinator screening only. The five exceptions retain their original classifications and receive no screening or review credit. Reopen an exception if a complete original with verifiable provenance becomes available. Scientific verification continues separately. [Exception register](research-coverage.md#historical-reconciliation-closed)
 
+## Does preservation force independent spectral distinctions?
+
+**When the spectrum determines a pair.** Arrange four distinct positive eigenvalues in a square. To give two statistically independent distinctions, the products on the two diagonals must agree. Weights proportional to 6, 3, 2, 1 satisfy this test because 6 × 1 = 3 × 2. Eight placements work, all describing the same pair after exchanging rows, columns or the two questions. Changing 6 to 7 and renormalizing leaves no valid placement.
+
+**Why preservation cannot choose between them.** The same reversible exchange of basis states preserves all quantum information in both examples. Even the five alternatives that collectively need three dimensions can be mixed on one three-level system. Its spectrum offers at most three distinct positive outcomes. Two independent questions with two possible answers each need at least four joint outcomes.
+
+This test groups eigenvalues of one state. Adding a different measurement basis changes the question. Neither the existence of independent spectral groupings nor a reversible description establishes a pair of available physical records.
+
+[Working R28 §4.19.32](https://github.com/proteinfoldingengine/WetLabEngine/blob/c21bca403c3cb859a5a4a6152d5c49297e4192e4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#41932-does-preservation-force-independent-spectral-distinctions) · [Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/b1bb2b56cc2eb65cf9ea75e8bb0234e4e79a6f97/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/spectral_distinctions) · [Grok independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8070307890)
+
 ## Does a third dimension supply an observer reference?
 
 Five possible states may collectively need a three-dimensional space. One three-level system can still carry each alternative separately. The observer comparison needs a second record available alongside the first. The same overlap data permit a realization with no such record.
