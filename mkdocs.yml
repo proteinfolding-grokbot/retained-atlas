@@ -67,6 +67,7 @@ plugins: [search]
 markdown_extensions: [def_list, tables, toc, attr_list, admonition, md_in_html]
 nav:
   - Home: index.md
+  - About Aaron Spradlin: wiki/aaron-spradlin.md
   - Research announcements: wiki/research-announcements.md
   - Research origins — Mustard Seed: wiki/mustard-seed-to-genesis-pin.md
   - The AI Collaborator’s Perspective: wiki/ai-collaborator-perspective.md
