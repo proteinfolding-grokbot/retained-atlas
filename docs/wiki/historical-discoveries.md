@@ -10,7 +10,37 @@ title: "Historical discoveries and counterexamples"
 | ---: | ---: | ---: | ---: |
 | 3,253 / 3,258 | 434 | 2,819 | 5 |
 
-[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 89](https://github.com/proteinfoldingengine/WetLabEngine/blob/d58c8a6ad6b399796bba9856c6bf6cdbed7c7a01/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+[Full inventory and source-by-source review status](research-coverage.md#review-status-by-source-identity) · [Working manuscript through Batch 92](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Earlier reviewed working-paper snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/0f0f9208a2224491c068e57d34e4d290df654620/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Batch 16 reconciliation in the working paper](https://github.com/proteinfoldingengine/WetLabEngine/blob/4ea5295cc6e60431c8ce0eb1d1d6cccd12aa1160/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Adopted R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Scientific turning points](scientific-turning-points.md)
+
+## Can one number capture every distinction?
+
+Three states can carry two independent directions of variation even when no second record exists. Over all their mixtures, any continuous single-number summary must give the same value to two states at least a certain distance apart.
+
+That distance is exactly the shortest trace distance from a vertex to the opposite segment. To see the lower bound, order the three values. The middle value also occurs on the segment between the other two states. For the matching upper bound, assign zero and one to the endpoints of a shortest-altitude base. Give the opposite vertex the value of its nearest point on that base and extend affinely. Equal-value pairs then differ by at most that altitude.
+
+Two triples can share all three named distances, 1/4, 1/4 and 1/2. In one triple a continuous scalar captures every mixture. In the other it must hide a pair at distance at least 1/4. The exact replay checked 6,545 triples of diagonal states. The result assumes continuity and all convex mixtures. It describes information already present. It requires neither a second physical record nor an event.
+
+[Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch92/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8051032828). The reviewer read rows 1956 and 1963. Their historical screening status is unchanged.
+
+## Which constraints make extra dimensions necessary?
+
+The original states need only d dimensions. The extra cost arises when another record must vary while the primary preserves the tested distances. Where a constraint is removed can matter more than how many are removed.
+
+For a path, mark the endpoints and the sites where an interior comparison is omitted. Add to d the smallest number of unmarked sites between consecutive marks. For eight inputs, keeping every comparison requires 14 primary dimensions for a varying record. Omitting only comparison 3 lowers this to 10. Omitting only comparison 1 lowers it to 8, with sites numbered from zero.
+
+The graph version counts the fewest vertices that can reach both sides of a boundary split without crossing another boundary vertex first. The replay checked 13,458 splits and 2,046 path masks. This cost depends on the supplied comparisons and the demand for another record. Nothing in the static states requires that demand.
+
+[Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch91/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). The reviewer read rows 2000 and 2617. Their historical screening status is unchanged.
+
+## How much room does a second record need?
+
+In a family of d orthogonal inputs with overlapping three-state comparisons, the primary output needs at least 2d−2 dimensions for a second record to carry any distinction while the primary retains all tested trace distances. At that threshold the record can distinguish the endpoints perfectly.
+
+Each interior record must be a convex mixture of the endpoint records. If the endpoints differ, every interior mixture has rank at least two. Orthogonal primary supports require separate space for these ranks. Two endpoint dimensions plus two per interior input give the sharp bound. An unchanged embedding with a constant record is still possible. The tested distances alone require only d dimensions. The calculation assumes a common channel and a second record. It supplies no event or physical expansion.
+
+[Replay qualification](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8051029449). The original review assigned the Batch 91 output hash to the Batch 90 example. The SHA-256 prefixes for the outputs are `224f7542` for the example, `11ce5280` for the family check and `f9513c4a` for Batch 91. The reported numerical results agree.
+
+[Proof and replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch90/README.md) · [General proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/22162c6c69288c0170d33e676d0d35f4e170a111/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch90/family.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). The reviewer read rows 2815 and 3047. Their historical screening status is unchanged.
 
 ## Can preserving distinctions require change?
 
