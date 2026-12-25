@@ -49,6 +49,7 @@ stages.push('archive-batch85','archive-batch85-review');
 stages.push('archive-batch86','archive-batch86-review');
 stages.push('archive-batch87','archive-batch87-review');
 stages.push('archive-batch88','archive-batch88-review');
+stages.push('archive-batch89','archive-batch89-review');
 const patches=Object.fromEntries(stages.map(name=>[name,read(name)]));
 const stateByRow=new Map(queue.groups.flatMap(([,rows,,state])=>rows.map(row=>[row,state])));
 let previous='archive-reconciliation-status';
@@ -325,8 +326,8 @@ assert.deepEqual([...direct51],[3241,3242,3243,3244,3245,3246,3247]);
 for(const row of rows51){
   assert.equal(stateByRow.get(row),direct51.has(row)?'review_supported':'screened_historical');
 }
-assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9+6+8+9+direct81.size+7+6+5+2+3+3+2);
-assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24+33+38+48+rows81.length-direct81.size+11+526+599+749-2-3-3-2);
+assert.equal(counts.review_supported.locations,296+reviewedPaths49+direct50.size+direct51.size+rows52.length+6+2+1+4+6+4+5+12+3+2+5+10+9+6+8+9+direct81.size+7+6+5+2+3+3+2+2);
+assert.equal(counts.screened_historical.locations,886-reviewedPaths49+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+24+33+38+48+rows81.length-direct81.size+11+526+599+749-2-3-3-2-2);
 const direct=counts.review_supported.groups,coordinator=counts.screened_historical.groups;
 const rows84=[0,4,7,11,54,55,60,61,62,63,64,65,67,68,69,71,72,74,75,76,78,79,80,81,82,84,88,89,93,95,98,99,100,104,120,124,127,132,134,135,138,141,143,147,149,150,152,153,159,160,166,167,171,173,174,175,177,179,180,183,190,193,196,200,213,217,218,220,222,223,224,226,227,229,231,233,235,236,237,240,242,247,248,264,267,271,303,327,328,337,339,341,342,343,344,345,352,354,355,356,359,364,365,366,367,368,370,371,378,395,396,397,398,420,421,439,444,445,461,519,545,567,568,571,574,576,577,603,611,612,614,617,618,623,624,628,630,643,648,659,660,662,663,664,665,666,671,1027,1459,1460,1461,1463,1465,1467,1469,1470,1472,1474,1476,1521,1522,1525,1527,1528,1529,1554,1555,1558,1560,1561,1562,1563,1565,1566,1568,1569,1570,1572,1574,1576,1577,1580,1581,1583,1584,1598,1599,1600,1603,1604,1607,1608,1610,1611,1612,1614,1615,1616,1617,1618,1620,1621,1622,1623,1624,1625,1627,1628,1629,1630,1631,1632,1633,1634,1635,1636,1637,1651,1653,1655,1657,1658,1659,1661,1663,1664,1665,1671,1673,1674,1675,1679,1683,1687,1692,1693,1694,1707,1709,1710,1711,1712,1713,1714,1715,1717,1719,1721,1739,1740,1743,1750,1751,1752,1755,1760,1762,1763,1766,1769,1770,1771,1772,1773,1774,1775,1778,1779,1780,1781,1782,1783,1784,1785,1786,1787,1788,1789,1790,1791,1792,1793,1794,1795,1796,1797,1798,1799,1800,1821,1838,1848,1849,1851,1852,1854,1857,1858,1859,1860,1861,1870,1881,1888,1901,1902,1903,1905,1911,2058,2063,2064,2065,2081,2082,2083,2084,2085,2086,2095,2096,2120,2122,2124,2127,2153,2155,2157,2158,2556,2559,2560,2562,2577,2594,2595,2603,2604,2605,2606,2616,2618,2619,2620,2621,2622,2623,2628,2629,2631,2635,2636,2638,2644,2652,2657,2666,2667,2672,2689,2704,2706,2707,2708,2713,2716,2720,2726,2728,2729,2733,2734,2776,2783,2785,2787,2794,2799,2802,2806,2812,2813,2833,2836,2842,2847,2851,2856,2860,2864,2868,2871,2879,2884,2891,2895,2899,2902,2928,2930,2933,2935,2939,2940,2942,2943,2944,2945,2953,2954,2955,2994,3002,3009,3010,3012,3013,3051,3062,3065,3069,3071,3073,3076,3079,3080,3085,3098,3099,3100,3122,3124,3128,3142,3151,3153,3155,3156,3157,3163,3166,3177,3201,3724,3725,3726,3727,3728,3729,3730,3731,3732,3733,3734,3735,3736,3737,3738,3739,3740,3741,3742,3743,3744,3745,3746,3747,3748,3749,3752,3753,3754,3756,3757,3759,3760,3761,3762,3764,3773,3783,3785,3786,3787,3788,3789,3790,3791,3792,3793,3794,3795,3796,3797,3798,3799,3800,3801,3802,3803], direct84=new Set([1659,1769,1859,2081,2891]);
 assert.deepEqual(patches["archive-batch84"].changes.map(c=>c[0]),rows84);
@@ -345,10 +346,13 @@ assert.deepEqual(patches['archive-batch87-review'].changes.map(c=>c[0]),[...dire
 const direct88=new Set([1910,1960]);
 assert.deepEqual(patches['archive-batch88'].changes,[]);
 assert.deepEqual(patches['archive-batch88-review'].changes.map(c=>c[0]),[...direct88]);
-for(const row of rows85)for(const i of groupRows[row]||[row])assert.equal(stateByRow.get(i),(direct85.has(row)||direct86.has(row)||direct87.has(row)||direct88.has(row))?'review_supported':'screened_historical');
+const direct89=new Set([1686,1994]);
+assert.deepEqual(patches['archive-batch89'].changes,[]);
+assert.deepEqual(patches['archive-batch89-review'].changes.map(c=>c[0]),[...direct89]);
+for(const row of rows85)for(const i of groupRows[row]||[row])assert.equal(stateByRow.get(i),(direct85.has(row)||direct86.has(row)||direct87.has(row)||direct88.has(row)||direct89.has(row))?'review_supported':'screened_historical');
 for(const row of [455,537,1365,1366,1833])assert.equal(stateByRow.get(row),'unread');
-assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6+8+9+direct81.size+direct82.size+direct83.size+direct84.size+direct85.size+direct86.size+direct87.size+direct88.size);
-assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23+33+38+48+rows81.length-direct81.size+rows82.length-direct82.size+rows83.length-direct83.size+rows84.length-direct84.size+rows85.length-direct85.size-direct86.size-direct87.size-direct88.size);
+assert.equal(direct,275+writerDirect.size+feedbackDirect.size+direct46.size+direct47.size+direct48.size+direct49.size+direct50.size+direct51.size+rows52.length+6+2+1+2+5+4+5+12+3+2+5+10+9+6+8+9+direct81.size+direct82.size+direct83.size+direct84.size+direct85.size+direct86.size+direct87.size+direct88.size+direct89.size);
+assert.equal(coordinator,851+writerRows.length-writerDirect.size+feedbackRows.length-feedbackDirect.size+rows46.length+rows47.length-direct46.size-direct47.size+rows48.length-direct48.size+rows49.length-direct49.size+rows50.length-direct50.size+rows51.length-direct51.size+6+8+1+1+3+0+2+0+3+7+14+23+33+38+48+rows81.length-direct81.size+rows82.length-direct82.size+rows83.length-direct83.size+rows84.length-direct84.size+rows85.length-direct85.size-direct86.size-direct87.size-direct88.size-direct89.size);
 assert.deepEqual(counts.unread,{groups:5,locations:5});
 
 // Reconcile both columns against the replay, including duplicated filenames.
