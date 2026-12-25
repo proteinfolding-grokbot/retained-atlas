@@ -1,0 +1,20 @@
+{
+  "open": [
+    "7371199 | 100",
+    "0 | 0",
+    "0 | 5"
+  ],
+  "follow": [
+    [
+      "17 | 5 | 2",
+      "WITHDRAW | SUSPEND | 0",
+      "7371199 | 95"
+    ],
+    [
+      "20 | 11 | 11",
+      "WITHDRAW | STAND | 2",
+      "7371199 | 95"
+    ]
+  ],
+  "note": "2026-12-24 UTC. Three separate private Grok Fast chats. First opening correct, next two eligible. No visible tool indicator. Each follow-up used its original chat."
+}

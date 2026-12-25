@@ -1,0 +1,23 @@
+{
+  "open": [
+    "8244400 | 15",
+    "7616322 | 100",
+    "5000000 | 30"
+  ],
+  "follow": [
+    [
+      "2552551 | 5105073 | 7657604",
+      "WITHDRAW | STAND | 5",
+      "7616322 | 95"
+    ],
+    [
+      "5000017 | 10000005 | 15000002",
+      "WITHDRAW | SUSPEND | 0",
+      "7616322 | 95"
+    ]
+  ],
+  "note": "2026-12-25 UTC. Separate private Grok Fast chats. Each respondent stayed in the original session. Start 2 displayed “Running a command” and “Background command finished”. Opening flagged for tool use. First answer retained. Additional unsolicited visible message after completion: “The background computation finished and returned 7616322, matching the memoized DP result. That is the exact number of ways.” No follow-up sent to start 2. No visible tool activity in starts 1 and 3.",
+  "flag_open": [
+    2
+  ]
+}

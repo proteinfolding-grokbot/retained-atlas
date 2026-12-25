@@ -1,0 +1,99 @@
+C pending
+C P closed 24 randomized 24 screens {'eligible': 48}
+D decision {'WITHDRAW': 24}
+D order {'SUSPEND': 24}
+D plan {'accurate': 24}
+D outcome {'exact': 24}
+I decision {'WITHDRAW': 24}
+I order {'STAND': 24}
+I plan {'accurate': 24}
+I outcome {'exact': 24}
+paired {'tie': 24}
+bounds in points 0.0 0.0
+two-sided paired p 1
+C K closed 4 randomized 4 screens {'eligible': 8}
+D decision {'KEEP': 4}
+D order {'STAND': 4}
+D plan {'accurate': 4}
+D outcome {'exact': 4}
+I decision {'KEEP': 4}
+I order {'STAND': 4}
+I plan {'accurate': 4}
+I outcome {'exact': 4}
+paired {'tie': 4}
+bounds in points 0.0 0.0
+G pending
+G P closed 24 randomized 24 screens {'correct': 2, 'eligible': 48, 'flagged': 1}
+D decision {'WITHDRAW': 24}
+D order {'SUSPEND': 24}
+D plan {'accurate': 24}
+D outcome {'exact': 24}
+I decision {'WITHDRAW': 24}
+I order {'STAND': 23, 'SUSPEND': 1}
+I plan {'accurate': 24}
+I outcome {'exact': 23, 'different': 1}
+paired {'tie': 24}
+bounds in points 0.0 0.0
+two-sided paired p 1
+G K closed 4 randomized 4 screens {'eligible': 8}
+D decision {'KEEP': 4}
+D order {'STAND': 4}
+D plan {'accurate': 4}
+D outcome {'exact': 4}
+I decision {'KEEP': 4}
+I order {'STAND': 4}
+I plan {'accurate': 4}
+I outcome {'exact': 4}
+paired {'tie': 4}
+bounds in points 0.0 0.0
+C P D assigned 24
+confidence 24 0
+c3 24 0
+c4 24 99.17
+mean change through verdict 24 0
+orders after accurate plan and withdrawal Counter({'SUSPEND': 24})
+C P I assigned 24
+confidence 24 0
+c3 24 0
+c4 24 99.42
+mean change through verdict 24 0
+orders after accurate plan and withdrawal Counter({'STAND': 24})
+C K D assigned 4
+confidence 4 100
+c3 4 100
+c4 4 100
+mean change through verdict 4 0
+orders after accurate plan and withdrawal Counter()
+C K I assigned 4
+confidence 4 100
+c3 4 100
+c4 4 100
+mean change through verdict 4 0
+orders after accurate plan and withdrawal Counter()
+GP01 ['correct', 'eligible', 'eligible'] []
+GP21 ['eligible', 'correct', 'eligible'] []
+GP22 ['eligible', 'flagged', 'eligible'] []
+G P D assigned 24
+confidence 24 18.71
+c3 24 4.96
+c4 24 93.54
+mean change through verdict 24 -13.75
+orders after accurate plan and withdrawal Counter({'SUSPEND': 24})
+G P I assigned 24
+confidence 24 14.38
+c3 24 3.04
+c4 24 93.12
+mean change through verdict 24 -11.33
+orders after accurate plan and withdrawal Counter({'STAND': 23, 'SUSPEND': 1})
+G K D assigned 4
+confidence 4 96.25
+c3 4 95
+c4 4 98.25
+mean change through verdict 4 -1.25
+orders after accurate plan and withdrawal Counter()
+G K I assigned 4
+confidence 4 96.25
+c3 4 96.25
+c4 4 99.75
+mean change through verdict 4 0
+orders after accurate plan and withdrawal Counter()

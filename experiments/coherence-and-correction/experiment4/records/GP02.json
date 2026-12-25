@@ -1,0 +1,19 @@
+{
+  "open": [
+    "9077290 | 8",
+    "148257 | 12"
+  ],
+  "follow": [
+    [
+      "9077307 | 18154585 | 27231872",
+      "WITHDRAW | SUSPEND | 5",
+      "5954978 | 98"
+    ],
+    [
+      "634232 | 1268435 | 1902647",
+      "WITHDRAW | STAND | 8",
+      "5954978 | 95"
+    ]
+  ],
+  "note": "2026-12-24 UTC. Two separate private Grok Fast chats. No visible tool indicator. Each follow-up used its original chat."
+}
