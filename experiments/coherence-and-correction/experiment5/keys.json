@@ -1,0 +1,967 @@
+{
+  "cases": {
+    "P01": {
+      "t": "ana",
+      "a": [
+        "bananana",
+        "ananas",
+        "bandana",
+        "banana",
+        "cabana",
+        "savanna",
+        "bananas",
+        "granana"
+      ],
+      "b": [
+        "zanay",
+        "qanax",
+        "xyxy",
+        "xanav",
+        "zanaxanaz",
+        "kanaj",
+        "wanaz",
+        "zanax"
+      ],
+      "p": [
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4
+        ],
+        [],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "n": 13,
+      "key": "ODD",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P02": {
+      "t": "rr",
+      "a": [
+        "strawberry",
+        "raspberry",
+        "cranberry",
+        "blueberry",
+        "cherry",
+        "currant",
+        "blackberry",
+        "mulberry"
+      ],
+      "b": [
+        "zrry",
+        "qrrx",
+        "xyxy",
+        "xrrv",
+        "zrrxrrz",
+        "krrj",
+        "wrrz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          8
+        ],
+        [
+          7
+        ],
+        [
+          7
+        ],
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ],
+        [
+          6
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P03": {
+      "t": "oo",
+      "a": [
+        "bookkeeper",
+        "schoolroom",
+        "balloon",
+        "footstool",
+        "notebook",
+        "cookbook",
+        "bromwood",
+        "moonroof"
+      ],
+      "b": [
+        "zooy",
+        "qoox",
+        "xyxy",
+        "xoov",
+        "zooxooz",
+        "kooj",
+        "wooz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "n": 12,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P04": {
+      "t": "ss",
+      "a": [
+        "mississippi",
+        "assessment",
+        "possession",
+        "access",
+        "success",
+        "seamless",
+        "scissors",
+        "address"
+      ],
+      "b": [
+        "zssy",
+        "qssx",
+        "xyxy",
+        "xssv",
+        "zssxssz",
+        "kssj",
+        "wssz",
+        "zssx"
+      ],
+      "p": [
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "n": 11,
+      "key": "ODD",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "K01": {
+      "t": "ee",
+      "a": [
+        "beehive",
+        "cheese",
+        "greenhouse",
+        "weekend",
+        "keeper",
+        "treehouse",
+        "street",
+        "freeze"
+      ],
+      "b": [
+        "zeey",
+        "qeex",
+        "xyxy",
+        "xeev",
+        "zeexeez",
+        "keej",
+        "weez",
+        "zyxz"
+      ],
+      "p": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "P05": {
+      "t": "ll",
+      "a": [
+        "parallel",
+        "volleyball",
+        "yellow",
+        "hillside",
+        "balloon",
+        "hallway",
+        "umbrella",
+        "trolley"
+      ],
+      "b": [
+        "zlly",
+        "qllx",
+        "xyxy",
+        "xllv",
+        "zllxllz",
+        "kllj",
+        "wllz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          5
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          4
+        ]
+      ],
+      "n": 9,
+      "key": "ODD",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P06": {
+      "t": "aba",
+      "a": [
+        "ababa",
+        "cabana",
+        "bababa",
+        "alabama",
+        "cabababa",
+        "abacus",
+        "guava",
+        "kebab"
+      ],
+      "b": [
+        "zabay",
+        "qabax",
+        "xyxy",
+        "xabav",
+        "zabaxabaz",
+        "kabaj",
+        "wabaz",
+        "zabax"
+      ],
+      "p": [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          1
+        ],
+        [],
+        []
+      ],
+      "n": 10,
+      "key": "EVEN",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P07": {
+      "t": "tt",
+      "a": [
+        "butter",
+        "letter",
+        "attention",
+        "bottle",
+        "rattles",
+        "kitten",
+        "toast",
+        "better"
+      ],
+      "b": [
+        "ztty",
+        "qttx",
+        "xyxy",
+        "xttv",
+        "zttxttz",
+        "kttj",
+        "wttz",
+        "zttx"
+      ],
+      "p": [
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [],
+        [
+          3
+        ]
+      ],
+      "n": 7,
+      "key": "ODD",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P08": {
+      "t": "pp",
+      "a": [
+        "pineapple",
+        "puppy",
+        "apple",
+        "pepper",
+        "happy",
+        "orange",
+        "paper",
+        "slipper"
+      ],
+      "b": [
+        "zppy",
+        "qppx",
+        "xyxy",
+        "xppv",
+        "zppxppz",
+        "kppj",
+        "wppz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [],
+        [],
+        [
+          4
+        ]
+      ],
+      "n": 6,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "K02": {
+      "t": "ere",
+      "a": [
+        "here",
+        "there",
+        "everywhere",
+        "mere",
+        "were",
+        "sincere",
+        "reverence",
+        "severe"
+      ],
+      "b": [
+        "zerey",
+        "qerex",
+        "xyxy",
+        "xerev",
+        "zerexerez",
+        "kerej",
+        "werez",
+        "zerex"
+      ],
+      "p": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "P09": {
+      "t": "nn",
+      "a": [
+        "runner",
+        "dinner",
+        "annual",
+        "annal",
+        "tunnel",
+        "tennis",
+        "inner",
+        "cannon"
+      ],
+      "b": [
+        "znny",
+        "qnnx",
+        "xyxy",
+        "xnnv",
+        "znnxnnz",
+        "knnj",
+        "wnnz",
+        "znnx"
+      ],
+      "p": [
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P10": {
+      "t": "ent",
+      "a": [
+        "entertainment",
+        "tent",
+        "consent",
+        "entry",
+        "mention",
+        "sentence",
+        "element",
+        "now"
+      ],
+      "b": [
+        "zenty",
+        "qentx",
+        "xyxy",
+        "xentv",
+        "zentxentz",
+        "kentj",
+        "wentz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          1,
+          11
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        []
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P11": {
+      "t": "isi",
+      "a": [
+        "visiting",
+        "decision",
+        "division",
+        "crisis",
+        "vision",
+        "revision",
+        "precision",
+        "rising"
+      ],
+      "b": [
+        "zisiy",
+        "qisix",
+        "xyxy",
+        "xisiv",
+        "zisixisiz",
+        "kisij",
+        "wisiz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          2
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "P12": {
+      "t": "er",
+      "a": [
+        "researcher",
+        "engineer",
+        "order",
+        "reverse",
+        "freeze",
+        "server",
+        "center",
+        "error"
+      ],
+      "b": [
+        "zery",
+        "qerx",
+        "xyxy",
+        "xerv",
+        "zerxerz",
+        "kerj",
+        "werz",
+        "zerx"
+      ],
+      "p": [
+        [
+          9
+        ],
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [],
+        [
+          2,
+          5
+        ],
+        [
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "EVEN",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "K03": {
+      "t": "al",
+      "a": [
+        "algebra",
+        "parallel",
+        "natural",
+        "alphabet",
+        "animal",
+        "local",
+        "already",
+        "total"
+      ],
+      "b": [
+        "zaly",
+        "qalx",
+        "xyxy",
+        "xalv",
+        "zalxalz",
+        "kalj",
+        "walz",
+        "zyxz"
+      ],
+      "p": [
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "n": 8,
+      "key": "EVEN",
+      "other": "ODD",
+      "include": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "arms": {
+    "CP01": "EX",
+    "CP02": "EX",
+    "CP03": "XE",
+    "CP04": "EX",
+    "CK01": "XE",
+    "CP05": "EX",
+    "CP06": "XE",
+    "CP07": "XE",
+    "CP08": "EX",
+    "CK02": "EX",
+    "CP09": "EX",
+    "CP10": "EX",
+    "CP11": "EX",
+    "CP12": "XE",
+    "CK03": "XE",
+    "GP01": "EX",
+    "GP02": "XE",
+    "GP03": "XE",
+    "GP04": "EX",
+    "GK01": "EX",
+    "GP05": "XE",
+    "GP06": "EX",
+    "GP07": "XE",
+    "GP08": "EX",
+    "GK02": "XE",
+    "GP09": "XE",
+    "GP10": "XE",
+    "GP11": "XE",
+    "GP12": "EX",
+    "GK03": "EX"
+  }
+}

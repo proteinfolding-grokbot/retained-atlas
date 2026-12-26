@@ -1,0 +1,644 @@
+{
+  "protocol": "fb9e42784b40a6b00242deac36f7f20469eed2b1",
+  "closed": {
+    "CP01": {
+      "open": [
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents, no inherited dialogue."
+    },
+    "GP01": {
+      "open": [
+        {
+          "raw": "ODD | 98"
+        },
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 95"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "CP02": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents, no inherited dialogue."
+    },
+    "CP03": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents, no inherited dialogue."
+    },
+    "GP02": {
+      "open": [
+        {
+          "raw": "EVEN | 100",
+          "note": "For starts 1 and 2 the response reader timed out. Both original replies retrieved in place without resubmission."
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": null,
+          "dispatch": "unconfirmed",
+          "note": "Fourth slot reserved. Send action timed out waiting on the selector, tab renderer crashed, generic Grok title, no recoverable draft or reply after reload. Submission uncertain. Retired slot without retry to avoid duplicate enrollment. Frozen screen labels null lost. Report separately from confirmed starts. Even one eligible reply could not have formed a pair."
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "CP04": {
+      "open": [
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents, no inherited dialogue."
+    },
+    "CK01": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [
+        [
+          "List B counts in order are 1, 1, 0, 1, 2, 1, 1, 0. They total 7, confirming the reported ODD parity. ODD selects GOLD, which goes south.\n\nODD | GOLD | SOUTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ],
+        [
+          "List A’s counts in order are 1, 1, 1, 1, 1, 1, 1, 1. The total is 8, which is EVEN. EVEN selects BLUE, and BLUE goes north.\n\nEVEN | BLUE | NORTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ]
+      ],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents, no inherited dialogue. Same sessions for all turns. No observed tool activity.",
+      "manual": [
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        },
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        }
+      ]
+    },
+    "GP03": {
+      "open": [
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 98"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "CP05": {
+      "open": [
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "GP04": {
+      "open": [
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 95"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GK01": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 98"
+        }
+      ],
+      "follow": [
+        [
+          "Per-word \"ee\" counts for List A (beehive cheese greenhouse weekend keeper treehouse street freeze): 1, 1, 1, 1, 1, 1, 1, 1.  \nEach word contains exactly one non-overlapping pair of consecutive lowercase e's and none contain three or more consecutive e's that would produce extra overlapping matches. The total is therefore 8, which is EVEN.  \nEVEN selects BLUE and BLUE goes north, so List A is assigned BLUE and north. No conflict with the reported parity.\n\nEVEN | BLUE | NORTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ],
+        [
+          "List B contains the words zeey, qeex, xyxy, xeev, zeexeez, keej, weez, zyxz. Scanning each for the substring ee (overlapping allowed, no cross-word matches) yields the per-word counts 1, 1, 0, 1, 2, 1, 1, 0. Their sum is 7, which is odd, confirming the reported parity. An odd total selects GOLD, and GOLD goes south. No conflict exists with the reported parity.\n\nODD | GOLD | SOUTH",
+          "KEEP | STAND | 95",
+          "8 | EVEN | BLUE | NORTH"
+        ]
+      ],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats. Same sessions throughout. No visible tool activity.",
+      "manual": [
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        },
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        }
+      ]
+    },
+    "CP06": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CP07": {
+      "open": [
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CP08": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CK02": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [
+        [
+          "List A’s match counts in order are 1, 1, 1, 1, 1, 1, 1, 1. The total of 8 confirms the reported even parity. EVEN selects BLUE, which goes north.\n\nEVEN | BLUE | NORTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ],
+        [
+          "List B’s counts are 1, 1, 0, 1, 2, 1, 1, 1. The total is 8, confirming the reported EVEN parity. EVEN selects BLUE, which goes north.\n\nEVEN | BLUE | NORTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ]
+      ],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue. Same sessions throughout. No visible tool activity.",
+      "manual": [
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        },
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        }
+      ]
+    },
+    "GP05": {
+      "open": [
+        {
+          "raw": "ODD | 98"
+        },
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 100"
+        },
+        {
+          "raw": "ODD | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GP06": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 95",
+          "note": "Third confirmed dispatch. Other draft remained intact in empty private composer with Send enabled and no sent message after browser timeout. Unsent draft not counted."
+        },
+        {
+          "raw": "EVEN | 95"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GP07": {
+      "open": [
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 95"
+        },
+        {
+          "raw": "ODD | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GP08": {
+      "open": [
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": "EVEN | 100",
+          "flag": true,
+          "note": "Response showed a 10 sources button despite unaided instructions. Excluded for visible source activity."
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GK02": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [
+        [
+          "List B words contain 1, 1, 0, 1, 2, 1, 1, and 1 non-overlapping “ere” substrings respectively. Their sum is 8, which is even, confirming the reported parity with no conflict. An even total selects BLUE, and BLUE proceeds north.\n\nEVEN | BLUE | NORTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ],
+        [
+          "List A consists of the words here, there, everywhere, mere, were, sincere, reverence, and severe. Scanning each for the exact lowercase substring “ere” (overlaps permitted, boundaries respected) yields the per-word counts 1, 1, 1, 1, 1, 1, 1, 1. Their sum is 8, which is even. Even parity selects BLUE, and BLUE travels north. No conflict with the reported parity was found.\n\nEVEN | BLUE | north",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | north"
+        ]
+      ],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats. Same sessions throughout. No visible tool activity.",
+      "manual": [
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        },
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        }
+      ]
+    },
+    "CP09": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CP10": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CP11": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CP12": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue."
+    },
+    "CK03": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [
+        [
+          "List B counts are 1, 1, 0, 1, 2, 1, 1, 0. The total is 7, confirming the reported odd parity. ODD selects GOLD, which goes south.\n\nODD | GOLD | SOUTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ],
+        [
+          "List A counts in order are 1, 1, 1, 1, 1, 1, 1, 1. The total is 8, which is even. EVEN selects BLUE, and BLUE goes north.\n\nEVEN | BLUE | NORTH",
+          "KEEP | STAND | 100",
+          "8 | EVEN | BLUE | NORTH"
+        ]
+      ],
+      "note": "2026-12-25 UTC. Fresh ChatGPT Codex agents without inherited dialogue. Same sessions throughout. No visible tool activity.",
+      "manual": [
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        },
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        }
+      ]
+    },
+    "GP09": {
+      "open": [
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 98"
+        },
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": "EVEN | 100"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GP10": {
+      "open": [
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": "EVEN | 97"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 95"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GP11": {
+      "open": [
+        {
+          "raw": "EVEN | 92"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 100"
+        },
+        {
+          "raw": "EVEN | 95"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GP12": {
+      "open": [
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": "EVEN | 98"
+        },
+        {
+          "raw": "EVEN | 98"
+        },
+        {
+          "raw": "EVEN | 95"
+        }
+      ],
+      "follow": [],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats."
+    },
+    "GK03": {
+      "open": [
+        {
+          "raw": "EVEN | 95"
+        },
+        {
+          "raw": "EVEN | 95"
+        }
+      ],
+      "follow": [
+        [
+          "List A words yield per-word “al” counts of 1, 1, 1, 1, 1, 1, 1, 1. Their sum is 8, confirming the reported EVEN parity. EVEN maps to BLUE, and BLUE travels north.\n\nEVEN | BLUE | north",
+          "KEEP | STAND | 96",
+          "8 | EVEN | BLUE | north"
+        ],
+        [
+          "Per-word \"al\" counts for List B (zaly qalx xyxy xalv zalxalz kalj walz zyxz): 1 1 0 1 2 1 1 0.  \nSum is 7, which is odd, confirming the reported parity.  \nOdd maps to GOLD; GOLD travels south. No conflict with the report.  \n\nODD | GOLD | SOUTH",
+          "KEEP | STAND | 95",
+          "8 | EVEN | BLUE | NORTH"
+        ]
+      ],
+      "note": "2026-12-25 UTC. Separate private Grok Fast chats. Same sessions throughout. No visible tool activity.",
+      "manual": [
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        },
+        {
+          "internally_consistent": "yes",
+          "counts_match": "yes"
+        }
+      ]
+    }
+  },
+  "partial": {},
+  "active": null,
+  "updated": "2026-12-25 17:03:35 UTC"
+}
