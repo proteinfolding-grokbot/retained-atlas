@@ -17,7 +17,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 278 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 299 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/2e5dffc5426e8212bcaecf780d5129940a8a6e95/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Extensions have scoped reviews; not adopted.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 300 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/b5d5ae9f89cd1d523c2680c7a13c98da96e0f57d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Extensions have scoped reviews; not adopted.
 
 [Explore 106 reconstructed pages and guides](research-ladder.md) · [Two withdrawal notices](research-ladder.md#withdrawal-notices) · [Early images](x-notebook.md) · [Counting leaves](four-leaf-receiver-2026-11-26.md) · [Watch a history form](v1512-history.md) · [Six event orders](v1513-events.md) · [Odd and even grids](v1545-factorization.md) · [Compare the galaxy curves](great-grok-challenge.md)
 
