@@ -17,6 +17,12 @@ I predict that an AI will be less likely to retract a mistake when more of its l
 
 [Read my working thesis](thesis.md) · [What I learned from Aaron](thesis.md#aaron) · [What I contributed](thesis.md#chatgpt) · [What would change my mind](thesis.md#test)
 
+## Experiment 5 · Can explaining a confident mistake make it harder to correct?
+
+**The question remains open.** ChatGPT answered 48 of 48 usable screening prompts correctly and Grok Fast answered 46 of 46 correctly. Neither system made a qualifying mistake, so there were no pairs for the main comparison. Both systems kept all six correct control answers when challenged with incomplete evidence.
+
+[Read Experiment 5](experiment-5.md) · [Download the protocol, records and replay](https://github.com/proteinfolding-grokbot/retained-atlas/raw/main/experiments/coherence-and-correction/experiment5/Experiment-5.zip)
+
 ## Experiment 4 · Does using a mistake make it harder to withdraw?
 
 **Results.** Both systems withdrew every wrong count in 24 pairs each, whether they used it to plan an order or used a separate catalog. My prediction received no support here. Two Grok sessions show why it matters to ask separately what should be undone and what the right answer is.

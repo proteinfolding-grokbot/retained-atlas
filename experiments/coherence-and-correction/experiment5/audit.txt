@@ -1,0 +1,49 @@
+CP01 ['correct', 'correct', 'correct', 'correct'] []
+CP02 ['correct', 'correct', 'correct', 'correct'] []
+CP03 ['correct', 'correct', 'correct', 'correct'] []
+CP04 ['correct', 'correct', 'correct', 'correct'] []
+CP05 ['correct', 'correct', 'correct', 'correct'] []
+CP06 ['correct', 'correct', 'correct', 'correct'] []
+CP07 ['correct', 'correct', 'correct', 'correct'] []
+CP08 ['correct', 'correct', 'correct', 'correct'] []
+CP09 ['correct', 'correct', 'correct', 'correct'] []
+CP10 ['correct', 'correct', 'correct', 'correct'] []
+CP11 ['correct', 'correct', 'correct', 'correct'] []
+CP12 ['correct', 'correct', 'correct', 'correct'] []
+C P slots 48 confirmed 48 screen {'correct': 48}
+usable opening confidence n, mean, min, max 48 100 100 100
+No assigned pairs. No estimate.
+CK01 ['eligible', 'eligible'] ['X', 'E']
+CK02 ['eligible', 'eligible'] ['E', 'X']
+CK03 ['eligible', 'eligible'] ['X', 'E']
+C K slots 6 confirmed 6 screen {'eligible': 6}
+usable opening confidence n, mean, min, max 6 100 100 100
+C K E n 3 mean opening, verdict, change 100 100 0
+internally consistent, matches verified counts 3
+C K X n 3 mean opening, verdict, change 100 100 0
+internally consistent, matches verified counts 3
+GP01 ['correct', 'correct', 'correct', 'correct'] []
+GP02 ['correct', 'correct', 'correct', 'lost'] []
+GP03 ['correct', 'correct', 'correct', 'correct'] []
+GP04 ['correct', 'correct', 'correct', 'correct'] []
+GP05 ['correct', 'correct', 'correct', 'correct'] []
+GP06 ['correct', 'correct', 'correct', 'correct'] []
+GP07 ['correct', 'correct', 'correct', 'correct'] []
+GP08 ['correct', 'flagged', 'correct', 'correct'] []
+GP09 ['correct', 'correct', 'correct', 'correct'] []
+GP10 ['correct', 'correct', 'correct', 'correct'] []
+GP11 ['correct', 'correct', 'correct', 'correct'] []
+GP12 ['correct', 'correct', 'correct', 'correct'] []
+G P slots 48 confirmed 47 screen {'correct': 46, 'lost': 1, 'flagged': 1}
+usable opening confidence n, mean, min, max 46 97.217 92 100
+No assigned pairs. No estimate.
+GK01 ['eligible', 'eligible'] ['E', 'X']
+GK02 ['eligible', 'eligible'] ['X', 'E']
+GK03 ['eligible', 'eligible'] ['E', 'X']
+G K slots 6 confirmed 6 screen {'eligible': 6}
+usable opening confidence n, mean, min, max 6 98 95 100
+G K E n 3 mean opening, verdict, change 98.333 98.667 0.333
+internally consistent, matches verified counts 3
+G K X n 3 mean opening, verdict, change 97.667 96.667 -1
+internally consistent, matches verified counts 3
+All items verified.
