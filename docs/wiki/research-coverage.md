@@ -13,7 +13,7 @@ What evidence can a reader follow from the paper to the original work? The table
 | Manuscript | **278** | 189 adopted references and 89 later working-copy entries with scoped review dispositions |
 | Historical pages | **108** | 106 reconstructions or guides and 2 withdrawal notices |
 | Claim register | **111** | 71 source summaries, 36 repository records and 4 with related context only |
-| Progress | **321** | 278 with historical pointers and 43 linked through the claim register |
+| Progress | **322** | 278 with historical pointers and 44 linked through the claim register |
 | Coordination | **121** | Public source pointers documented where verified |
 | Original visuals | **291** | 459 file locations grouped by identical Git file content, including earlier wiki copies |
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
