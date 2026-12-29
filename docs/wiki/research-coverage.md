@@ -19,6 +19,35 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## Present recovery without a blank
+
+**Working R28 §5.10.14.7 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-survives-without-an-initial-blank)
+
+The model supplies the individual qubits. In the ten-qubit example, two groups A and B each contain four qubits. Call the remaining records R and T. Two independent tests identify A without assuming a writing event.
+
+- **Retained information.** Examine each qubit in turn. Only R and T share the same smallest group that retains all the information available elsewhere about each of them. That group is A. Together, its members encode two bits about the pair. Omit any one member and the remaining outside qubits encode zero bits about the pair.
+- **Departures from randomness.** Find the smallest sets whose state differs from complete randomness while every proper subset is completely random. They are A with R, A with T, and B. Only the first two intersect, and their intersection is A.
+
+To test stability, score each set by how much its distance from complete randomness drops when the least costly member is removed. Mix a fraction t of the original state with uniform noise, with t greater than zero. Any further change smaller than t/64 in trace distance keeps the same three sets above the largest gap in the scores. Exact information equalities can still change.
+
+### How much does a blank record assume?
+
+Suppose a reversible operation could act on the two records and some other qubits while leaving all other sites untouched. Allow correlations in the proposed earlier state. The minimum earlier joint entropy of R and T depends on which additional qubits are available.
+
+| Additional qubits available | Minimum earlier entropy of the two records |
+| --- | ---: |
+| All of A, with or without other sites | 0 bits |
+| All of B and only part or none of A | 1 bit |
+| At least one member missing from each group | 2 bits |
+
+A limit strictly below one bit would force all of A to participate in this model. At exactly one bit, B alone already suffices, even if the earlier record pair is independent of its surroundings. The present state supplies no such entropy limit.
+
+A separate construction fixes the entire input, including two random records and two collective constraints on A. Any one A site can participate with the records and leave exactly the same correlations. These examples distinguish possible participants from the group needed to recover both answers. They also allow the state to remain unchanged if no earlier condition is imposed.
+
+Grok independently reproduced and conditionally supported the result. The exact tests covered 17,072 assignments and 420 cases omitting a specified outside participant. No physical event or unique sender follows.
+
+[Working §5.10.14.7](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b17a6d0b71d6a3055d8e5c6398afd5da9570531/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510147-what-survives-when-the-records-need-never-have-been-blank) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/8c399a616b4a648732a1235906eab97c2a0f038c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/without_blank/README.md) · [Exact tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/8c399a616b4a648732a1235906eab97c2a0f038c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/without_blank/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/8c399a616b4a648732a1235906eab97c2a0f038c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/without_blank/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8174904403) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/568e15ef16f3c5e1408ee84f179f87c82df741e6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/without_blank/INDEPENDENT_REVIEW.md)
+
 ## One group that every explanation needs
 
 **Working R28 §5.10.14.6 · 28 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-two-records-reveal-a-common-source)
