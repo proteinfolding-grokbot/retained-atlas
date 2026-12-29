@@ -19,6 +19,41 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## A pair without an arrow
+
+**Working R28 §5.10.14.5 · 28 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-record-reveal-its-own-origin)
+
+How much could we learn about an origin if we knew the entire present state? Consider three qubits called A, R and B. Each alone looks like a fair coin in every basis. We test every pair, without first choosing a writer or a recipient.
+
+![A and R fit perfectly in either direction. Both pairs involving B score nine tenths.](../assets/origin-figure.svg)
+
+Only A and R fit an exact retained copy. They agree on a binary answer. Swapping A and R fixes the entire state, including their relationships with B. Even looking at B cannot tell us which way the answer went. The score of 0.90 measures how closely the best available explanation matches the state, using squared fidelity. It gives no odds for a particular past.
+
+**What changes with noise?** Mix a fraction t of the original state with a fraction 1 − t of uniform noise. The winning pair stays ahead by t/10 for every positive t. Any nonzero amount of this noise removes the exact fit. A stable ranking and an exact identification are different claims.
+
+### Which explanations are we testing?
+
+- **Reversible writing.** Suppose a record R started pure and independent. Only a proposed group S and R can take part in the write. Allow any earlier state of everything except R. The explanation works exactly when the rank of the present joint state of S and R fits within the dimension of S. In reverse, that much space is available with R blank. The best squared fidelity is the sum of that many largest eigenvalues.
+- **Retained copying.** The candidate must also keep a perfectly matching binary answer. For two qubits, the score is (1 + s)/2, where s is the largest singular value of their Pauli correlation matrix. This test permits either direction with the same score. The two tests agree on the numbers in the figure, but can give very different answers elsewhere.
+
+### Who could have supplied the earlier answer?
+
+Return to [the two writers](#two-writers-one-quantum-history). There is an individual A and a group of at least three qubits. The same reversible operation must work for both possible answers. The table asks which subsets of the group could explain the record without A.
+
+| Proposed source | Could write from some allowed start | Can still read the answer |
+| --- | --- | --- |
+| One group member | No | No |
+| Two or more members, fewer than the whole group | Yes | No |
+| The whole group | Yes | Yes |
+
+A alone can also do both. To see why two members suffice, call their shared bit u and the record’s answer x. A reversible rearrangement takes (u, u, x) back to (u, x, 0). It respects both answers, superpositions and correlations with everything else. The pair could have held x, put it in the record and lost access to it. This possible past changes the starting state. The two original writers remain indistinguishable even with their shared starting state fixed.
+
+**Where the inference stops.** We take the individual systems as given. Enlarging the set of possible participants can undo an exclusion. For example, in a pure whole of at least three qubits, the broad reversible model can always omit any one proposed source qubit. Grok supplied a case in which replacing a qubit with a three-level system makes that system indispensable if R started blank and was written under the same rules. A stationary account remains possible throughout. These calculations do not establish transmission or time.
+
+Grok reproduced and conditionally supported the mathematical results. Exact checks covered 120 subsets across group sizes two through five. This is a working extension outside the adopted edition.
+
+[Working §5.10.14.5](https://github.com/proteinfoldingengine/WetLabEngine/blob/beccd8c097b56d550be44bb88fc28fb10cb7de98/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510145-can-present-relationships-distinguish-their-own-possible-origins) · [Proofs and assumptions](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3115f4c9edd79dad1ac2f20da5a736dca0e64c5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/origin_relations/README.md) · [Exact tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3115f4c9edd79dad1ac2f20da5a736dca0e64c5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/origin_relations/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/a3115f4c9edd79dad1ac2f20da5a736dca0e64c5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/origin_relations/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8173500015) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/830687c9f3a35f2e15081ad3a17565b3ac3b812d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/origin_relations/INDEPENDENT_REVIEW.md)
+
 ## Two writers, one quantum history
 
 **Working R28 §5.10.14.4 · 28 December 2026** · [Research Progress](genesis-pin-research-progress.md#does-exclusive-access-identify-the-source)
