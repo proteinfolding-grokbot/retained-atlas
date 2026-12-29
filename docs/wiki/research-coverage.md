@@ -19,6 +19,20 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## How many factors can a comparison need?
+
+**Working R28 §5.10.14.10 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-product-reveal-a-hidden-difference)
+
+In dimension n ≥ 2 with a state of rank r, if a product detects a difference under a fixed comparison, some product of at most **max(1, n−r)** factors does. Examples attain this bound for every n and r. In particular, three dimensions are necessary and sufficient for the individual tests to give zero while a product detects a difference.
+
+The comparison pairs a product W with UWU† for a unitary U preserving the state ρ. The score is the squared Hilbert–Schmidt norm of (UWU†−W)√ρ. Start with the occupied space and enlarge it by applying all the generators. The first difference occurs when a generator and its conjugate disagree on the space reached by shorter products. If only one dimension is left outside that space, a traceless Hermitian difference supported there must vanish.
+
+The exact checks cover 127 products of up to six factors in the three-dimensional example and 44 dimension and rank combinations through dimension nine. On the occupied sign sector of §5.10.14.9 every product is blind. In §4.11 a comparison derived from one of the supplied states reverses the sign of another matrix. Holding a reference fixed is an extra identification. Simultaneous conjugation preserves all moments and identity remains possible.
+
+Grok independently reproduced and conditionally supported the proof and matched the test output twice. The review covers the frozen evidence. The reference used in the comparison is supplied.
+
+[Working §5.10.14.10](https://github.com/proteinfoldingengine/WetLabEngine/blob/e26c2e6763402ff8274bab619e1c91ac2421307c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101410-when-can-products-reveal-a-difference-at-fixed-density) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/6fe39d1b172645bdc8cd0c5afb1fccc8079621cc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/state_preserving_relations/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/6fe39d1b172645bdc8cd0c5afb1fccc8079621cc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/state_preserving_relations/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/6fe39d1b172645bdc8cd0c5afb1fccc8079621cc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/state_preserving_relations/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8203323074) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/e26c2e6763402ff8274bab619e1c91ac2421307c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/state_preserving_relations/INDEPENDENT_REVIEW.md)
+
 ## A sharp bound on departure
 
 **Working R28 §5.10.14.9 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-would-an-unchanged-state-violate)
