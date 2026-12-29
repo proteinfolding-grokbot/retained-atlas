@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="516" viewBox="0 0 720 516" role="img" aria-labelledby="title description">
+<title id="title">The pair stands out. Its direction does not.</title>
+<desc id="description">Each of three qubits has the same state in isolation. The relationship between A and R fits a perfect copy in either direction. The other two pairs score nine tenths. These scores are squared fidelities.</desc>
+<rect x="1" y="1" width="718" height="514" rx="22" fill="#f5f8fb" stroke="#d0dae6"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#142f42">
+<text x="360" y="47" font-size="28" font-weight="bold">One pair stands out</text>
+<text x="360" y="82" font-size="21">Each qubit has the same state when viewed alone.</text>
+<path d="M148 170 L360 363 L572 170" stroke="#627c97" stroke-width="4" stroke-dasharray="9 8" fill="none"/>
+<path d="M148 170 H572" stroke="#006554" stroke-width="7"/>
+<g fill="#fff" stroke="#18354e" stroke-width="3">
+<circle cx="148" cy="170" r="40"/>
+<circle cx="572" cy="170" r="40"/>
+<circle cx="360" cy="363" r="40"/>
+</g>
+<g font-size="32" font-weight="bold"><text x="148" y="181">A</text><text x="572" y="181">R</text><text x="360" y="374">B</text></g>
+<rect x="296" y="145" width="128" height="50" rx="15" fill="#006554"/>
+<text x="360" y="179" font-size="26" font-weight="bold" fill="#fff">1.00</text>
+<text x="360" y="130" fill="#006554" font-size="21" font-weight="bold">Exact fit</text>
+<g fill="#e4ebf4">
+<rect x="205" y="241" width="98" height="47" rx="13"/>
+<rect x="417" y="241" width="98" height="47" rx="13"/>
+</g>
+<g font-size="24" fill="#2b4766" font-weight="bold"><text x="254" y="273">0.90</text><text x="466" y="273">0.90</text></g>
+<path d="M35 423 H685" stroke="#c1ceda"/>
+<text x="360" y="457" font-size="22" font-weight="bold">Either A or R could be the source.</text>
+<text x="360" y="490" font-size="19">Squared fidelity measures how closely each model fits.</text>
+</g></svg>
