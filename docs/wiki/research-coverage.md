@@ -19,6 +19,52 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## One group that every explanation needs
+
+**Working R28 §5.10.14.6 · 28 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-two-records-reveal-a-common-source)
+
+Suppose a group of qubits could have written two records that began blank. We allow any starting state for everything else. The write must be reversible and touch only that group and the records. We can ask which groups fit the present state without assuming that a write actually happened.
+
+### Why counting alone leaves a tie
+
+In this ten-qubit example we try all possible pairs of records. We call four qubits A1 through A4, another four B1 through B4, and the last two R and T so we can follow the calculation. The test gives each pair the same treatment.
+
+![All 45 pairs fit. Fifteen tie for fewest participants. Only R and T have a group that both suffices and is indispensable.](../assets/common-origin.svg)
+
+The four A qubits can account for R alone or T alone. So can the B group. The B qubits contain no answer to either question. A constraint on them leaves room to reset one record when running a proposed write in reverse. Resetting both would need twice as many available dimensions as B has.
+
+For **R and T together**, every successful group includes all four A qubits, and those four suffice. For every other pair, the participants shared by all successful groups cannot do the job alone. Counting the fewest qubits misses that distinction. Some rival groups are larger and still fit perfectly.
+
+| Exact check | Candidate pairs | Tied for fewest source qubits | Pairs with a least sufficient group |
+| --- | ---: | ---: | ---: |
+| Six qubits | 15 | 6 | 1 |
+| Ten qubits | 45 | 15 | 1 |
+| Ten qubits after removing the B constraint | 45 | 15 | 45 |
+
+The last row is a control. It leaves the A, R and T relationships untouched. Removing the single constraint on B eliminates competing explanations for other pairs. R and T lose their special status. This is why considering the whole set of alternatives matters.
+
+### How much can the state change?
+
+For each group, compare its fit with the best rival that leaves out any member of that group. Fit means squared fidelity, a measure of agreement with the state. A leads by 1/2 for R and T. For all other pairs, the best lead is zero. A change of trace distance less than 1/8 preserves the winning assignment in the original example. This bound protects the ordering. An arbitrarily small amount of uniform noise can still eliminate every exact fit.
+
+### Can the group still read the answers?
+
+The second study uses a separate seven-bit example found by search. Each letter here denotes a single bit. A reader is a group that can determine the specified answer on every allowed row of the table. The candidate records R and T are excluded from the readers throughout this comparison.
+
+| Required answer | Groups that work with no member to spare |
+| --- | --- |
+| R alone | ABDE or ACDE |
+| T alone | ABDE or BCDE |
+| Both | **ABDE** |
+
+C can replace B for the first task or A for the second. No reader can omit either A or B and still answer both. We tested all 21 candidate pairs and all 32 possible reader groups for each. Only R and T have a single least joint reader. This example uses classical correlations and shows possibility, with no claim about frequency.
+
+**Limit on origin.** Both tests start with given elementary systems. A group capable of answering a question now need never have sent that answer anywhere. A viable account of a write can coexist with a stationary description. Physical initiation remains open.
+
+Grok reproduced and conditionally supported the mathematical results. Grok corrected a sign in its own check of two incompatible questions. The conclusion and the study are unchanged. The mathematical family, the additional stability argument and the selected example are distinguished in the [study record](https://github.com/proteinfoldingengine/WetLabEngine/blob/a73adfdd747e99123e9836062064ff5fc6ff7be0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/README.md). The adopted edition is unchanged.
+
+[Working §5.10.14.6](https://github.com/proteinfoldingengine/WetLabEngine/blob/df9034648a3ced7087b5212e7a71281a7cd82e88/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510146-can-ambiguous-records-together-pick-out-a-common-source) · [Proofs and assumptions](https://github.com/proteinfoldingengine/WetLabEngine/blob/a73adfdd747e99123e9836062064ff5fc6ff7be0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/README.md) · [Exact tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/a73adfdd747e99123e9836062064ff5fc6ff7be0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/a73adfdd747e99123e9836062064ff5fc6ff7be0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/REPLAY.txt) · [Reader test](https://github.com/proteinfoldingengine/WetLabEngine/blob/a73adfdd747e99123e9836062064ff5fc6ff7be0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/retained.py) · [Reader results](https://github.com/proteinfoldingengine/WetLabEngine/blob/a73adfdd747e99123e9836062064ff5fc6ff7be0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/RETAINED.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8174424902) · [Review correction](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8174460671) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/e52f42660adf31c192f06cb4aac6efb9ce491842/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_origin/INDEPENDENT_REVIEW.md)
+
 ## A pair without an arrow
 
 **Working R28 §5.10.14.5 · 28 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-record-reveal-its-own-origin)

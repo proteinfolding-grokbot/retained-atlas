@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="740" viewBox="0 0 760 740" role="img" aria-labelledby="title desc">
+<title id="title">One pair has an indispensable group that also suffices</title>
+<desc id="desc">Scan of all 45 pairs among ten qubits. All fit the reversible writing model. Fifteen pairs can use as few as four source qubits. Only R and T have a group contained in every sufficient source that can also suffice on its own.</desc>
+<rect x="1" y="1" width="758" height="738" rx="22" fill="#f7fafc" stroke="#cedde6"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152e43">
+<text x="380" y="49" font-size="32" text-anchor="middle" font-weight="700" fill="#152e43">Which two records stand out?</text>
+<text x="380" y="87" font-size="23" text-anchor="middle" font-weight="400" fill="#152e43">Each mark represents one possible pair of qubits.</text>
+<text x="125" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A2</text>
+<text x="191" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A3</text>
+<text x="257" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A4</text>
+<text x="323" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">R</text>
+<text x="389" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">T</text>
+<text x="455" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B1</text>
+<text x="521" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B2</text>
+<text x="587" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B3</text>
+<text x="653" y="144" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B4</text>
+<text x="72" y="193" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A1</text>
+<text x="138" y="242" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A2</text>
+<text x="204" y="291" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A3</text>
+<text x="270" y="340" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">A4</text>
+<text x="336" y="389" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">R</text>
+<text x="402" y="438" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">T</text>
+<text x="468" y="487" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B1</text>
+<text x="534" y="536" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B2</text>
+<text x="600" y="585" font-size="23" text-anchor="middle" font-weight="700" fill="#152e43">B3</text>
+<circle cx="125" cy="185" r="16" fill="#00756b"/>
+<circle cx="191" cy="185" r="16" fill="#00756b"/>
+<circle cx="257" cy="185" r="16" fill="#00756b"/>
+<circle cx="323" cy="185" r="16" fill="#00756b"/>
+<circle cx="389" cy="185" r="16" fill="#00756b"/>
+<circle cx="455" cy="185" r="11" fill="#99adbf"/>
+<circle cx="521" cy="185" r="11" fill="#99adbf"/>
+<circle cx="587" cy="185" r="11" fill="#99adbf"/>
+<circle cx="653" cy="185" r="11" fill="#99adbf"/>
+<circle cx="191" cy="234" r="16" fill="#00756b"/>
+<circle cx="257" cy="234" r="16" fill="#00756b"/>
+<circle cx="323" cy="234" r="16" fill="#00756b"/>
+<circle cx="389" cy="234" r="16" fill="#00756b"/>
+<circle cx="455" cy="234" r="11" fill="#99adbf"/>
+<circle cx="521" cy="234" r="11" fill="#99adbf"/>
+<circle cx="587" cy="234" r="11" fill="#99adbf"/>
+<circle cx="653" cy="234" r="11" fill="#99adbf"/>
+<circle cx="257" cy="283" r="16" fill="#00756b"/>
+<circle cx="323" cy="283" r="16" fill="#00756b"/>
+<circle cx="389" cy="283" r="16" fill="#00756b"/>
+<circle cx="455" cy="283" r="11" fill="#99adbf"/>
+<circle cx="521" cy="283" r="11" fill="#99adbf"/>
+<circle cx="587" cy="283" r="11" fill="#99adbf"/>
+<circle cx="653" cy="283" r="11" fill="#99adbf"/>
+<circle cx="323" cy="332" r="16" fill="#00756b"/>
+<circle cx="389" cy="332" r="16" fill="#00756b"/>
+<circle cx="455" cy="332" r="11" fill="#99adbf"/>
+<circle cx="521" cy="332" r="11" fill="#99adbf"/>
+<circle cx="587" cy="332" r="11" fill="#99adbf"/>
+<circle cx="653" cy="332" r="11" fill="#99adbf"/>
+<rect x="373" y="365" width="32" height="32" rx="5" fill="#db740b" stroke="#884412" stroke-width="2"/>
+<circle cx="455" cy="381" r="11" fill="#99adbf"/>
+<circle cx="521" cy="381" r="11" fill="#99adbf"/>
+<circle cx="587" cy="381" r="11" fill="#99adbf"/>
+<circle cx="653" cy="381" r="11" fill="#99adbf"/>
+<circle cx="455" cy="430" r="11" fill="#99adbf"/>
+<circle cx="521" cy="430" r="11" fill="#99adbf"/>
+<circle cx="587" cy="430" r="11" fill="#99adbf"/>
+<circle cx="653" cy="430" r="11" fill="#99adbf"/>
+<circle cx="521" cy="479" r="11" fill="#99adbf"/>
+<circle cx="587" cy="479" r="11" fill="#99adbf"/>
+<circle cx="653" cy="479" r="11" fill="#99adbf"/>
+<circle cx="587" cy="528" r="11" fill="#99adbf"/>
+<circle cx="653" cy="528" r="11" fill="#99adbf"/>
+<circle cx="653" cy="577" r="11" fill="#99adbf"/>
+<path d="M38 604 H722" stroke="#c2d2df" stroke-width="2"/>
+<circle cx="59" cy="635" r="10" fill="#99adbf"/>
+<circle cx="59" cy="673" r="14" fill="#00756b"/>
+<rect x="46" y="698" width="26" height="26" rx="4" fill="#db740b" stroke="#884412" stroke-width="2"/>
+<text x="92" y="643" font-size="22" text-anchor="start" font-weight="400" fill="#152e43">30 pairs need more than four source qubits.</text>
+<text x="92" y="681" font-size="22" text-anchor="start" font-weight="400" fill="#152e43">14 pairs fit with four and allow substitutes.</text>
+<text x="92" y="719" font-size="22" text-anchor="start" font-weight="700" fill="#152e43">1 pair has four that suffice and are indispensable.</text>
+</g></svg>
