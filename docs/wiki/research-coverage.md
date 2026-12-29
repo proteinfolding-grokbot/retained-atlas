@@ -19,6 +19,34 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## Two writers, one quantum history
+
+**Working R28 §5.10.14.4 · 28 December 2026** · [Research Progress](genesis-pin-research-progress.md#does-exclusive-access-identify-the-source)
+
+Suppose only one individual record, A, can answer a yes-or-no question. A new memory R starts blank and ends with the answer. Did A write it?
+
+![A can write the bit directly, or B and C can write it together. Both routes give a perfect copy in R, with identical intermediate states on the specified inputs.](../assets/exclusive-access.svg)
+
+**Why either route works.** Imagine two more qubits, B and C. Each alone gives a random answer. If their readings in the X basis agree, they indicate one alternative. If they disagree, they indicate the other. What matters is the relationship between them. This comparison explains what is available. No one has to perform a measurement for the mathematical example.
+
+One reversible interaction uses A alone to write R. Another uses B and C together, leaving A untouched. On every allowed input the two interactions produce exactly the same quantum state at every step, even for superpositions of those inputs. Give them a different input where A and the pair disagree and the final answers become perfectly distinguishable. The allowed inputs therefore matter. Earlier [prior-access work](#prior-access-in-a-stationary-whole) matched the endpoints and selected observations. This test matches every intermediate state on the specified inputs.
+
+**When can one rule out the second route?** Check the whole group together. If it has identical states under the two alternatives, any fixed process acting on it alone has identical outputs. It cannot produce a perfect copy. Given an independently established starting point, even the best such route must miss at least one of two perfectly distinct target states by a trace distance of 1/2 or more. That still leaves the occurrence of the write to be explained.
+
+**A separate positive result.** For two supplied states, call a record fully capable if it preserves the best decision accuracy at every choice of prior odds. On the space the two states occupy, the collection of optimal tests with unique answers determines a smallest such record. All tests commuting with that record can detect only differences in the probabilities of its shared classical sectors. When those probabilities match, the entire commuting side is blind. Other tests that cannot be performed compatibly with the record may still recover some information.
+
+| Two decisions on a specified pair of states | Best mean accuracy |
+| --- | ---: |
+| Choose the best readout separately for each set of odds | 13/16 = 81.25% |
+| Use one readout that supplies both answers | 177/224 ≈ 79.02% |
+| Loss from requiring compatible answers | 5/224 ≈ 2.23 percentage points |
+
+The two tasks use opposite odds of 1 to 3 and count equally. The limit is exact for general joint readouts. The analysis does not claim that two separate commuting devices attain it. This decision problem uses different states from the two-writer example.
+
+Grok reproduced and conditionally supported the mathematical results. The result is mathematical. The [proofs](https://github.com/proteinfoldingengine/WetLabEngine/blob/a2a24d96111e416ebd8b177855fc14d6e5a93c8e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/exclusive_access/README.md) include a spectral test over every placement of a qubit and an example of arbitrarily close accuracy with different tests. The review originally described all smaller groups as completely mixed. Grok corrected this after a second check. Two qubits from a three-qubit group still agree in the computational basis, even though their joint state cannot reveal the hidden sign. The verdict is unchanged.
+
+[Working §5.10.14.4](https://github.com/proteinfoldingengine/WetLabEngine/blob/85665638256679f3eee410b200914346e797a0e3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510144-can-one-record-be-the-exclusive-source-of-a-distinction) · [Proofs and precedents](https://github.com/proteinfoldingengine/WetLabEngine/blob/a2a24d96111e416ebd8b177855fc14d6e5a93c8e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/exclusive_access/README.md) · [Exact tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/a2a24d96111e416ebd8b177855fc14d6e5a93c8e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/exclusive_access/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/a2a24d96111e416ebd8b177855fc14d6e5a93c8e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/exclusive_access/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8172955121) · [Grok’s correction](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8173000725) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/d92d2caa949df10ccdf998d3872421562a510c17/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/exclusive_access/INDEPENDENT_REVIEW.md) · [Prospective scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/a2a24d96111e416ebd8b177855fc14d6e5a93c8e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/exclusive_access/SCOPE.md) · [Review request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8172830210)
+
 ## Prior access in a stationary whole
 
 **Working R28 §5.10.14.3 · 28 December 2026** · [Research progress](genesis-pin-research-progress.md#can-a-perfect-copy-prove-who-knew)
