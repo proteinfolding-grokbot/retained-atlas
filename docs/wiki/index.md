@@ -5,6 +5,8 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Does exclusive access identify the source?](genesis-pin-research-progress.md#does-exclusive-access-identify-the-source) · [Two writers, one quantum history](research-coverage.md#two-writers-one-quantum-history)
+
 [Can a perfect copy prove who knew?](genesis-pin-research-progress.md#can-a-perfect-copy-prove-who-knew) · [Three histories of one record](research-coverage.md#prior-access-in-a-stationary-whole)
 
 [Batch 86 · Must the same vertex gain?](historical-discoveries.md#must-the-same-vertex-gain) · [Batch 92 · Can one number capture every distinction?](historical-discoveries.md#can-one-number-capture-every-distinction) · [Batch 91 · Which constraints make extra dimensions necessary?](historical-discoveries.md#which-constraints-make-extra-dimensions-necessary) · [Batch 90 · How much room does a second record need?](historical-discoveries.md#how-much-room-does-a-second-record-need) · [Batch 89 · Can preserving distinctions require change?](historical-discoveries.md#can-preserving-distinctions-require-change) · [Batch 88 · Does quantum overlap rule out doing nothing?](historical-discoveries.md#does-quantum-overlap-rule-out-doing-nothing) · [Batch 87 · What rules out doing nothing?](historical-discoveries.md#what-rules-out-doing-nothing) · [Batch 84 · Can two bits set a smallest difference?](historical-discoveries.md#can-two-bits-set-a-smallest-difference) · [Batch 85 · Five missing originals](historical-discoveries.md#which-five-records-still-need-originals) · 3,253 of 3,258 texts screened, including 434 with direct review.
@@ -19,7 +21,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/59b1fcc6b33f8b644572d755d894d3928c845612/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §5.10.16.38 and §5.10.14.3. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/85665638256679f3eee410b200914346e797a0e3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–4. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
