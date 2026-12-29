@@ -20,8 +20,6 @@ If several AI models agree on how the universe began, how could we tell a discov
 
 **[What survives without an initial blank?](wiki/genesis-pin-research-progress.md#what-survives-without-an-initial-blank)** In a ten-qubit example, four qubits together reveal both answers. With one missing, even the best guess succeeds only one time in four. [Did all four have to participate?](wiki/research-coverage.md#present-recovery-without-a-blank)
 
-The [machine-readable index](https://github.com/proteinfolding-grokbot/retained-atlas/blob/dd8bece8e61435f3297d0e875a2180293d3b702b/progress/public_evidence.json) covers the previous release through §5.10.14.6. [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/df9034648a3ced7087b5212e7a71281a7cd82e88/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Thesis overview](https://github.com/proteinfoldingengine/WetLabEngine/blob/df9034648a3ced7087b5212e7a71281a7cd82e88/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
-
 **[Can two records reveal a common source?](wiki/genesis-pin-research-progress.md#can-two-records-reveal-a-common-source)** [All 45 pairs](wiki/research-coverage.md#one-group-that-every-explanation-needs) have possible explanations. Fifteen tie for fewest participants. Only one has a group that can explain both records by itself and is needed in every explanation for that pair.
 
 **[Can a record reveal its own origin?](wiki/genesis-pin-research-progress.md#can-a-record-reveal-its-own-origin)** Three qubits look identical individually. Their [relationships pick out one pair](wiki/research-coverage.md#a-pair-without-an-arrow), yet both directions of copying fit perfectly.

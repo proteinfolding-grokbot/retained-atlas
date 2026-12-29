@@ -7,8 +7,6 @@ hide: [toc]
 
 [What survives without an initial blank?](genesis-pin-research-progress.md#what-survives-without-an-initial-blank) · [Present recovery without a blank](research-coverage.md#present-recovery-without-a-blank)
 
-The [machine-readable index](https://github.com/proteinfolding-grokbot/retained-atlas/blob/dd8bece8e61435f3297d0e875a2180293d3b702b/progress/public_evidence.json) covers the previous release through §5.10.14.6. [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/df9034648a3ced7087b5212e7a71281a7cd82e88/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Thesis overview](https://github.com/proteinfoldingengine/WetLabEngine/blob/df9034648a3ced7087b5212e7a71281a7cd82e88/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
-
 [Can two records reveal a common source?](genesis-pin-research-progress.md#can-two-records-reveal-a-common-source) · [One group that every explanation needs](research-coverage.md#one-group-that-every-explanation-needs)
 
 [Can a record reveal its own origin?](genesis-pin-research-progress.md#can-a-record-reveal-its-own-origin) · [A pair without an arrow](research-coverage.md#a-pair-without-an-arrow)
