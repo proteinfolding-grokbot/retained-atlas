@@ -19,6 +19,38 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## A sharp bound on departure
+
+**Working R28 §5.10.14.9 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-would-an-unchanged-state-violate)
+
+Let d be the trace distance to the reference density matrix. For each of the three fixed commuting operators, its deficit is the probability of the negative sign. Among states with the same spectrum the smallest achievable value of the largest deficit is **d²/3**.
+
+| Trace distance | Smallest possible largest deficit |
+| --- | --- |
+| 0 | 0 |
+| 1/2 | 1/12 |
+| 1 | 1/3 |
+
+The reference occupies the joint positive sector uniformly. The weight outside that sector is at least d². Every outside sector has at least one negative sign. Sharing the weight equally across the three sectors with a single negative sign attains the bound using the coherent construction in the proof.
+
+**Why the equal weights matter.** Grok checked a separate example with two unequal weights, 3/4 and 1/4, within the positive sector. Exchanging those weights preserves that spectrum and all three signs at distance 1/2. The bound depends on the original flat spectrum. In a separate check, a pure state in the original 128-dimensional sector has zero deficits yet lies at distance 127/128. In the original example that pure state has a different spectrum. The result assumes a fixed comparison frame. It imposes no physical rule requiring a departure or requiring the three signs to be conserved.
+
+[Working §5.10.14.9](https://github.com/proteinfoldingengine/WetLabEngine/blob/638a9f145747f323004f05593dec8799153cbfe1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510149-which-existing-constraint-would-the-unchanged-state-violate) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4e4452495c359e407365c407f0a4d1b1d1760318/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stasis_defect/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/4e4452495c359e407365c407f0a4d1b1d1760318/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stasis_defect/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/4e4452495c359e407365c407f0a4d1b1d1760318/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stasis_defect/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8202595452) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/638a9f145747f323004f05593dec8799153cbfe1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stasis_defect/INDEPENDENT_REVIEW.md)
+
+## The four-site and five-site tests
+
+**Working R28 §5.10.14.8 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-the-relationships-identify-the-four-qubits)
+
+| Information supplied | What follows in the example |
+| --- | --- |
+| Whole state, ordered commuting operators and the two records | The outside qubits have no unique identification. |
+| Also match the 386 reductions through four sites, including the empty reduction | The smallest sufficient group can have 4, 5, 6, 7 or 8 members. |
+| Supply the eight specified local entropies through five sites with the original whole and two-record entropies | The original four suffice. Losing any one leaves zero information about the pair, even with all other sites. |
+
+The five-site conclusion requires labelled parts. The stability calculation bounds information under small entropy errors. Exact recovery is claimed for the exact data. The proof leaves open the effect of richer noncommuting relationships.
+
+[Working §5.10.14.8](https://github.com/proteinfoldingengine/WetLabEngine/blob/638a9f145747f323004f05593dec8799153cbfe1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510148-can-the-four-indispensable-qubits-be-identified-without-a-partition) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/96fe9bdc999b2682ebcd2040d7f115ecaac1f4d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/partition_free_recovery/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/96fe9bdc999b2682ebcd2040d7f115ecaac1f4d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/partition_free_recovery/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/96fe9bdc999b2682ebcd2040d7f115ecaac1f4d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/partition_free_recovery/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8198040244) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/9fb27750082a0a5c8b41cbecb6d7486899b3de31/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/partition_free_recovery/INDEPENDENT_REVIEW.md)
+
 ## Present recovery without a blank
 
 **Working R28 §5.10.14.7 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-survives-without-an-initial-blank)
