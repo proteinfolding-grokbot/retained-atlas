@@ -5,6 +5,8 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Can one regular stationary vertex force global compatibility?](genesis-pin-research-progress.md#can-one-regular-stationary-vertex-force-global-compatibility) · [What one regular stationary vertex establishes](research-coverage.md#what-one-regular-stationary-vertex-establishes)
+
 [What must correlations retain when one qubit is silent?](genesis-pin-research-progress.md#what-must-correlations-retain-when-one-qubit-is-silent) · [What a silent qubit can share](research-coverage.md#what-a-silent-qubit-can-share)
 
 [Do two indispensable relationships require two physical instances?](genesis-pin-research-progress.md#do-two-indispensable-relationships-require-two-physical-instances) · [What two qubit sectors establish](research-coverage.md#what-two-qubit-sectors-establish)
@@ -75,7 +77,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/1629a33cd3e5e16bce3a49dcc07da76cb479cabf/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–31. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/e59528e7ec106cf155712c65f99b078adf8445ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–32. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
