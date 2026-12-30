@@ -2,13 +2,31 @@
 import copy,json
 from pathlib import Path
 from verified_search import project, native_search_projection, clean, BASE
+from reviewed_findings import reviewed_projection, record
 
 def read(p): return json.loads(Path(p).read_text())
 manifest=read('progress/search_eligibility.json')
 tp=read('progress/turning_points.json')['entries']
 ms=read('progress/public_evidence.json')['manuscripts']
 threads=read('docs/agent-discussion.json')['threads']
-result=project(manifest,tp,ms,threads)
+register=read('progress/public_evidence.json')
+reviewed=reviewed_projection(register)
+result=project(manifest,tp,ms,threads,reviewed['entries'])
+turning=read('docs/scientific-turning-points.json')
+assert turning['entries']==tp and turning['reviewed_findings']==reviewed['entries']
+assert turning['reviewed_findings_coverage']==reviewed['coverage']
+assert reviewed['entries'] and reviewed['coverage']['indexed']==len(reviewed['entries'])
+assert len({(x['proof_url'],x['review_url']) for x in reviewed['entries']})==len(reviewed['entries'])
+assert sum(reviewed['coverage'][k] for k in ('indexed','duplicate_proof_review_pairs','not_indexed_by_projection'))==sum(reviewed['coverage'][k] for k in ('numbered_records','companion_records'))
+for x in reviewed['entries']:
+    assert x['status']=='reviewed-working-mathematics' and x['scope'] and x['review_status']
+    assert ('id="'+x['id']+'"') in Path('docs/wiki/scientific-turning-points.md').read_text()
+latest=copy.deepcopy(register['reviewed_extensions'][-1])
+cutoff=register['current_working_manuscript']['reviewed_through']
+assert record(latest,True,cutoff) is not None
+for field,value in [('proof_url','https://example.org/proof'),('evidence_commit','0'*40),('review_url','https://example.org/review'),('review_status',''),('scope','withheld')]:
+    bad=copy.deepcopy(latest); bad[field]=value
+    assert record(bad,True,cutoff) is None
 published=read('docs/search.json')
 working=read('progress/public_evidence.json')['current_working_manuscript']
 metadata=published.pop('current_working_manuscript')
@@ -17,11 +35,11 @@ assert '/blob/'+metadata['commit']+'/' in metadata['url']
 assert len(metadata['blob'])==40 and metadata['adopted_reference_count']<=metadata['references']
 assert result == published
 assert all(entry['url'] != metadata['url'] for entry in result['entries'])
-assert len(result['entries'])==len(manifest['entries'])
+assert len(result['entries'])==len(manifest['entries'])+len(reviewed['entries'])
 assert clean(result['entries'])
 ids={r['id'] for r in result['entries']}
-assert ids=={r['id'] for r in manifest['entries']} and len(ids)==len(result['entries'])
-assert all(r['id'].startswith(('TP-','manuscript-r','agent-discussion-pr-')) for r in result['entries'])
+assert ids=={r['id'] for r in manifest['entries']}|{r['id'] for r in reviewed['entries']} and len(ids)==len(result['entries'])
+assert all(r['id'].startswith(('TP-','manuscript-r','agent-discussion-pr-','reviewed-r28-')) for r in result['entries'])
 
 def rejects(f):
     a,b,c,d=map(copy.deepcopy,(manifest,tp,ms,threads))
