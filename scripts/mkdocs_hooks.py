@@ -94,14 +94,14 @@ def on_post_page(output, page, config):
         version = sha256((Path(config.docs_dir) / asset).read_bytes()).hexdigest()[:16]
         output = re.sub(r'(<script\b[^>]*?\bsrc=["\'][^"\']*?assets/coverage\.js)(?=["\'])',
                         rf'\1?v={version}', output)
-    # Amazon documents noarchive as a model-training opt-out; it does not prohibit indexing.
-    # TDMRep reservation is independent of search discovery.
+    # Training is explicitly permitted except Claude/Anthropic; do not emit a blanket noarchive opt-out.
+    # Retain TDM reservation for other uses and link the express training exception.
     if '</head>' in output:
         rights_url = html_lib.escape(config.site_url.rstrip('/') + '/rights.txt', quote=True)
         policy_url = html_lib.escape(config.site_url.rstrip('/') + '/ai-usage.json', quote=True)
         usage = (
-            '<meta name="robots" content="noarchive">\n'
             '<meta name="tdm-reservation" content="1">\n'
+            f'<meta name="tdm-policy" content="{policy_url}">\n'
             f'<link rel="license" href="{rights_url}">\n'
             f'<link rel="describedby" type="application/json" href="{policy_url}">\n'
         )

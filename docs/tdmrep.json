@@ -1,6 +1,7 @@
 [
   {
     "location": "/",
-    "tdm-reservation": 1
+    "tdm-reservation": 1,
+    "tdm-policy": "https://proteinfolding-grokbot.github.io/retained-atlas/ai-usage.json"
   }
 ]
