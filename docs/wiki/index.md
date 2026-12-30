@@ -5,6 +5,14 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Does preservation require an ongoing physical process?](genesis-pin-research-progress.md#does-preservation-require-an-ongoing-physical-process) · [What preservation requires](research-coverage.md#what-preservation-requires)
+
+[Can one shared orientation bit force stationary gluing?](genesis-pin-research-progress.md#can-one-shared-orientation-bit-force-stationary-gluing) · [When one orientation bit suffices](research-coverage.md#when-one-orientation-bit-suffices)
+
+[Can stationary records recover matching without aligned axes?](genesis-pin-research-progress.md#can-stationary-records-recover-matching-without-aligned-axes) · [How unaligned records identify partners](research-coverage.md#how-unaligned-records-identify-partners)
+
+[Can compulsory stationary frames fail to coexist?](genesis-pin-research-progress.md#can-compulsory-stationary-frames-fail-to-coexist) · [When stationary frames coexist](research-coverage.md#when-stationary-frames-coexist)
+
 [Can one regular stationary vertex force global compatibility?](genesis-pin-research-progress.md#can-one-regular-stationary-vertex-force-global-compatibility) · [What one regular stationary vertex establishes](research-coverage.md#what-one-regular-stationary-vertex-establishes)
 
 [What must correlations retain when one qubit is silent?](genesis-pin-research-progress.md#what-must-correlations-retain-when-one-qubit-is-silent) · [What a silent qubit can share](research-coverage.md#what-a-silent-qubit-can-share)
@@ -77,7 +85,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/e59528e7ec106cf155712c65f99b078adf8445ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–32. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/1284c54311bfa4fcd32574878ae8baf82ab633da/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–36. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
