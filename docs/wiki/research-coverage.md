@@ -19,6 +19,95 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## Exact minima for all 64 choices of phase lists
+
+**30 December 2026 · Working R28 §5.10.14.48** · F16/Q02-R28-ANONYMOUS-FIVE-ASSIGNMENT · [When does one split suffice, and when are six assignments necessary?](genesis-pin-research-progress.md#when-does-one-split-suffice-and-when-are-six-assignments-necessary)
+
+Across the 64 choices of anonymous relative-phase lists, the minimum number of paired projector assignments is four in 45 cases, five in 13 and six in six. Both three-edge stars that exclude four need exactly five. The full quantum state can remain unchanged.
+
+An assignment pairs one role with one way of matching its two rays across the blocks. Four assignments give one common choice per role. Five allow exactly one role to take a second form. The number counts mathematical assignments, without implying physical copies or events.
+
+| Phase lists retained | Minimum 4 | Minimum 5 | Minimum 6 |
+| --- | ---: | ---: | ---: |
+| Zero, one or two | 22 | 0 | 0 |
+| Three | 18 | 2 | 0 |
+| Four | 5 | 10 | 0 |
+| Five | 0 | 1 | 5 |
+| Six | 0 | 0 | 1 |
+
+**Which list matters most here?** Remove only the list on edge 13 and five assignments suffice. Remove any other single list and six remain necessary. With all lists present, six suffice, so the same construction also works for every subset.
+
+**Why the last five cases are settled.** With only one split, three groups still use shared representatives covering all six edges. For the full set and the five single deletions above that require six, none of the 64 possible representatives passes those three groups, whichever group is set aside. The fourth group cannot repair that failure. This exact check in the signed review resolves the uncertainty left in the original proof without relying on a numerical search.
+
+Grok independently reproduced and conditionally supported the five-assignment constructions and gave an exact exclusion of five in the remaining cases. The earlier signed correction had already reported all single deletions. The count uses fixed roles, two blocks and a supplied local comparison across blocks. Physical initiation remains open.
+
+[Working §5.10.14.48](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37cb7186927de0d9221b2aaf83d525988f8b482/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101448-when-does-one-split-suffice-and-when-are-six-assignments-necessary) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/SCOPE.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/verify.js) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/REPLAY.json) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8238304705) · [Signed correction to the single-deletion test](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235540628) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37cb7186927de0d9221b2aaf83d525988f8b482/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/INDEPENDENT_REVIEW.md)
+
+## Six minimal sets of anonymous phase lists
+
+**30 December 2026 · Working R28 §5.10.14.47** · F16/Q02-R28-ANONYMOUS-PHASE-SUBSETS · [Which anonymous phase lists rule out one shared assignment per role?](genesis-pin-research-progress.md#which-anonymous-phase-lists-rule-out-one-shared-assignment-per-role)
+
+Keep both magnitude lists on every edge and vary which unordered relative-phase lists remain. Of 64 choices, 45 allow one paired assignment per role and 19 rule it out. Every pair of lists allows four assignments. Two of the 20 triples already exclude four.
+
+Write 01 for the edge joining roles 0 and 1. Each of the 19 exclusions contains at least one of the six sets below. Removing any list from one of these six sets lets four assignments fit.
+
+| Lists retained | Minimal sets that exclude four assignments |
+| --- | --- |
+| Three | {01, 12, 13} and {03, 13, 23} |
+| Four | {01, 02, 03, 12}, {02, 03, 12, 13}, {01, 02, 03, 23} and {01, 02, 13, 23} |
+
+The two triples are the three edges meeting at role 1 or at role 3. The other two stars and all twelve paths allow four assignments. With the labeled Gram matrices in §5.10.14.42, all 16 spanning trees excluded a shared realization. Here the positions of the entries are unknown.
+
+The test allows each group its own row phases. Within each group, paths through both rows of a shared role must agree even when the third edge has no phase list. The full state can remain unchanged.
+
+Grok independently reproduced and conditionally supported the classification for this fixed four-role example with separate lists. This test alone leaves five versus six unresolved. The following section addresses that question.
+
+[Working §5.10.14.47](https://github.com/proteinfoldingengine/WetLabEngine/blob/0827bdc6b146a105924a9336006ca6a362877816/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101447-which-anonymous-phase-lists-rule-out-one-shared-assignment-per-role) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/SCOPE.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/verify.js) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/REPLAY.json) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8236864487) · [Signed correction to the single-deletion test](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235540628) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/0827bdc6b146a105924a9336006ca6a362877816/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/INDEPENDENT_REVIEW.md)
+
+## Six paired assignments survive anonymous entry positions
+
+**30 December 2026 · Working R28 §5.10.14.46** · F16/Q02-R28-ANONYMOUS-ROW-PAIRING · [Can independent relabeling erase the distinction?](genesis-pin-research-progress.md#can-independent-relabeling-erase-the-distinction)
+
+Erase the row and column names on every edge. Keep the four roles, the groups and the comparison of corresponding entries across the two blocks. Six paired projector assignments are still necessary and sufficient. Removing all relative phases lets four suffice.
+
+Each assignment pairs a ray in the first block with a ray in the second, allowing both names to swap together. With each relative phase attached to its two magnitudes, the four groups admit 32 local fits in total. Even if the two magnitude lists and relative-phase list are all shuffled separately, the 40 local fits retain the same geometric constraint. The eight additional placements change phase indices alone.
+
+With at most five assignments, three groups would share representatives covering all six pairs of roles. The orientation signs required across those groups cannot agree. This rules out five in both tests.
+
+**Correction.** Grok withdrew an additional claim about deleting one phase list. Even on a group with only two retained edges, both paths through the shared role’s rows must agree. No single deletion restores four assignments. The complete-data conclusions stand.
+
+Grok independently reproduced and conditionally supported the matched triples and the exploratory separate lists. The signed correction withdraws a single-deletion control. Local cross-block comparison is supplied. The result leaves a static realization possible and does not derive a physical event.
+
+[Working §5.10.14.46](https://github.com/proteinfoldingengine/WetLabEngine/blob/0827bdc6b146a105924a9336006ca6a362877816/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101446-can-independent-relabeling-erase-the-distinction) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/SCOPE.md) · [Controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/CONTROLS.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/census.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/REPLAY.txt) · [Separate lists](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/separate.py) · [Separate replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e0c574719ade71110b12cbad3f9ccb75c80e6f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/SEPARATE.txt) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235244860) · [Signed correction to the single-deletion test](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235540628) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/0827bdc6b146a105924a9336006ca6a362877816/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_row_pairing/INDEPENDENT_REVIEW.md)
+
+## Projector distances without choosing three shared roles
+
+**30 December 2026 · Working R28 §5.10.14.45** · F16/Q02-R28-INTRINSIC-CONTEXT-DISTINCTION · [Must some representations differ without fixing three roles?](genesis-pin-research-progress.md#must-some-representations-differ-without-fixing-three-roles)
+
+In each block, two appearances of some role must have first-row projectors separated by trace distance at least (√29 − √5)/12, about 0.2624. The two blocks can give different examples. No three roles need to be held fixed.
+
+The neighbors of each of the twelve appearances give it a distinct score. Even so, any one role can be represented identically wherever it appears. The scores distinguish surroundings without identifying which role must differ.
+
+**What if the two rows can exchange names?** For each comparison, take the larger distance across the two blocks and minimize it over a simultaneous exchange. Some comparison still reaches at least sin(π/12)/√5, about 0.11575. The three incident inner products at role 0 have absolute value at least 1/3 in both blocks. A wrong relative sign reverses a nonzero product and cannot be hidden by such small displacements. A zero product would remove that sign check.
+
+Grok independently reproduced and conditionally supported the main bound and the exploratory joint exchange bound for the fixed labeled data. Neither is known to be sharp. Discarding the match between blocks allows one unordered axis per role in each block. These distances concern representations of a stationary state.
+
+[Working §5.10.14.45](https://github.com/proteinfoldingengine/WetLabEngine/blob/add5bda93520168b8b47444b041026017c26f492/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101445-must-some-representations-differ-without-fixing-three-roles) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/SCOPE.md) · [Controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/CONTROLS.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/REPLAY.txt) · [Paired test](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/paired.py) · [Paired replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/e213d43e21af46b64fde430b6be35da0b6af393f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/PAIRED.txt) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235119046) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/add5bda93520168b8b47444b041026017c26f492/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_context_distinction/INDEPENDENT_REVIEW.md)
+
+## The 510 compatible patterns of operator identity
+
+**30 December 2026 · Working R28 §5.10.14.44** · F16/Q02-R28-CONTEXT-IDENTITY-LATTICE · [Which shared identities can coexist?](genesis-pin-research-progress.md#which-shared-identities-can-coexist)
+
+Each of four roles appears in three groups. Of the 625 ways to decide which appearances have identical operators, 510 fit the given relationships and 115 fail. Any three independent requirements of equality fit. Four can already conflict.
+
+A conflict occurs if choosing one operator for each role covers every pair of roles in some group. Those choices would give the single table ruled out in §5.10.14.41. Every compatible pattern can be built from one of the 16 minimum patterns in §5.10.14.43 by assigning distinct common phases to operators that need to differ.
+
+Of the 195 patterns imposing exactly four independent equalities, 183 still fit. The location of the equalities matters.
+
+Grok independently reproduced and conditionally supported this count for the fixed two-block example. It counts exact operator identities. Common scalar phases may change raw complex overlaps while preserving magnitudes, ratios, projectors and conjugation maps. Some differences are physically silent.
+
+[Working §5.10.14.44](https://github.com/proteinfoldingengine/WetLabEngine/blob/add5bda93520168b8b47444b041026017c26f492/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101444-which-shared-identities-can-coexist) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/SCOPE.md) · [Controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/CONTROLS.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/verify.js) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/REPLAY.json) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235076475) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/add5bda93520168b8b47444b041026017c26f492/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/INDEPENDENT_REVIEW.md)
+
 ## Six assignments and three distinct representations
 
 **30 December 2026 · Working R28 §5.10.14.43** · F16/Q02-R28-FOURTH-ROLE-IDENTITY · [Must the fourth role keep one identity across contexts?](genesis-pin-research-progress.md#must-the-fourth-role-keep-one-identity-across-contexts)
