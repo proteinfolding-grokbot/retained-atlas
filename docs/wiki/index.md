@@ -5,6 +5,10 @@ hide: [toc]
 
 # Historical Research Archive
 
+[What must correlations retain when one qubit is silent?](genesis-pin-research-progress.md#what-must-correlations-retain-when-one-qubit-is-silent) · [What a silent qubit can share](research-coverage.md#what-a-silent-qubit-can-share)
+
+[Do two indispensable relationships require two physical instances?](genesis-pin-research-progress.md#do-two-indispensable-relationships-require-two-physical-instances) · [What two qubit sectors establish](research-coverage.md#what-two-qubit-sectors-establish)
+
 [Can separately realizable stationary Grams constrain shared chirality?](genesis-pin-research-progress.md#can-separately-realizable-stationary-grams-constrain-shared-chirality) · [What coupled Gram chirality reveals](research-coverage.md#what-coupled-gram-chirality-reveals)
 
 [Can distinct dense stationary anchors determine shared phase fibres?](genesis-pin-research-progress.md#can-distinct-dense-stationary-anchors-determine-shared-phase-fibres) · [What distinct dense-anchor phase fibres reveal](research-coverage.md#what-distinct-dense-anchor-phase-fibres-reveal)
@@ -71,7 +75,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/45117a362bcd921883a84210dd37756330bb22c3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–29. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/1629a33cd3e5e16bce3a49dcc07da76cb479cabf/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–31. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
