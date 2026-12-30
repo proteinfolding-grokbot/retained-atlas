@@ -19,6 +19,40 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## Shared references and sign tests
+
+**Working R28 §5.10.14.12 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-can-two-disjoint-groups-agree-on)
+
+Each group sees only its own unordered matrices on the same four-dimensional space. An operator that both groups can reconstruct must remain fixed under every unitary symmetry of either group. We tested the intersection of those two spaces of operators. Identity multiples are excluded from the direction counts below.
+
+| Disjoint groups | Groupings | Independent shared directions when p > q | When p = q |
+| --- | ---: | ---: | ---: |
+| At least one member left out for testing | 18 | 1 | 0 |
+| Two pairs, or the state overlapping all three leaves against the leaves | 4 | 1 | 0 |
+| One leaf against the other three states | 3 | 3 | 1 |
+
+The three orthogonal centered matrices are called leaves. In the last row one group already holds the matrix reconstructed by the other. These cases cannot establish independent calibration of a separate target.
+
+**Why the common direction is blind.** Write B = 4ρ − I for any member. Subtracting Tr(B²)I/4 from B² gives the same matrix for every member. For unequal sector magnitudes, normalizing it gives D with the positive sign on the larger squared eigenvalue. At equality the centered square vanishes. A rotation can preserve D and reverse the centered test matrix. Their joint data therefore cannot distinguish the two signs. Different references can still agree on a binary test.
+
+The exact verifier checked 25 groupings at each of two parameter settings. Grok identified an additional exchange symmetry for the three leaves at equal magnitudes. It reduces the upper bound for an intermediate space from four dimensions to two. The intersection with the other group remains scalar. The follow-up checks also test the six eligible groupings for each of four targets. The family, common carrier and binary alternatives are supplied. No physical transition follows.
+
+[Working §5.10.14.12](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d04338a8ff7209a8ab40ffa18c0eba967a1d16c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101412-what-can-two-disjoint-groups-agree-on) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/bf72bbf26a7d3bdeb1092df8babcc317817dfa96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/bf72bbf26a7d3bdeb1092df8babcc317817dfa96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/bf72bbf26a7d3bdeb1092df8babcc317817dfa96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8204240323) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d04338a8ff7209a8ab40ffa18c0eba967a1d16c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/INDEPENDENT_REVIEW.md) · [Exchange check](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d04338a8ff7209a8ab40ffa18c0eba967a1d16c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/check_symmetry.py) · [Sign check](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d04338a8ff7209a8ab40ffa18c0eba967a1d16c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/check_signs.py) · [Output](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d04338a8ff7209a8ab40ffa18c0eba967a1d16c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_references/CHECKS.txt)
+
+## Reconstructing the missing direction
+
+**Working R28 §5.10.14.11 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-three-states-supply-a-comparison-reference)
+
+All unitary matches between two presentations of a set carry an operator to the same answer exactly when every unitary preserving the unordered set fixes that operator. Two matches differ by just such a symmetry. This tests a given candidate. A separate construction shows which candidate can be obtained from the data.
+
+In §4.11 the four centered matrices have a common squared norm N. Three are mutually orthogonal. The fourth, H, has normalized overlaps −2/7, −3/7 and −6/7 with them. If one of the three is missing, the remaining two are the unique orthogonal pair A and C. Normalize H − Tr(HA)A/N − Tr(HC)C/N to the common norm to get the negative of the missing matrix.
+
+For any two of the three inputs, a rotation can exchange them and move the missing direction. Giving two inputs a fixed order changes the problem. The ordered X and Z calculation needs unequal sector magnitudes and a handed convention. The unordered triple works even at equality.
+
+The 576 exact cases cover three omissions, 24 input orders, two signs, two parameter pairs and two coordinate systems. Reversing only the target changes a supplied overlap. Moving the reference and the target together preserves their comparison. The independent review concerns the frozen mathematical evidence. The adopted edition remains unchanged.
+
+[Working §5.10.14.11](https://github.com/proteinfoldingengine/WetLabEngine/blob/e39930b008bc52966e30a6827db98dad6e955ccd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101411-can-the-relationships-supply-their-own-comparison-reference) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/3efd37f8e49191ecf131ed7c1d15286e05a462f4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/internal_comparison_reference/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/3efd37f8e49191ecf131ed7c1d15286e05a462f4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/internal_comparison_reference/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/3efd37f8e49191ecf131ed7c1d15286e05a462f4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/internal_comparison_reference/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8203649741) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/e39930b008bc52966e30a6827db98dad6e955ccd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/internal_comparison_reference/INDEPENDENT_REVIEW.md)
+
 ## How many factors can a comparison need?
 
 **Working R28 §5.10.14.10 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-product-reveal-a-hidden-difference)
