@@ -5,6 +5,16 @@ hide: [toc]
 
 # Historical Research Archive
 
+[When does one split suffice, and when are six assignments necessary?](genesis-pin-research-progress.md#when-does-one-split-suffice-and-when-are-six-assignments-necessary) · [Exact minima for all 64 choices of phase lists](research-coverage.md#exact-minima-for-all-64-choices-of-phase-lists)
+
+[Which anonymous phase lists rule out one shared assignment per role?](genesis-pin-research-progress.md#which-anonymous-phase-lists-rule-out-one-shared-assignment-per-role) · [Six minimal sets of anonymous phase lists](research-coverage.md#six-minimal-sets-of-anonymous-phase-lists)
+
+[Can independent relabeling erase the distinction?](genesis-pin-research-progress.md#can-independent-relabeling-erase-the-distinction) · [Six paired assignments survive anonymous entry positions](research-coverage.md#six-paired-assignments-survive-anonymous-entry-positions)
+
+[Must some representations differ without fixing three roles?](genesis-pin-research-progress.md#must-some-representations-differ-without-fixing-three-roles) · [Projector distances without choosing three shared roles](research-coverage.md#projector-distances-without-choosing-three-shared-roles)
+
+[Which shared identities can coexist?](genesis-pin-research-progress.md#which-shared-identities-can-coexist) · [The 510 compatible patterns of operator identity](research-coverage.md#the-510-compatible-patterns-of-operator-identity)
+
 [Must the fourth role keep one identity across contexts?](genesis-pin-research-progress.md#must-the-fourth-role-keep-one-identity-across-contexts) · [Six assignments and three distinct representations](research-coverage.md#six-assignments-and-three-distinct-representations)
 
 [Which three edges expose the conflict?](genesis-pin-research-progress.md#which-three-edges-expose-the-conflict) · [Every spanning tree fails while every triangle fits](research-coverage.md#every-spanning-tree-fails-while-every-triangle-fits)
@@ -99,7 +109,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/b3ea369104ac2faf27e890c6382c964562770635/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–43. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/f37cb7186927de0d9221b2aaf83d525988f8b482/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–48. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
