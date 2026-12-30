@@ -5,6 +5,8 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Can common dense stationary anchors force triangle closure?](genesis-pin-research-progress.md#can-common-dense-stationary-anchors-force-triangle-closure) · [What common dense-anchor triangle closure reveals](research-coverage.md#what-common-dense-anchor-triangle-closure-reveals)
+
 [Can dense stationary anchors make shared-phase feasibility finite?](genesis-pin-research-progress.md#can-dense-stationary-anchors-make-shared-phase-feasibility-finite) · [What finite dense-anchor phase feasibility reveals](research-coverage.md#what-finite-dense-anchor-phase-feasibility-reveals)
 
 [Can all stationary triangles fit while shared phase closure fails?](genesis-pin-research-progress.md#can-all-stationary-triangles-fit-while-shared-phase-closure-fails) · [What all-triangle phase compatibility reveals](research-coverage.md#what-all-triangle-phase-compatibility-reveals)
@@ -65,7 +67,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/0a39bfc7c09b20249ab65ef65f06992a47836473/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–26. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/9c37f98157972431097262748e6472086155000e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–27. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
