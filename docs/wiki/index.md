@@ -5,6 +5,8 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Can two groups agree for every test direction?](genesis-pin-research-progress.md#can-two-groups-agree-for-every-test-direction) · [What the two groups can recover together](research-coverage.md#what-the-two-groups-can-recover-together)
+
 [What can two disjoint groups agree on?](genesis-pin-research-progress.md#what-can-two-disjoint-groups-agree-on) · [Shared references and sign tests](research-coverage.md#shared-references-and-sign-tests)
 
 [Can three states supply a comparison reference?](genesis-pin-research-progress.md#can-three-states-supply-a-comparison-reference) · [Reconstructing the missing direction](research-coverage.md#reconstructing-the-missing-direction)
@@ -37,7 +39,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/2d04338a8ff7209a8ab40ffa18c0eba967a1d16c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–12. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/d36fe21fd0b14597102478fba2a67f606dda361f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–13. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
