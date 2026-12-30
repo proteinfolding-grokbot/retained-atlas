@@ -19,6 +19,26 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## What the two groups can recover together
+
+**Working R28 §5.10.14.13 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-two-groups-agree-for-every-test-direction)
+
+For the four-state example, hold out one direction for testing. Give each group either one or two of the remaining states with no shared member. Independent agreement must hold over the full sphere at fixed sector magnitudes. Joint recovery counts below refer only to the original four targets.
+
+| Groups and test | Splits | What both can compute independently | Joint candidates at unequal magnitudes | Joint candidates at equality |
+| --- | ---: | --- | ---: | ---: |
+| Two singletons | 12 | Constants | 2 | 2 |
+| Singleton and pair, leaf held out | 9 | Constants | 1 | 1 |
+| Singleton and pair, hub held out | 3 | Any function of the squared axial component | 1 | 2 |
+
+A single anchor is unchanged by rotations about its axis. Another nonparallel axis forces a common answer to be constant. Exchanging an unordered pair either supplies such an axis or reverses the first one. In the latter case a magnitude survives.
+
+The joint counts do not extend to arbitrary directions. Take the z axis and the unordered pair x,y. Swapping the two components of (3/5,4/5,0) leaves the joint data unchanged even with unequal sector magnitudes. At balance, two directions with the same squared component of 1/9 can leave one or two joint candidates. [Exact checks of the boundary examples](https://github.com/proteinfoldingengine/WetLabEngine/blob/d36fe21fd0b14597102478fba2a67f606dda361f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/check_examples.py)
+
+Grok independently reproduced and conditionally supported the classification. Unique joint recovery applies to the four original targets within the stated regimes. It does not extend to every test direction.
+
+[Working §5.10.14.13](https://github.com/proteinfoldingengine/WetLabEngine/blob/d36fe21fd0b14597102478fba2a67f606dda361f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101413-can-two-groups-agree-for-every-test-direction) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8205592412) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/d36fe21fd0b14597102478fba2a67f606dda361f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/INDEPENDENT_REVIEW.md)
+
 ## Shared references and sign tests
 
 **Working R28 §5.10.14.12 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-can-two-disjoint-groups-agree-on)
