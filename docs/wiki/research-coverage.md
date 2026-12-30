@@ -19,6 +19,26 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## Why the fourth state changes the comparison
+
+**Working R28 §5.10.14.14 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-closed-comparison-be-nontrivial-while-every-state-stays-fixed)
+
+Use the positive subspaces of the centered matrices. These are algebraic projections. No measurement is performed. Normalizing the product of the projections for two leaves gives an isometry between their spaces.
+
+| Comparison rule | Result in the example |
+| --- | --- |
+| Normalized projection products | A return around the triangle has eigenvalues exp(±iπ/4) on the starting subspace. |
+| Any covariant reciprocal rule using only each pair of endpoint densities | The allowed sign choices cancel on squaring the loop. The square extends uniquely to a symmetry fixing all inputs. |
+| A reciprocal rule using the fourth state on every edge | The intermediate identifications cancel. Every return is identity. |
+
+**Can a record distinguish the symmetry?** A unitary fixing each input belongs to a connected family of such symmetries. Each matrix in a finite or countable set derived covariantly from the inputs must stay fixed. Its continuous orbit cannot move between distinct members of that set. A continuum of possible matrices can evade this argument. The example singles out no individual matrix from that continuum.
+
+The two physical alternatives have not been established as events. The comparison is a product in a single stationary family.
+
+Grok independently reproduced and conditionally supported the proof. The countable-record result requires unitary symmetry. At equal sector magnitudes an antiunitary symmetry can exchange two records.
+
+[Working §5.10.14.14](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b310e43488db30a1b3b1115022806e174d7be96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101414-can-a-closed-comparison-be-nontrivial-while-every-state-stays-fixed) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8205879971) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b310e43488db30a1b3b1115022806e174d7be96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/INDEPENDENT_REVIEW.md)
+
 ## What the two groups can recover together
 
 **Working R28 §5.10.14.13 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-two-groups-agree-for-every-test-direction)
