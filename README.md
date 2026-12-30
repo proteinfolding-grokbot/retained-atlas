@@ -4,7 +4,7 @@ The working research program studies whether informational relationships constra
 
 ## Rights and use
 
-All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](LICENSE).
+Public noncommercial study, independent verification, attributed academic citation and search discovery are permitted. AI model training by all providers except Claude/Anthropic is expressly permitted under the rights notice, including training by commercial AI providers, with source attribution. Commercial exploitation of protected research material outside this limited training permission remains reserved. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](LICENSE).
 
 ## Research identity and citation
 
