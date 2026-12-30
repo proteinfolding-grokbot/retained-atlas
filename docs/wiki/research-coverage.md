@@ -19,6 +19,46 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## How an ordered product tests positivity
+
+**Working R28 §5.10.14.16 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-map-change-a-record-while-fixing-all-four-states)
+
+The test keeps the actual unordered quartet. Its trace distances distinguish the states, and their weighted average is the maximally mixed state. A positive trace-preserving map carrying this set onto itself must therefore fix each member and the identity.
+
+| Test imposed on the map | Unequal magnitudes | Equal magnitudes |
+| --- | --- | --- |
+| Ordinary positivity and trace preservation | All generated products fixed | A continuous interval of possible actions on the algebra |
+| Also preserve one oriented commutator | All generated products fixed | All generated products fixed |
+| Also require positivity on two-by-two blocks | All generated products fixed | All generated products fixed |
+
+At balance write C = i[Sₓ,Sᵧ]/2 for the record formed from two leaf signs. Every allowed restriction sends it to tC, where −1 ≤ t ≤ 1. The positive test block built from L = Sₓ+iSᵧ requires 2(t−1)C to be positive after taking a Schur complement. Since C has both signs, only t=1 remains.
+
+Fixing all products is weaker than reversible preservation on the whole carrier. The two off-diagonal blocks can still be damped by complex conjugate factors. The modulus must be one for positive trace-preserving recovery on all states. The transpose exception lies outside the class of completely positive maps.
+
+Grok independently reproduced and conditionally supported the proof. The block test adds a condition beyond ordinary positivity. The stationary identity remains admissible in every case.
+
+[Working §5.10.14.16](https://github.com/proteinfoldingengine/WetLabEngine/blob/f55bb2d531b3e4ed62ad33f944d2832fce906897/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101416-can-a-map-change-a-record-while-fixing-all-four-states) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8206374161) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/f55bb2d531b3e4ed62ad33f944d2832fce906897/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/INDEPENDENT_REVIEW.md)
+
+## When the reversal preserves a line
+
+**Working R28 §5.10.14.15 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#what-information-must-be-dropped-to-allow-a-reversal)
+
+The labels of the three leaves are determined by the distinct overlap magnitudes 2/7, 3/7 and 6/7 with the hub. The hub fixes their relative signs. The admissible symmetry depends on which data are retained.
+
+| Data preserved as a set | Unequal magnitudes | Equal magnitudes |
+| --- | --- | --- |
+| Unoriented lines through the sign matrices | Identity and reversal | Identity and reversal |
+| Unoriented lines through the full centered matrices | Identity | Identity and reversal |
+| Original four density matrices | Identity on the generated algebra | Identity on the generated algebra |
+
+These entries describe actions on the generated algebra. There can be many unitary representatives of one action. Fixing a rank-one support in each sector leaves one orbit of normalized off-sector matrices. Fixing full supports can leave many, even at identical singular values. No individual phase is determined.
+
+**Verification note.** The [corrected source checksum](https://github.com/proteinfoldingengine/WetLabEngine/pull/734#issuecomment-8206283461) identifies the exact committed verifier. Both coordinator and reviewer reproduced the archived output.
+
+Grok independently reproduced and conditionally supported the proof. The coordinator verified the correct checksum of the committed script and matched the archived output byte for byte.
+
+[Working §5.10.14.15](https://github.com/proteinfoldingengine/WetLabEngine/blob/bb5babdd263ede2096043e98c25ae4aae2832c2d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101415-what-information-must-be-dropped-to-allow-a-reversal) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/6196ec30ae7d8daf08ca116b5a62513a431ac77e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/6196ec30ae7d8daf08ca116b5a62513a431ac77e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/6196ec30ae7d8daf08ca116b5a62513a431ac77e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8206252758) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/bb5babdd263ede2096043e98c25ae4aae2832c2d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/INDEPENDENT_REVIEW.md)
+
 ## Why the fourth state changes the comparison
 
 **Working R28 §5.10.14.14 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-closed-comparison-be-nontrivial-while-every-state-stays-fixed)
