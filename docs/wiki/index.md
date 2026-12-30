@@ -5,6 +5,10 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Can three local distances survive separate access?](genesis-pin-research-progress.md#can-three-local-distances-survive-separate-access) · [The cost of separating three local distances](research-coverage.md#the-cost-of-separating-three-local-distances)
+
+[When do four face orientations fit one table?](genesis-pin-research-progress.md#when-do-four-face-orientations-fit-one-table) · [Endpoint and flux tests for four faces](research-coverage.md#endpoint-and-flux-tests-for-four-faces)
+
 [Does preservation require an ongoing physical process?](genesis-pin-research-progress.md#does-preservation-require-an-ongoing-physical-process) · [What preservation requires](research-coverage.md#what-preservation-requires)
 
 [Can one shared orientation bit force stationary gluing?](genesis-pin-research-progress.md#can-one-shared-orientation-bit-force-stationary-gluing) · [When one orientation bit suffices](research-coverage.md#when-one-orientation-bit-suffices)
@@ -85,7 +89,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/1284c54311bfa4fcd32574878ae8baf82ab633da/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–36. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/01f7d1d738473842b3e956d5b273847363838309/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–38. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
