@@ -19,6 +19,43 @@ What evidence can a reader follow from the paper to the original work? The table
 | Research documents | **3,804** | 3,593 distinct Markdown and PDF files in the source trees below |
 | Scientific source screening | **3,253 / 3,258** | 434 directly reviewed and 2,819 coordinator-screened. 5 remain. |
 
+## Why one stationary state permits opposite answers
+
+**Working R28 §5.10.14.18 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-stationary-whole-certify-an-internal-event)
+
+The two binary questions commute in the original state. The calculation compares the first with the second under four possible identifications of the same stationary density. For these four choices the compared questions also commute.
+
+| Comparison | Probability of agreement | Best prediction |
+| --- | ---: | ---: |
+| Identity | 1/2 | 1/2 |
+| Reverse the sign in the second sector | 1 | 1 |
+| Reverse the sign in the first sector | 0 | 1 |
+| Reverse both signs | 1/2 | 1/2 |
+
+All four preserve every statistic of the stationary state taken on its own. The intermediate real scores need not be joint probabilities. If a unitary must also fix all four original matrices as inputs, it fixes the two questions and preserves independence. No assumption identifies an actual transition.\n\nGrok varied the sector populations in a separate control. With weights 3/4 and 1/4, doing nothing already gives agreement with probability 3/4. A positive correlation by itself does not certify a physical event.
+
+Grok independently reproduced and conditionally supported the proof. A control with unequal sector weights gives a nonzero score even for identity. The baseline matters.
+
+[Working §5.10.14.18](https://github.com/proteinfoldingengine/WetLabEngine/blob/ab0fed53db9775009835aac5d9a81d093c51b64b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101418-can-a-stationary-whole-certify-an-internal-event) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae3de231501a9d460451e2386bc44e7467e25cd1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_internal_event/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae3de231501a9d460451e2386bc44e7467e25cd1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_internal_event/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/ae3de231501a9d460451e2386bc44e7467e25cd1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_internal_event/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8207552418) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/ab0fed53db9775009835aac5d9a81d093c51b64b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_internal_event/INDEPENDENT_REVIEW.md)
+
+## What fixing the product order adds
+
+**Working R28 §5.10.14.17 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-the-records-determine-their-relative-product-order)
+
+Each pair contributes a commutator divided by 2i. Its sign depends on the pair order. A nonzero trace inner product forces two sign choices to agree. The fourth matrix connects all six choices.
+
+| Constraint | Sign choices remaining |
+| --- | ---: |
+| Independent choices for six records | 64 |
+| All trace inner products | 2 |
+| Also keep the original triple product identity with multiplication fixed | 1 |
+
+At exact balance the conjugated transpose changes all six signs and reverses every product. Transporting both sides of the identity this way keeps the equation true. This is a change of algebraic description. At unequal magnitudes the original centered matrices distinguish the orders at length three. The unchanged assignment works throughout.
+
+Grok independently reproduced and conditionally supported the proof. The reduction to one uses both overlap preservation and the original product law. The triple identity alone leaves 32 assignments.
+
+[Working §5.10.14.17](https://github.com/proteinfoldingengine/WetLabEngine/blob/65e78b0ed8fa2601a720992729ef972594eb55a5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101417-can-the-records-determine-their-relative-product-order) · [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/57c3cd5d0a08f0740019ad6c7390c52bd01c41ed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/product_order_consistency/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/57c3cd5d0a08f0740019ad6c7390c52bd01c41ed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/product_order_consistency/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/57c3cd5d0a08f0740019ad6c7390c52bd01c41ed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/product_order_consistency/REPLAY.txt) · [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8207498588) · [Review record](https://github.com/proteinfoldingengine/WetLabEngine/blob/65e78b0ed8fa2601a720992729ef972594eb55a5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/product_order_consistency/INDEPENDENT_REVIEW.md)
+
 ## How an ordered product tests positivity
 
 **Working R28 §5.10.14.16 · 29 December 2026** · [Research Progress](genesis-pin-research-progress.md#can-a-map-change-a-record-while-fixing-all-four-states)

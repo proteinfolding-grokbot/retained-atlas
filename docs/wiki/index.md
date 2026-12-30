@@ -5,6 +5,10 @@ hide: [toc]
 
 # Historical Research Archive
 
+[Can a stationary whole certify an internal event?](genesis-pin-research-progress.md#can-a-stationary-whole-certify-an-internal-event) · [Why one stationary state permits opposite answers](research-coverage.md#why-one-stationary-state-permits-opposite-answers)
+
+[Can the records determine their relative product order?](genesis-pin-research-progress.md#can-the-records-determine-their-relative-product-order) · [What fixing the product order adds](research-coverage.md#what-fixing-the-product-order-adds)
+
 [Can a map change a record while fixing all four states?](genesis-pin-research-progress.md#can-a-map-change-a-record-while-fixing-all-four-states) · [How an ordered product tests positivity](research-coverage.md#how-an-ordered-product-tests-positivity)
 
 [What information must be dropped to allow a reversal?](genesis-pin-research-progress.md#what-information-must-be-dropped-to-allow-a-reversal) · [When the reversal preserves a line](research-coverage.md#when-the-reversal-preserves-a-line)
@@ -45,7 +49,7 @@ hide: [toc]
 
 **[Research coverage](research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](research-coverage.md#what-made-the-spectrum-change)
 
-[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/f55bb2d531b3e4ed62ad33f944d2832fce906897/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–16. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
+[Adopted R28 · 189 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Working paper · 358 references](https://github.com/proteinfoldingengine/WetLabEngine/blob/ab0fed53db9775009835aac5d9a81d093c51b64b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Scoped reviews cover extensions through §5.10.16.32 and §§5.10.16.35–36. Separate reviews also cover §§5.10.16.38, 5.10.16.44–45 and 5.10.14.3–18. Sections 5.10.16.33, .34, .37 and .40 remain provisional and outside this signed coverage. The extensions are outside the adopted edition.
 
 [Prior-access investigations](genesis-pin-research-progress.md#can-the-same-record-establish-prior-recovery) — exact reviewed scope and remaining gap.
 
