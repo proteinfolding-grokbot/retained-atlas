@@ -1,0 +1,129 @@
+"""Project reviewed public working-copy records without changing scientific status."""
+import hashlib
+import html
+import re
+from verified_search import BASE, clean
+
+REPO = "https://github.com/proteinfoldingengine/WetLabEngine/"
+ROOT = "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/"
+SHA = re.compile(r"[a-f0-9]{40}")
+PROOF = re.compile(re.escape(REPO + "blob/") + r"([a-f0-9]{40})/" + re.escape(ROOT) + r"[A-Za-z0-9_./-]+(?:#[A-Za-z0-9_-]+)?")
+REVIEW = re.compile(re.escape(REPO + "pull/284#issuecomment-") + r"[0-9]+")
+SECTION = re.compile(r"\d+(?:\.\d+)+")
+CLASSIFICATION = "Scoped AI-reviewed working mathematics; not adopted or empirically validated"
+def sha(value):
+    return isinstance(value,str) and SHA.fullmatch(value)
+def link(value, pattern, commit=None):
+    if not isinstance(value,str):
+        return False
+    m=pattern.fullmatch(value)
+    return bool(m and (commit is None or m.group(1)==commit) and ".." not in value)
+def record(raw, numbered, cutoff):
+    section=raw.get("section","")
+    if not isinstance(section,str) or not SECTION.fullmatch(section):
+        return None
+    proof=raw.get("proof_url" if numbered else "proof")
+    evidence=raw.get("evidence_commit" if numbered else "evidence")
+    review=raw.get("review_url" if numbered else "review")
+    manuscript=raw.get("working_manuscript_commit" if numbered else "manuscript")
+    scope=raw.get("scope")
+    status=raw.get("review_status")
+    if not (sha(evidence) and sha(manuscript) and link(proof,PROOF,evidence) and link(review,REVIEW)
+            and isinstance(scope,str) and scope.strip() and isinstance(status,str) and status.strip()
+            and re.search(r"independent|reproduc",status,re.I)
+            and re.search(r"support|reproduc|confirm|correct|verified",status,re.I)):
+        return None
+    if numbered:
+        ref=raw.get("reference")
+        if type(ref) is not int or not 190<=ref<=cutoff:
+            return None
+        identifier="reviewed-r28-ref-"+str(ref)
+        title=raw.get("finding_id","").removeprefix("F16/Q02-R28-").replace("-"," ").title()
+        manuscript_url=raw.get("working_manuscript_section_url")
+        if not link(manuscript_url,PROOF,manuscript) or not title:
+            return None
+        basis="Numbered public review register; frozen proof commit and exact review comment"
+    else:
+        if not sha(raw.get("proof_blob")):
+            return None
+        # The path (not the evidence version) makes the anchor stable on corrections.
+        path=proof.split("/"+evidence+"/",1)[1]
+        slug=path.rsplit("/",2)[-2] if path.endswith("/README.md") else path.rsplit("/",1)[-1].rsplit(".",1)[0]
+        title=slug.replace("_"," ").replace("-"," ").title()
+        identifier="reviewed-r28-section-"+section.replace(".","-")+"-"+hashlib.sha256(path.encode()).hexdigest()[:10]
+        manuscript_url=REPO+"blob/"+manuscript+"/"+ROOT+"REVISION_28.md"
+        basis="Public reviewed-companion register; frozen proof commit, recorded Git blob and exact review comment"
+    result={"id":identifier,"status":"reviewed-working-mathematics",
+            "classification":CLASSIFICATION,"title":title+" · R28 §"+section,
+            "section":section,"scope":scope,"review_status":status,
+            "url":BASE+"wiki/scientific-turning-points/#"+identifier,
+            "proof_url":proof,"review_url":review,"manuscript_url":manuscript_url,
+            "evidence_commit":evidence,"source_basis":basis}
+    if numbered: result["reference"]=ref
+    else: result["proof_blob"]=raw["proof_blob"]
+    for key in ("review_receipt_url","supplement_url","supplement_review_url","review_erratum","review_correction"):
+        if raw.get(key):
+            pattern=REVIEW if key in ("supplement_review_url","review_erratum","review_correction") else PROOF
+            if not link(raw[key],pattern): return None
+            result[key]=raw[key]
+    for key in ("receipt","reviewed_manuscript","reviewed_manuscript_commit","reviewed_packet_commit"):
+        if raw.get(key):
+            if not sha(raw[key]): return None
+            result[key]=raw[key]
+    return result if clean(result) else None
+
+def reviewed_projection(evidence):
+    working=evidence["current_working_manuscript"]
+    extensions=evidence["reviewed_extensions"]
+    companions=working["reviewed_companions"]
+    entries=[]
+    # Equal immutable proof/review pairs are one discovery item. Different exact
+    # reviews are not silently collapsed, even when a section is shared.
+    seen=set()
+    ids=set()
+    omitted=duplicates=0
+    for numbered,source in ((True,extensions),(False,companions)):
+        for raw in source:
+            x=record(raw,numbered,working["reviewed_through"])
+            if x is None:
+                omitted+=1
+                continue
+            key=(x["proof_url"],x["review_url"])
+            if key in seen:
+                duplicates+=1
+                continue
+            if x["id"] in ids:
+                # Ambiguous anchor: never publish a second conflicting record.
+                omitted+=1
+                continue
+            seen.add(key)
+            ids.add(x["id"])
+            entries.append(x)
+    return {"entries":entries,"coverage":{
+        "working_reference_count":working["references"],
+        "reviewed_reference_cutoff":working["reviewed_through"],
+        "numbered_records":len(extensions),"companion_records":len(companions),
+        "indexed":len(entries),"duplicate_proof_review_pairs":duplicates,
+        "not_indexed_by_projection":omitted,
+        "scope":"Public publication-register review metadata; not a fresh replay of every proof. Records without complete eligible metadata remain in the full source register."
+    }}
+
+def render_reviewed(projected):
+    c=projected["coverage"]
+    def h(s): return html.escape(str(s),quote=True)
+    text=('<h2 id="reviewed-working-findings">Reviewed working findings</h2>\n\n'
+          '<p>'+str(c["indexed"])+' discovery entries from the current public review register. '
+          'The working paper has '+str(c["working_reference_count"])+' references; the curated historical turning points above retain their original classifications. '
+          'This is human-directed AI research led by Aaron Spradlin, with GPT research and separate AI review by Grok. '
+          'Review is scoped; no claim of human peer review, empirical validation, physical initiation or adoption is implied. '
+          'Each item links to its frozen mathematical evidence and exact review. '
+          'Records without sufficient discovery metadata stay in the full source register; '
+          'this index does not independently replay all proofs.</p>\n\n')
+    for x in reversed(projected["entries"]):
+        text+='<h3 id="'+h(x["id"])+'">'+h(x["title"])+'</h3>\n'
+        text+='<p>'+h(x["scope"])+'</p>\n<p><strong>Review:</strong> '+h(x["review_status"])+'</p>\n'
+        links=[("Frozen proof","proof_url"),("Exact AI review","review_url"),("Working manuscript","manuscript_url"),
+               ("Review receipt","review_receipt_url"),("Supplement","supplement_url"),("Supplement review","supplement_review_url"),
+               ("Review erratum","review_erratum"),("Review correction","review_correction")]
+        text+='<p>'+' · '.join('<a href="'+h(x[k])+'">'+label+'</a>' for label,k in links if k in x)+'</p>\n\n'
+    return text

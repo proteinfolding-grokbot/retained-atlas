@@ -2,6 +2,7 @@
 import json, re, pathlib, urllib.parse, html, hashlib
 from datetime import datetime
 from verified_search import project
+from reviewed_findings import reviewed_projection, render_reviewed
 from research_announcements import build_announcements
 P=pathlib.Path
 BASE='https://proteinfolding-grokbot.github.io/retained-atlas/'
@@ -88,6 +89,9 @@ put(str(coverage_page),coverage_text)
 
 ledger=rows('claims/ledger.jsonl'); progress=rows('progress/seed.jsonl'); comms=rows('comms/bot_comms.jsonl')
 tp=json.loads(P('progress/turning_points.json').read_text())
+reviewed_discovery=reviewed_projection(e)
+tp['reviewed_findings']=reviewed_discovery['entries']
+tp['reviewed_findings_coverage']=reviewed_discovery['coverage']
 archive=json.loads(P('progress/historical_recoveries.json').read_text())
 b=e['baseline'];h={x['ref']:x['sha'] for x in e['heads']}; sh=b['commit'][:8]
 wet=h['main'][:8]; tip=h['research/uqcf-overlapping-guard-exchange'][:8]
@@ -535,7 +539,7 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 
 </div>
 
-[Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
+[Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. [Reviewed working findings](wiki/scientific-turning-points.md#reviewed-working-findings). No scientific status promotion.
 
 </div>
 <!-- scientific-turning-points:end -->
@@ -792,7 +796,7 @@ intro=('<div class="ra-tp-hero"><div><p class="ra-tp-eyebrow">Genesis Pin · evi
  '<p>Explore source-backed conditional findings, rejecting controls, and the experiments or derivations that would move them forward. The dates on recovered findings mark their addition to this register. Each links back to its original evidence.</p>'
  '<div class="ra-tp-nav">'+''.join('<a href="#tp-area-'+str(i)+'">'+esc(a)+' <strong>'+str(sum(x['area']==a for x in tp['entries']))+'</strong></a>' for i,a in enumerate(areas))+'</div></div>'
  '<div class="ra-tp-feature-metric"><strong>'+esc(featured['metric'])+'</strong><span>'+esc(featured['metric_label'])+'</span><a href="#'+esc(featured['id'].lower())+'">Featured: '+esc(featured['id'])+'</a></div></div>')
-overview=('<div class="ra-tp-overview"><div><strong>'+str(len(tp['entries']))+'</strong><span>source-backed turning points</span></div><div><strong>R28</strong><span>adopted working hypothesis</span></div><div><strong>189</strong><span>manuscript entries</span></div><div><strong>Open</strong><span>native physical initiation</span></div></div>')
+overview=('<div class="ra-tp-overview"><div><strong>'+str(len(tp['entries']))+'</strong><span>source-backed turning points</span></div><div><strong>R28</strong><span>adopted working hypothesis</span></div><div><strong>'+str(working_reference_count)+'</strong><span>working manuscript references</span></div><div><strong>Open</strong><span>native physical initiation</span></div></div>')
 body=intro+'\n\n'+overview+'\n\n'+'**Evidence boundary.** These are scoped mathematics, source-reported calculations and counterexamples, not experimental findings or independent scientific acceptance. All claim classifications remain unchanged. Unsupported historical detail remains withheld; these newly written summaries cite inspected public research. [Adopted Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Machine-readable register](../scientific-turning-points.json).'+'\n\n'
 body+="## Why the February 2025 DESI forecast was withdrawn { #desi-forecast }\n\n**Withdrawn as supporting evidence on 22 December 2026.** Aaron Spradlin traces his [28 February 2025 forecast](https://x.com/aaronspradlin/status/1895360878708707358) to the Theory of Integration. He published it before DESI announced its three-year results. A check of the posted numbers showed that the field alone required more energy than the model allowed in total.\n\n[Check the original numbers and the withdrawal](mustard-seed-to-genesis-pin.md#desi-2025). The forecast changed the question. Could readers reproduce the prediction from the equations before comparing it with observations? This entry remains outside the numbered mathematical register.\n\n"
 body+="## Recovered historical turning points\n\n[Eight recovered findings](#tp-area-3) explore how protection survives a change of labels, how a vanished mark redirects a write and why a legal step can leave no direct route to the goal. [Follow the evidence](historical-discoveries.md) · [Check review status](research-coverage.md#review-status-by-source-identity).\n\n**More from the archive.** Three-view pairwise feasibility fails collectively; positive and negative event-attribution diamonds coexist with zero loop total; isolated exact states need not imply a nonunit barrier; aggregate certificates do not specify the labelled component to change under the declared no-read policy. Reference-reset effects and equal-fiber correction expose a distinct reference-typing gap; Q168’s inferred full-cone requirement was withdrawn. Nonlinear natural countermodels and pointwise versus uniform versus fixed-effect delivery distinguish further premises. The separate historically accepted output-orbit proof now resolves the Q185 open order question, even for connected groups, by a blind accumulation point. Batch 12 recovers reciprocal coverage constraints, a shape-only partial decoder and counterexamples to treating record shrinkage as state change. Batch 13 recovers exact event-increment inversion, a protocol-qualified record conversion and two distinct kinds of repair deadlock. The October receiver progression removes the exact-terminal target from first pruning, but phase, actor and actual accessibility are unearned. The changing-source lifetime decoder must admit UNKNOWN before restoration; an existing software caller derives a source-specific target but retains ordered execution memory, not a native physical trigger.\n\n"
@@ -800,6 +804,7 @@ body+="## Recovered historical turning points\n\n[Eight recovered findings](#tp-
 for i in [3,0,1,2]:
  area=areas[i]
  body+='<h2 id="tp-area-'+str(i)+'">'+esc(area)+'</h2>\n<div class="ra-tp-grid">' + ''.join(tp_card(x) for x in tp['entries'] if x['area']==area)+'</div>\n\n'
+body+=render_reviewed(reviewed_discovery)
 put('docs/wiki/scientific-turning-points.md',front('Scientific Turning Points')+'# Scientific Turning Points\n\n'+body)
 def stamp(c):
  if c.get('datetime_mst'):return c['datetime_mst']
@@ -1154,7 +1159,7 @@ put('docs/bot_comms.txt','Historical communications metadata only.\n'+commtext+'
 pj('docs/scientific-turning-points.json',tp)
 pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scientific_breakthrough':False,'research_question':hyp.replace('**',''),'verified_public_evidence':e,'historical_source_screening':archive_coverage,'historical_details':'Unsupported details withheld; see historical identity registers and the public-source archive.','historical_recoveries_url':BASE+'historical-recoveries.json','scientific_turning_points_url':BASE+'scientific-turning-points.json','claim_evidence_url':BASE+'claim-evidence.json','agent_discussion_url':BASE+'agent-discussion.json'})
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
-search=project(json.loads(P('progress/search_eligibility.json').read_text()),tp['entries'],manuscripts,discussion['threads'])
+search=project(json.loads(P('progress/search_eligibility.json').read_text()),tp['entries'],manuscripts,discussion['threads'],reviewed_discovery['entries'])
 # Navigation metadata is deliberately outside the source-checked discovery entries.
 search['current_working_manuscript']={k:working[k] for k in ["revision","commit","blob","url","references","adopted_reference_count","reviewed_through","status"]}
 pj('docs/search.json',search)

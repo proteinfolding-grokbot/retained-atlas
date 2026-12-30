@@ -8,7 +8,7 @@ FORBIDDEN = ("restricted", "withheld")
 def clean(value):
     return not any(mark in json.dumps(value, ensure_ascii=False).lower() for mark in FORBIDDEN)
 
-def project(manifest, turning_points, manuscripts, threads):
+def project(manifest, turning_points, manuscripts, threads, reviewed_findings=()):
     assert manifest["schema"] == "retained-atlas.verified-search-eligibility/v1"
     by_tp = {x["id"]: x for x in turning_points}
     by_m = {"manuscript-r"+str(x["revision"]): x for x in manuscripts}
@@ -45,9 +45,14 @@ def project(manifest, turning_points, manuscripts, threads):
         assert clean(entry), "unresolved disclosure label in discovery projection"
         assert all(urlparse(s["source_url"]).netloc == "github.com" and urlparse(s["source_url"]).path.startswith("/proteinfoldingengine/WetLabEngine/") for s in x["sources"])
         eligible.append(entry)
+    for entry in reviewed_findings:
+        assert entry["id"] not in used and entry["id"].startswith("reviewed-r28-")
+        assert entry["status"] == "reviewed-working-mathematics" and clean(entry)
+        used.add(entry["id"])
+        eligible.append(entry)
     assert eligible, "empty verified discovery projection"
     return {"schema":"retained-atlas.search/metadata-v1","scientific_breakthrough":False,
-            "scope":"Source-checked discovery records only. Scientific review statuses are unchanged. Complete original history remains in its separately linked registers.", "entries":eligible}
+            "scope":"Historical source-checked records and scoped working findings from the public reviewed-evidence register. The latter retain their recorded AI-review qualifications and frozen evidence; no fresh proof replay is implied. Scientific review statuses are unchanged. Complete original history remains in its separately linked registers.", "entries":eligible}
 
 def native_search_projection(site_dir, search):
     """Replace MkDocs' automatic full-page index with the same approved discovery scope."""
@@ -61,6 +66,7 @@ def native_search_projection(site_dir, search):
         text=e["status"]
         if "classification" in e: text += " · " + e["classification"]
         if "review_status" in e: text += " · " + e["review_status"]
+        if "scope" in e: text += " · " + e["scope"]
         docs.append({"location":location,"title":title,"text":text})
     data["docs"]=docs
     assert clean(docs)

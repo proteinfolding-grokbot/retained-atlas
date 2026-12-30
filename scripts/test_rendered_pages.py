@@ -8,6 +8,7 @@ import shutil
 from urllib.parse import unquote, urljoin, urlsplit
 from lxml import html
 from playwright.sync_api import sync_playwright
+from reviewed_findings import reviewed_projection
 
 SITE = Path("site").resolve()
 BASE = "https://proteinfolding-grokbot.github.io/retained-atlas/"
@@ -682,7 +683,22 @@ with sync_playwright() as driver:
         assert f"Working paper · {working['references']} references" in article.inner_text(), route
     print('Verified the current working thesis and paper on the homepage and Research Progress')
     tp = json.loads(Path('progress/turning_points.json').read_text())
-    assert json.loads((SITE / 'scientific-turning-points.json').read_text()) == tp
+    published_tp = json.loads((SITE / 'scientific-turning-points.json').read_text())
+    current_discovery = reviewed_projection(json.loads(Path('progress/public_evidence.json').read_text()))
+    assert published_tp.pop('reviewed_findings') == current_discovery['entries']
+    assert published_tp.pop('reviewed_findings_coverage') == current_discovery['coverage']
+    assert published_tp == tp, 'Historical turning-point register changed'
+    findings_doc = html.fromstring((SITE / 'wiki/scientific-turning-points/index.html').read_text(encoding='utf-8'))
+    assert len(findings_doc.xpath('//*[@id="reviewed-working-findings"]')) == 1
+    for finding in current_discovery['entries']:
+        anchors = findings_doc.xpath('//*[@id=$identifier]', identifier=finding['id'])
+        assert len(anchors) == 1 and anchors[0].text_content() == finding['title'], finding['id']
+        node = anchors[0]
+        assert node.xpath('following-sibling::p[1]')[0].text_content() == finding['scope'], finding['id']
+        assert finding['review_status'] in node.xpath('following-sibling::p[2]')[0].text_content(), finding['id']
+        links = node.xpath('following-sibling::p[3]//a/@href')
+        assert all(finding[key] in links for key in ('proof_url','review_url','manuscript_url')), finding['id']
+    print(f"Verified {len(current_discovery['entries'])} rendered reviewed findings and frozen evidence links")
     frame.goto(BASE+'wiki/scientific-turning-points/')
     frame.locator('.ra-tp-nav a[href="#tp-area-3"]').tap()
     frame.wait_for_url('**/wiki/scientific-turning-points/#tp-area-3')
