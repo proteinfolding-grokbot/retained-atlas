@@ -17,7 +17,7 @@ assert turning['entries']==tp and turning['reviewed_findings']==reviewed['entrie
 assert turning['reviewed_findings_coverage']==reviewed['coverage']
 assert reviewed['entries'] and reviewed['coverage']['indexed']==len(reviewed['entries'])
 assert len({(x['proof_url'],x['review_url']) for x in reviewed['entries']})==len(reviewed['entries'])
-assert sum(reviewed['coverage'][k] for k in ('indexed','duplicate_proof_review_pairs','not_indexed_by_projection'))==sum(reviewed['coverage'][k] for k in ('numbered_records','companion_records','consolidation_records'))
+assert sum(reviewed['coverage'][k] for k in ('indexed','duplicate_proof_review_pairs','not_indexed_by_projection'))==sum(reviewed['coverage'][k] for k in ('numbered_records','companion_records','consolidation_records','replication_records'))
 for x in reviewed['entries']:
     assert x['status']=='reviewed-working-mathematics' and x['scope'] and x['review_status']
     assert ('id="'+x['id']+'"') in Path('docs/wiki/scientific-turning-points.md').read_text()
@@ -69,3 +69,11 @@ if p.exists():
         assert urljoin(BASE, doc["location"]) == entry["url"], entry["id"]
     assert clean(data['docs'])
 print(f"Verified search projection: {len(ids)} entries; negative controls passed; full source registers unchanged")
+
+assert reviewed["entries"][-1]["id"]=="reviewed-r29-replication"
+for key in register["r29_replication"]:
+    bad=copy.deepcopy(register)
+    bad["r29_replication"][key]=""
+    try: reviewed_projection(bad)
+    except ValueError: pass
+    else: raise AssertionError(key)

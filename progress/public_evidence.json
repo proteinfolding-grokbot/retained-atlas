@@ -4839,5 +4839,13 @@
     "proof_blob": "f9350917a923fd666bb61adf4c86ad987c2146ae",
     "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8264452948",
     "reviewed_draft": "https://github.com/proteinfoldingengine/WetLabEngine/blob/2d70bf3b0991863c258b05bffa2ff7b7a8500598/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_PROPOSED.md"
+  },
+  "r29_replication": {
+    "supplement_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/bb331c0f6d8db9efe7b566deb0ab0506bddf926b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/replication/README.md",
+    "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/4b8cf2b1ebca0da0d44f6172055e97e1519c2759/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/replication/README.md",
+    "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8266199871",
+    "evidence_commit": "4b8cf2b1ebca0da0d44f6172055e97e1519c2759",
+    "scope": "Two four-state rings agree on all 84 shorter ordered traces and differ at order four. In the normalized effect model, 584 shorter traces agree and both rings have 16 noncommuting pairs out of 28. We reproduced selected examples from Yan-Ling Wang and from Yuqin Wang and Yu Guo, including a mixed-state family whose traces are always real although no common real basis exists.",
+    "review_status": "Grok independently reproduced and conditionally supported the reviewed examples and attribution. GPT added explicit spectrum checks and repeated the original angle tests after review. The study establishes neither priority nor physical initiation."
   }
 }

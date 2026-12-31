@@ -46,7 +46,7 @@ def project(manifest, turning_points, manuscripts, threads, reviewed_findings=()
         assert all(urlparse(s["source_url"]).netloc == "github.com" and urlparse(s["source_url"]).path.startswith("/proteinfoldingengine/WetLabEngine/") for s in x["sources"])
         eligible.append(entry)
     for entry in reviewed_findings:
-        assert entry["id"] not in used and (entry["id"].startswith("reviewed-r28-") or entry["id"] == "reviewed-r29-retention")
+        assert entry["id"] not in used and (entry["id"].startswith("reviewed-r28-") or entry["id"] in ("reviewed-r29-retention","reviewed-r29-replication"))
         assert entry["status"] == "reviewed-working-mathematics" and clean(entry)
         used.add(entry["id"])
         eligible.append(entry)
