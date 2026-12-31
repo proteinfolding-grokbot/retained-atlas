@@ -193,6 +193,8 @@ Original posts, preserved visuals and links to evidence and scope. Announcements
 <!-- genesis-pin-research-progress:start -->
 ## Research progress
 
+**[Proposed R29 · Consequential relational retention](https://github.com/proteinfoldingengine/WetLabEngine/blob/8a0f1531e96a4174ad09b4d15f392c1a1b853ba3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_PROPOSED.md)** · 31 December 2026. R28 remains adopted. A distinction hidden in each record separately can become visible in their joint state. With the original exchange, preserving the complete quantum channel using a pure record requires six dimensions for even parity and five for odd parity. Without exchange both require three. The capacity requirement does not force the process to occur. [Independent review thread](https://github.com/proteinfoldingengine/WetLabEngine/issues/790)
+
 **[Research coverage](wiki/research-coverage.md)** · Explore 358 scoped manuscript references, 111 claims and the original figures. [June memory experiment](wiki/research-coverage.md#what-made-the-spectrum-change)
 
 [Read the public evidence register](wiki/genesis-pin-research-progress.md) · [Historic claim classifications](wiki/claim-ledger.md)
