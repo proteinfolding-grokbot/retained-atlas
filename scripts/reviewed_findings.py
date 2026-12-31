@@ -122,8 +122,12 @@ def reviewed_projection(evidence):
             ids.add(x["id"])
             entries.append(x)
     entries.append(r29_record(evidence))
+    item=evidence["r29_replication"]
+    if item != {"supplement_url":"https://github.com/proteinfoldingengine/WetLabEngine/blob/bb331c0f6d8db9efe7b566deb0ab0506bddf926b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/replication/README.md","proof_url":"https://github.com/proteinfoldingengine/WetLabEngine/blob/4b8cf2b1ebca0da0d44f6172055e97e1519c2759/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/replication/README.md","review_url":"https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8266199871","evidence_commit":"4b8cf2b1ebca0da0d44f6172055e97e1519c2759","scope":"Two four-state rings agree on all 84 shorter ordered traces and differ at order four. In the normalized effect model, 584 shorter traces agree and both rings have 16 noncommuting pairs out of 28. We reproduced selected examples from Yan-Ling Wang and from Yuqin Wang and Yu Guo, including a mixed-state family whose traces are always real although no common real basis exists.","review_status":"Grok independently reproduced and conditionally supported the reviewed examples and attribution. GPT added explicit spectrum checks and repeated the original angle tests after review. The study establishes neither priority nor physical initiation."} or not clean(item):
+        raise ValueError("R29 replication provenance mismatch")
+    entries.append(dict(item,id="reviewed-r29-replication",section="A",status="reviewed-working-mathematics",classification="Selected mathematical reproductions. No physical initiation or priority claim.",title="R29 supplement A · Collective phase and the limits of real traces",url=BASE+"wiki/scientific-turning-points/#reviewed-r29-replication",manuscript_url=evidence["current_working_manuscript"]["url"],source_basis="Targeted replication and signed AI review"))
     return {"entries":entries,"coverage":{
-        "consolidation_records":1,
+        "consolidation_records":1,"replication_records":1,
         "working_reference_count":working["references"],
         "reviewed_reference_cutoff":working["reviewed_through"],
         "numbered_records":len(extensions),"companion_records":len(companions),
