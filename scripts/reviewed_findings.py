@@ -72,8 +72,30 @@ def record(raw, numbered, cutoff):
             result[key]=raw[key]
     return result if clean(result) else None
 
+def r29_record(evidence):
+    """Only the pinned, separately reviewed consolidation is eligible."""
+    m = evidence["current_working_manuscript"]
+    item = evidence["r29_consolidation"]
+    if not (m["revision"] == 29 and sha(m["blob"]) and sha(m["commit"])
+            and m["url"] == REPO+"blob/"+m["commit"]+"/"+ROOT+"REVISION_29_ADOPTED.md"
+            and link(m["url"], PROOF, m["commit"])
+            and item["proof_url"] == "https://github.com/proteinfoldingengine/WetLabEngine/blob/10f4a8d5421c1ea33cb59be4f1993c0c22afcf6f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/appendix/README.md"
+            and item["proof_blob"] == "f9350917a923fd666bb61adf4c86ad987c2146ae"
+            and item["review_url"] == "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8264452948"
+            and item["reviewed_draft"] == "https://github.com/proteinfoldingengine/WetLabEngine/blob/2d70bf3b0991863c258b05bffa2ff7b7a8500598/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_PROPOSED.md"
+            and item["scope"].strip() and item["review_status"].strip()
+            and clean(item)):
+        raise ValueError("R29 adoption or review provenance mismatch")
+    return dict(item, id="reviewed-r29-retention", section="12",
+                status="reviewed-working-mathematics",
+                classification="Conditional mathematics in an adopted working hypothesis. Physical initiation remains open.",
+                title="R29 §12 · Phase recovery, readiness and the cost of diagonal records",
+                url=BASE+"wiki/scientific-turning-points/#reviewed-r29-retention",
+                evidence_commit="10f4a8d5421c1ea33cb59be4f1993c0c22afcf6f", manuscript_url=m["url"],
+                source_basis="R29 technical appendix and signed AI review")
+
 def reviewed_projection(evidence):
-    working=evidence["current_working_manuscript"]
+    working=evidence["r28_working_archive"]
     extensions=evidence["reviewed_extensions"]
     companions=working["reviewed_companions"]
     entries=[]
@@ -99,7 +121,9 @@ def reviewed_projection(evidence):
             seen.add(key)
             ids.add(x["id"])
             entries.append(x)
+    entries.append(r29_record(evidence))
     return {"entries":entries,"coverage":{
+        "consolidation_records":1,
         "working_reference_count":working["references"],
         "reviewed_reference_cutoff":working["reviewed_through"],
         "numbered_records":len(extensions),"companion_records":len(companions),
@@ -113,16 +137,16 @@ def render_reviewed(projected):
     def h(s): return html.escape(str(s),quote=True)
     text=('<h2 id="reviewed-working-findings">Reviewed working findings</h2>\n\n'
           '<p>'+str(c["indexed"])+' discovery entries from the current public review register. '
-          'The working paper has '+str(c["working_reference_count"])+' references; the curated historical turning points above retain their original classifications. '
+          'The archived R28 working copy has '+str(c["working_reference_count"])+' references; the curated historical turning points above retain their original classifications. '
           'This is human-directed AI research led by Aaron Spradlin, with GPT research and separate AI review by Grok. '
-          'Review is scoped; no claim of human peer review, empirical validation, physical initiation or adoption is implied. '
+          'R29 is the adopted working hypothesis. Review of a result does not establish physical initiation, experimental validation or human peer review. '
           'Each item links to its frozen mathematical evidence and exact review. '
           'Records without sufficient discovery metadata stay in the full source register; '
           'this index does not independently replay all proofs.</p>\n\n')
     for x in reversed(projected["entries"]):
         text+='<h3 id="'+h(x["id"])+'">'+h(x["title"])+'</h3>\n'
         text+='<p>'+h(x["scope"])+'</p>\n<p><strong>Review:</strong> '+h(x["review_status"])+'</p>\n'
-        links=[("Frozen proof","proof_url"),("Exact AI review","review_url"),("Working manuscript","manuscript_url"),
+        links=[("Reviewed draft","reviewed_draft"),("Frozen proof","proof_url"),("Exact AI review","review_url"),("Working manuscript","manuscript_url"),
                ("Review receipt","review_receipt_url"),("Supplement","supplement_url"),("Supplement review","supplement_review_url"),
                ("Review erratum","review_erratum"),("Review correction","review_correction")]
         text+='<p>'+' · '.join('<a href="'+h(x[k])+'">'+label+'</a>' for label,k in links if k in x)+'</p>\n\n'
