@@ -366,6 +366,18 @@
           "sha256": "ec2c15f471a40e579051419ebe90645663ad70df9677d638635fe73bee413de5"
         }
       ]
+    },
+    {
+      "id": "manuscript-r29",
+      "kind": "manuscript",
+      "sources": [
+        {
+          "git_blob": "f87d92717258d9d8dbecc4852aea094add1a4dcd",
+          "byte_count": 29947,
+          "sha256": "d2ae1059f51e3e2daedf2fff0b3b90ea51fb845c5ebbcb0b76c025e6f4deab11",
+          "source_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/4d8f2f89ff5f3fc93b3362bca2c52a630d1a332e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_ADOPTED.md"
+        }
+      ]
     }
   ],
   "schema": "retained-atlas.verified-search-eligibility/v1",

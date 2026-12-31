@@ -679,7 +679,7 @@ with sync_playwright() as driver:
         article = frame.locator('article.md-content__inner')
         link = article.locator('a').filter(has_text='Thesis and scope')
         assert link.count() == 1 and link.is_visible(), route
-        assert link.get_attribute('href') == working['url']+'#1-thesis-scope-and-the-problem-of-initiation', route
+        assert link.get_attribute('href') == working['url']+'#1-revised-working-thesis', route
         assert f"Working paper · {working['references']} references" in article.inner_text(), route
     print('Verified the current working thesis and paper on the homepage and Research Progress')
     tp = json.loads(Path('progress/turning_points.json').read_text())

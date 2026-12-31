@@ -16,7 +16,8 @@ def rowfile(p,a):put(p,''.join(j(x)+'\n' for x in a))
 e=json.loads(P('progress/public_evidence.json').read_text())
 # Current manuscript navigation is generated from the exact reviewed working-copy record.
 # Preserve the original coverage inventory and earlier scoped review entries.
-working=e['current_working_manuscript']
+adopted=e['current_working_manuscript']
+working=e['r28_working_archive']
 working_reference_count=working['references']
 working_paper_link=f"[Working paper · {working_reference_count} references]({working['url']})"
 latest_reviewed=max(e['reviewed_extensions'],key=lambda item:item['reference'])
@@ -125,7 +126,7 @@ if any(m.get('commit') in ('f37e39788463bcc308bdba37a85399918c800d7f', '2f415f60
 
 **What this means.** Even with those extra conditions, the relationships permit rest. They uniquely specify the alternative if change is required, but give no reason it must happen. The reversal can occur within a single system. The origin of an interaction remains open.
 
-[Working §5.7, entry 192](https://github.com/proteinfoldingengine/WetLabEngine/blob/9772390b8125c52f251b4891ca9501019b882a3e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#57-does-the-four-preparation-structure-require-a-change) · [Grok’s independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7897436652) confirmed all 256 assignments and the proof. [A separate check](https://github.com/proteinfoldingengine/WetLabEngine/blob/9772390b8125c52f251b4891ca9501019b882a3e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/return/review.md) found the same six. The result concerns exact returns to pure states. The adopted edition still ends at 189.
+[Working §5.7, entry 192](https://github.com/proteinfoldingengine/WetLabEngine/blob/9772390b8125c52f251b4891ca9501019b882a3e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#57-does-the-four-preparation-structure-require-a-change) · [Grok’s independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7897436652) confirmed all 256 assignments and the proof. [A separate check](https://github.com/proteinfoldingengine/WetLabEngine/blob/9772390b8125c52f251b4891ca9501019b882a3e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/return/review.md) found the same six. The result concerns exact returns to pure states. The archived R28 edition ends at 189.
 
 **[§5.8 · When can two complete records reveal a hidden distinction?](https://github.com/proteinfoldingengine/WetLabEngine/blob/a34a94901944660b295a6214443c32db300692f6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#58-can-a-complete-coherent-record-supply-its-own-reference-free-comparison)** (F16/Q02-R28-RECORD-RELATIVE-PHASE, working ref193). For the specified unread five-leg PR365 channel, the phase action follows from its Kraus structure. Every single-record scalar effect invariant under that action is blind to the nonzero complementary cross contrast. With supplied product records and common-phase invariant joint access, the optimal same/opposite probability gap is D(X₁)D(X₂)/2, where D is trace distance of the single-record contrast. A supplied relative-phase law scales this by |E[a₁ conjugate(a₂)]|; independent phases make the gap zero despite global preservation. Matched archived maximal completions give 49/352; different completions or a relative quarter-turn give the same optimum but zero SWAP response. No joint access, alignment, actual occurrence, or native trigger is derived. [Frozen proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4a57104916ca3850fec8067572e9617d30985fd2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECORD_RELATIVE_PHASE.md) · [exact verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/4a57104916ca3850fec8067572e9617d30985fd2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/record_phase_relation.py) · [replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/4a57104916ca3850fec8067572e9617d30985fd2/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/record_phase_relation.txt) · [Grok exact-version independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7897795087) supported and reproduced evidence 4a57104916ca3850fec8067572e9617d30985fd2 and reviewed manuscript 2ce3cc19dab295d8ad406c6ea59fc1f3f0ded225. [Review receipt and corroborated controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/ca1cc7f05ba12e0eeef6487d7fd440d911acd0c7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/GROK_RECORD_RELATIVE_PHASE_REVIEW.md) distinguish reported reviewer replay from coordinator checks. Outside the adopted 189-entry edition; not Gemini, empirical or academic validation. Next: identify an independently available inherited shared physical relation or a phase-sensitive reader, with silent and independent-phase alternatives.
 
@@ -415,7 +416,7 @@ Adding a sixth state gives matched spectra, all 15 labeled trace distances and t
 
 [The May recoverability charts](recoverability-framework.md) trace the earlier distinction between an available reserve and what the model can use.
 
-The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.38 received separate AI reviews of the frozen versions linked above. Revision 28 is the adopted working hypothesis. Academic peer review remains open.
+The scripts for §§4.24–4.30 reproduced archived outputs on 20 December 2026. Sections 4.31–4.38 received separate AI reviews of the frozen versions linked above. Revision 28 was adopted on 20 December 2026. Revision 29 succeeds it. Academic peer review remains open.
 
 **Correction to §4.8.** The maximizing common lower bound is unique in finite dimensions. The earlier note allowed multiple maximizers. Section 4.18 gives the argument.
 
@@ -545,7 +546,7 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 <!-- scientific-turning-points:end -->
 """
 working_thesis = f'**[Working thesis]({working_thesis_url})** · In this finite quantum model, the relationships between two complete records determine an internal division of their shared space and two tests that distinguish the records. The same relationships leave open which physical subsystem, if any, must respond.'
-working_links = f"[Working paper · {working_reference_count} references]({working['url']}) · [Thesis and scope]({working['url']}#1-thesis-scope-and-the-problem-of-initiation) · [Next tests]({working['url']}#6-next-decisive-tests-and-reproducibility). The adopted edition contains 189 references."
+working_links = f"[Working paper · {working_reference_count} references]({working['url']}) · [Thesis and scope]({working['url']}#1-thesis-scope-and-the-problem-of-initiation) · [Next tests]({working['url']}#6-next-decisive-tests-and-reproducibility). The historical R28 edition contains 189 references."
 # Curated narrative pages are checked-in publication sources, not disposable templates.
 # Refresh only explicitly machine-owned homepage fragments. Never replace a whole
 # narrative with the older generator template: it may erase published archive work.
@@ -1161,7 +1162,7 @@ pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scient
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
 search=project(json.loads(P('progress/search_eligibility.json').read_text()),tp['entries'],manuscripts,discussion['threads'],reviewed_discovery['entries'])
 # Navigation metadata is deliberately outside the source-checked discovery entries.
-search['current_working_manuscript']={k:working[k] for k in ["revision","commit","blob","url","references","adopted_reference_count","reviewed_through","status"]}
+search['current_working_manuscript']={k:adopted[k] for k in ["revision","commit","blob","url","references","adopted_reference_count","reviewed_through","status"]}
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\nPublic noncommercial study, independent verification, attributed academic citation and search discovery are permitted. AI model training by all providers except Claude/Anthropic is expressly permitted under the rights notice, including training by commercial AI providers, with source attribution. Commercial exploitation of protected research material outside this limited training permission remains reserved. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. Full notice: https://proteinfolding-grokbot.github.io/retained-atlas/rights.txt ; machine-readable policy: https://proteinfolding-grokbot.github.io/retained-atlas/ai-usage.json\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}{manuscript_refs.rstrip()}\n'
@@ -1203,5 +1204,6 @@ put('docs/data/llms-site.txt',common)
 for nav in ('docs/index.md','docs/wiki/index.md','docs/wiki/genesis-pin-research-progress.md','docs/llms.txt','docs/llms-small.txt','docs/llms-full.txt','docs/data/llms-site.txt'):
     assert working_paper_link in P(nav).read_text(encoding='utf-8'), 'current working manuscript navigation missing: '+nav
 for nav in ('docs/index.md','docs/wiki/genesis-pin-research-progress.md'):
+    assert adopted['url'] in P(nav).read_text(encoding='utf-8'), 'R29 navigation missing: '+nav
     assert working_thesis_url in P(nav).read_text(encoding='utf-8'), 'current working thesis navigation missing: '+nav
 print(f'Generated safe public metadata: {len(progress)} progress IDs; {len(events)} communication IDs; {len(ledger)} claims; {len(tp["entries"])} turning points.')
