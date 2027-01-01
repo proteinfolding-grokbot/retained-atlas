@@ -117,3 +117,15 @@ for key in register["r29_redistribution"]:
     try: reviewed_projection(bad)
     except ValueError: pass
     else: raise AssertionError(key)
+
+# The featured hypothesis, public register and discovery links share one edition.
+assert turning["current_working_manuscript"] == metadata
+assert turning["scientific_breakthrough"] is False
+principle = turning["candidate_principle"]
+assert principle["manuscript_url"] == metadata["url"]
+assert principle["status"] == "candidate principle"
+assert principle["turning_points"] == [f"TP-{n:04d}" for n in range(29,33)]
+assert set(principle["turning_points"]).issubset(ids)
+assert all(x["claim_status"] == "not-claimed" for x in tp if x["id"] in principle["turning_points"])
+assert turning["featured_id"] in ids
+assert len(reviewed["entries"]) == turning["reviewed_findings_coverage"]["indexed"]

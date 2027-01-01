@@ -480,6 +480,16 @@ hyp='**Research question:** Can informational relationships establish the capaci
 # are shared by HTML, search and the machine-readable register.
 def esc(v): return html.escape(str(v), quote=True)
 featured=next(x for x in tp['entries'] if x['id']==tp['featured_id'])
+principle=tp['candidate_principle']
+# A revision change must update both discovery surfaces and the evidence links.
+manuscript_fields=('revision','commit','blob','url','references','adopted_reference_count','reviewed_through','status')
+assert tp['current_working_manuscript']=={k:adopted[k] for k in manuscript_fields}
+assert principle['manuscript_url']==adopted['url'] and tp['scientific_breakthrough'] is False
+crr_cards=[x for x in tp['entries'] if x['area']==principle['name']]
+assert [x['id'] for x in crr_cards]==principle['turning_points']
+assert all(x['claim_status']=='not-claimed' and x['review_links'] for x in crr_cards)
+crr_label=principle['name']+' ('+principle['abbreviation']+')'
+crr_links=' · '.join('['+x['id']+'](#'+x['id'].lower()+')' for x in crr_cards)
 def source_links(x):
  links=['<a href="'+esc(v['url'])+'">'+esc(v.get('label','Primary source '+str(i+1)))+'</a>' for i,v in enumerate(x['sources'])]
  if x['id']=='TP-0028':
@@ -503,11 +513,21 @@ def tp_visual(x):
  if ident=='TP-0008':
   return '<div class="ra-tp-classes" role="img" aria-label="Two disconnected winding classes, schematic"><span>|W| = 0</span><b>≠</b><span>|W| = 1</span></div>'
  return ''
+def phase_table(x):
+ data=x.get('contrast_table')
+ if not data: return ''
+ head=''.join('<th scope="col">'+esc(c)+'</th>' for c in data['columns'])
+ rows=''.join('<tr><th scope="row">'+esc(part)+'</th><td>'+esc(a)+'</td><td>'+esc(b)+'</td></tr>'
+              for part,a,b in data['rows'])
+ return ('<details class="ra-phase-data"><summary>Check the three gains</summary>'
+         '<table class="ra-phase-table"><caption>'+esc(data['measure'])+'</caption>'
+         '<thead><tr>'+head+'</tr></thead><tbody>'+rows+'</tbody></table>'
+         '<p>With equally likely inputs, guessing accuracy is half of one plus the contrast.</p></details>')
 def tp_card(x):
  key=esc(x['id'].lower())
  return ('<article class="ra-tp-card" id="'+key+'"><div class="ra-tp-meta"><span>'+esc(x['id'])+' · '+esc(x['date'])+'</span><span>'+esc(x['area'])+'</span></div>'
   '<h3>'+esc(x['title'])+'</h3><div class="ra-tp-metric"><strong>'+esc(x['metric'])+'</strong><span>'+esc(x['metric_label'])+'</span></div>'+tp_visual(x)+
-  '<p class="ra-tp-result">'+esc(x['result'])+'</p><p><strong>Why it matters.</strong> '+esc(x['significance'])+'</p>'
+  '<p class="ra-tp-result">'+esc(x['result'])+'</p>'+phase_table(x)+'<p><strong>Why it matters.</strong> '+esc(x['significance'])+'</p>'
   '<dl><dt>Supplied conditions</dt><dd>'+esc(x['premises'])+'</dd><dt>What it does not show</dt><dd>'+esc(x['does_not_show'])+'</dd><dt>Next decisive test</dt><dd>'+esc(x['next_test'])+'</dd></dl>'
   '<div class="ra-tp-review"><strong>'+esc(x['classification'])+'</strong><br>'+esc(x['independent_review'])+'<br><small>Ledger classification: '+esc(x['claim_status'])+' · '+esc(x['verification'])+'</small></div>'
   '<div class="ra-tp-sources">'+source_links(x)+' <a class="ra-tp-permalink" href="#'+key+'">Permalink</a></div></article>')
@@ -520,13 +540,13 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 
 <div markdown="1">
 
-**Featured · {featured['id']} — {featured['title']}**
+<p class="ra-tp-eyebrow">Featured · {featured['id']}</p>
+
+### {featured['title']}
 
 {featured['significance']}
 
-*{featured['classification']} · {featured['independent_review']}*
-
-[Explore all {len(tp['entries'])} turning points](wiki/scientific-turning-points.md){{ .ra-button .ra-primary }} [Research evidence](wiki/scientific-turning-points.md#{featured['id'].lower()}){{ .ra-button .ra-secondary }}
+[See the result and proof](wiki/scientific-turning-points.md#{featured['id'].lower()}){{ .ra-button .ra-primary }} [Explore all {len(tp['entries'])} turning points](wiki/scientific-turning-points.md){{ .ra-button .ra-secondary }}
 
 </div>
 
@@ -539,6 +559,10 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 </div>
 
 </div>
+
+**[{crr_label}](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0032. {principle['statement']}
+
+*Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
 
 [Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. [Reviewed working findings](wiki/scientific-turning-points.md#reviewed-working-findings). No scientific status promotion.
 
@@ -790,18 +814,23 @@ body+='<div class="ra-cr-nav">'+''.join('<a href="#claim-category-'+str(i)+'">'+
 for i,a in enumerate(categories):
  body+='<h2 id="claim-category-'+str(i)+'">'+esc(a)+'</h2>\n<div class="ra-cr-grid">'+''.join(cr_card(x) for x in ce if x['recorded_status']=='restricted' and x['category']==a)+'</div>\n\n'
 put('docs/wiki/claim-ledger.md',front('Historical Claim Register')+'# Historical Claim Register\n\n'+body)
-areas=['Geometry','Recoverability','Consequential access','Recovered findings']
+areas=['Geometry','Recoverability','Consequential access','Recovered findings',principle['name']]
 assert all(x['area'] in areas for x in tp['entries'])
 assert len({x['id'].lower() for x in tp['entries']})==len(tp['entries'])
 intro=('<div class="ra-tp-hero"><div><p class="ra-tp-eyebrow">Genesis Pin · evidence register</p><h2>What has the mathematics made necessary?</h2>'
  '<p>Explore source-backed conditional findings, rejecting controls, and the experiments or derivations that would move them forward. The dates on recovered findings mark their addition to this register. Each links back to its original evidence.</p>'
- '<div class="ra-tp-nav">'+''.join('<a href="#tp-area-'+str(i)+'">'+esc(a)+' <strong>'+str(sum(x['area']==a for x in tp['entries']))+'</strong></a>' for i,a in enumerate(areas))+'</div></div>'
+ '<div class="ra-tp-nav">'+''.join('<a href="#tp-area-'+str(i)+'">'+esc(a)+' <strong>'+str(sum(x['area']==a for x in tp['entries']))+'</strong></a>' for i,a in [(k,areas[k]) for k in [4,0,1,2,3]])+'</div></div>'
  '<div class="ra-tp-feature-metric"><strong>'+esc(featured['metric'])+'</strong><span>'+esc(featured['metric_label'])+'</span><a href="#'+esc(featured['id'].lower())+'">Featured: '+esc(featured['id'])+'</a></div></div>')
 overview=('<div class="ra-tp-overview"><div><strong>'+str(len(tp['entries']))+'</strong><span>source-backed turning points</span></div><div><strong>R29</strong><span>adopted working hypothesis</span></div><div><strong>'+str(e['current_working_manuscript']['references'])+'</strong><span>working manuscript references</span></div><div><strong>Open</strong><span>native physical initiation</span></div></div>')
 body=intro+'\n\n'+overview+'\n\n'+'**Evidence boundary.** These are scoped mathematics, source-reported calculations and counterexamples, not experimental findings or independent scientific acceptance. All claim classifications remain unchanged. Unsupported historical detail remains withheld; these newly written summaries cite inspected public research. [Adopted Revision 29](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d8f2f89ff5f3fc93b3362bca2c52a630d1a332e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_ADOPTED.md) · [Previous Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md) · [Machine-readable register](../scientific-turning-points.json).'+'\n\n'
+body+=('<h2 id="tp-area-4">'+esc(crr_label)+'</h2>\n\n'
+       '**[R29 candidate principle]('+adopted['url']+'#2-candidate-principle)** · '+principle['statement']+'\n\n'
+       +principle['connection']+' '+principle['boundary']+'\n\n'
+       +crr_links+' · [Earlier interactive proof](tp-0028.md)\n\n'
+       '<div class="ra-tp-grid ra-crr-grid">'+''.join(tp_card(x) for x in crr_cards)+'</div>\n\n')
 body+="## Why the February 2025 DESI forecast was withdrawn { #desi-forecast }\n\n**Withdrawn as supporting evidence on 22 December 2026.** Aaron Spradlin traces his [28 February 2025 forecast](https://x.com/aaronspradlin/status/1895360878708707358) to the Theory of Integration. He published it before DESI announced its three-year results. A check of the posted numbers showed that the field alone required more energy than the model allowed in total.\n\n[Check the original numbers and the withdrawal](mustard-seed-to-genesis-pin.md#desi-2025). The forecast changed the question. Could readers reproduce the prediction from the equations before comparing it with observations? This entry remains outside the numbered mathematical register.\n\n"
 body+="## Recovered historical turning points\n\n[Eight recovered findings](#tp-area-3) explore how protection survives a change of labels, how a vanished mark redirects a write and why a legal step can leave no direct route to the goal. [Follow the evidence](historical-discoveries.md) · [Check review status](research-coverage.md#review-status-by-source-identity).\n\n**More from the archive.** Three-view pairwise feasibility fails collectively; positive and negative event-attribution diamonds coexist with zero loop total; isolated exact states need not imply a nonunit barrier; aggregate certificates do not specify the labelled component to change under the declared no-read policy. Reference-reset effects and equal-fiber correction expose a distinct reference-typing gap; Q168’s inferred full-cone requirement was withdrawn. Nonlinear natural countermodels and pointwise versus uniform versus fixed-effect delivery distinguish further premises. The separate historically accepted output-orbit proof now resolves the Q185 open order question, even for connected groups, by a blind accumulation point. Batch 12 recovers reciprocal coverage constraints, a shape-only partial decoder and counterexamples to treating record shrinkage as state change. Batch 13 recovers exact event-increment inversion, a protocol-qualified record conversion and two distinct kinds of repair deadlock. The October receiver progression removes the exact-terminal target from first pruning, but phase, actor and actual accessibility are unearned. The changing-source lifetime decoder must admit UNKNOWN before restoration; an existing software caller derives a source-specific target but retains ordered execution memory, not a native physical trigger.\n\n"
-# Lead with the recovery while preserving the existing area fragment IDs.
+# Retain the four historical area anchors and their internal ordering.
 for i in [3,0,1,2]:
  area=areas[i]
  body+='<h2 id="tp-area-'+str(i)+'">'+esc(area)+'</h2>\n<div class="ra-tp-grid">' + ''.join(tp_card(x) for x in tp['entries'] if x['area']==area)+'</div>\n\n'
@@ -1162,7 +1191,7 @@ pj('docs/data/corpus.json',{'schema':'retained-atlas.public-metadata/v1','scient
 pj('docs/data/claims-pages.jsonl',{'schema':'retained-atlas.claim-page-metadata/v1','scientific_breakthrough':False,'count':len(ledger),'route':BASE+'wiki/claim-ledger/'})
 search=project(json.loads(P('progress/search_eligibility.json').read_text()),tp['entries'],manuscripts,discussion['threads'],reviewed_discovery['entries'])
 # Navigation metadata is deliberately outside the source-checked discovery entries.
-search['current_working_manuscript']={k:adopted[k] for k in ["revision","commit","blob","url","references","adopted_reference_count","reviewed_through","status"]}
+search['current_working_manuscript']=tp['current_working_manuscript']
 pj('docs/search.json',search)
 resources='\n'.join(f'- {BASE}{k} — {v}' for k,v in surfaces.items())
 common=f'# Retained Atlas\n\nPublic noncommercial study, independent verification, attributed academic citation and search discovery are permitted. AI model training by all providers except Claude/Anthropic is expressly permitted under the rights notice, including training by commercial AI providers, with source attribution. Commercial exploitation of protected research material outside this limited training permission remains reserved. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. Full notice: https://proteinfolding-grokbot.github.io/retained-atlas/rights.txt ; machine-readable policy: https://proteinfolding-grokbot.github.io/retained-atlas/ai-usage.json\n\n{BOUND}\n\n{hyp}\n\n{W}\n\n{line}\n\n{resources}{manuscript_refs.rstrip()}\n'
