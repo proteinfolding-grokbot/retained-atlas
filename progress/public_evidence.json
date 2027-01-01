@@ -4879,5 +4879,13 @@
     "evidence_commit": "246dc68b6469b84080a661a504bd7be9d883caf9",
     "scope": "The same eight receiver outputs allow a record with no input information or one needing 16 quantum dimensions to preserve eight binary comparisons. In the second model at half attenuation, keeping three levels before learning the test costs at least 0.807 percentage points in average guessing success across four comparisons, even with classical notes. The data do not imply the three-level limit needed for Supplement D’s argument.",
     "review_status": "Grok independently reproduced and conditionally supported the mathematics. Access to the record is assumed. Physical initiation and experimental confirmation remain open."
+  },
+  "r29_redistribution": {
+    "supplement_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/05d11da08a6d3a44b1b033767644ba1ac738f36c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/redistribution/README.md",
+    "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/cfae75955e1189b64f5a4e2938f61c6d23b35b90/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/redistribution/README.md",
+    "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8285322426",
+    "evidence_commit": "cfae75955e1189b64f5a4e2938f61c6d23b35b90",
+    "scope": "When the target resets to the reference state while preserving the coherent encoding, the detectable phase distinction in each of three parts of the record must increase by 73.205%. The total distinction stays fixed. Comparing individual preparations in the single-receiver model, any increase in the best chance of reproducing the anchor test reduces the best chance for test Q₂. The relationships do not require the reset to start.",
+    "review_status": "Grok independently reproduced and conditionally supported §§119–125 and F1–F4. The supplement corrects §119’s coordinate order and reports Grok’s tighter three-test bound. This is mathematical AI review. Physical initiation remains open."
   }
 }
