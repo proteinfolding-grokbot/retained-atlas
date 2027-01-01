@@ -4871,5 +4871,13 @@
     "evidence_commit": "34828231f7a5ad753fa5056ac97bdf41b5a24f41",
     "scope": "A rule choosing one channel independently of the ring’s labeling must preserve its symmetries. The data require neither a single choice nor minimum memory. If each channel fits the data, a symmetric average of distinct channels needs at least four dimensions in an initially pure record. Four suffice. At half attenuation a repeated operation predicts 34.375% for the symmetric minimum and 32.03125% for the four-channel average.",
     "review_status": "Grok independently reproduced and conditionally supported the mathematics. Physical initiation remains open. The probabilities are predictions only."
+  },
+  "r29_accessible_memory": {
+    "supplement_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/c685e082c25c9af0ccf26c1ef49e11cf33dbefc0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/accessible-memory/README.md",
+    "proof_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/246dc68b6469b84080a661a504bd7be9d883caf9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/accessible-memory/README.md",
+    "review_url": "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8269274362",
+    "evidence_commit": "246dc68b6469b84080a661a504bd7be9d883caf9",
+    "scope": "The same eight receiver outputs allow a record with no input information or one needing 16 quantum dimensions to preserve eight binary comparisons. In the second model at half attenuation, keeping three levels before learning the test costs at least 0.807 percentage points in average guessing success across four comparisons, even with classical notes. The data do not imply the three-level limit needed for Supplement D’s argument.",
+    "review_status": "Grok independently reproduced and conditionally supported the mathematics. Access to the record is assumed. Physical initiation and experimental confirmation remain open."
   }
 }
