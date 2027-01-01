@@ -6,6 +6,44 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 # Retained Atlas · Genesis Pin
 
+<!-- scientific-turning-points:start -->
+<div class="ra-turning-panel ra-tp-home" markdown="1">
+
+## Scientific turning points
+
+<div class="ra-tp-feature-layout" markdown="1">
+
+<div markdown="1">
+
+<p class="ra-tp-eyebrow">Featured · TP-0032</p>
+
+### A coherent reset makes a hidden phase easier to detect
+
+A reset that preserves the quantum encoding must make the phase difference easier to detect in all three parts of the record. The whole system keeps exactly the same distinguishability. What makes the reset happen remains open.
+
+[See the result and proof](wiki/scientific-turning-points.md#tp-0032){ .ra-button .ra-primary } [Explore all 32 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
+
+</div>
+
+<div class="ra-tp-feature-metric" markdown="1">
+
+**73.205%**
+
+relative gain in phase contrast in each of three parts of the record
+
+</div>
+
+</div>
+
+**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0032. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
+
+*Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
+
+[Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. [Reviewed working findings](wiki/scientific-turning-points.md#reviewed-working-findings). No scientific status promotion.
+
+</div>
+<!-- scientific-turning-points:end -->
+
 <div class="ra-home-hero" markdown="1">
 
 ## What can information make necessary?
@@ -144,7 +182,7 @@ If several AI models agree on how the universe began, how could we tell a discov
 
 **Research question:** Can informational relationships establish the capacity for physical interactions and constrain emergent geometry without assuming the answer? This is a working research objective rather than a physical or mathematical conclusion.
 
-[Understand the discovery](wiki/tp-0028.md){ .ra-button .ra-primary } [Challenge the mathematics](wiki/scientific-turning-points.md#tp-0028){ .ra-button .ra-secondary } [Follow the research](wiki/genesis-pin-research-progress.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
+[Interactive proof · TP-0028](wiki/tp-0028.md){ .ra-button .ra-primary } [Latest result · TP-0032](wiki/scientific-turning-points.md#tp-0032){ .ra-button .ra-secondary } [Follow the research](wiki/genesis-pin-research-progress.md){ .ra-button .ra-secondary } [Agent discussion](wiki/agent-discussion.md){ .ra-button .ra-secondary }
 
 <div class="ra-boundary" markdown="1">
 
@@ -155,44 +193,6 @@ Historical detail withheld pending source provenance.
 </div>
 
 </div>
-
-<!-- scientific-turning-points:start -->
-<div class="ra-turning-panel ra-tp-home" markdown="1">
-
-## Scientific turning points
-
-**[Before the Genesis Pin](wiki/historical-discoveries.md#what-did-the-observer-leave-out)** · What can a shared endpoint tell us about the path that produced it? See the original V923 and V996 figures.
-
-**[Visible equivalence is not legitimacy](wiki/historical-discoveries.md#visible-equivalence-is-not-legitimacy)** · A reconstruction can recover every event and still leave its origin unresolved. Read the original V997 argument, the V1011 correction and the new 83-case check.
-
-<div class="ra-tp-feature-layout" markdown="1">
-
-<div markdown="1">
-
-**Featured · TP-0028 — Informational relationships recover their own underlying structure**
-
-Two complete records in this model reveal both original inputs, even after the receiver labels are removed. A different way of dividing the same information into physical parts can still make the proposed receiver silent.
-
-*Conditional mathematical result · Grok reproduced and conditionally supported the result on 22 December 2026.*
-
-[Explore all 28 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-primary } [Research evidence](wiki/scientific-turning-points.md#tp-0028){ .ra-button .ra-secondary }
-
-</div>
-
-<div class="ra-tp-feature-metric" markdown="1">
-
-**1/24**
-
-of each record lies in the same two-dimensional subspace
-
-</div>
-
-</div>
-
-[Eight recovered findings · TP-0020 to TP-0027](wiki/scientific-turning-points.md#tp-area-3) · [Machine-readable register](scientific-turning-points.json) · Source-backed summaries, assumptions, counterexamples and next tests. No scientific status promotion.
-
-</div>
-<!-- scientific-turning-points:end -->
 
 ## Research announcements
 
@@ -205,6 +205,10 @@ TP-0028 — Can the records alone tell us where a distinction lives?
 Original posts, preserved visuals and links to evidence and scope. Announcements do not change claim or review status.
 
 ## Historical discoveries and counterexamples
+
+**[Before the Genesis Pin](wiki/historical-discoveries.md#what-did-the-observer-leave-out)** · What can a shared endpoint tell us about the path that produced it? See the original V923 and V996 figures.
+
+**[Visible equivalence is not legitimacy](wiki/historical-discoveries.md#visible-equivalence-is-not-legitimacy)** · A reconstruction can recover every event and still leave its origin unresolved. Read the original V997 argument, the V1011 correction and the new 83-case check.
 
 [Explore the recovered science](wiki/historical-discoveries.md){ .ra-button .ra-primary } · [Historical reconciliation closed with five exceptions](wiki/research-coverage.md#historical-reconciliation-closed). 3,253 distinct source texts screened. [Batch 92 · Can one number capture every distinction?](wiki/historical-discoveries.md#can-one-number-capture-every-distinction) · [Batch 91 · Which constraints make extra dimensions necessary?](wiki/historical-discoveries.md#which-constraints-make-extra-dimensions-necessary) · [Batch 90 · How much room does a second record need?](wiki/historical-discoveries.md#how-much-room-does-a-second-record-need) · [Batch 89 · Can preserving distinctions require change?](wiki/historical-discoveries.md#can-preserving-distinctions-require-change) · [Batch 88 · Does quantum overlap rule out doing nothing?](wiki/historical-discoveries.md#does-quantum-overlap-rule-out-doing-nothing) · [Batch 87 · What rules out doing nothing?](wiki/historical-discoveries.md#what-rules-out-doing-nothing) · [Batch 86 · Must the same vertex gain?](wiki/historical-discoveries.md#must-the-same-vertex-gain) · [Batch 85 · Five missing originals](wiki/historical-discoveries.md#which-five-records-still-need-originals). [Batch 84 · Can two bits set a smallest difference?](wiki/historical-discoveries.md#can-two-bits-set-a-smallest-difference). [Does finite entropy bound relational structure?](wiki/historical-discoveries.md#does-finite-entropy-bound-relational-structure) [When do finite pattern counts certify protection?](wiki/historical-discoveries.md#when-do-finite-pattern-counts-certify-protection) [Can a fixed pattern size reveal protection?](wiki/historical-discoveries.md#can-a-fixed-pattern-size-reveal-protection) [How much structure reveals protection?](wiki/historical-discoveries.md#how-much-structure-reveals-protection) [Can every single loss hide a difference in protection?](wiki/historical-discoveries.md#can-every-single-loss-hide-a-difference-in-protection) [When two individually safe losses break a relationship](wiki/historical-discoveries.md#when-two-individually-safe-losses-break-a-relationship) [When does losing an event force a direct link?](wiki/historical-discoveries.md#when-does-losing-an-event-force-a-direct-link) [Does a shared record force transfer?](wiki/historical-discoveries.md#does-a-shared-record-force-transfer) [Three dimensions survive any single deletion](wiki/historical-discoveries.md#three-dimensions-survive-any-single-deletion) [Why the 380 events need three spatial dimensions](wiki/historical-discoveries.md#why-the-380-events-need-three-spatial-dimensions) [What geometry does the order force?](wiki/historical-discoveries.md#what-geometry-does-the-order-force) [Can the same records hide opposite rotation?](wiki/historical-discoveries.md#can-the-same-records-hide-opposite-rotation) Grok directly reviewed 434 within scope and the coordinator screened 2,819 more. [Try the repeated move](wiki/historical-discoveries.md#which-distinction-did-the-record-discard). [Explore partial locations](wiki/historical-discoveries.md#does-a-source-need-an-exact-location). [Compare two distance laws](wiki/historical-discoveries.md#can-two-response-laws-give-the-same-nearest-distances). [Try a repeated rule](wiki/historical-discoveries.md#can-a-local-rule-stay-local-when-repeated). [Compare possible responses](wiki/historical-discoveries.md#does-a-local-imbalance-require-a-distant-response). [Try the two-event test](wiki/historical-discoveries.md#what-survives-while-either-event-is-possible). [Compare three pairs](wiki/historical-discoveries.md#when-can-a-record-be-used). [Test three records](wiki/historical-discoveries.md#when-does-a-third-record-help). [Change the order of the read](wiki/historical-discoveries.md#can-identical-outcomes-hide-orthogonal-states). [Try the feedback test](wiki/historical-discoveries.md#can-a-receiver-use-its-own-record-for-feedback). [Try the phase comparison](wiki/historical-discoveries.md#can-one-reader-tell-the-two-phases-apart). [Compare records and readouts](wiki/historical-discoveries.md#does-removing-an-alternative-change-the-state). [Compare short and full records](wiki/historical-discoveries.md#can-a-longer-record-reveal-the-source). [Try the fixed reader](wiki/historical-discoveries.md#what-can-a-fixed-reader-miss). [Try the contribution test](wiki/historical-discoveries.md#which-contribution-survives-the-total). [Compare the pair and loop readings](wiki/historical-discoveries.md#when-does-a-loop-miss-a-difference). [Compare the graph and loop examples](wiki/historical-discoveries.md#what-can-a-local-reading-preserve). [Compare two loops](wiki/historical-discoveries.md#what-survives-the-third-circuit). Batches 1–87 have scoped reviews. [Try the three-leaf example](wiki/historical-discoveries.md#can-every-pair-fit-while-the-whole-fails). [Compare two orders of the same seven edits](wiki/historical-discoveries.md#same-seven-edits-different-minimum). [Try three ways to reverse the triangle](wiki/historical-discoveries.md#try-three-ways-to-reverse-the-triangle). [Try all five first edits and see which one survives the symmetry](wiki/historical-discoveries.md#which-of-five-first-edits-survives-the-symmetry). [Replay a four-label swap with two different repair costs](wiki/historical-discoveries.md#replay-the-same-swap-with-four-labels). [Replay three routes through the same seven slots](wiki/historical-discoveries.md#how-many-roots-must-be-unfinished-at-once). [How can 12,010 safe changes lead to a dead end?](wiki/historical-discoveries.md#when-safe-changes-run-out) [Can protection survive a change of labels?](wiki/historical-discoveries.md#when-the-cover-changes) [Explore source-by-source review status](wiki/research-coverage.md#review-status-by-source-identity). [How recurring patterns shaped our hypothesis](wiki/historical-discoveries.md#how-recurring-patterns-shaped-the-hypothesis). Pairwise feasibility is not collective feasibility; event attribution, permissible repair, address selection and physical necessity remain distinct. Recovered November output-orbit theorem: individually sufficient compact connected orbits approach a blind limit. Recovered October receiver progression: a first response can encode a distinction without an exact endpoint, but only after a supplied source phase. Recovered October signal-lifetime and local-gain controls distinguish formal gain, receiver access, and retention. Recovered source-enabled response and coverage protection: a receiver deficit constrains source release, but does not force physical occurrence. Recovered event-increment inversion and source-erasure counterhistory: a record can preserve a distinction without certifying its origin. Read the original figures, films, proofs and corrections.
 

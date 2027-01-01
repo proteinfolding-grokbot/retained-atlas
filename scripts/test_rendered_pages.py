@@ -699,6 +699,22 @@ with sync_playwright() as driver:
         links = node.xpath('following-sibling::p[3]//a/@href')
         assert all(finding[key] in links for key in ('proof_url','review_url','manuscript_url')), finding['id']
     print(f"Verified {len(current_discovery['entries'])} rendered reviewed findings and frozen evidence links")
+    frame.goto(BASE)
+    panel = frame.locator('.ra-tp-home')
+    assert panel.count() == 1 and panel.is_visible()
+    featured = next(row for row in tp['entries'] if row['id'] == tp['featured_id'])
+    for part in (featured['id'], featured['title'], featured['metric'], tp['candidate_principle']['name']):
+        assert part in panel.inner_text(), part
+    panel.locator('a[href$="#'+featured['id'].lower()+'"]').tap()
+    frame.wait_for_url('**/wiki/scientific-turning-points/#'+featured['id'].lower())
+    group = frame.locator('.ra-crr-grid article')
+    assert group.evaluate_all('(a) => a.map(c => c.id.toUpperCase())') == tp['candidate_principle']['turning_points']
+    data = frame.locator('#tp-0032 details.ra-phase-data')
+    data.locator('summary').tap()
+    assert data.locator('table').is_visible()
+    rows = data.locator('tbody tr').evaluate_all('(rows) => rows.map(r => Array.from(r.cells, c => c.textContent))')
+    assert rows == next(x['contrast_table']['rows'] for x in tp['entries'] if x['id']=='TP-0032')
+    print('Checked homepage feature, R29 candidate principle, direct link and phase contrast table')
     frame.goto(BASE+'wiki/scientific-turning-points/')
     frame.locator('.ra-tp-nav a[href="#tp-area-3"]').tap()
     frame.wait_for_url('**/wiki/scientific-turning-points/#tp-area-3')
