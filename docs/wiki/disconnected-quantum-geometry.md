@@ -60,7 +60,38 @@ These are separate constructions. The corner calculation above does not verify e
 
 [Jozsa and Schlienz](https://doi.org/10.1103/PhysRevA.62.012301) showed how pairwise overlap changes can mislead about ensemble entropy. [Menssen and colleagues](https://doi.org/10.1103/PhysRevLett.118.153603) experimentally isolated a collective three-photon phase. [Oszmaniec, Brod and Galvão](https://doi.org/10.1088/1367-2630/ad1a27) studied relational information through higher-order invariants. These precedents establish why pairwise data can be incomplete. Neither the use of triangle products nor the general observation of collective effects is claimed as new.
 
-The priority question is narrower. Does earlier work prove disconnectedness for **every** six-tuple in this box, surviving conjugation and relabeling, with four rays minimal? This targeted search found no exact replication. The original note also cites [a possible overlap concerning oriented phase sums](https://arxiv.org/abs/2610.03104) that could not be verified for this review. Priority remains unresolved.
+[Evaluating Chern Topology in Discretized Brillouin Zones Using Bargmann Invariants](https://borowiecki.dev/abs/2610.03104) describes third-order invariants for topology on discretized parameter spaces. This is a close methodological precedent. Its abstract does not establish the four-ray fixed-magnitude result. Only the abstract was available for this comparison. The specific priority question is whether an earlier theorem establishes disconnection across the entire stated box, after conjugation and relabeling, with four rays minimal in unrestricted dimension. The targeted search did not settle priority.
+
+## Discovery history
+
+On 18 December 2026 the research question changed from “Which distances can occur?” to “Can the arrangements realizing those distances be joined?”
+
+1. [TP-0006 · Local populations fixed](https://github.com/proteinfoldingengine/WetLabEngine/blob/f91c89ca577344589a8bd4fb90799697faa56a20/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/GAPS.md). The missing pair distance fills an interval, yet a collective eigenvalue skips an interval. Even matching all six distances fails to identify the component. Releasing one population constraint reconnects examples, raising the question of whether populations were essential.
+2. [TP-0007 · Five rays](https://github.com/proteinfoldingengine/WetLabEngine/pull/374). A separate example replaces those population assumptions with ten specific overlap magnitudes. It establishes a spectral obstruction without explaining the original populations.
+3. [TP-0008 · Four rays](https://github.com/proteinfoldingengine/WetLabEngine/pull/375). Replacing the eigenvalue test with an integer built from four triangle phases gives separation throughout a range of six independently chosen magnitudes. This proof does not imply the five-ray spectral bound.
+4. [Control · Moving scale](https://github.com/proteinfoldingengine/WetLabEngine/pull/376). A path can preserve every subset rank and the ratios of overlaps, recover the original magnitudes at the endpoint and still change absolute winding. The path need not preserve the absolute magnitudes in between. This rules out a stronger claim about ratios alone.
+
+## What follows for Genesis Pin
+
+The geometry result has value independently of the physical hypothesis. In reconstructing pure states from pairwise data, a continuous search confined to one winding class can miss valid solutions in another. Even perfect transition probabilities cannot tell the investigator which of these two classes to search.
+
+For [Genesis Pin, adopted R29](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d8f2f89ff5f3fc93b3362bca2c52a630d1a332e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_ADOPTED.md), this gives an example of information constraining the set of compatible arrangements. It leaves three questions open. What fixes the absolute overlaps? What selects a class? Why must any event occur? Either witness can remain unchanged indefinitely under these constraints. A path here is a mathematical test of connectivity, with no physical time assumed.
+
+## Verification record
+
+Updated 2 January 2027. Each row applies only to the stated claim.
+
+| Evidence | Scope and outcome |
+|---|---|
+| [Five-ray certificate](https://github.com/proteinfoldingengine/WetLabEngine/blob/0e18e3a831126b69455e1729979ee3fd9cd95b7f/ResearchHistory/UQCF-GEM/research/physical-bridge/five-ray-spectral-gap/five_ray_gap.md) | The authors report exact root counts and perturbation bounds. The January corner calculation does not test this certificate. |
+| [Four-ray source](https://github.com/proteinfoldingengine/WetLabEngine/blob/255508af7f544c7ba6a9bf3ce51ba8c840bdcf5b/ResearchHistory/UQCF-GEM/research/physical-bridge/four-ray-winding/four_ray_winding.md) and [original report](https://github.com/proteinfoldingengine/WetLabEngine/pull/375) | The original calculation reports 256 checks across two boxes. The January calculation above checks only unshifted positivity for 128 matrices in the wider box. It does not reproduce both conditioning bounds. |
+| [Counterexample](https://github.com/proteinfoldingengine/WetLabEngine/pull/376) | The reported path limits the ratios-only extension. It leaves fixed-magnitude separation intact. |
+| Grok review | No result-specific verdict verified in the records inspected. The [coordination thread](https://github.com/proteinfoldingengine/WetLabEngine/issues/790) could not be read in full. AI review of R29 cannot certify these proofs. |
+| External replication and objections | No independent reproduction or refutation of the exact four-ray theorem verified in this audit. This is an open invitation, not a finding that no attempts exist. |
+
+For each new report, record the date, reviewer and affiliation or AI system, exact claim, source revision, independent method or reused code, result, public evidence link and any unresolved discrepancy. Keep unsuccessful tests and corrections alongside successful ones.
+
+[Next manuscript revision · proposed opening section](https://github.com/proteinfoldingengine/WetLabEngine/pull/862)
 
 ## Limits and independent replication invitation
 
