@@ -15,27 +15,27 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 <div markdown="1">
 
-<p class="ra-tp-eyebrow">Featured · TP-0032</p>
+<p class="ra-tp-eyebrow">Featured · TP-0033</p>
 
-### A coherent reset makes a hidden phase easier to detect
+### Three calibrated phase branches yield a discriminating prediction
 
-A reset that preserves the quantum encoding must make the phase difference easier to detect in all three parts of the record. The whole system keeps exactly the same distinguishability. What makes the reset happen remains open.
+The calibrated relationships permit exactly three cube-root phase branches with the same commutator strength 3/32. The native phase gives a three-position prediction of 131/192, while either other cube-root phase gives 113/192, a 3/32 gap.
 
-[See the result and proof](wiki/scientific-turning-points.md#tp-0032){ .ra-button .ra-primary } [Explore all 32 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
+[See the result and proof](wiki/scientific-turning-points.md#tp-0033){ .ra-button .ra-primary } [Explore all 33 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
 
 </div>
 
 <div class="ra-tp-feature-metric" markdown="1">
 
-**73.205%**
+**3/32**
 
-relative gain in phase contrast in each of three parts of the record
-
-</div>
+shared commutator strength for each of the three cube-root phase branches
 
 </div>
 
-**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0032. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
+</div>
+
+**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0033. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
 
 *Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
 
