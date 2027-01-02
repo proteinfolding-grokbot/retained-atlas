@@ -231,6 +231,13 @@
       "status": "not-claimed",
       "title": "A locally unchanged density cannot preserve calibrated exclusions",
       "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0034"
+    },
+    {
+      "classification": "Conditional mathematical result",
+      "id": "TP-0035",
+      "status": "not-claimed",
+      "title": "A trace criterion separates stationary grade-reversal actions",
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0035"
     }
   ],
   "schema": "retained-atlas.search/metadata-v1",
