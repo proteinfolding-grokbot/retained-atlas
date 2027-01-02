@@ -21,7 +21,7 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 A calibrated local report that leaves the individual density unchanged makes all eight formerly zero product weights strictly positive. The sharp fixed-density minimum is D = 0.01810576, with a 59.64530% triple rate; the original sharp-label minimum is D = 0.18207745.
 
-[See the result and proof](wiki/scientific-turning-points.md#tp-0034){ .ra-button .ra-primary } [Explore all 34 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
+[See the result and proof](wiki/scientific-turning-points.md#tp-0034){ .ra-button .ra-primary } [Explore all 35 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
 
 </div>
 
@@ -35,7 +35,7 @@ sharp minimum disturbance sum D for a calibrated local readout that leaves the l
 
 </div>
 
-**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0034. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
+**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0035. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
 
 *Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
 
