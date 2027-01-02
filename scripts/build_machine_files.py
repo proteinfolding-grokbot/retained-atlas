@@ -560,7 +560,7 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 
 </div>
 
-**[{crr_label}](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0032. {principle['statement']}
+**[{crr_label}](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting {crr_links}. {principle['statement']}
 
 *Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
 
