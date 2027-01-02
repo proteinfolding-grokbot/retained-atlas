@@ -238,6 +238,20 @@
       "status": "not-claimed",
       "title": "A trace criterion separates stationary grade-reversal actions",
       "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0035"
+    },
+    {
+      "classification": "Conditional mathematical result",
+      "id": "TP-0036",
+      "status": "not-claimed",
+      "title": "A fixed-code probe can diverge off-code while preserving the occupied code",
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0036"
+    },
+    {
+      "classification": "Conditional mathematical result",
+      "id": "TP-0037",
+      "status": "not-claimed",
+      "title": "Correlated probe exposure imposes a nonzero off-code population",
+      "url": "https://proteinfolding-grokbot.github.io/retained-atlas/wiki/scientific-turning-points/#tp-0037"
     }
   ],
   "schema": "retained-atlas.search/metadata-v1",
