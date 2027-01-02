@@ -15,27 +15,27 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 <div markdown="1">
 
-<p class="ra-tp-eyebrow">Featured · TP-0033</p>
+<p class="ra-tp-eyebrow">Featured · TP-0034</p>
 
-### Three calibrated phase branches yield a discriminating prediction
+### A locally unchanged density cannot preserve calibrated exclusions
 
-The calibrated relationships permit exactly three cube-root phase branches with the same commutator strength 3/32. The native phase gives a three-position prediction of 131/192, while either other cube-root phase gives 113/192, a 3/32 gap.
+A calibrated local report that leaves the individual density unchanged makes all eight formerly zero product weights strictly positive. The sharp fixed-density minimum is D = 0.01810576, with a 59.64530% triple rate; the original sharp-label minimum is D = 0.18207745.
 
-[See the result and proof](wiki/scientific-turning-points.md#tp-0033){ .ra-button .ra-primary } [Explore all 33 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
+[See the result and proof](wiki/scientific-turning-points.md#tp-0034){ .ra-button .ra-primary } [Explore all 34 turning points](wiki/scientific-turning-points.md){ .ra-button .ra-secondary }
 
 </div>
 
 <div class="ra-tp-feature-metric" markdown="1">
 
-**3/32**
+**0.01810576**
 
-shared commutator strength for each of the three cube-root phase branches
-
-</div>
+sharp minimum disturbance sum D for a calibrated local readout that leaves the local density fixed
 
 </div>
 
-**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0033. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
+</div>
+
+**[Consequential relational retention (CRR)](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0034. The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.
 
 *Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
 
