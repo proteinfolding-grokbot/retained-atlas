@@ -6,6 +6,12 @@ date_modified: "2026-12-19T03:59:11-07:00"
 
 # Retained Atlas · Genesis Pin
 
+## Research spotlight · Can identical pairwise data hide disconnected geometries?
+
+Four quantum states can agree in every pairwise transition probability across two arrangements, yet no continuous path connects those arrangements while preserving the data. The proof works across a range of overlaps. **Candidate mathematical advance · Independent replication invited.**
+
+[Read the proof, prior work and replication challenge](wiki/disconnected-quantum-geometry.md){ .ra-button .ra-primary }
+
 <!-- scientific-turning-points:start -->
 <div class="ra-turning-panel ra-tp-home" markdown="1">
 
