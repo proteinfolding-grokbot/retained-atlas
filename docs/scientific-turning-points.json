@@ -1099,7 +1099,7 @@
     "abbreviation": "CRR",
     "status": "candidate principle",
     "statement": "The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.",
-    "connection": "Two records can jointly rule out silence. A phase test can separate two channels that agree on earlier checks. Symmetry and a memory limit can select one channel. A coherent reset can change where a difference is detectable. A calibrated phase family now supplies a three-branch prediction while leaving physical phase selection open.",
+    "connection": "Two records can jointly rule out silence. A phase test can separate two channels that agree on earlier checks. Symmetry and a memory limit can select one channel. A coherent reset can change where a difference is detectable. A calibrated phase family supplies a three-branch prediction, and a calibrated local readout supplies a sharp disturbance tradeoff while leaving physical occurrence open.",
     "boundary": "Each result depends on its stated conditions. None requires an interaction to start.",
     "manuscript_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/4d8f2f89ff5f3fc93b3362bca2c52a630d1a332e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_ADOPTED.md",
     "turning_points": [
@@ -1107,7 +1107,8 @@
       "TP-0030",
       "TP-0031",
       "TP-0032",
-      "TP-0033"
+      "TP-0033",
+      "TP-0034"
     ]
   }
 }
