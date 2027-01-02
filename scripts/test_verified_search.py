@@ -17,7 +17,7 @@ assert turning['entries']==tp and turning['reviewed_findings']==reviewed['entrie
 assert turning['reviewed_findings_coverage']==reviewed['coverage']
 assert reviewed['entries'] and reviewed['coverage']['indexed']==len(reviewed['entries'])
 assert len({(x['proof_url'],x['review_url']) for x in reviewed['entries']})==len(reviewed['entries'])
-assert sum(reviewed['coverage'][k] for k in ('indexed','duplicate_proof_review_pairs','not_indexed_by_projection'))==sum(reviewed['coverage'][k] for k in ('numbered_records','companion_records','consolidation_records','symmetry_records','redistribution_records','accessible_memory_records','selection_records','unification_records','replication_records'))
+assert sum(reviewed['coverage'][k] for k in ('indexed','duplicate_proof_review_pairs','not_indexed_by_projection'))==sum(reviewed['coverage'][k] for k in ('numbered_records','companion_records','successor_records','consolidation_records','symmetry_records','redistribution_records','accessible_memory_records','selection_records','unification_records','replication_records'))
 for x in reviewed['entries']:
     assert x['status']=='reviewed-working-mathematics' and x['scope'] and x['review_status']
     assert ('id="'+x['id']+'"') in Path('docs/wiki/scientific-turning-points.md').read_text()
@@ -46,7 +46,7 @@ assert len(result['entries'])==len(manifest['entries'])+len(reviewed['entries'])
 assert clean(result['entries'])
 ids={r['id'] for r in result['entries']}
 assert ids=={r['id'] for r in manifest['entries']}|{r['id'] for r in reviewed['entries']} and len(ids)==len(result['entries'])
-assert all(r['id'].startswith(('TP-','manuscript-r','agent-discussion-pr-','reviewed-r28-','reviewed-r29-')) for r in result['entries'])
+assert all(r['id'].startswith(('TP-','manuscript-r','agent-discussion-pr-','reviewed-r28-','reviewed-successor-','reviewed-r29-')) for r in result['entries'])
 
 def rejects(f):
     a,b,c,d=map(copy.deepcopy,(manifest,tp,ms,threads))
@@ -70,7 +70,7 @@ if p.exists():
     assert clean(data['docs'])
 print(f"Verified search projection: {len(ids)} entries; negative controls passed; full source registers unchanged")
 
-assert reviewed["entries"][-6]["id"]=="reviewed-r29-replication"
+assert next(x for x in reviewed["entries"] if x["id"]=="reviewed-r29-replication")
 for key in register["r29_replication"]:
     bad=copy.deepcopy(register)
     bad["r29_replication"][key]=""
@@ -78,7 +78,7 @@ for key in register["r29_replication"]:
     except ValueError: pass
     else: raise AssertionError(key)
 
-assert reviewed["entries"][-5]["id"]=="reviewed-r29-unification"
+assert next(x for x in reviewed["entries"] if x["id"]=="reviewed-r29-unification")
 for key in register["r29_unification"]:
     bad=copy.deepcopy(register)
     bad["r29_unification"][key]=""
@@ -86,7 +86,7 @@ for key in register["r29_unification"]:
     except ValueError: pass
     else: raise AssertionError(key)
 
-assert reviewed["entries"][-4]["id"]=="reviewed-r29-selection"
+assert next(x for x in reviewed["entries"] if x["id"]=="reviewed-r29-selection")
 for key in register["r29_selection"]:
     bad=copy.deepcopy(register)
     bad["r29_selection"][key]=""
@@ -94,7 +94,7 @@ for key in register["r29_selection"]:
     except ValueError: pass
     else: raise AssertionError(key)
 
-assert reviewed["entries"][-3]["id"]=="reviewed-r29-symmetry"
+assert next(x for x in reviewed["entries"] if x["id"]=="reviewed-r29-symmetry")
 for key in register["r29_symmetry"]:
     bad=copy.deepcopy(register)
     bad["r29_symmetry"][key]=""
@@ -102,7 +102,7 @@ for key in register["r29_symmetry"]:
     except ValueError: pass
     else: raise AssertionError(key)
 
-assert reviewed["entries"][-2]["id"]=="reviewed-r29-accessible-memory"
+assert next(x for x in reviewed["entries"] if x["id"]=="reviewed-r29-accessible-memory")
 for key in register["r29_accessible_memory"]:
     bad=copy.deepcopy(register)
     bad["r29_accessible_memory"][key]=""
@@ -110,7 +110,7 @@ for key in register["r29_accessible_memory"]:
     except ValueError: pass
     else: raise AssertionError(key)
 
-assert reviewed["entries"][-1]["id"]=="reviewed-r29-redistribution"
+assert next(x for x in reviewed["entries"] if x["id"]=="reviewed-r29-redistribution")
 for key in register["r29_redistribution"]:
     bad=copy.deepcopy(register)
     bad["r29_redistribution"][key]=""
@@ -124,7 +124,7 @@ assert turning["scientific_breakthrough"] is False
 principle = turning["candidate_principle"]
 assert principle["manuscript_url"] == metadata["url"]
 assert principle["status"] == "candidate principle"
-assert principle["turning_points"] == [f"TP-{n:04d}" for n in range(29,33)]
+assert principle["turning_points"] == [f"TP-{n:04d}" for n in range(29,34)]
 assert set(principle["turning_points"]).issubset(ids)
 assert all(x["claim_status"] == "not-claimed" for x in tp if x["id"] in principle["turning_points"])
 assert turning["featured_id"] in ids

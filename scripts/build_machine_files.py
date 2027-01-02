@@ -490,6 +490,7 @@ assert [x['id'] for x in crr_cards]==principle['turning_points']
 assert all(x['claim_status']=='not-claimed' and x['review_links'] for x in crr_cards)
 crr_label=principle['name']+' ('+principle['abbreviation']+')'
 crr_links=' · '.join('['+x['id']+'](#'+x['id'].lower()+')' for x in crr_cards)
+crr_range=principle['turning_points'][0]+' through '+principle['turning_points'][-1]
 def source_links(x):
  links=['<a href="'+esc(v['url'])+'">'+esc(v.get('label','Primary source '+str(i+1)))+'</a>' for i,v in enumerate(x['sources'])]
  if x['id']=='TP-0028':
@@ -560,7 +561,7 @@ tp_home=f"""<!-- scientific-turning-points:start -->
 
 </div>
 
-**[{crr_label}](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting TP-0029 through TP-0032. {principle['statement']}
+**[{crr_label}](wiki/scientific-turning-points.md#tp-area-4)** is the candidate principle connecting {crr_range}. {principle['statement']}
 
 *Conditional mathematics · Independent AI review by Grok · Physical initiation remains open.*
 
