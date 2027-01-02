@@ -1129,13 +1129,77 @@
       ],
       "title": "A trace criterion separates stationary grade-reversal actions",
       "verification": "Signed Grok review reproduced the frozen stationary-axis-action packet at immutable commit c2e13442e039e6ed34b8125cb4d5b0ac96787739 and matched all five primary proof Git blobs, including README d79734a23c14929499be2792c0443717a69a1d2e. No proof rerun was performed in this audit; no physical initiation, empirical validation, human peer review, priority or scientific status upgrade is claimed."
+    },
+    {
+      "area": "Consequential relational retention",
+      "claim_status": "not-claimed",
+      "classification": "Conditional mathematical result",
+      "comparison": [
+        "Fixed-code probe · same occupied-code action",
+        "vs",
+        "Identity/opposite-sign probes · orthogonal off-code outputs"
+      ],
+      "date": "2027-01-02",
+      "does_not_show": "This conditional finite-dimensional result does not show that a probe is physically prepared, that an interaction occurs, or that a first actor or physical trigger exists; it does not establish human peer review, empirical validation, scientific priority or adoption.",
+      "id": "TP-0036",
+      "independent_review": "Grok independently reproduced and conditionally supported the frozen fixed-code-probe packet on 2 January 2027.",
+      "metric": "n = 8",
+      "metric_label": "minimum memory dimension for the four-ray fixed-code probe under the supplied premises",
+      "next_test": "Construct or rule out a physical preparation satisfying the same-memory-marginal and pointwise code-agreement premises, then test whether the predicted off-code divergence is accessible without adding an unreviewed interaction assumption.",
+      "premises": "Finite-dimensional quantum mechanics; source/memory division; orthogonal pure conditional memory records; positive probabilities; an exact product probe with the same memory marginal; and pointwise agreement on the occupied code for the exposure. The original four-ray projectors span Herm(2), so the reviewed rank-k construction requires and attains n=8.",
+      "result": "Under the stated premises, any rank-k correlation matrix H on an n=mk memory fixes the occupied code pointwise and can realize a same-marginal product probe. For the original four rays, the projectors span Herm(2), making n=8 necessary and sufficient; identity and opposite-sign probes have identical occupied-code action but orthogonal outputs off code.",
+      "review_links": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8285804066"
+      ],
+      "significance": "This turns the fixed-code construction into a concrete counterexample: agreement on the occupied code and on the memory marginal does not determine the continuation off code. The retained relational structure constrains the probe dimension but does not select a physical invocation.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/486ec8d85e32eceb65cfff34739c411e045bf378/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/fixed_code_probe/README.md",
+          "git_blob": "c64bc43a40caafd85276f9c15e85f2e41211b864",
+          "label": "Fixed-code-probe README"
+        }
+      ],
+      "title": "A fixed-code probe can diverge off-code while preserving the occupied code",
+      "verification": "Signed Grok review reproduced the frozen fixed-code-probe packet at immutable commit 486ec8d85e32eceb65cfff34739c411e045bf378 and matched the README Git blob c64bc43a40caafd85276f9c15e85f2e41211b864. No proof rerun was performed in this audit; no physical initiation, empirical validation, human peer review, priority or scientific status upgrade is claimed."
+    },
+    {
+      "area": "Consequential relational retention",
+      "claim_status": "not-claimed",
+      "classification": "Conditional mathematical result",
+      "comparison": [
+        "Product-preparation assumption · no fixed off-code minimum",
+        "vs",
+        "Correlated probe marginal constraints · t_min = 0.1432372542"
+      ],
+      "date": "2027-01-02",
+      "does_not_show": "This conditional finite-dimensional result does not show that a probe is physically prepared, that an interaction occurs, or that a transition is invoked; identity/sign rivals remain, and it does not establish human peer review, empirical validation, scientific priority or adoption.",
+      "id": "TP-0037",
+      "independent_review": "Grok independently reproduced and conditionally supported the frozen correlated-probe-exposure packet on 2 January 2027.",
+      "metric": "t_min = (9 − 3√5)/16 ≈ 0.1432372542",
+      "metric_label": "minimum off-code population under the reviewed marginal constraints (probability)",
+      "next_test": "Test the exact marginal constraints on broader correlated probe families and identify whether any public physical system supplies the required preparation and an actual transition mechanism.",
+      "premises": "Finite-dimensional probe with the reviewed marginal constraints, m=4 and s=1/2, without assuming product preparation; the stated source/memory geometry and correlated-probe exposure premises remain in force.",
+      "result": "Removing the product-preparation assumption yields the exact minimum off-code population t_min = 1 − q_max. For m=4 and s=1/2, t_min = (9 − 3√5)/16 ≈ 0.1432372542. The identity/sign rivals remain static alternatives, so the bound does not imply a transition or physical invocation.",
+      "review_links": [
+        "https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8286029857"
+      ],
+      "significance": "This strengthens the exposure result by replacing a product-preparation restriction with an exact correlated-probe bound. CRR gains a quantitative limit on how much off-code population the stated marginal constraints require, while the physical-occurrence gap remains explicit.",
+      "sources": [
+        {
+          "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/ec1517a284e42a77fcf206e82d2600378bf3829e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/correlated_probe_exposure/README.md",
+          "git_blob": "6e7fb79a4600a17b635123555e54c8132d88dc7a",
+          "label": "Correlated-probe-exposure README"
+        }
+      ],
+      "title": "Correlated probe exposure imposes a nonzero off-code population",
+      "verification": "Signed Grok review reproduced the frozen correlated-probe-exposure packet at immutable commit ec1517a284e42a77fcf206e82d2600378bf3829e and matched the README Git blob 6e7fb79a4600a17b635123555e54c8132d88dc7a. No proof rerun was performed in this audit; no physical initiation, empirical validation, human peer review, priority or scientific status upgrade is claimed."
     }
   ],
   "featured_id": "TP-0034",
   "research_scope": "Revision 29 is the adopted working hypothesis. These conditional mathematical findings and counterexamples leave physical initiation open. The earlier editions retain their historical classifications.",
   "schema": "retained-atlas.turning-points/source-backed-v2",
   "scientific_breakthrough": false,
-  "selection_rationale": "TP-0034 remains the strongest current eligible advance: under the signed record-disturbance premises, a calibrated local readout that leaves the individual density unchanged must make all eight formerly zero product weights positive and obeys a sharp minimum disturbance bound. TP-0035 is a distinct eligible advance adding a trace criterion and stationary-action count under its own R28 premises, but it does not displace TP-0034's sharper quantitative bound as the current feature. TP-0033 remains a distinct discriminating phase prediction.",
+  "selection_rationale": "TP-0034 remains the strongest current eligible advance: under the signed record-disturbance premises, a calibrated local readout that leaves the individual density unchanged must make all eight formerly zero product weights positive and obey a sharp minimum disturbance bound. TP-0035 adds a trace criterion and stationary-action count, while TP-0036 supplies a fixed-code off-code counterexample and TP-0037 supplies an exact correlated-probe exposure bound; none displaces TP-0034's sharper quantitative bound as the current feature.",
   "current_working_manuscript": {
     "revision": 29,
     "commit": "4d8f2f89ff5f3fc93b3362bca2c52a630d1a332e",
@@ -1151,7 +1215,7 @@
     "abbreviation": "CRR",
     "status": "candidate principle",
     "statement": "The relationships in quantum information determine which retained differences a later test can reveal and how much memory a specified process needs to preserve them.",
-    "connection": "Two records can jointly rule out silence. A phase test can separate two channels that agree on earlier checks. Symmetry and a memory limit can select one channel. A coherent reset can change where a difference is detectable. A calibrated phase family supplies a three-branch prediction, a calibrated local readout supplies a sharp disturbance tradeoff, and the stationary-axis review supplies a trace criterion for admissible endpoint actions while leaving physical occurrence open.",
+    "connection": "Two records can jointly rule out silence. A phase test can separate two channels that agree on earlier checks. Symmetry and a memory limit can select one channel. A coherent reset can change where a difference is detectable. A calibrated phase family supplies a three-branch prediction, a calibrated local readout supplies a sharp disturbance tradeoff, the stationary-axis review supplies a trace criterion for admissible endpoint actions, and the fixed-code and correlated-probe reviews bound off-code alternatives while leaving physical occurrence open.",
     "boundary": "Each result depends on its stated conditions. None requires an interaction to start.",
     "manuscript_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/4d8f2f89ff5f3fc93b3362bca2c52a630d1a332e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_ADOPTED.md",
     "turning_points": [
@@ -1161,7 +1225,9 @@
       "TP-0032",
       "TP-0033",
       "TP-0034",
-      "TP-0035"
+      "TP-0035",
+      "TP-0036",
+      "TP-0037"
     ]
   }
 }
